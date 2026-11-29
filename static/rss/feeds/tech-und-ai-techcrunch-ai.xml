@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:01:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:23:55 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -25,15 +25,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.]]></description>
-    </item>
-    <item>
-      <title>Sakana AI’s CEO says its homegrown models are about more than Japan’s national security</title>
-      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192694</guid>
-      <pubDate>Sat, 28 Nov 2026 14:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.]]></description>
     </item>
   </channel>
 </rss>

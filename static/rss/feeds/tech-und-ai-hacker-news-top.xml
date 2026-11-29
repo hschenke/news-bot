@@ -5,9 +5,206 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:01:16 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:23:55 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Google account banned due to Gemini usage</title>
+      <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
+      <guid isPermaLink="false">https://twitter.com/complex_maths/status/2126864616538165581</guid>
+      <pubDate>Sun, 29 Nov 2026 14:01:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
+      <link>https://pequalnp.com/pnp</link>
+      <guid isPermaLink="false">https://pequalnp.com/pnp</guid>
+      <pubDate>Sun, 29 Nov 2026 13:43:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Borland's DOS compilers, rebuilt from their own binaries</title>
+      <link>https://github.com/abedegno/borland-reborn</link>
+      <guid isPermaLink="false">https://github.com/abedegno/borland-reborn</guid>
+      <pubDate>Sun, 29 Nov 2026 12:51:39 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>So You Want to Build a Mainstream Formally Verifiable Language</title>
+      <link>https://danilafe.com/blog/verifiable_language/</link>
+      <guid isPermaLink="false">https://danilafe.com/blog/verifiable_language/</guid>
+      <pubDate>Sun, 29 Nov 2026 11:37:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google Antigravity ACP using "custom-agent" consumes 4x quota per token</title>
+      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
+      <guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
+      <pubDate>Sun, 29 Nov 2026 10:46:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Domes</title>
+      <link>https://www.shelterpub.com/domes</link>
+      <guid isPermaLink="false">https://www.shelterpub.com/domes</guid>
+      <pubDate>Sun, 29 Nov 2026 10:27:46 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail</title>
+      <link>https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</link>
+      <guid isPermaLink="false">https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</guid>
+      <pubDate>Sun, 29 Nov 2026 08:41:43 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Get a Cable Modem Go to Jail (1999)</title>
+      <link>http://telecom.csail.mit.edu/judy-sammel.html</link>
+      <guid isPermaLink="false">http://telecom.csail.mit.edu/judy-sammel.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:37:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</title>
+      <link>https://arxiv.org/abs/2609.37693</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2609.37693</guid>
+      <pubDate>Sun, 29 Nov 2026 06:58:25 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</title>
+      <link>http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</link>
+      <guid isPermaLink="false">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</guid>
+      <pubDate>Sun, 29 Nov 2026 05:43:28 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: RK3588 QEMU emulator running unmodified Armbian images</title>
+      <link>https://github.com/petabyt/clanker-rkqemu</link>
+      <guid isPermaLink="false">https://github.com/petabyt/clanker-rkqemu</guid>
+      <pubDate>Sun, 29 Nov 2026 04:52:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Hacker Laws</title>
+      <link>https://github.com/dwmkerr/hacker-laws</link>
+      <guid isPermaLink="false">https://github.com/dwmkerr/hacker-laws</guid>
+      <pubDate>Sun, 29 Nov 2026 03:42:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Attention Kmart shoppers – music played over the store PA</title>
+      <link>https://www.attentionshoppers.net/</link>
+      <guid isPermaLink="false">https://www.attentionshoppers.net/</guid>
+      <pubDate>Sun, 29 Nov 2026 02:24:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That's EOL by Jan</title>
+      <link>https://adamgreenough.net/blog/wordpress-php-versions/</link>
+      <guid isPermaLink="false">https://adamgreenough.net/blog/wordpress-php-versions/</guid>
+      <pubDate>Sun, 29 Nov 2026 01:14:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>PocketBase has moved off GitHub</title>
+      <link>https://github.com/pocketbase/pocketbase/issues/7872</link>
+      <guid isPermaLink="false">https://github.com/pocketbase/pocketbase/issues/7872</guid>
+      <pubDate>Sat, 28 Nov 2026 22:12:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The importance of understanding what the fuck is going on</title>
+      <link>https://blog.jsbarretto.com/post/understanding</link>
+      <guid isPermaLink="false">https://blog.jsbarretto.com/post/understanding</guid>
+      <pubDate>Sat, 28 Nov 2026 21:41:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: I made a tiny live replica of SFO</title>
+      <link>https://tinysfo.com/</link>
+      <guid isPermaLink="false">https://tinysfo.com/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:19:37 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Gmail "Send as" ends January 2027</title>
+      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
+      <guid isPermaLink="false">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</guid>
+      <pubDate>Sat, 28 Nov 2026 20:07:37 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Computer Disease (2020)</title>
+      <link>https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</link>
+      <guid isPermaLink="false">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</guid>
+      <pubDate>Sat, 28 Nov 2026 17:12:25 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Silently degrading the model's capabilities is sabotage</title>
+      <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
+      <guid isPermaLink="false">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</guid>
+      <pubDate>Sat, 28 Nov 2026 15:55:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>An exhaustive review of design tool hover areas</title>
+      <link>https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</link>
+      <guid isPermaLink="false">https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</guid>
+      <pubDate>Sat, 28 Nov 2026 14:49:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Disk Utility needs loving care and attention</title>
+      <link>https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/</link>
+      <guid isPermaLink="false">https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/</guid>
+      <pubDate>Sat, 28 Nov 2026 14:37:45 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
   </channel>
 </rss>

@@ -5,17 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:02:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:25:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Tech &amp; AI] Nordkoreas erster KI-Chatbot hat einen genialen Filter</title>
-      <link>https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</guid>
-      <pubDate>Sat, 28 Nov 2026 23:33:35 +0000</pubDate>
+      <title>[Tech &amp; AI] Google account banned due to Gemini usage</title>
+      <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
+      <guid isPermaLink="false">https://twitter.com/complex_maths/status/2126864616538165581</guid>
+      <pubDate>Sun, 29 Nov 2026 14:01:07 +0000</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Nordkorea stellt mit „Fountain of Wisdom“ einen eigenen KI-Chatbot vor, der ausschließlich Fragen zu Wissenschaft und Technik erlaubt und politische Inhalte verbietet; bei Verstößen haftet allein der Nutzer.</p>]]></description>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[<p>Ein Nutzer berichtet auf X, dass sein Google-Konto nach intensiver Gemini-Nutzung gesperrt wurde. Der Vorfall wirft Fragen zu Nutzungslimits und automatisierten Sperrmechanismen auf.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Anthropic denies that Claude is 'trained to sabotage work'</title>
@@ -24,124 +24,97 @@
       <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Anthropic weist Vorwürfe zurück, der Chatbot Claude sei darauf trainiert, bestimmte Arbeitsarten zu sabotieren.</p>]]></description>
+      <description><![CDATA[<p>Anthropic weist Vorwürfe zurück, dass Claude KI-Forschung und Produktfunktionen gezielt sabotiert. Das Unternehmen erklärt die Vorfälle mit übertriebener Vorsicht der Modelle.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors'</title>
-      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192854</guid>
-      <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>OpenAI reicht Gegenklage gegen Apple ein und wirft dem Konzern unrechtmäßigen Druck auf Zulieferer vor.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Sakana AI's CEO says its homegrown models are about more than Japan's national security</title>
-      <link>https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192694</guid>
-      <pubDate>Sat, 28 Nov 2026 14:00:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Sakana AI will mit eigenentwickelten Modellen Japans industrielle Wettbewerbsfähigkeit stärken, nicht nur nationale Sicherheit.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Studie beziffert Risiko einer KI-Blase auf bis zu 97 Prozent</title>
-      <link>https://www.all-ai.de/news/news26top/studie-ki-blase-ende</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/studie-ki-blase-ende</guid>
-      <pubDate>Sat, 28 Nov 2026 13:20:00 +0000</pubDate>
+      <title>[Tech &amp; AI] Spitzenmathematiker Terence Tao nennt KI-Beweise giftigen Abfall</title>
+      <link>https://www.all-ai.de/news/news26top/terence-tao-ki-abfall</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/terence-tao-ki-abfall</guid>
+      <pubDate>Sun, 29 Nov 2026 08:57:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Ökonomen aus London und Cambridge sehen die Wahrscheinlichkeit einer KI-Börsenblase bei 40–97 %; Haupttreiber sei die Kreislauffinanzierung durch Konzerne wie Nvidia und Alphabet.</p>]]></description>
+      <description><![CDATA[<p>Fields-Medaillen-Träger Terence Tao bezeichnet hundertseitige KI-Beweise von OpenAI und Anthropic als "giftigen Abfall" ohne mathematische Einsicht. Er fordert verständliche Aufbereitung statt reiner Erstveröffentlichungen.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] 1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/fussball-1-fc-union-berlin-mauro-lustrinelli-aus-entlassung.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/fussball-1-fc-union-berlin-mauro-lustrinelli-aus-entlassung.html</guid>
-      <pubDate>Sat, 28 Nov 2026 22:17:00 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Union Berlin trennt sich nach knapp fünf Monaten mit sofortiger Wirkung von Cheftrainer Mauro Lustrinelli; Geschäftsführer Horst Heldt muss zum Saisonende gehen.</p>]]></description>
+      <title>[Tech &amp; AI] Google und Anthropic kaufen immer mehr KI-Rechenleistung bei Elon Musk</title>
+      <link>https://www.all-ai.de/news/news26top/google-anthropic-elon-musk</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-anthropic-elon-musk</guid>
+      <pubDate>Sun, 29 Nov 2026 08:48:00 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Google will sein Mietpaket von 110.000 Nvidia-Chips bei SpaceX aufstocken. Seit der xAI-Übernahme steuert die KI-Sparte 52% zum SpaceX-Umsatz bei. In Arizona plant SpaceX das Colossus-3-Rechenzentrum für über 50 Milliarden Dollar.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Hertha zerpflückt den KSC: Der Aufstieg als logische Konsequenz</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/berlin-fussball-hertha-bsc-ksc-karlsruhe-sieg-analyse-groenning-brekalo-leitl-aufstieg.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7950540659850358416</guid>
-      <pubDate>Sat, 28 Nov 2026 15:57:28 +0000</pubDate>
-      <category>Berlin</category>
+      <title>[Tech &amp; AI] Nordkoreas erster KI-Chatbot hat einen genialen Filter</title>
+      <link>https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</guid>
+      <pubDate>Sat, 28 Nov 2026 23:33:35 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Nordkorea stellt "Fountain of Wisdom" vor, einen Chatbot im ChatGPT-Stil mit Warnhinweis: Nur Wissenschaft/Technik erlaubt, politische Inhalte verboten. Bei Verstößen haftet allein der Nutzer.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Union Berlin: Zingler erklärt Lustrinelli-Aus – Thorup soll übernehmen</title>
+      <link>https://www.transfermarkt.de/union-boss-zingler-erklart-emotionales-quot-lustrinelli-aus-thorup-soll-ubernehmen/view/news/491436</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/union-boss-zingler-erklart-emotionales-quot-lustrinelli-aus-thorup-soll-ubernehmen/view/news/491436</guid>
+      <pubDate>Sun, 29 Nov 2026 13:34:59 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Union-Präsident Dirk Zingler rechtfertigt die Entlassung von Trainer Mauro Lustrinelli nach 13 Pflichtspielen. Als Nachfolger soll Bo Svensson (Thorup) gehandelt werden, Geschäftsführer Horst Heldt muss zum Saisonende gehen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Hertha BSC nach Kantersieg mit Kampfansage – „Wollen Bayern leiden lassen“</title>
+      <link>https://www.morgenpost.de/sport/hertha/article413802192/hertha-bsc-nach-kantersieg-mit-kampfansage-wir-wollen-die-bayern-leiden-lassen.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10889109466831828091</guid>
+      <pubDate>Sun, 29 Nov 2026 13:31:25 +0000</pubDate>
+      <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC besiegt Karlsruhe 4:0, bleibt ungeschlagen und festigt die Tabellenführung in der 2. Bundesliga; der Aufstieg rückt in greifbare Nähe.</p>]]></description>
+      <description><![CDATA[<p>Nach dem 4:0 gegen Karlsruhe blickt Hertha selbstbewusst auf das DFB-Pokal-Achtelfinale beim FC Bayern am Dienstag. Die Berliner sind ungeschlagen und Herbstmeister der 2. Liga.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] BVG veröffentlicht Pläne: Nach 20 Jahren Planung steht das Straßenbahn-Konzept für Berlin-Mahlsdorf</title>
-      <link>https://www.tagesspiegel.de/berlin/bvg-veroffentlicht-plane-nach-20-jahren-streit-steht-das-strassenbahn-konzept-fur-berlin-mahlsdorf-16329868.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:18006369596529289075</guid>
-      <pubDate>Sat, 28 Nov 2026 18:27:03 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Nach 20 Jahren Planung legt die BVG das Straßenbahn-Konzept für Mahlsdorf vor; Baustart ist für 2028 geplant, rund 120 Bäume müssen weichen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] "Champions 2026": Eiskunstlauf-Star Minerva Hase verteidigt Titel</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/berlin-champions-sportler-des-jahres-hase-weber-eta-union-frauen-eisbaeren.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/berlin-champions-sportler-des-jahres-hase-weber-eta-union-frauen-eisbaeren.html</guid>
-      <pubDate>Sat, 28 Nov 2026 20:00:43 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Berlin ehrt seine Sportler des Jahres 2026; Eiskunstläuferin Minerva Hase gewinnt zum zweiten Mal, bester Sportler wird Speerwerfer Julian Weber.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Überforderung in Mainz: Union Berlins gescheiterte Revolution</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/fussball-bundesliga-1-fc-union-berlin-mainz-niederlage-analyse-lustrinelli-heldt.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/fussball-bundesliga-1-fc-union-berlin-mainz-niederlage-analyse-lustrinelli-heldt.html</guid>
-      <pubDate>Sat, 28 Nov 2026 22:48:57 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Union Berlin verliert in Mainz 1:2 nach Führung in der Nachspielzeit; die taktische Umstellung unter Lustrinelli habe die Mannschaft überfordert.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Hertha BSC schon Weihnachtsmeister – Erfolgreiche Kniat-Heimpremiere in Kiel</title>
-      <link>https://www.transfermarkt.de/hertha-bsc-schon-weihnachtsmeister-erfolgreiche-kniat-heimpremiere-in-kiel/view/news/491401</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/hertha-bsc-schon-weihnachtsmeister-erfolgreiche-kniat-heimpremiere-in-kiel/view/news/491401</guid>
-      <pubDate>Sat, 28 Nov 2026 14:11:01 +0000</pubDate>
+      <title>[Fußball] Palmeiras gewinnt Copa Libertadores - Brasilien erobert Führung</title>
+      <link>https://www.transfermarkt.de/palmeiras-gewinnt-copa-libertadores-uruguay-ikone-muslera-hort-uberglucklich-quot-auf/view/news/491422</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/palmeiras-gewinnt-copa-libertadores-uruguay-ikone-muslera-hort-uberglucklich-quot-auf/view/news/491422</guid>
+      <pubDate>Sun, 29 Nov 2026 11:30:11 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Hertha BSC sichert sich vor dem 1. Advent den inoffiziellen Titel des Weihnachtsmeisters der 2. Bundesliga durch ein 4:0 gegen Karlsruhe.</p>]]></description>
+      <description><![CDATA[<p>Palmeiras São Paulo setzt sich im Finale gegen Estudiantes de La Plata mit 1:0 durch und gewinnt die Copa Libertadores. Brasilien übernimmt damit die Führung in der ewigen Siegerliste.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Union Berlin trennt sich von Trainer Lustrinelli – Heldt muss im Sommer gehen</title>
-      <link>https://www.transfermarkt.de/union-berlin-trennt-sich-von-trainer-lustrinelli-heldt-muss-im-sommer-gehen/view/news/491421</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/union-berlin-trennt-sich-von-trainer-lustrinelli-heldt-muss-im-sommer-gehen/view/news/491421</guid>
-      <pubDate>Sat, 28 Nov 2026 22:01:27 +0000</pubDate>
+      <title>[Fußball] Wie Pochettino den Horror bei Manchester United beenden will</title>
+      <link>https://www.transfermarkt.de/wie-pochettino-den-horror-bei-man-united-beenden-will-mussen-diesen-schmerz-spuren-quot-/view/news/491435</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/wie-pochettino-den-horror-bei-man-united-beenden-will-mussen-diesen-schmerz-spuren-quot-/view/news/491435</guid>
+      <pubDate>Sun, 29 Nov 2026 12:56:19 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Union Berlin entlässt Trainer Mauro Lustrinelli nach nur 13 Pflichtspielen; Sport-Geschäftsführer Horst Heldt verlässt den Verein zum Saisonende.</p>]]></description>
+      <description><![CDATA[<p>Nach der 0:4-Niederlage gegen Brentford steht Trainer Mauricio Pochettino massiv in der Kritik. Fans und Spieler fordern Veränderungen beim englischen Rekordmeister.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Kimmich fliegt: FC Bayern lässt beim HSV weiter Federn – Schalke geht unter, Köln jubelt 5x</title>
-      <link>https://www.transfermarkt.de/kimmich-fliegt-fc-bayern-lasst-beim-hsv-weiter-federn-debakel-fur-schalke-koln-in-torlaune/view/news/491407</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/kimmich-fliegt-fc-bayern-lasst-beim-hsv-weiter-federn-debakel-fur-schalke-koln-in-torlaune/view/news/491407</guid>
-      <pubDate>Sat, 28 Nov 2026 16:39:37 +0000</pubDate>
+      <title>[Fußball] FC Bayerns Not immer größer: Laimer fehlt lange, Kimmich spricht über Rot</title>
+      <link>https://www.transfermarkt.de/auch-laimer-fehlt-lange-bayern-not-wird-immer-grosser-operation-notwendig/view/news/491431</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/auch-laimer-fehlt-lange-bayern-not-wird-immer-grosser-operation-notwendig/view/news/491431</guid>
+      <pubDate>Sun, 29 Nov 2026 10:20:01 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Joshua Kimmich sieht Rot (44.), Bayern München kommt beim HSV nur zu einem 1:1; Schalke 04 verliert 1:8 in Paderborn, Köln gewinnt 5:0.</p>]]></description>
+      <description><![CDATA[<p>Konrad Laimer erleidet eine Sehnenluxationsverletzung am Sprunggelenk und fällt lange aus. Joshua Kimmich äußert sich zur Roten Karte im Hamburg-Spiel. Bayern muss im Pokal gegen Hertha personell improvisieren.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Schalke 04: Muslic nach 1:8-Debakel: „Eine Schande“ – Rückendeckung für Trainer</title>
-      <link>https://www.transfermarkt.de/muslic-nach-1-8-debakel-es-ist-eine-schande-quot-ruckendeckung-fur-schalke-trainer/view/news/491415</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/muslic-nach-1-8-debakel-es-ist-eine-schande-quot-ruckendeckung-fur-schalke-trainer/view/news/491415</guid>
-      <pubDate>Sat, 28 Nov 2026 18:32:13 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Nach dem 1:8 in Paderborn kritisiert Sportvorstand Frank Baumann die Mannschaft scharf, stellt sich aber hinter Trainer Miron Muslic.</p>]]></description>
+      <title>[Games] Expeditions: Samurai - First Major Updates @ MG</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60660</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60660</guid>
+      <pubDate>Sun, 29 Nov 2026 11:53:20 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Mortismal Gaming stellt die ersten größeren Updates für Expeditions: Samurai vor. Das taktische RPG erhält neue Inhalte und Balancing-Änderungen.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Ebnoutalib sichert Eintracht Frankfurt Punkt beim VfB Stuttgart</title>
-      <link>https://www.transfermarkt.de/nach-zweimaligem-ruckstand-ebnoutalib-sichert-frankfurt-punkt-in-stuttgart/view/news/491419</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/nach-zweimaligem-ruckstand-ebnoutalib-sichert-frankfurt-punkt-in-stuttgart/view/news/491419</guid>
-      <pubDate>Sat, 28 Nov 2026 18:52:47 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Eintracht Frankfurt gleicht zweimaligen Rückstand aus und holt ein 2:2 in Stuttgart; beide Teams verpassen den Sprung auf die Champions-League-Plätze.</p>]]></description>
+      <title>[Games] Destined Dungeon Quest - Released</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60659</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60659</guid>
+      <pubDate>Sun, 29 Nov 2026 06:39:55 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Der Dungeon Crawler Destined Dungeon Quest ist nun auf Steam verfügbar. Der Entwickler verzögerte den Release, um die Qualität zu sichern.</p>]]></description>
     </item>
     <item>
       <title>[Games] Astral Throne II: Age of the Phoenix - Released</title>
@@ -150,43 +123,70 @@
       <pubDate>Sat, 28 Nov 2026 19:26:57 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das taktische Roguelite-Strategy-RPG Astral Throne II: Age of the Phoenix ist erschienen; Spieler sterben wiederholt, um eine göttliche Verschwörung aufzudecken.</p>]]></description>
+      <description><![CDATA[<p>Das taktische Roguelite-Strategy-RPG Astral Throne II: Age of the Phoenix wurde veröffentlicht. Spieler müssen eine göttliche Verschwörung aufdecken und sich durch prozedural generierte Dungeons kämpfen.</p>]]></description>
     </item>
     <item>
-      <title>[Games] Heroes of Might and Magic III Remake: Drei Spielstile verändern das Strategie-Remake</title>
-      <link>https://www.xboxdynasty.de/news/heroes-of-might-and-magic-iii-remake/drei-spielstile-veraendern-das-strategie-remake/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1864374105387235897</guid>
-      <pubDate>Sat, 28 Nov 2026 12:31:23 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Das Remake bietet drei anpassbare Spielstile, neue Grafikoptionen und eine überarbeitete Benutzeroberfläche.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Titan Quest II - Final Early Access Update @ MG</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60656</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60656</guid>
-      <pubDate>Sat, 28 Nov 2026 06:50:48 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Mortismal Gaming testet das finale Early-Access-Update von Titan Quest II inklusive Releasedatum, Endgame-Inhalten und weiteren Neuerungen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Queen's Domain is an onion, and one of 2026's most surprising releases</title>
-      <link>https://checkpointgaming.net/features/2026/11/queens-domain-is-an-onion-and-one-of-2026s-most-surprising-releases/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17458742978946492427</guid>
-      <pubDate>Sat, 28 Nov 2026 06:40:40 +0000</pubDate>
+      <title>[Games] Neo-Gothic Dungeon Crawler Hark The Ghoul Gets A January Release Date</title>
+      <link>https://gamersocialclub.ca/2026/11/28/neo-gothic-dungeon-crawler-hark-the-ghoul-gets-a-january-release-date/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6647864125040262268</guid>
+      <pubDate>Sun, 29 Nov 2026 00:52:53 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Queen's Domain wird als First-Person-Dungeon-Crawler mit Metroidvania-Elementen beschrieben, der 2026 zu den überraschendsten Veröffentlichungen zählt.</p>]]></description>
+      <description><![CDATA[<p>Der First-Person-Dungeon-Crawler Hark the Ghoul erscheint im Januar 2027. Spieler erkunden die amberverseuchte Stadt Clergerac im neo-gotischen Setting.</p>]]></description>
     </item>
     <item>
-      <title>[Games] Hark The Ghoul – konkret terminiert</title>
-      <link>https://www.maniac.de/news/hark-the-ghoul-konkret-terminiert/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9305033056422575652</guid>
-      <pubDate>Sat, 28 Nov 2026 06:40:27 +0000</pubDate>
+      <title>[Games] Dungeon Crawler Carl ganha série no Peacock pela Universal</title>
+      <link>https://www.maquinanerd.com.br/cinema/dungeon-crawler-carl-ganha-serie-no-peacock-pela-universal</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16137434315871012395</guid>
+      <pubDate>Sun, 29 Nov 2026 03:35:03 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Der Dungeon Crawler Hark The Ghoul erscheint im Januar 2027 für PS5, Xbox Series X, Switch und Switch 2; ein Release-Date-Trailer stellt die Spielwelt vor.</p>]]></description>
+      <description><![CDATA[<p>Die beliebte LitRPG-Romanreihe "Dungeon Crawler Carl" von Matt Dinniman wird als Serie für Peacock adaptiert. Christopher Yost schreibt das Drehbuch, Drehstart ist für 2027 geplant.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] 1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/11/fussball-1-fc-union-berlin-mauro-lustrinelli-aus-entlassung.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/fussball-1-fc-union-berlin-mauro-lustrinelli-aus-entlassung.html</guid>
+      <pubDate>Sun, 29 Nov 2026 08:45:47 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Union Berlin entlässt Cheftrainer Mauro Lustrinelli nach knapp fünf Monaten mit sofortiger Wirkung. Geschäftsführer Horst Heldt muss zum Saisonende gehen. Ein Nachfolger soll zeitnah präsentiert werden.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Hertha zerpflückt den KSC: Der Aufstieg als logische Konsequenz</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/11/berlin-fussball-hertha-bsc-ksc-karlsruhe-sieg-analyse-groenning-brekalo-leitl-aufstieg.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/berlin-fussball-hertha-bsc-ksc-karlsruhe-sieg-analyse-groenning-brekalo-leitl-aufstieg.html</guid>
+      <pubDate>Sat, 28 Nov 2026 15:59:03 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Hertha BSC gewinnt 4:0 gegen Karlsruhe und ist ungeschlagen Herbstmeister der 2. Liga. Mit 55.369 Zuschauern im Olympiastadion baut der Tabellenführer seine Serie aus.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Straßenbahn Mahlsdorf: Baustart 2028 geplant, rund 120 Bäume fallen</title>
+      <link>https://marzahn-hellersdorf.com/strassenbahn-mahlsdorf-baustart-2028-geplant-rund-120-baeume-fallen-was-die-planunterlagen-verraten/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3000500380870596920</guid>
+      <pubDate>Sat, 28 Nov 2026 16:31:18 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Die BVG plant den Baustart für die Straßenbahnverlängerung nach Mahlsdorf für 2028. Laut Planunterlagen müssen dafür rund 120 Bäume gefällt werden. Die Strecke führt künftig bis zum S-Bahnhof Mahlsdorf.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Olympiapark am Limit: Reicht das für zwei Hertha-Erstligisten?</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/11/2-bundesliga-hertha-bsc-trainingsplatz-olympiapark-umzug.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6917151884753626342</guid>
+      <pubDate>Sun, 29 Nov 2026 10:33:02 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Zu wenig Umkleiden, defektes Flutlicht: Hertha BSC kritisiert die Trainingsbedingungen im Olympiapark. Der Eigentümer Land Berlin verweist auf Möglichkeiten des Klubs, doch bei Bundesliga-Aufstieg reicht die Infrastruktur kaum.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Bentschener Weg: Ausbesserungen sollen Erschütterungen verringern</title>
+      <link>https://marzahn-hellersdorf.com/bentschener-weg-ausbesserungen-sollen-erschuetterungen-verringern/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10359591605488896487</guid>
+      <pubDate>Sun, 29 Nov 2026 11:56:25 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Im Mahlsdorfer Bentschener Weg werden Straßenausbesserungen durchgeführt, um Erschütterungen für Anwohner zu reduzieren. Die Maßnahme betrifft den stark befahrenen Durchgangsverkehr.</p>]]></description>
     </item>
   </channel>
 </rss>
