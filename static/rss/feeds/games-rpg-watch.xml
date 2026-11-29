@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 14:20:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:01:16 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Astral Throne II: Age of the Phoenix - Released</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60657</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60657</guid>
+      <pubDate>Sat, 28 Nov 2026 19:26:57 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The tactical RPG Astral Throne II: Age of the Phoenix has been released: Astral Throne II: Age of the Phoenix - Official Launch Trailer How many times are you willing to die for revenge? Rise from the ashes to uncover a divine conspiracy in this Roguelite Strategy RPG inspired by the classics....]]></description>
+    </item>
     <item>
       <title>Titan Quest II - Final Early Access Update @ MG</title>
       <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60656</link>
@@ -43,15 +52,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[RPGamer reviewed the J-RPG One Fenix Down: One Fenix Down Review Pixel-art turn-based RPGs have retained a loyal following since their inception, and there is certainly no shortage of games looking to capture the fondness that the greatest titles have held for decades....]]></description>
-    </item>
-    <item>
-      <title>Tale of Ronin - New Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60652</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60652</guid>
-      <pubDate>Fri, 27 Nov 2026 14:28:57 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Indie Games Hub shared a new trailer for Tale of Ronin: Tale of Ronin - Official Trailer A game about a fallen samurai carrying out his lord’s final request. Travel as a ronin through a changing land and face the consequences of your choices along the way....]]></description>
     </item>
   </channel>
 </rss>
