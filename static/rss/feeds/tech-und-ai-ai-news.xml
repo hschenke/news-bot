@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:23:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hat Anthropic die Verschlüsselung geknackt? Was das für Firmen und jeden Einzelnen bedeutet</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</guid>
+      <pubDate>Sun, 29 Nov 2026 21:04:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Laut KI-Beobachter Andrew Curran hat Anthropic am 17. November bei einem geschlossenen Workshop am MIT CSAIL einen theoretischen Durchbruch in der Kryptoanalyse vorgestellt. Kurz darauf gründeten 21 führende Kryptografen, darunter alle 14 akademischen Beteiligten des MIT-Treffens, die neue »Cryptography Incident Review Group« und kündigten eine Stellungnahme an. Curran vermutet einen Fortschritt bei gitterbasierter Kryptoanalyse, der bestehende Zugänge noch verschont, langfristig aber sämtliche bisherigen Sicherheitsannahmen infrage stellt. Ein praktischer Bruch klassischer Verschlüsselung würde HTTPS-Zertifikate, Online-Banking und signierte Programm-Updates gefährden, während Schwächen in der Gitter-Mathematik vor allem den laufenden Post-Quanten-Umbau zurückwerfen würden. Andrew Curran auf X über Anthropics Kryptoanalyse-Durchbruch Lattice Frontier Workshop am MIT CSAIL Cryptography Incident Review Group (CIRG) Stephen A. Weis: Faktorisierung von RSA-896 mit Claude Elon Musk auf X zu Gerüchten um 2048-Bit-RSA Hat das KI-Unternehmen Anthropic mit Claude eine mathematische Hürde der modernen Datenverschlüsselung überwunden? Der KI-Beobachter Andrew Curran trägt auf X eine Reihe...]]></description>
+    </item>
     <item>
       <title>Entwickler auf X werfen Anthropic gezielte Sabotage durch Claude vor</title>
       <link>https://www.all-ai.de/news/news26/anthropic-claude-sabotage-entwickler</link>
@@ -43,15 +52,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Google will sein bestehendes Mietpaket von 110.000 Nvidia-Chips bei SpaceX weiter aufstocken und rückt damit näher an Großkunde Anthropic heran. Seit der Übernahme von xAI steuert die KI-Sparte bereits 52% zum Umsatz von SpaceX bei, während die Preise für große Trainingsblöcke weiter steigen. Während SpaceX, Meta, Microsoft und Google große eigene Anlagen betreiben, mieten Anthropic und OpenAI ihre Rechenleistung fast vollständig an. In Arizona plant SpaceX für über 50 Milliarden $ bereits das nächste Großrechenzentrum Colossus 3 mit bis zu sechs Gigawatt Leistung. Elon Musk auf X (Interesse von Google an mehr SpaceX-Rechenleistung) Elon Musk auf X (Preisentwicklung für SpaceX-Rechenleistung) KJZZ: Planned mega data center in Cochise County revealed as SpaceX's Colossus 3 Im Wettlauf um neue KI-Modelle greifen selbst die größten Tech-Konzerne auf die Serverfarmen von Elon Musk zurück. Auf X verriet der Firmenchef jetzt, dass Google zusätzliche Rechenleistung bei SpaceX mieten will. Seit der Übernahme seines KI-Unternehmens xAI im Frühjahr liefert die KI-Sparte bereits 52% des gesamten Konzernumsatzes und liegt damit noch vor Starlink. Anzeige Milliardenverträge für Google und An...]]></description>
-    </item>
-    <item>
-      <title>Nordkoreas erster KI-Chatbot hat einen genialen Filter</title>
-      <link>https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</guid>
-      <pubDate>Sat, 28 Nov 2026 23:33:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nordkorea hat mit »Fountain of Wisdom« einen eigenen KI-Chatbot für Koreanisch und Englisch im Stil von ChatGPT vorgestellt. Ein Warnhinweis erlaubt ausschließlich Fragen zu Wissenschaft und Technik und verbietet politische oder »unkultivierte« Inhalte. Bei Verstößen oder schädlicher Nutzung trägt allein der Fragesteller die volle persönliche Verantwortung. Wegen fehlender Grafikchips dürfte im abgeschotteten Staats-Intranet ein angepasstes ausländisches KI-Modell mit Open Weights laufen. 38 North: North Korea Shows Off an AI Chatbot Futurism: North Korea Deploys Its Own AI Chatbot Nordkorea hat mit »Fountain of Wisdom« seinen ersten eigenen KI-Chatbot vorgestellt und wälzt das Risiko falscher Antworten direkt auf die Nutzer ab. Laut dem Analyseportal 38 North sind politische Themen verboten, bei Verstößen haften die Fragesteller persönlich. Anzeige Verbot für Politik und »unkultivierte Fragen« Wer den Chatbot startet, sieht sofort einen unmissverständlichen Warnhinweis. Erlaubt sind ausschließlich Fragen aus Wissenschaft und Technik. Gesellschaftspolitische Inhalte sowie »unkultivierte Fragen« sind untersagt, die Verantwortung für jeglichen Missbrauch trägt allein der Nutzer. H...]]></description>
     </item>
   </channel>
 </rss>

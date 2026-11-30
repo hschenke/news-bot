@@ -5,26 +5,35 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:23:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192857</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 GMT</pubDate>
+      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
+      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192900</guid>
+      <pubDate>Sun, 29 Nov 2026 21:54:57 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.]]></description>
+      <description><![CDATA[Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.]]></description>
     </item>
     <item>
-      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
-      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192854</guid>
-      <pubDate>Sat, 28 Nov 2026 17:46:47 GMT</pubDate>
+      <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
+      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192903</guid>
+      <pubDate>Sun, 29 Nov 2026 21:29:31 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.]]></description>
+      <description><![CDATA[A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.]]></description>
+    </item>
+    <item>
+      <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
+      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192870</guid>
+      <pubDate>Sun, 29 Nov 2026 15:36:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.]]></description>
     </item>
   </channel>
 </rss>

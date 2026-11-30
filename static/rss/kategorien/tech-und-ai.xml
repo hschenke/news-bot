@@ -5,9 +5,45 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:23:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
+      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192900</guid>
+      <pubDate>Sun, 29 Nov 2026 21:54:57 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.]]></description>
+    </item>
+    <item>
+      <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
+      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192903</guid>
+      <pubDate>Sun, 29 Nov 2026 21:29:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.]]></description>
+    </item>
+    <item>
+      <title>Hat Anthropic die Verschlüsselung geknackt? Was das für Firmen und jeden Einzelnen bedeutet</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</guid>
+      <pubDate>Sun, 29 Nov 2026 21:04:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Laut KI-Beobachter Andrew Curran hat Anthropic am 17. November bei einem geschlossenen Workshop am MIT CSAIL einen theoretischen Durchbruch in der Kryptoanalyse vorgestellt. Kurz darauf gründeten 21 führende Kryptografen, darunter alle 14 akademischen Beteiligten des MIT-Treffens, die neue »Cryptography Incident Review Group« und kündigten eine Stellungnahme an. Curran vermutet einen Fortschritt bei gitterbasierter Kryptoanalyse, der bestehende Zugänge noch verschont, langfristig aber sämtliche bisherigen Sicherheitsannahmen infrage stellt. Ein praktischer Bruch klassischer Verschlüsselung würde HTTPS-Zertifikate, Online-Banking und signierte Programm-Updates gefährden, während Schwächen in der Gitter-Mathematik vor allem den laufenden Post-Quanten-Umbau zurückwerfen würden. Andrew Curran auf X über Anthropics Kryptoanalyse-Durchbruch Lattice Frontier Workshop am MIT CSAIL Cryptography Incident Review Group (CIRG) Stephen A. Weis: Faktorisierung von RSA-896 mit Claude Elon Musk auf X zu Gerüchten um 2048-Bit-RSA Hat das KI-Unternehmen Anthropic mit Claude eine mathematische Hürde der modernen Datenverschlüsselung überwunden? Der KI-Beobachter Andrew Curran trägt auf X eine Reihe...]]></description>
+    </item>
+    <item>
+      <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
+      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192870</guid>
+      <pubDate>Sun, 29 Nov 2026 15:36:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.]]></description>
+    </item>
     <item>
       <title>Google account banned due to Gemini usage</title>
       <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
@@ -121,150 +157,6 @@
       <link>https://arxiv.org/abs/2609.37693</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2609.37693</guid>
       <pubDate>Sun, 29 Nov 2026 06:58:25 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]</title>
-      <link>http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</link>
-      <guid isPermaLink="false">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</guid>
-      <pubDate>Sun, 29 Nov 2026 05:43:28 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: RK3588 QEMU emulator running unmodified Armbian images</title>
-      <link>https://github.com/petabyt/clanker-rkqemu</link>
-      <guid isPermaLink="false">https://github.com/petabyt/clanker-rkqemu</guid>
-      <pubDate>Sun, 29 Nov 2026 04:52:21 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Hacker Laws</title>
-      <link>https://github.com/dwmkerr/hacker-laws</link>
-      <guid isPermaLink="false">https://github.com/dwmkerr/hacker-laws</guid>
-      <pubDate>Sun, 29 Nov 2026 03:42:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Attention Kmart shoppers – music played over the store PA</title>
-      <link>https://www.attentionshoppers.net/</link>
-      <guid isPermaLink="false">https://www.attentionshoppers.net/</guid>
-      <pubDate>Sun, 29 Nov 2026 02:24:23 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That's EOL by Jan</title>
-      <link>https://adamgreenough.net/blog/wordpress-php-versions/</link>
-      <guid isPermaLink="false">https://adamgreenough.net/blog/wordpress-php-versions/</guid>
-      <pubDate>Sun, 29 Nov 2026 01:14:32 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Nordkoreas erster KI-Chatbot hat einen genialen Filter</title>
-      <link>https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nordkorea-ki-chatbot-start</guid>
-      <pubDate>Sat, 28 Nov 2026 23:33:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nordkorea hat mit »Fountain of Wisdom« einen eigenen KI-Chatbot für Koreanisch und Englisch im Stil von ChatGPT vorgestellt. Ein Warnhinweis erlaubt ausschließlich Fragen zu Wissenschaft und Technik und verbietet politische oder »unkultivierte« Inhalte. Bei Verstößen oder schädlicher Nutzung trägt allein der Fragesteller die volle persönliche Verantwortung. Wegen fehlender Grafikchips dürfte im abgeschotteten Staats-Intranet ein angepasstes ausländisches KI-Modell mit Open Weights laufen. 38 North: North Korea Shows Off an AI Chatbot Futurism: North Korea Deploys Its Own AI Chatbot Nordkorea hat mit »Fountain of Wisdom« seinen ersten eigenen KI-Chatbot vorgestellt und wälzt das Risiko falscher Antworten direkt auf die Nutzer ab. Laut dem Analyseportal 38 North sind politische Themen verboten, bei Verstößen haften die Fragesteller persönlich. Anzeige Verbot für Politik und »unkultivierte Fragen« Wer den Chatbot startet, sieht sofort einen unmissverständlichen Warnhinweis. Erlaubt sind ausschließlich Fragen aus Wissenschaft und Technik. Gesellschaftspolitische Inhalte sowie »unkultivierte Fragen« sind untersagt, die Verantwortung für jeglichen Missbrauch trägt allein der Nutzer. H...]]></description>
-    </item>
-    <item>
-      <title>PocketBase has moved off GitHub</title>
-      <link>https://github.com/pocketbase/pocketbase/issues/7872</link>
-      <guid isPermaLink="false">https://github.com/pocketbase/pocketbase/issues/7872</guid>
-      <pubDate>Sat, 28 Nov 2026 22:12:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>The importance of understanding what the fuck is going on</title>
-      <link>https://blog.jsbarretto.com/post/understanding</link>
-      <guid isPermaLink="false">https://blog.jsbarretto.com/post/understanding</guid>
-      <pubDate>Sat, 28 Nov 2026 21:41:36 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192857</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.]]></description>
-    </item>
-    <item>
-      <title>Show HN: I made a tiny live replica of SFO</title>
-      <link>https://tinysfo.com/</link>
-      <guid isPermaLink="false">https://tinysfo.com/</guid>
-      <pubDate>Sat, 28 Nov 2026 20:19:37 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Gmail "Send as" ends January 2027</title>
-      <link>https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</link>
-      <guid isPermaLink="false">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</guid>
-      <pubDate>Sat, 28 Nov 2026 20:07:37 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
-      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192854</guid>
-      <pubDate>Sat, 28 Nov 2026 17:46:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.]]></description>
-    </item>
-    <item>
-      <title>Computer Disease (2020)</title>
-      <link>https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</link>
-      <guid isPermaLink="false">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</guid>
-      <pubDate>Sat, 28 Nov 2026 17:12:25 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Silently degrading the model's capabilities is sabotage</title>
-      <link>https://twitter.com/TimSweeneyEpic/status/2126682647862862063</link>
-      <guid isPermaLink="false">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</guid>
-      <pubDate>Sat, 28 Nov 2026 15:55:54 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>An exhaustive review of design tool hover areas</title>
-      <link>https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</link>
-      <guid isPermaLink="false">https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</guid>
-      <pubDate>Sat, 28 Nov 2026 14:49:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Disk Utility needs loving care and attention</title>
-      <link>https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/</link>
-      <guid isPermaLink="false">https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/</guid>
-      <pubDate>Sat, 28 Nov 2026 14:37:45 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>

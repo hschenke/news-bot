@@ -5,9 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?category=Fun</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Fun' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:23:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/fun.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Der Lehrer fragt die Klasse wer ein Gedicht</title>
+      <link>https://www.hahaha.de/witze/politik-gesellschaft/schule-uni/14959/der-lehrer-fragt-die-klasse-wer-ein-gedicht.html</link>
+      <guid isPermaLink="false">https://www.hahaha.de/witze/politik-gesellschaft/schule-uni/14959/der-lehrer-fragt-die-klasse-wer-ein-gedicht.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Fun</category>
+      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
+      <description><![CDATA[Der Lehrer fragt die Klasse wer ein Gedicht kennt. Friedhelm meldet sich und soll es vortragen. "Ein Angler steht am Nordseestrand, die Angelrute in der Hand. Am Angelhaken hängt ein Barsch, dass Wasser geht ihm bis zum Knie!" "Aber Friedhelm, das reimt sich doch gar nicht!" "Nein, Herr Lehrer, jetzt nicht. Aber warten sie mal bis die Flut kommt!"]]></description>
+    </item>
   </channel>
 </rss>

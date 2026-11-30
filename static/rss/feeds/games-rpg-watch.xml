@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:23:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Vindictus: Defying Fate - Story Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60661</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60661</guid>
+      <pubDate>Sun, 29 Nov 2026 21:56:36 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[IGN shared a story trailer for Vindictus: Defying Fate: Vindictus: Defying Fate - Official Fiona Character Story Trailer]]></description>
+    </item>
     <item>
       <title>Expeditions: Samurai - First Major Updates @ MG</title>
       <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60660</link>
@@ -34,15 +43,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[Like every week the RPG Crawler sums up the CRPG news: CRPG News Roundup (11-28-2026)]]></description>
-    </item>
-    <item>
-      <title>Astral Throne II: Age of the Phoenix - Released</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60657</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60657</guid>
-      <pubDate>Sat, 28 Nov 2026 19:26:57 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The tactical RPG Astral Throne II: Age of the Phoenix has been released: Astral Throne II: Age of the Phoenix - Official Launch Trailer How many times are you willing to die for revenge? Rise from the ashes to uncover a divine conspiracy in this Roguelite Strategy RPG inspired by the classics....]]></description>
     </item>
   </channel>
 </rss>
