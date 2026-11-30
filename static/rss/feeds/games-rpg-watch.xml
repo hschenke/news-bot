@@ -5,9 +5,45 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Grimkeep - Released</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60665</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60665</guid>
+      <pubDate>Mon, 30 Nov 2026 13:01:36 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The roguelike Grimkeep has been released: GrimKeep | Gameplay Preview GrimKeep is a roguelite dice-builder in a nightmare fairytale. Find items, roll your dice, and optimize your build to fire off massive damage. Cut through the horrors in the cursed city to get to the Princess....]]></description>
+    </item>
+    <item>
+      <title>RPGFan - RPGs coming this Week</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60664</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60664</guid>
+      <pubDate>Mon, 30 Nov 2026 06:46:00 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPGFan presents some upcoming RPGs.]]></description>
+    </item>
+    <item>
+      <title>RPGamer - News Round-Up</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60663</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60663</guid>
+      <pubDate>Mon, 30 Nov 2026 06:44:47 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPGamer sums up last week's RPG news.]]></description>
+    </item>
+    <item>
+      <title>Matt Chat - Jeff Vogel Interview</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60662</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60662</guid>
+      <pubDate>Mon, 30 Nov 2026 06:32:53 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Matt talks with Jeff Vogel: Jeff Vogel on Avernum, Geneforge, and 32 Years of Indie RPGs | Matt Chat 584]]></description>
+    </item>
     <item>
       <title>Vindictus: Defying Fate - Story Trailer</title>
       <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60661</link>
@@ -16,33 +52,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[IGN shared a story trailer for Vindictus: Defying Fate: Vindictus: Defying Fate - Official Fiona Character Story Trailer]]></description>
-    </item>
-    <item>
-      <title>Expeditions: Samurai - First Major Updates @ MG</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60660</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60660</guid>
-      <pubDate>Sun, 29 Nov 2026 11:53:20 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Mortismal Gaming checked out the first major updates of Expeditions: Samurai: Expeditions: Samurai - First Major Updates]]></description>
-    </item>
-    <item>
-      <title>Destined Dungeon Quest - Released</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60659</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60659</guid>
-      <pubDate>Sun, 29 Nov 2026 06:39:55 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The dungeon crawler Destined Dungeon Quest has been released: Destined Dungeon Quest out now! I'm excited to announce that Destined Dungeon Quest is now available on Steam!I appreciate the patience as I delayed the release but I am hoping it is worth it....]]></description>
-    </item>
-    <item>
-      <title>RPG Crawler - CRPG News Roundup</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60658</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60658</guid>
-      <pubDate>Sun, 29 Nov 2026 06:35:40 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Like every week the RPG Crawler sums up the CRPG news: CRPG News Roundup (11-28-2026)]]></description>
     </item>
   </channel>
 </rss>

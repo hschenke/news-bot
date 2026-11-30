@@ -5,89 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Google account banned due to Gemini usage</title>
-      <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
-      <guid isPermaLink="false">https://twitter.com/complex_maths/status/2126864616538165581</guid>
-      <pubDate>Sun, 29 Nov 2026 14:01:07 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
-      <link>https://pequalnp.com/pnp</link>
-      <guid isPermaLink="false">https://pequalnp.com/pnp</guid>
-      <pubDate>Sun, 29 Nov 2026 13:43:04 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Borland's DOS compilers, rebuilt from their own binaries</title>
-      <link>https://github.com/abedegno/borland-reborn</link>
-      <guid isPermaLink="false">https://github.com/abedegno/borland-reborn</guid>
-      <pubDate>Sun, 29 Nov 2026 12:51:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>So You Want to Build a Mainstream Formally Verifiable Language</title>
-      <link>https://danilafe.com/blog/verifiable_language/</link>
-      <guid isPermaLink="false">https://danilafe.com/blog/verifiable_language/</guid>
-      <pubDate>Sun, 29 Nov 2026 11:37:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Google Antigravity ACP using "custom-agent" consumes 4x quota per token</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1890</link>
-      <guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/issues/1890</guid>
-      <pubDate>Sun, 29 Nov 2026 10:46:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Domes</title>
-      <link>https://www.shelterpub.com/domes</link>
-      <guid isPermaLink="false">https://www.shelterpub.com/domes</guid>
-      <pubDate>Sun, 29 Nov 2026 10:27:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail</title>
-      <link>https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</link>
-      <guid isPermaLink="false">https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail</guid>
-      <pubDate>Sun, 29 Nov 2026 08:41:43 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Get a Cable Modem Go to Jail (1999)</title>
-      <link>http://telecom.csail.mit.edu/judy-sammel.html</link>
-      <guid isPermaLink="false">http://telecom.csail.mit.edu/judy-sammel.html</guid>
-      <pubDate>Sun, 29 Nov 2026 08:37:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have</title>
-      <link>https://arxiv.org/abs/2609.37693</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2609.37693</guid>
-      <pubDate>Sun, 29 Nov 2026 06:58:25 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
+
   </channel>
 </rss>

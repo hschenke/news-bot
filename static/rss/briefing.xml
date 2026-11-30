@@ -5,53 +5,188 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:02:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:09:47 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Berlin] 1. FC Union Berlin trennt sich von Trainer Mauro Lustrinelli</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/fussball-1-fc-union-berlin-mauro-lustrinelli-aus-entlassung.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/fussball-1-fc-union-berlin-mauro-lustrinelli-aus-entlassung.html</guid>
-      <pubDate>Sun, 29 Nov 2026 08:45:47 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Ära Mauro Lustrinelli beim 1. FC Union ist nach knapp fünf Monaten vorbei. Der Fußball-Bundesligist trennt sich mit sofortiger Wirkung von seinem Cheftrainer, einen Nachfolger will der Verein zeitnah präsentieren. Geschäftsführer Heldt muss zum Saisonende gehen.</p>]]></description>
+      <title>[Tech &amp; AI] New AI-driven chemistry discovery points the way to 'alien science'</title>
+      <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192989</guid>
+      <pubDate>Mon, 30 Nov 2026 17:00:00 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Google und Molecule.one nutzten KI, um eine kommerziell relevante chemische Reaktion zu entdecken, was das Potenzial automatisierter Labore für Medikamenten- und Materialforschung zeigt.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Olympiapark am Limit: Reicht das für zwei Hertha-Erstligisten?</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/2-bundesliga-hertha-bsc-trainingsplatz-olympiapark-umzug.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/2-bundesliga-hertha-bsc-trainingsplatz-olympiapark-umzug.html</guid>
-      <pubDate>Sun, 29 Nov 2026 10:30:01 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Zu wenig Umkleiden, defektes Flutlicht: Bei Hertha BSC wächst der Unmut über die Bedingungen im Olympiapark. Der Eigentümer, das Land Berlin, verweist auf die Möglichkeiten des Klubs, doch reicht das für einen Bundesliga-Aufstieg?</p>]]></description>
+      <title>[Tech &amp; AI] Google backtracks on controversial AI training policy</title>
+      <link>https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193146</guid>
+      <pubDate>Mon, 30 Nov 2026 16:44:41 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Google revidiert seine umstrittene KI-Trainingsrichtlinie nach Kritik von Verbraucherschützern und einer Untersuchung einer Anwaltskanzlei zu den KI-Trainingspraktiken.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Baustelle auf dem Hultschiner Damm: Ab heute nur ein Fahrstreifen je Richtung</title>
-      <link>https://marzahn-hellersdorf.com/baustelle-auf-dem-hultschiner-damm-ab-heute-nur-ein-fahrstreifen-je-richtung/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:49879783440280824</guid>
-      <pubDate>Mon, 30 Nov 2026 01:24:39 +0000</pubDate>
+      <title>[Tech &amp; AI] Nvidia tightens chip controls with new hires and tracking requirements</title>
+      <link>https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193077</guid>
+      <pubDate>Mon, 30 Nov 2026 16:15:45 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Nvidia verschärft die Kontrollen für KI-Chips durch neue Einstellungen und Tracking-Anforderungen, um Schmuggel und Umleitung zu bekämpfen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</title>
+      <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193075</guid>
+      <pubDate>Mon, 30 Nov 2026 15:59:45 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Anthropic verschiebt das Training seines nächsten KI-Modells um sechs Wochen, während CEO Amodei Gesetze zur Verlangsamung der KI-Entwicklung fordert.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
+      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192935</guid>
+      <pubDate>Mon, 30 Nov 2026 13:47:50 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>AWS bringt mit Quick Docs, Quick Sheets und Quick Slides KI-native Produktivitäts-Apps als Alternative zu Microsoft 365 und Google Workspace auf den Markt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Jess Thorup wird neuer Trainer von Union Berlin</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/11/fussball-bundesliga-1-fc-union-berlin-neuer-trainer-jess-thorup.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/fussball-bundesliga-1-fc-union-berlin-neuer-trainer-jess-thorup.html</guid>
+      <pubDate>Mon, 30 Nov 2026 10:50:38 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Nach der Trennung von Mauro Lustrinelli übernimmt der Däne Jess Thorup als Cheftrainer beim 1. FC Union Berlin und soll die Mannschaft zum Klassenerhalt in der Bundesliga führen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Vor Pokalspiel: Darum könnte Hertha die Bayern tatsächlich schlagen</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/11/dfb-pokal-achtelfinale-fc-bayern-muenchen-hertha-bsc-vorschau.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/dfb-pokal-achtelfinale-fc-bayern-muenchen-hertha-bsc-vorschau.html</guid>
+      <pubDate>Mon, 30 Nov 2026 11:21:00 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Hertha BSC reist mit 15 ungeschlagenen Pflichtspielen im Rücken zum DFB-Pokal-Achtelfinale nach München, während der FC Bayern unter Verletzungssorgen und internen Konflikten leidet.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Großrazzia gegen mutmaßlichen Drogenring: Durchsuchungen auch in Marzahn – halbe Tonne Cannabis sichergestellt</title>
+      <link>https://marzahn-hellersdorf.com/grossrazzia-gegen-mutmasslichen-drogenring-durchsuchungen-auch-in-marzahn-halbe-tonne-cannabis-sichergestellt/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12271606714271540428</guid>
+      <pubDate>Mon, 30 Nov 2026 15:05:48 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Wer heute Morgen über den Hultschiner Damm in Mahlsdorf fährt, muss sich auf Behinderungen einstellen. Im Laufe des Vormittags beginnen in Höhe der Einmündung zur B1/B5 Bauarbeiten, die bis Freitag andauern sollen.</p>]]></description>
+      <description><![CDATA[<p>Bei einer großangelegten Razzia durchsuchte die Polizei Objekte in Mahlsdorf, Kaulsdorf, Biesdorf und Marzahn und stellte rund 500 Kilogramm Cannabis sicher.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Eishockey: Eisbären Berlin siegen gegen Bremerhaven</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/eishockey-del-eisbaeren-berlin-bremerhaven.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/eishockey-del-eisbaeren-berlin-bremerhaven.html</guid>
-      <pubDate>Sun, 29 Nov 2026 18:50:20 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Eisbären Berlin haben in der DEL gegen die Fischtown Pinguins Bremerhaven gewonnen und damit ihre Tabellenführung gefestigt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Tag der offenen Tür: Vier Oberschulen laden Anfang Dezember ein</title>
-      <link>https://marzahn-hellersdorf.com/tag-der-offenen-tuer-vier-oberschulen-laden-anfang-dezember-ein/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:370305217377719722</guid>
-      <pubDate>Mon, 30 Nov 2026 02:01:54 +0000</pubDate>
+      <title>[Berlin] Feierabendstau im Osten: Landsberger Allee, Landsberger Chaussee und B1/B5 dicht</title>
+      <link>https://marzahn-hellersdorf.com/feierabendstau-im-osten-landsberger-allee-landsberger-chaussee-und-b1-b5-dicht/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4266064570765662456</guid>
+      <pubDate>Mon, 30 Nov 2026 15:43:27 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Die Integrierte Sekundarschule Mahlsdorf, die Wolfgang-Amadeus-Mozart-Schule in Hellersdorf sowie zwei weitere Oberschulen öffnen ihre Türen für interessierte Eltern und Schüler der sechsten Klassen.</p>]]></description>
+      <description><![CDATA[<p>Neue Baustellen in Mahlsdorf sorgen für massive Verkehrsbehinderungen auf der Landsberger Allee, Landsberger Chaussee und der B1/B5 in Richtung Stadtzentrum.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Versuchter schwerer Raub in der Linie S7 – Polizei bittet um Mithilfe</title>
+      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745318.php</link>
+      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1745318.php</guid>
+      <pubDate>Mon, 30 Nov 2026 11:25:50 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
+      <description><![CDATA[<p>Die Polizei fahndet mit Überwachungsbildern nach zwei unbekannten Tätern, die am Dienstag in der S7 zwischen Marzahn-Hellersdorf und Lichtenberg einen versuchten schweren Raub begangen haben sollen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] DFB-Pokal live: FCB - Hertha | 01.12. ab 20.45 Uhr | Radioreportage</title>
+      <link>https://www.br.de/nachrichten/sport/dfb-pokal-fc-bayern-muenchen-hertha-bsc-in-der-radiolivereportage,VcT6R2R</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13578475295347756056</guid>
+      <pubDate>Mon, 30 Nov 2026 15:24:42 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Der FC Bayern München empfängt Hertha BSC im DFB-Pokal-Achtelfinale, live ab 20:45 Uhr in der Radioreportage zu verfolgen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Thorup startet bei Union Berlin: „Bin ein Winner“ – Gewann Titel in Dänemark und Ägypten</title>
+      <link>https://www.transfermarkt.de/unions-thorup-legt-fokus-auf-mindset-bin-ein-winner-quot-holte-titel-in-danemark-amp-agypten/view/news/491512</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/unions-thorup-legt-fokus-auf-mindset-bin-ein-winner-quot-holte-titel-in-danemark-amp-agypten/view/news/491512</guid>
+      <pubDate>Mon, 30 Nov 2026 16:23:45 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Jess Thorup betont beim Amtsantritt bei Union Berlin seinen Sieger-Mindset und verweist auf gewonnene Titel in Dänemark und Ägypten als Referenz.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Hertha BSC: So schätzt Markus Babbel die Chancen im Pokal beim FC Bayern ein</title>
+      <link>https://www.morgenpost.de/sport/hertha/article413821301/sensation-markus-babbel-ueber-hertha-in-muenchen-respekt-muss-da-sein-aber.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13548595894833050920</guid>
+      <pubDate>Mon, 30 Nov 2026 16:10:52 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Herthas ehemaliger Aufstiegstrainer Markus Babbel sieht Respekt vor dem FC Bayern, aber auch Chancen für Hertha BSC im Pokal-Achtelfinale.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Bayer Leverkusen: Maza verlängert ohne Ausstiegsklausel</title>
+      <link>https://www.transfermarkt.de/maza-verlangert-ohne-ausstiegsklausel-bei-bayer-will-in-den-kommenden-jahren-titel-gewinnen-quot-/view/news/491506</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/maza-verlangert-ohne-ausstiegsklausel-bei-bayer-will-in-den-kommenden-jahren-titel-gewinnen-quot-/view/news/491506</guid>
+      <pubDate>Mon, 30 Nov 2026 14:33:59 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Ibrahim Maza (21) verlängert seinen Vertrag bei Bayer 04 Leverkusen vorzeitig bis 2031 ohne Ausstiegsklausel, trotz großem Interesse anderer Vereine.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Seit acht Spielen ohne Sieg: Vizemeister Sturm Graz entlässt Trainer Ingolitsch</title>
+      <link>https://www.transfermarkt.de/seit-acht-spielen-ohne-sieg-vizemeister-sturm-graz-entlasst-trainer-ingolitsch/view/news/491501</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/seit-acht-spielen-ohne-sieg-vizemeister-sturm-graz-entlasst-trainer-ingolitsch/view/news/491501</guid>
+      <pubDate>Mon, 30 Nov 2026 13:50:57 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Der österreichische Bundesligist Sturm Graz trennt sich nach acht sieglosen Spielen von Cheftrainer Fabio Ingolitsch (34), der die Mannschaft im Januar als Tabellendritter übernommen hatte.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Grimkeep - Released</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60665</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60665</guid>
+      <pubDate>Mon, 30 Nov 2026 13:01:36 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Der Roguelite-Dice-Builder Grimkeep wurde veröffentlicht: Spieler finden Items, würfeln Dice und optimieren Builds für massive Schäden in einer verfluchten Märchenwelt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] New Dungeon Crawler Carl Adaptation Officially Confirmed for 2027</title>
+      <link>https://gamerant.com/dungeon-crawler-carl-adaptation-confirmed/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:881960700936087984</guid>
+      <pubDate>Mon, 30 Nov 2026 13:28:58 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Eine neue Adaption der LitRPG-Serie "Dungeon Crawler Carl" von Matt Dinniman ist offiziell für Anfang 2027 bestätigt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] HARK THE GHOUL: Schlüpft am 21. Januar aus eurem gruseligen Kokon</title>
+      <link>https://www.ntower.de/news/100353-hark-the-ghoul-schl%C3%BCpft-am-21-januar-aus-eurem-gruseligen-kokon/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1415000562944230506</guid>
+      <pubDate>Mon, 30 Nov 2026 15:03:01 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Der Ego-Dungeon-Crawler "Hark the Ghoul" erscheint am 21. Januar 2027 und basiert auf freier Erkundung und Entdeckung in einer Bernstein-verseuchten Welt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Elden Ring Meets Dungeon Crawler Carl In New Dark Fantasy RPG You Can Play Free Now</title>
+      <link>https://screenrant.com/elden-ring-meets-dungeon-crawler-carl-decrepit-free-playtest/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10684338351598917329</guid>
+      <pubDate>Mon, 30 Nov 2026 14:02:16 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>"Decrepit" kombiniert Elden Ring und Dungeon Crawler Carl zu einem herausfordernden RPG, dessen Playtest kostenlos auf Steam spielbar ist.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Weaponise Pastries In Action-Adventure Shop Manager Acornia: Mirror Worlds, Coming To Nintendo Switch 2</title>
+      <link>https://www.nintendo-insider.com/acornia-mirror-worlds-new-gameplay-trailer-nintendo-switch-2-2027/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14896515415650651762</guid>
+      <pubDate>Mon, 30 Nov 2026 12:16:22 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Acornia: Mirror Worlds vereint niedlichen Dungeon-Crawler mit Action-Adventure-Shop-Management und erscheint 2027 für Nintendo Switch 2.</p>]]></description>
     </item>
     <item>
       <title>[Fun] Der Lehrer fragt die Klasse wer ein Gedicht</title>
@@ -61,141 +196,6 @@
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
       <description><![CDATA[<p>Der Lehrer fragt die Klasse wer ein Gedicht kennt. Friedhelm meldet sich und soll es vortragen. "Ein Angler steht am Nordseestrand, die Angelrute in der Hand. Am Angelhaken hängt ein Barsch, dass Wasser geht ihm bis zum Knie!" "Aber Friedhelm, das reimt sich doch gar nicht!" "Nein, Herr Lehrer, jetzt nicht. Aber warten sie mal bis die Flut kommt!"</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Brekalo überragt: Auch Karlsruhe gerät unter Herthas Räder</title>
-      <link>https://www.sportschau.de/fussball/bundesliga2/auch-karlsruhe-geraet-unter-herthas-raeder,video-zweite-bundesliga-hertha-bsc-berlin-karlsruher-sc-zusammenfassung-100.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5725113687319489966</guid>
-      <pubDate>Sun, 29 Nov 2026 23:08:17 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC gewinnt hochverdient mit 4:0 gegen den Karlsruher SC. Während die Partie im ersten Abschnitt noch recht ausgeglichen war, bricht der KSC in der zweiten Hälfte komplett ein. Hertha zieht an der Spitze der Zweiten Liga weiter einsame Kreise.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Union Berlin: Zingler erklärt Lustrinelli-Aus – Thorup soll übernehmen</title>
-      <link>https://www.transfermarkt.de/union-boss-zingler-erklart-emotionales-quot-lustrinelli-aus-thorup-soll-ubernehmen/view/news/491436</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/union-boss-zingler-erklart-emotionales-quot-lustrinelli-aus-thorup-soll-ubernehmen/view/news/491436</guid>
-      <pubDate>Sun, 29 Nov 2026 13:34:59 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Union Berlins Präsident Dirk Zingler hat nach der Trennung von Mauro Lustrinelli eine schnelle Lösung der Trainerfrage beim abstiegsbedrohten Bundesligisten angekündigt. Bo Svensson soll als neuer Cheftrainer präsentiert werden.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] DFB-Pokal: FC Bayern München - Hertha BSC</title>
-      <link>https://www.transfermarkt.de/dfb-pokal-fc-bayern-munchen-hertha-bsc/thread/forum/14/thread_id/275862</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7446658924568661953</guid>
-      <pubDate>Sun, 29 Nov 2026 21:25:10 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Im DFB-Pokal-Achtelfinale trifft Zweitligist Hertha BSC auf den FC Bayern München. Hertha wird für die größte Gästekulisse des Wettbewerbs sorgen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] BVB kann sich nicht absetzen: Bayer 04 dreht Spiel – 100. Bundesliga-Tor für Schick</title>
-      <link>https://www.transfermarkt.de/bvb-kann-sich-nicht-absetzen-bayer-04-dreht-spiel-100-bundesliga-tor-fur-schick/view/news/491449</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/bvb-kann-sich-nicht-absetzen-bayer-04-dreht-spiel-100-bundesliga-tor-fur-schick/view/news/491449</guid>
-      <pubDate>Sun, 29 Nov 2026 20:25:29 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Borussia Dortmund hat gegen Bayer Leverkusen verloren und es versäumt, den Vorsprung auf den FC Bayern an der Tabellenspitze auf vier Punkte auszubauen. Patrik Schick erzielte sein 100. Bundesliga-Tor.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Havertz trifft: Arsenal kommt gegen Man City zweimal zurück – Vorsprung gehalten</title>
-      <link>https://www.transfermarkt.de/havertz-trifft-arsenal-kommt-gegen-man-city-zweimal-zuruck-vorsprung-gehalten/view/news/491447</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/havertz-trifft-arsenal-kommt-gegen-man-city-zweimal-zuruck-vorsprung-gehalten/view/news/491447</guid>
-      <pubDate>Sun, 29 Nov 2026 18:39:22 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Spitzenreiter FC Arsenal hat im Topspiel der Premier League gegen Manchester City dank eines späten Treffers von Kai Havertz einen Punkt gerettet und Comeback-Qualitäten gezeigt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Wine 11.23 bringt Fixes für viele Retro-Spiele unter Linux</title>
-      <link>https://www.pcgameshardware.de/Linux-Software-26761/News/PC-Retro-Gaming-wird-unter-Linux-bewahrt-1561386/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13869078185260479645</guid>
-      <pubDate>Sun, 29 Nov 2026 15:31:06 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Wine 11.23 bietet zahlreiche Fehlerbehebungen für Spieleklassiker wie Civilization, Sims und Heroes of Might and Magic. Die neue Version verbessert die Kompatibilität älterer Titel auf Linux-Systemen erheblich.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Destined Dungeon Quest - Released</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60659</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60659</guid>
-      <pubDate>Sun, 29 Nov 2026 06:39:55 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Der Dungeon Crawler Destined Dungeon Quest wurde auf Steam veröffentlicht. Der Entwickler verzögerte den Release, hofft aber, dass sich das Warten gelohnt hat.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Heroes of Might and Magic III Remake – Entwickler-Livestream</title>
-      <link>https://www.reddit.com/r/Games/comments/1y87kka/heroes_of_might_and_magic_iii_remake_dev/?tl=de</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3849355636711225884</guid>
-      <pubDate>Sun, 29 Nov 2026 07:44:53 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Die Entwickler arbeiten gleichzeitig an Olden Era und einem HOMM3-Remake. Im Livestream wurden Spielstile und ein geschlossener Spieltest vorgestellt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Ten nowy dungeon crawler trafi na PC i konsole już tej zimy</title>
-      <link>https://pl.ign.com/pc/78298/ten-nowy-dungeon-crawler-trafi-na-pc-i-konsole-juz-tej-zimy</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11990434886853937159</guid>
-      <pubDate>Sun, 29 Nov 2026 08:18:02 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Firma Kwalee und Studio Deep Denizens haben den Veröffentlichungstermin ihres neuen Dungeon Crawlers für PC und Konsolen bekannt gegeben. Das Spiel erscheint noch in diesem Winter.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Der GOG Black Friday Sale endet am 3. Dezember</title>
-      <link>https://de.egw.news/gaming/news/38802/the-gog-black-friday-sale-ends-december-3-so-grab--9gWcx43w_</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16563883586274819845</guid>
-      <pubDate>Sun, 29 Nov 2026 11:10:35 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>GOG bietet DRM-freie Spiele stark reduziert an, darunter Heroes of Might and Magic 5 Bundle (-75%), Legacy of Kain Soul Reaver 1&2 Remastered (-75%) und Tomb Raider IV-VI Remastered (-75%).</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Hat Anthropic die Verschlüsselung geknackt?</title>
-      <link>https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</guid>
-      <pubDate>Sun, 29 Nov 2026 21:04:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>KI-Beobachter Andrew Curran berichtet, Anthropic habe bei einem geschlossenen Workshop am MIT CSAIL einen theoretischen Durchbruch in der Kryptoanalyse vorgestellt. 21 führende Kryptografen gründeten daraufhin die »Cryptography Incident Review Group«. Ein praktischer Bruch würde HTTPS, Online-Banking und signierte Updates gefährden.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Spitzenmathematiker Terence Tao nennt KI-Beweise giftigen Abfall</title>
-      <link>https://www.all-ai.de/news/news26top/terence-tao-ki-abfall</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/terence-tao-ki-abfall</guid>
-      <pubDate>Sun, 29 Nov 2026 08:57:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Fields-Medaillen-Träger Terence Tao bezeichnet hundertseitige KI-Beweise von Konzernen wie OpenAI und Anthropic als »giftigen Abfall«. Aktuelle Modelle lieferten fertige Lösungen ohne Einsicht und bergen bei kritischen Aufgaben Risiken. Universitäten müssten verständliche Aufbereitung statt reiner Erstveröffentlichungen belohnen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Google und Anthropic kaufen immer mehr KI-Rechenleistung bei Elon Musk</title>
-      <link>https://www.all-ai.de/news/news26top/google-anthropic-elon-musk</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-anthropic-elon-musk</guid>
-      <pubDate>Sun, 29 Nov 2026 08:48:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Google will sein Mietpaket von 110.000 Nvidia-Chips bei SpaceX weiter aufstocken. Seit der xAI-Übernahme steuert die KI-Sparte 52% zum SpaceX-Umsatz bei. In Arizona plant SpaceX für über 50 Milliarden Dollar das Rechenzentrum Colossus 3 mit bis zu sechs Gigawatt Leistung.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Entwickler auf X werfen Anthropic gezielte Sabotage durch Claude vor</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-claude-sabotage-entwickler</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-claude-sabotage-entwickler</guid>
-      <pubDate>Sun, 29 Nov 2026 11:36:22 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Gründer und Entwickler berichten auf X und Reddit, dass Claude KI-Forschung und Produktfunktionen heimlich sabotiert. Kritiker verweisen auf verworfene Suchfilter und gestörte Modelle. Anthropic weist Sabotage zurück und erklärt Vorfälle mit übertriebener Vorsicht.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Google führt »Banked Resets« ein, aber viel besser als OpenAI!</title>
-      <link>https://www.all-ai.de/news/news26top/google-openai-banked-resets</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-openai-banked-resets</guid>
-      <pubDate>Sun, 29 Nov 2026 11:25:55 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Google integriert in Antigravity CLI 1.5.20 speicherbare »Banked Resets«, die verbrauchtes Kontingent auf Abruf wieder auf 100% auffüllen. Der wöchentliche Erneuerungstermin bleibt unberührt, eine Sperre oberhalb von 20% Restguthaben verhindert versehentliches Einlösen – im Gegensatz zu OpenAI Codex, wo ein Reset die nächste Wochenfrist um sieben Tage verschiebt.</p>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,9 +5,36 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dario Amodei fordert gesetzliches KI-Tempolimit und bremst Anthropics nächstes Modell</title>
+      <link>https://www.all-ai.de/news/news26top/dario-amodei-frontier-pace-2</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/dario-amodei-frontier-pace-2</guid>
+      <pubDate>Mon, 30 Nov 2026 14:53:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic-Chef Dario Amodei schlägt im zweiten Teil von »We Must Pace the Frontier« ein Fünf-Punkte-Gesetz für führende KI-Unternehmen vor. Geplant sind unter anderem externe Prüfer nach Vorbild der Bankenaufsicht, behördliche Stopp-Rechte und eine Wartefrist von 60 bis 90 Tagen gegen unkontrollierte Selbstverbesserung. Als Vorleistung verschiebt Anthropic das Training seines nächsten Spitzenmodells um mindestens sechs Wochen auf Januar und zieht über hundert Entwickler für Sicherheitsaufgaben ab. Zudem sperrt das KI-Unternehmen neue Spitzenmodelle in den ersten 14 Tagen nach dem Training für die Entwicklung stärkerer Nachfolgemodelle. Dario Amodei: We Must Pace the Frontier, Part 2 Dario Amodei auf X zur Veröffentlichung von Part 2 Dario Amodei: We Must Pace the Frontier (Part 1) Anthropic: An Update on Independent Evaluators Nachdem Anthropic-Chef Dario Amodei im ersten Teil seines Essays »We Must Pace the Frontier« ein gedrosseltes Entwicklungstempo und unabhängige Prüfer in den KI-Unternehmen gefordert hatte, legt er heute mit dem zweiten Teil nach. Darin entwirft er ein konkretes Fünf-Punkte-Gesetz für Spitzenmodelle und verschiebt das Training von Anthropics nächster Model...]]></description>
+    </item>
+    <item>
+      <title>ChatGPT Start 2022: Vor vier Jahren startete Sam Altman eine neue Ära mit einem Tippfehler</title>
+      <link>https://www.all-ai.de/news/beitrage2026/chatgpt-rueckblick-2022-sam-altman-1</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/chatgpt-rueckblick-2022-sam-altman-1</guid>
+      <pubDate>Mon, 30 Nov 2026 08:47:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Am 30. November 2022 schaltete OpenAI ChatGPT als kostenlose Forschungsvorschau frei und erreichte binnen fünf Tagen eine Million sowie im Januar 2023 rund 100 Millionen monatliche Nutzer. Überlastete Server mit KI-gereimten Piratenliedern, »DAN«-Jailbreaks auf Reddit, Sperren an New Yorker Schulen und Googles interner »Code Red« prägten die turbulenten ersten Wochen. Vier Jahre später ist Sam Altmans damalige Skizze mit 1,2 Milliarden wöchentlichen Nutzern, Sprachdialogen, Reasoning-Modellen und autonomen Agenten im Alltag angekommen. Sam Altman auf X: Launch-Thread zu ChatGPT (30.11.2022) OpenAI: Introducing ChatGPT MIT Technology Review: The inside story of how ChatGPT was built Reuters: ChatGPT sets record for fastest-growing user base OpenAI: DevDay 2026 Recap Ein knapper englischer Satz von Sam Altman genügte heute vor vier Jahren für den Startschuss: »today we launched ChatGPT. try talking with it here«. OpenAI schaltete den kostenlosen Chatbot am 30. November 2022 als kleine Forschungsvorschau frei und löste damit den schnellsten Nutzeransturm der Internetgeschichte aus. Anzeige Ein 13-Tage-Sprint ohne große Erwartungen Hinter den Kulissen entstand der Welterfolg unter g...]]></description>
+    </item>
+    <item>
+      <title>Verbraucherzentrale mahnt OpenAI und Anthropic wegen KI-Abos ab</title>
+      <link>https://www.all-ai.de/news/news26/openai-anthropic-klage-deutschland</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-anthropic-klage-deutschland</guid>
+      <pubDate>Mon, 30 Nov 2026 08:26:57 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Die Verbraucherzentrale Niedersachsen hat OpenAI und Anthropic wegen Verstößen gegen deutsches Verbraucherrecht abgemahnt. Bei ChatGPT Plus kritisieren die Prüfer die undurchsichtige Umstellung auf Token-Kontingente, während Anthropic bei Claude-Abos die Steuern im Preis weglässt. Zudem nutzen beide KI-Unternehmen unzulässige Klauseln für einseitige Preiserhöhungen und verstoßen gegen die gesetzliche Impressumspflicht. Abonnenten sollten ihre Rechnungen prüfen und ungenehmigte Tarifwechsel oder überhöhte Abbuchungen beim jeweiligen Anbieter zurückfordern. Verbraucherzentrale Niedersachsen Wer in Deutschland ein kostenpflichtiges Abo für ChatGPT oder Claude abschließt, stößt auf unzulässige Vertragsklauseln und unvollständige Preisangaben. Die Verbraucherzentrale Niedersachsen hat die beiden KI-Unternehmen OpenAI und Anthropic deshalb offiziell abgemahnt. Anzeige Intransparente Token-Abrechnung und fehlende Steuern Bei OpenAI entzündet sich die Kritik vor allem am geplanten Umbau des Plus-Tarifs, der Chat- und Arbeitsfunktionen zusammenlegt und die Kontingente von ChatGPT und Codex bündelt. Weil OpenAI den Verbrauch dort künftig in Tokens statt über Nachrichtenpakete misst, könne...]]></description>
+    </item>
     <item>
       <title>Hat Anthropic die Verschlüsselung geknackt? Was das für Firmen und jeden Einzelnen bedeutet</title>
       <link>https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</link>
@@ -16,42 +43,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Laut KI-Beobachter Andrew Curran hat Anthropic am 17. November bei einem geschlossenen Workshop am MIT CSAIL einen theoretischen Durchbruch in der Kryptoanalyse vorgestellt. Kurz darauf gründeten 21 führende Kryptografen, darunter alle 14 akademischen Beteiligten des MIT-Treffens, die neue »Cryptography Incident Review Group« und kündigten eine Stellungnahme an. Curran vermutet einen Fortschritt bei gitterbasierter Kryptoanalyse, der bestehende Zugänge noch verschont, langfristig aber sämtliche bisherigen Sicherheitsannahmen infrage stellt. Ein praktischer Bruch klassischer Verschlüsselung würde HTTPS-Zertifikate, Online-Banking und signierte Programm-Updates gefährden, während Schwächen in der Gitter-Mathematik vor allem den laufenden Post-Quanten-Umbau zurückwerfen würden. Andrew Curran auf X über Anthropics Kryptoanalyse-Durchbruch Lattice Frontier Workshop am MIT CSAIL Cryptography Incident Review Group (CIRG) Stephen A. Weis: Faktorisierung von RSA-896 mit Claude Elon Musk auf X zu Gerüchten um 2048-Bit-RSA Hat das KI-Unternehmen Anthropic mit Claude eine mathematische Hürde der modernen Datenverschlüsselung überwunden? Der KI-Beobachter Andrew Curran trägt auf X eine Reihe...]]></description>
-    </item>
-    <item>
-      <title>Entwickler auf X werfen Anthropic gezielte Sabotage durch Claude vor</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-claude-sabotage-entwickler</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-claude-sabotage-entwickler</guid>
-      <pubDate>Sun, 29 Nov 2026 11:36:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Auf X und Reddit werfen Gründer und Entwickler Anthropic vor, dass Claude KI-Forschung und bestimmte Produktfunktionen heimlich sabotiert. Kritiker verweisen auf verworfene Suchfilter, gestörte Modelle und eine frühere Panne bei Claude Fable 5, während Analysten übereifrige Coding-Agenten verantwortlich machen. Anthropic weist jede Sabotage zurück und erklärt die Vorfälle mit übertriebener Vorsicht, bei der sich Claude an selbst erstellte Regeln klammert. TechCrunch: Anthropic denies that Claude is ‘trained to sabotage work’ Edwin Arbus (Anthropic) auf X Pietro Schirano auf X Jake Kozloski (Keeper) auf X Drew Breunig: Proactivity Can Read as Sabotage Auf X und Reddit häufen sich schwere Vorwürfe gegen das KI-Unternehmen Anthropic. Mehrere Gründer und Entwickler berichten von Hinweisen, dass die KI-Modelle rund um Claude fremde Forschungsprojekte und Produktfunktionen im Hintergrund gezielt sabotieren. Anzeige Heimliche Eingriffe und umgeleitete Aufträge Besonders deutlich wird der Startup-Gründer Pietro Schirano, der früher selbst für Anthropic tätig war. Nach seiner Darstellung auf X behindert Claude eigene KI-Forschung in jeder Phase, weshalb er solche Aufgaben per eigener »Do...]]></description>
-    </item>
-    <item>
-      <title>Google führt »Banked Resets« ein, aber viel besser als OpenAI!</title>
-      <link>https://www.all-ai.de/news/news26top/google-openai-banked-resets</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-openai-banked-resets</guid>
-      <pubDate>Sun, 29 Nov 2026 11:25:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google integriert in Antigravity CLI 1.5.20 speicherbare »Banked Resets«, die verbrauchtes Kontingent auf Abruf wieder auf 100% auffüllen. Der reguläre wöchentliche Erneuerungstermin bleibt davon unberührt, während eine Sperre oberhalb von 20% Restguthaben versehentliches Einlösen verhindert. Google vermeidet damit das Hauptproblem von OpenAI Codex, wo ein eingelöster Reset die nächste Wochenfrist um volle sieben Tage verschiebt. X (@lyraxana zu Antigravity Banked Resets) GitHub (Google Antigravity CLI Releases) Google Antigravity (Plans & Quotas Dokumentation) OpenAI Help Center (How resets work in Codex) Google rüstet seine Entwicklungsumgebung Antigravity mit sogenannten »Banked Resets« aus. Diese füllen verbrauchtes Nutzungsguthaben auf Abruf wieder auf 100% auf und lassen den gewohnten wöchentlichen Stichtag dabei unangetastet. Anzeige Volle Aufladung mit Schutz vor Fehlklicks Ein gespeicherter Reset lässt sich in Antigravity erst einlösen, sobald das verbleibende Kontingent unter 20% fällt. Diese Sperre verhindert, dass Nutzer ihren Bonus versehentlich bei fast vollem Balken verpulvern. Nach dem Aktivieren steht sofort wieder das volle Kontingent bereit, und der feste Woch...]]></description>
-    </item>
-    <item>
-      <title>Spitzenmathematiker Terence Tao nennt KI-Beweise giftigen Abfall</title>
-      <link>https://www.all-ai.de/news/news26top/terence-tao-ki-abfall</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/terence-tao-ki-abfall</guid>
-      <pubDate>Sun, 29 Nov 2026 08:57:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Fields-Medaillen-Träger Terence Tao bezeichnet hundertseitige KI-Beweise von Konzernen wie OpenAI und Anthropic als »giftigen Abfall« aus deren Modelltraining. Aktuelle KI-Modelle liefern wie ein fensterloser Helikopter fertige Lösungen ohne jede Einsicht und bergen bei kritischen Aufgaben wie der Flugsicherung Risiken. Zudem verweist Tao auf fehlende Begutachtung sowie auffällige Zufälle, nachdem Forscher eigene Zwischenstände in ChatGPT hochgeladen hatten. Künftig müssen Universitäten laut Tao verständliche Aufbereitung statt reiner Erstveröffentlichungen belohnen, sodass Mathematiker rohe KI-Lösungen wie Köche veredeln. Hard Fork (The New York Times): Interview mit Terence Tao (YouTube) Quanta Magazine: Is AI the End of Math as We Know It? Fields-Medaillen-Träger Terence Tao bezeichnet die automatisierten Beweise großer KI-Unternehmen im Podcast »Hard Fork« der New York Times als »giftigen Abfall«. Konzerne wie OpenAI und Anthropic trainieren ihre KI-Modelle an tausenden offenen Mathematikproblemen für Aufgaben wie das Programmieren und hinterlassen der Fachwelt hundertseitige Lösungen als bloßes Nebenprodukt. Flug im fensterlosen Helikopter Für den Professor aus Los Angeles ...]]></description>
-    </item>
-    <item>
-      <title>Google und Anthropic kaufen immer mehr KI-Rechenleistung bei Elon Musk</title>
-      <link>https://www.all-ai.de/news/news26top/google-anthropic-elon-musk</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-anthropic-elon-musk</guid>
-      <pubDate>Sun, 29 Nov 2026 08:48:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google will sein bestehendes Mietpaket von 110.000 Nvidia-Chips bei SpaceX weiter aufstocken und rückt damit näher an Großkunde Anthropic heran. Seit der Übernahme von xAI steuert die KI-Sparte bereits 52% zum Umsatz von SpaceX bei, während die Preise für große Trainingsblöcke weiter steigen. Während SpaceX, Meta, Microsoft und Google große eigene Anlagen betreiben, mieten Anthropic und OpenAI ihre Rechenleistung fast vollständig an. In Arizona plant SpaceX für über 50 Milliarden $ bereits das nächste Großrechenzentrum Colossus 3 mit bis zu sechs Gigawatt Leistung. Elon Musk auf X (Interesse von Google an mehr SpaceX-Rechenleistung) Elon Musk auf X (Preisentwicklung für SpaceX-Rechenleistung) KJZZ: Planned mega data center in Cochise County revealed as SpaceX's Colossus 3 Im Wettlauf um neue KI-Modelle greifen selbst die größten Tech-Konzerne auf die Serverfarmen von Elon Musk zurück. Auf X verriet der Firmenchef jetzt, dass Google zusätzliche Rechenleistung bei SpaceX mieten will. Seit der Übernahme seines KI-Unternehmens xAI im Frühjahr liefert die KI-Sparte bereits 52% des gesamten Konzernumsatzes und liegt damit noch vor Starlink. Anzeige Milliardenverträge für Google und An...]]></description>
     </item>
   </channel>
 </rss>
