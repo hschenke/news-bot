@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Huggingface</link>
     <description>RSS-Feed für die Quelle 'Huggingface' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-huggingface.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>State of Open Source on Hugging Face: Fall 2026</title>
+      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+      <pubDate>Mon, 30 Nov 2026 22:15:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
+    </item>
     <item>
       <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
       <link>https://huggingface.co/blog/allenai/olmicro</link>

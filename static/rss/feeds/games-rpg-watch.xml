@@ -5,9 +5,36 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Queen's Domain - Review @ PC Gamer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60668</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60668</guid>
+      <pubDate>Mon, 30 Nov 2026 19:53:35 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[PC Gamer reviewed Queen's Domain: Queen's Domain Review 50 hours, four endings, and 52 achievements of pure videogames. Metroidvania is an annoying genre name, but it's useful. A Metroid-type game, with a little 'vania for the fellas: Platform around an open-ended, vertically-oriented world....]]></description>
+    </item>
+    <item>
+      <title>HOMM 3 - Remake Overview</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60667</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60667</guid>
+      <pubDate>Mon, 30 Nov 2026 18:59:14 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Learn more about the Heroes of Might and Magic III remake: Heroes III Remake: The Details You Might Have Missed -> video-link]]></description>
+    </item>
+    <item>
+      <title>The Chronicles Of Myrtana: Archolos - Mod of the Decade Edition on December 21</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60666</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60666</guid>
+      <pubDate>Mon, 30 Nov 2026 17:03:06 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The Chronicles Of Myrtana: Archolos - Mod of the Decade Edition will be released on on December 21: The Chronicles of Myrtana: Archolos – Mod of the Decade Edition | Release Trailer]]></description>
+    </item>
     <item>
       <title>Grimkeep - Released</title>
       <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60665</link>
@@ -43,15 +70,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[Matt talks with Jeff Vogel: Jeff Vogel on Avernum, Geneforge, and 32 Years of Indie RPGs | Matt Chat 584]]></description>
-    </item>
-    <item>
-      <title>Vindictus: Defying Fate - Story Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60661</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60661</guid>
-      <pubDate>Sun, 29 Nov 2026 21:56:36 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[IGN shared a story trailer for Vindictus: Defying Fate: Vindictus: Defying Fate - Official Fiona Character Story Trailer]]></description>
     </item>
   </channel>
 </rss>

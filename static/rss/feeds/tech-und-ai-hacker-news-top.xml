@@ -5,9 +5,233 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Cloudflare Clairic System One Extraction Models Are Now Open-Weight</title>
+      <link>https://blog.cloudflare.com/open-clairic/</link>
+      <guid isPermaLink="false">https://blog.cloudflare.com/open-clairic/</guid>
+      <pubDate>Tue, 01 Dec 2026 03:08:58 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Post-quantum cryptography is still safe</title>
+      <link>https://blog.cloudflare.com/pq-is-still-safe/</link>
+      <guid isPermaLink="false">https://blog.cloudflare.com/pq-is-still-safe/</guid>
+      <pubDate>Tue, 01 Dec 2026 01:34:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Red heads are linked to a mutation that makes them resistant to anesthesia (2024)</title>
+      <link>https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</link>
+      <guid isPermaLink="false">https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</guid>
+      <pubDate>Tue, 01 Dec 2026 00:50:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Why is the keyboard and telephone numbers in a different order? (2020)</title>
+      <link>https://retrocomputing.stackexchange.com/questions/15611</link>
+      <guid isPermaLink="false">https://retrocomputing.stackexchange.com/questions/15611</guid>
+      <pubDate>Tue, 01 Dec 2026 00:27:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Advent of Puzzles – An advent calendar with 25 logic puzzles</title>
+      <link>https://adventofpuzzles.io/</link>
+      <guid isPermaLink="false">https://adventofpuzzles.io/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:01:11 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]</title>
+      <link>https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</link>
+      <guid isPermaLink="false">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</guid>
+      <pubDate>Mon, 30 Nov 2026 23:00:42 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Best Buy will officially sell physical media in stores again</title>
+      <link>https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/</link>
+      <guid isPermaLink="false">https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/</guid>
+      <pubDate>Mon, 30 Nov 2026 22:58:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Initial Assessment of Anthropic's Findings on Lattice Cryptography</title>
+      <link>https://cirg.org/statements/1/</link>
+      <guid isPermaLink="false">https://cirg.org/statements/1/</guid>
+      <pubDate>Mon, 30 Nov 2026 22:55:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</title>
+      <link>https://bel.belfortlabs.com/</link>
+      <guid isPermaLink="false">https://bel.belfortlabs.com/</guid>
+      <pubDate>Mon, 30 Nov 2026 22:27:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>ItaliaCiv</title>
+      <link>https://italiaciv.it/</link>
+      <guid isPermaLink="false">https://italiaciv.it/</guid>
+      <pubDate>Mon, 30 Nov 2026 22:18:48 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Writing a paper is no longer a signal</title>
+      <link>https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</link>
+      <guid isPermaLink="false">https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</guid>
+      <pubDate>Mon, 30 Nov 2026 21:27:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Usb2shell: Root on Linux from a USB Plug-In</title>
+      <link>https://usb2shell.com/</link>
+      <guid isPermaLink="false">https://usb2shell.com/</guid>
+      <pubDate>Mon, 30 Nov 2026 21:26:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>CrowdGPT – A Collaboratively Trained AI</title>
+      <link>https://www.crowdgpt.net/</link>
+      <guid isPermaLink="false">https://www.crowdgpt.net/</guid>
+      <pubDate>Mon, 30 Nov 2026 19:48:01 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>History of John Backus's functional programming project</title>
+      <link>https://softwarepreservation.computerhistory.org/FP/</link>
+      <guid isPermaLink="false">https://softwarepreservation.computerhistory.org/FP/</guid>
+      <pubDate>Mon, 30 Nov 2026 19:39:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Device, a free open-source DAW for Mac, Windows and Linux</title>
+      <link>https://devicedaw.github.io/</link>
+      <guid isPermaLink="false">https://devicedaw.github.io/</guid>
+      <pubDate>Mon, 30 Nov 2026 19:18:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Netflix turns low-fidelity media into production-grade HDR with GlowNet</title>
+      <link>https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</link>
+      <guid isPermaLink="false">https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da</guid>
+      <pubDate>Mon, 30 Nov 2026 18:56:37 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>People must remain in control of the future</title>
+      <link>https://openai.com/index/people-must-remain-in-control-of-the-future/</link>
+      <guid isPermaLink="false">https://openai.com/index/people-must-remain-in-control-of-the-future/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:49:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>DoorDash reduced LLM search costs by 98% without losing accuracy</title>
+      <link>https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</link>
+      <guid isPermaLink="false">https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</guid>
+      <pubDate>Mon, 30 Nov 2026 18:11:45 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>FujiKit – Open-source Fujifilm X-series protocol spec, Swift SDK, and CLI</title>
+      <link>https://github.com/maam00/fujikit</link>
+      <guid isPermaLink="false">https://github.com/maam00/fujikit</guid>
+      <pubDate>Mon, 30 Nov 2026 18:08:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>A Visual Guide to Agent Harnesses</title>
+      <link>https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</link>
+      <guid isPermaLink="false">https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</guid>
+      <pubDate>Mon, 30 Nov 2026 16:45:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud</title>
+      <link>https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</link>
+      <guid isPermaLink="false">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</guid>
+      <pubDate>Mon, 30 Nov 2026 15:52:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>We Must Pace the Frontier, Part 2</title>
+      <link>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</link>
+      <guid isPermaLink="false">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</guid>
+      <pubDate>Mon, 30 Nov 2026 13:35:52 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Uncovering Hidden TCP Throttling in the Linux Kernel</title>
+      <link>https://www.cdn77.com/blog/debugging-nginx-linux-contribution</link>
+      <guid isPermaLink="false">https://www.cdn77.com/blog/debugging-nginx-linux-contribution</guid>
+      <pubDate>Mon, 30 Nov 2026 13:15:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs</title>
+      <link>https://github.com/QuixiAI/nvdriver</link>
+      <guid isPermaLink="false">https://github.com/QuixiAI/nvdriver</guid>
+      <pubDate>Mon, 30 Nov 2026 12:24:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>'Tremendous' sight of bird 106 miles from home</title>
+      <link>https://www.bbc.co.uk/news/articles/c54gnz3r8ml2o</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c54gnz3r8ml2o</guid>
+      <pubDate>Mon, 30 Nov 2026 08:11:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
   </channel>
 </rss>

@@ -5,9 +5,54 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Elon Musk tut es wieder: Aus Cursor wird Grok Build</title>
+      <link>https://www.all-ai.de/news/news26/elon-musk-cursor-grok</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/elon-musk-cursor-grok</guid>
+      <pubDate>Mon, 30 Nov 2026 21:08:45 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[SpaceX führt Cursor und die Programmierprodukte von SpaceXSI unter der gemeinsamen Marke Grok Build zusammen. Das neu gebaute Agenten-Fenster verzichtet auf die alte VS-Code-Basis, reagiert dreimal schneller und steuert hunderte KI-Agenten parallel. Die Terminal-App Grok Build TUI unterstützt fremde KI-Modelle und importiert Einstellungen sowie laufende Sitzungen direkt aus Claude Code und Codex. Ab dem 7. Dezember ersetzt »@Build« den bisherigen Aufruf »@Cursor« in Diensten wie Slack, GitHub, Linear und Jira. Grok News: Cursor is now Grok Build SpaceX streicht den bekannten Namen Cursor und führt seine Programmierprodukte mit SpaceXSI unter der Marke Grok Build zusammen. Die Übernahme von Cursor liegt erst wenige Monate zurück. Für Entwickler ändert sich neben dem Namen auch der technische Unterbau. Anzeige Neu gebaut für hunderte parallele KI-Agenten Die bisherige Cursor-App läuft künftig als Grok Build auf dem Desktop. Das Herzstück für die Arbeit mit KI-Agenten entstand komplett neu und verzichtet nun auf die alte Basis von VS Code. Durch ausgelagerte Rechenprozesse reagiert das Fenster dreimal schneller und belegt weniger Arbeitsspeicher. Der Wechsel zwischen langen Chat-Ve...]]></description>
+    </item>
+    <item>
+      <title>Warum Sam Altman plötzlich vor zu klugen KI-Modellen warnt</title>
+      <link>https://www.all-ai.de/news/news26/sam-altman-ki-stopp</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/sam-altman-ki-stopp</guid>
+      <pubDate>Mon, 30 Nov 2026 20:59:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI pausierte im September das Training und die Prüfung seiner stärksten KI-Modelle für zusätzliche Sicherheitsarbeit. Sam Altman und Greg Brockman fordern nun branchenweite Obergrenzen und feste Leistungsschwellen für künftige Superintelligenz. Als ersten Maßstab schlägt das KI-Unternehmen die Kennzahl Perplexity vor und veröffentlicht dafür eigene Fortschrittsdaten. Bei der ersten Schwelle soll im Fokus stehen, ob Menschen das jeweilige KI-Modell überhaupt noch verlässlich überwachen können. OpenAI: People must remain in control of the future OpenAI hat im September das Training und die Prüfung seiner stärksten KI-Modelle vorübergehend gestoppt, um Sicherheitsmaßnahmen nachzubessern. Nun fordern Firmenchef Sam Altman und Mitgründer Greg Brockman verbindliche Obergrenzen für künftige Superintelligenz. Hinter dem Vorstoß steckt ein handfestes Dilemma im Wettrennen der KI-Unternehmen. Anzeige Ein teurer Stopp ohne Garantie Wer im KI-Wettlauf allein auf die Bremse tritt, verliert wertvolle Zeit gegenüber der Konkurrenz. Genau diesen Nachteil nahm OpenAI im September in Kauf, ohne zu wissen, ob andere KI-Unternehmen ähnlich vorsichtig handeln. Altman und Brockman ziehen daraus e...]]></description>
+    </item>
+    <item>
+      <title>Entwarnung für Bitcoin und RSA: Claude findet Schwachstelle in künftiger Post-Quanten-Verschlüsselung</title>
+      <link>https://www.all-ai.de/news/news26top/claude-rsa-bitcoin-entwarnung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/claude-rsa-bitcoin-entwarnung</guid>
+      <pubDate>Mon, 30 Nov 2026 18:23:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic steht vor einer wichtigen Veröffentlichung zur Sicherheit der künftigen Post-Quanten-Verschlüsselung, die vollständig durch Prompts an Claude entdeckt wurde. Klassische Verfahren wie RSA sowie Kryptowährungen wie Bitcoin und Ethereum bleiben in ihrer heutigen Form verschont. Das Paper beschreibt schnellere Quantenalgorithmen für bestimmte Modul-Gitter, auf denen neue Schutzstandards wie ML-KEM und ML-DSA aufbauen. Da die Methode selbst einen großen Quantencomputer voraussetzt, besteht für laufende Server im Alltag vorerst keine Gefahr. Reuters: Exclusive – Anthropic plans announcement around the security of post-quantum encryption Nadim Kobeissi auf X über das bevorstehende Anthropic-Paper und Claude Nadim Kobeissi auf X zur Sicherheit von Bitcoin und Ethereum Nadim Kobeissi auf X mit dem SHA3-Hash des Paper-Titels Diego F. Aranha auf X zum Wandel der Kryptoanalyse durch KI Tagelang sorgten Gerüchte für Unruhe, ein KI-Modell habe die heutige Internet-Verschlüsselung geknackt. Nun bereitet das KI-Unternehmen Anthropic laut der Nachrichtenagentur Reuters tatsächlich eine wichtige Ankündigung zur Sicherheit der künftigen Post-Quanten-Verschlüsselung vor. Anzeige Entwarnun...]]></description>
+    </item>
+    <item>
+      <title>Google zwingt KI-Agenten ab Februar 2027 auf eigene MCP-Server und CLI</title>
+      <link>https://www.all-ai.de/news/news26/google-ki-agenten-mcp-server</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-ki-agenten-mcp-server</guid>
+      <pubDate>Mon, 30 Nov 2026 18:12:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google gibt offizielle MCP-Server und eine eigene Workspace-CLI frei, über die KI-Agenten Token-sparend auf Dienste wie Gmail, Drive und Docs zugreifen. Ab dem 1. Februar 2027 setzt Google technisch durch, dass KI-Agenten ausschließlich diese beiden Zugangswege statt klassischer REST-APIs nutzen. Unternehmen erhalten strengere Kontrollen mit Ausweispflicht für externe Agenten, Bestätigungsabfragen bei sensiblen Aktionen und einem Speicherverbot für abgeleitete Daten. Über 99% der Entwickler bleiben in der kostenlosen Standard-Stufe, während externe Großprojekte ab dem 1. April 2027 im Tarif »Scaled« nach Verbrauch zahlen. Google Workspace Updates: Simplifying agent access while keeping organizations in control Google ordnet den Zugriff externer KI-Agenten auf Dienste wie Gmail, Google Drive, Docs und Calendar neu. Ab dem 1. Februar 2027 setzt der Konzern technisch durch, dass KI-Agenten ausschließlich über Googles eigene MCP-Server oder die offizielle Workspace-CLI auf Nutzerdaten zugreifen. Anzeige Zwei offizielle Zugangswege sparen Token Beide Schnittstellen schaltet Google in den kommenden zwei Wochen für alle Kunden und Entwickler frei. Über das offene Model Context Protocol...]]></description>
+    </item>
+    <item>
+      <title>Wirft Jensen Huang jetzt den Verwaltungsrats raus?</title>
+      <link>https://www.all-ai.de/news/news26top/jensen-huang-nivida-verwaltungsrat</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/jensen-huang-nivida-verwaltungsrat</guid>
+      <pubDate>Mon, 30 Nov 2026 18:03:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Nvidia prüft nach der jüngsten Führungskrise eine Erweiterung seines Verwaltungsrats oder den Austausch einzelner Mitglieder. Der Verwaltungsrat hatte im November erst den Rücktritt von CEO Jensen Huang akzeptiert und ihn elf Tage später einstimmig zurückgeholt. Investoren kritisieren fehlende Nachfolgepläne sowie Amtszeiten von durchschnittlich fast 15 Jahren im Verwaltungsrat. Semafor: Nvidia Weighs Board Overhaul, Expanding or Replacing Members Following Jensen Huang Crisis Crypto Briefing: Nvidia considers replacing board amid governance crisis: Semafor NVIDIA Newsroom: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director Nach dem Führungschaos um Konzernchef Jensen Huang erwägt Nvidia laut Semafor einen Umbau seines Verwaltungsrats. Zur Debatte steht, zusätzliche Sitze zu schaffen oder amtierende Verwaltungsratsmitglieder auszutauschen. Anzeige Elf Tage Chaos an der Konzernspitze Auslöser ist der Schlingerkurs im November. Am 12. November akzeptierte der Verwaltungsrat einstimmig Huangs sofortigen Rücktritt, nachdem persönliche Beziehungen des Firmenchefs Fragen zu US-Exportkontrollen aufgeworfen hatten. Finanzchefin Colette Kress übernahm vorübergehend...]]></description>
+    </item>
     <item>
       <title>Dario Amodei fordert gesetzliches KI-Tempolimit und bremst Anthropics nächstes Modell</title>
       <link>https://www.all-ai.de/news/news26top/dario-amodei-frontier-pace-2</link>
@@ -34,15 +79,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Die Verbraucherzentrale Niedersachsen hat OpenAI und Anthropic wegen Verstößen gegen deutsches Verbraucherrecht abgemahnt. Bei ChatGPT Plus kritisieren die Prüfer die undurchsichtige Umstellung auf Token-Kontingente, während Anthropic bei Claude-Abos die Steuern im Preis weglässt. Zudem nutzen beide KI-Unternehmen unzulässige Klauseln für einseitige Preiserhöhungen und verstoßen gegen die gesetzliche Impressumspflicht. Abonnenten sollten ihre Rechnungen prüfen und ungenehmigte Tarifwechsel oder überhöhte Abbuchungen beim jeweiligen Anbieter zurückfordern. Verbraucherzentrale Niedersachsen Wer in Deutschland ein kostenpflichtiges Abo für ChatGPT oder Claude abschließt, stößt auf unzulässige Vertragsklauseln und unvollständige Preisangaben. Die Verbraucherzentrale Niedersachsen hat die beiden KI-Unternehmen OpenAI und Anthropic deshalb offiziell abgemahnt. Anzeige Intransparente Token-Abrechnung und fehlende Steuern Bei OpenAI entzündet sich die Kritik vor allem am geplanten Umbau des Plus-Tarifs, der Chat- und Arbeitsfunktionen zusammenlegt und die Kontingente von ChatGPT und Codex bündelt. Weil OpenAI den Verbrauch dort künftig in Tokens statt über Nachrichtenpakete misst, könne...]]></description>
-    </item>
-    <item>
-      <title>Hat Anthropic die Verschlüsselung geknackt? Was das für Firmen und jeden Einzelnen bedeutet</title>
-      <link>https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-verschlusselung-gefahr-1</guid>
-      <pubDate>Sun, 29 Nov 2026 21:04:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Laut KI-Beobachter Andrew Curran hat Anthropic am 17. November bei einem geschlossenen Workshop am MIT CSAIL einen theoretischen Durchbruch in der Kryptoanalyse vorgestellt. Kurz darauf gründeten 21 führende Kryptografen, darunter alle 14 akademischen Beteiligten des MIT-Treffens, die neue »Cryptography Incident Review Group« und kündigten eine Stellungnahme an. Curran vermutet einen Fortschritt bei gitterbasierter Kryptoanalyse, der bestehende Zugänge noch verschont, langfristig aber sämtliche bisherigen Sicherheitsannahmen infrage stellt. Ein praktischer Bruch klassischer Verschlüsselung würde HTTPS-Zertifikate, Online-Banking und signierte Programm-Updates gefährden, während Schwächen in der Gitter-Mathematik vor allem den laufenden Post-Quanten-Umbau zurückwerfen würden. Andrew Curran auf X über Anthropics Kryptoanalyse-Durchbruch Lattice Frontier Workshop am MIT CSAIL Cryptography Incident Review Group (CIRG) Stephen A. Weis: Faktorisierung von RSA-896 mit Claude Elon Musk auf X zu Gerüchten um 2048-Bit-RSA Hat das KI-Unternehmen Anthropic mit Claude eine mathematische Hürde der modernen Datenverschlüsselung überwunden? Der KI-Beobachter Andrew Curran trägt auf X eine Reihe...]]></description>
     </item>
   </channel>
 </rss>

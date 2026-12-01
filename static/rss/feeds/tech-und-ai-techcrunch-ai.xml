@@ -5,9 +5,27 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:07:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:01:12 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI echoes Anthropic’s call to pace AI, minus the details</title>
+      <link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193488</guid>
+      <pubDate>Mon, 30 Nov 2026 21:17:40 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.]]></description>
+    </item>
+    <item>
+      <title>OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.</title>
+      <link>https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3192448</guid>
+      <pubDate>Mon, 30 Nov 2026 20:09:28 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.]]></description>
+    </item>
     <item>
       <title>New AI-driven chemistry discovery points the way to ‘alien science’</title>
       <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
@@ -45,13 +63,13 @@
       <description><![CDATA[Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.]]></description>
     </item>
     <item>
-      <title>Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia</title>
+      <title>Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia</title>
       <link>https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3193074</guid>
       <pubDate>Mon, 30 Nov 2026 15:45:19 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.]]></description>
+      <description><![CDATA[Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.]]></description>
     </item>
     <item>
       <title>Apple strikes deals with news publishers to make Siri AI more useful</title>
@@ -69,7 +87,7 @@
       <pubDate>Mon, 30 Nov 2026 14:23:06 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Caelus Space uses AI and satellite images to detect tiny structural shifts]]></description>
+      <description><![CDATA[Caelus Space uses AI and satellite images to detect tiny structural shifts.]]></description>
     </item>
     <item>
       <title>Next-gen CPU startup Nuvacore hits $2.2B valuation</title>
@@ -78,7 +96,7 @@
       <pubDate>Mon, 30 Nov 2026 14:11:43 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The eight-months-old startup raised a $200 million Series A led by Coatue.]]></description>
+      <description><![CDATA[The eight-month-old startup raised a $200 million Series A led by Coatue.]]></description>
     </item>
     <item>
       <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
@@ -87,25 +105,7 @@
       <pubDate>Mon, 30 Nov 2026 13:47:50 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word […]]]></description>
-    </item>
-    <item>
-      <title>From smart contact lenses to smart bandages, tech is getting closer to the human body</title>
-      <link>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192900</guid>
-      <pubDate>Sun, 29 Nov 2026 21:54:57 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.]]></description>
-    </item>
-    <item>
-      <title>Whatever you do with AI, don’t use it to secretly record your dates</title>
-      <link>https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3192903</guid>
-      <pubDate>Sun, 29 Nov 2026 21:29:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.]]></description>
+      <description><![CDATA[AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.]]></description>
     </item>
   </channel>
 </rss>
