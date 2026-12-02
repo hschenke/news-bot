@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Fu%C3%9Fball&amp;feed=Transfermarkt</link>
     <description>RSS-Feed für die Quelle 'Transfermarkt' (Kategorie: Fußball).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/fussball-transfermarkt.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Personalnot beim FC Bayern nun auch im Tor: Ulreich muss für Urbig ran</title>
+      <link>https://www.transfermarkt.de/bayern-not-nun-auch-im-tor-der-ewige-ulle-jetzt-brauchen-wir-ihn-quot-scharfe-kritik-an-nilsson/view/news/491590</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/bayern-not-nun-auch-im-tor-der-ewige-ulle-jetzt-brauchen-wir-ihn-quot-scharfe-kritik-an-nilsson/view/news/491590</guid>
+      <pubDate>Wed, 02 Dec 2026 05:30:00 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Erst Manuel Neuer, nun Jonas Urbig: Das grotesk anmutende Verletzungspech hat den FC Bayern München nach dem massenhaften Ausfall von Offensiv-Stars nun auch noch auf der...]]></description>
+    </item>
     <item>
       <title>Borussia Mönchengladbach scheitert im DFB-Pokal an Darmstadt 98, FC Bayern locker weiter</title>
       <link>https://www.transfermarkt.de/gladbach-scheitert-im-pokal-an-darmstadt-olise-amp-pavlovic-glanzen-bei-munchner-triumph/view/news/491588</link>
@@ -88,15 +97,6 @@
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
       <description><![CDATA[Joshua Kimmich ist vom Deutschen Fußball-Bund nach seiner Roter Karte beim Auswärtsspiel in Hamburg (0:0) für drei Bundesliga-Partien gesperrt worden. Der 31 Jahre alte...]]></description>
-    </item>
-    <item>
-      <title>Regionalliga-Reform: Verbands-Trio reicht Antrag für „22/5“- Modell ein</title>
-      <link>https://www.transfermarkt.de/verbands-trio-reicht-antrag-fur-22-5-quot-modell-ein-dritter-vorschlag-von-hessen-/view/news/491557</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/verbands-trio-reicht-antrag-fur-22-5-quot-modell-ein-dritter-vorschlag-von-hessen-/view/news/491557</guid>
-      <pubDate>Tue, 01 Dec 2026 12:32:23 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Im Ringen um eine Reform der Regionalliga haben Bayern, Niedersachen und Südbaden einen gemeinsamen Antrag zur Aufstockung der 3. Liga auf 22 Teams offiziell eingereicht. Der Plan der drei...]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=Rbb+Sport</link>
     <description>RSS-Feed für die Quelle 'Rbb Sport' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-rbb-sport.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -61,15 +61,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Mit gerade einmal 19 Jahren steht Farrelle Njinkeu vor ihrem ersten großen Turnier mit der deutschen Handball-Nationalmannschaft. Die Berlinerin spricht über Nervosität und Vorfreude, ihre neue Rolle im Team und ihre Medaillenträume bei der Europameisterschaft.]]></description>
-    </item>
-    <item>
-      <title>"Bayern aufgefressen": Granitza glaubt an Herthas Pokal-Wunder</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/11/fussball-dfb-pokal-bayern-muenchen-hertha-bsc-karl-heinz-granitza-1977-erinnerung.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/11/fussball-dfb-pokal-bayern-muenchen-hertha-bsc-karl-heinz-granitza-1977-erinnerung.html</guid>
-      <pubDate>Tue, 01 Dec 2026 05:31:31 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA["Die Bayern aufgefressen": Karl-Heinz Granitza erinnert sich an Herthas Pokal-Coup 1977 und blickt auf das Duell des Zweitliga-Spitzenreiters beim Rekordmeister. Warum verletzte Münchner Stars für ihn eine Parallele sind – und wann Hertha in München wirklich eine Chance hat.]]></description>
     </item>
   </channel>
 </rss>

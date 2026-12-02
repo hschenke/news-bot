@@ -5,53 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Cloudflare Clairic System One Extraction Models Are Now Open-Weight</title>
-      <link>https://blog.cloudflare.com/open-clairic/</link>
-      <guid isPermaLink="false">https://blog.cloudflare.com/open-clairic/</guid>
-      <pubDate>Tue, 01 Dec 2026 03:08:58 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Post-quantum cryptography is still safe</title>
-      <link>https://blog.cloudflare.com/pq-is-still-safe/</link>
-      <guid isPermaLink="false">https://blog.cloudflare.com/pq-is-still-safe/</guid>
-      <pubDate>Tue, 01 Dec 2026 01:34:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Red heads are linked to a mutation that makes them resistant to anesthesia (2024)</title>
-      <link>https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</link>
-      <guid isPermaLink="false">https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</guid>
-      <pubDate>Tue, 01 Dec 2026 00:50:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Why is the keyboard and telephone numbers in a different order? (2020)</title>
-      <link>https://retrocomputing.stackexchange.com/questions/15611</link>
-      <guid isPermaLink="false">https://retrocomputing.stackexchange.com/questions/15611</guid>
-      <pubDate>Tue, 01 Dec 2026 00:27:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Advent of Puzzles – An advent calendar with 25 logic puzzles</title>
-      <link>https://adventofpuzzles.io/</link>
-      <guid isPermaLink="false">https://adventofpuzzles.io/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:01:11 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
+
   </channel>
 </rss>

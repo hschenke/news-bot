@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:07:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:03:26 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -15,7 +15,16 @@
       <pubDate>Tue, 01 Dec 2026 23:38:06 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Hertha BSC verlor das DFB-Pokal-Achtelfinale in München mit 1:6 gegen den FC Bayern und lag schon früh deutlich zurück.</p>]]></description>
+      <description><![CDATA[<p>Hertha BSC verlor das DFB-Pokal-Achtelfinale beim FC Bayern München mit 1:6 und lag bereits früh deutlich zurück.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Stadionverbote: Hertha-Fans schweigen im DFB-Pokal in München</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-dfb-pokal-hertha-bsc-proteste-fanszene-stadionverbote.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2723298797736591471</guid>
+      <pubDate>Wed, 02 Dec 2026 00:16:12 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Die organisierte Hertha-Fanszene schwieg beim Pokal-Achtelfinale in München 17 Minuten lang als Protest gegen 17 Stadionverbote nach Zusammenstößen beim Spiel gegen Schalke.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Großbrand in Alt-Treptow: Dach einer Holzwerkstatt stürzt ein – 129 Einsatzkräfte im Einsatz</title>
@@ -24,16 +33,7 @@
       <pubDate>Tue, 01 Dec 2026 21:39:14 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Bei einem Großbrand in Alt-Treptow stürzte das Dach einer Holzwerkstatt ein; 129 Einsatzkräfte waren im Einsatz.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Stadionverbote: Hertha-Fans schweigen im DFB-Pokal in München</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-dfb-pokal-hertha-bsc-proteste-fanszene-stadionverbote.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-dfb-pokal-hertha-bsc-proteste-fanszene-stadionverbote.html</guid>
-      <pubDate>Tue, 01 Dec 2026 20:50:00 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die organisierte Hertha-Fanszene schwieg 17 Minuten lang beim Pokal-Achtelfinale in München als Protest gegen 17 Stadionverbote nach den Zusammenstößen gegen Schalke.</p>]]></description>
+      <description><![CDATA[<p>Bei einem Großbrand in Alt-Ttreptow stürzte das Dach einer Holzwerkstatt ein; 129 Einsatzkräfte waren im Einsatz.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Tatverdächtige identifiziert</title>
@@ -42,16 +42,16 @@
       <pubDate>Tue, 01 Dec 2026 09:40:00 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
-      <description><![CDATA[<p>Nach Hinweisen aus der Bevölkerung wurden zwei Jugendliche im Alter von 14 und 15 Jahren als Tatverdächtige des versuchten schweren Raubes in der S7 vom 27. Januar 2026 identifiziert.</p>]]></description>
+      <description><![CDATA[<p>Die Polizei identifizierte zwei Jugendliche im Alter von 14 und 15 Jahren als Tatverdächtige für den versuchten schweren Raub in der S7 vom 27. Januar 2026.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Müde Eisbären wollen in der Champions League Geschichte schreiben</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/champions-hockey-league-viertelfinale-chl-eisbaeren-berlin-dynamo-pardubice.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/champions-hockey-league-viertelfinale-chl-eisbaeren-berlin-dynamo-pardubice.html</guid>
-      <pubDate>Tue, 01 Dec 2026 15:09:01 +0000</pubDate>
+      <title>[Berlin] ÖPNV Berlin on X: " Die Reparatur an der Weiche im Bereich #Mahlsdorf ist ...</title>
+      <link>https://x.com/OPNV_Berlin/status/2127697380292071907</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6133474860305977498</guid>
+      <pubDate>Tue, 01 Dec 2026 16:37:43 +0000</pubDate>
       <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Eisbären Berlin empfangen im Viertelfinal-Hinspiel der Champions Hockey League den tschechischen Meister Dynamo Pardubice.</p>]]></description>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Die Reparatur an einer Weiche im Bereich Mahlsdorf ist abgeschlossen; die Linie S5 fährt wieder regulär.</p>]]></description>
     </item>
     <item>
       <title>[Fun] Clinton ist gestorben und kommt in die Hölle.</title>
@@ -63,49 +63,58 @@
       <description><![CDATA[<p>Clinton ist gestorben und kommt in die Hölle. Da er aber ein so mächtiger Mann auf der Erde war, bekommt er vom Teufel die Wahl zwischen drei Qualen, unter denen er die Ewigkeit verbringen soll. Der Teufel öffnet die erste Tür. Dahinter erblickt Bill einige arme Seelen, die von wilden Kreaturen gepeitscht werden. Er wendet sich ab und meint, dass dies nicht seine Wahl ist. Hinter der zweiten Tür winden sich die Sünder in glühenden Kohlen - auch dies will Bill nicht. Als der Teufel die dritte Tür öffnet, traut Bill seinen Augen nicht. Kenneth Starr (der mit dem Bericht) ist nackt an die Wand gefesselt, Monica Lewinski kniet vor ihm und bläst ihm einen. Bills Augen leuchten auf und er sagt zum Teufel, daß er so die Ewigkeit verbringen möchte. Darauf der Teufel: "Monica, du kannst aufhören - deine Ablösung ist da!"</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] DFB-Pokal: Ultra-Protest heute beim Bayern-Spiel gegen Hertha | In den ersten 17 Minuten</title>
-      <link>https://sportbild.bild.de/fussball/dfb-pokal/dfb-pokal-ultra-protest-heute-beim-bayern-spiel-gegen-hertha-in-den-ersten-17-minuten-6b0f1cd025b6dfd2c123b916</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3042921720808332768</guid>
-      <pubDate>Tue, 01 Dec 2026 23:27:29 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hintergrund sind die schweren Auseinandersetzungen zwischen Hertha-Fans und der Polizei rund um das Zweitliga-Spiel gegen Schalke am 17. Januar.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] DFB-Pokal: 6:1 – Bayern München schlägt Hertha BSC, Michael Olise und Aleksandar Pavlović überragen</title>
+      <title>[Fußball] DFB-Pokal: 6:1 – Bayern München schlägt Hertha BSC, Michael Olise und Aleksandar ...</title>
       <link>https://www.spiegel.de/sport/fussball/dfb-pokal-6-1-bayern-muenchen-schlaegt-hertha-bsc-michael-olise-und-aleksandar-pavlovic-ueberragen-a-8a3ddd7e-6eb0-4688-8b1e-4b26ed9a8af5</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17795334640887822700</guid>
       <pubDate>Tue, 01 Dec 2026 23:27:08 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Der FC Bayern München gewann das DFB-Pokal-Achtelfinale gegen Hertha BSC deutlich mit 6:1; Aleksandar Pavlović erzielte einen Dreierpack.</p>]]></description>
+      <description><![CDATA[<p>Der FC Bayern München gewann das DFB-Pokal-Achtelfinale gegen Hertha BSC mit 6:1; Aleksandar Pavlović erzielte einen Hattrick und Michael Olise kehrte erfolgreich zurück.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Hertha-Fans verweigern beim FC Bayern 17 Minuten lang Unterstützung</title>
-      <link>https://www.n-tv.de/sport/fussball/Hertha-Fans-verweigern-beim-FC-Bayern-17-Minuten-lang-Unterstuetzung-id31600287.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14901312218428136539</guid>
-      <pubDate>Tue, 01 Dec 2026 21:44:06 +0000</pubDate>
+      <title>[Fußball] Das Spiel verloren, an Achtung gewonnen: Diese Niederlage kippt Hertha BSC nicht aus der Bahn</title>
+      <link>https://www.tagesspiegel.de/sport/das-spiel-verloren-an-achtung-gewonnen-diese-niederlage-kippt-hertha-bsc-nicht-aus-der-bahn-16354398.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15611641445615678822</guid>
+      <pubDate>Wed, 02 Dec 2026 04:58:36 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Die Hertha-Fanszene blieb beim Pokalduell in München 17 Minuten lang still, im Zusammenhang mit der Aufarbeitung der Krawalle beim Spiel gegen Schalke 04.</p>]]></description>
+      <description><![CDATA[<p>Trotz der 1:6-Niederlage gegen den FC Bayern sollte der Auftritt Hertha BSC Mut für den weiteren Zweitliga-Aufstiegskampf machen.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] „Wir sind nie zurückgewichen“ | Hertha BSC</title>
-      <link>https://www.herthabsc.com/de/nachrichten/2026/12/stimmen-fcbbsc-pokal-2627</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10633854969939712880</guid>
-      <pubDate>Tue, 01 Dec 2026 22:25:27 +0000</pubDate>
+      <title>[Fußball] Pokalaus beim FC Bayern - Hertha BSC</title>
+      <link>https://www.herthabsc.com/de/nachrichten/2026/12/spielbericht-fcbbsc-pokal-2627</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7985970229382311267</guid>
+      <pubDate>Wed, 02 Dec 2026 03:45:42 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC veröffentlichte Stimmen zum DFB-Pokal-Spiel gegen den FC Bayern München, bei dem die Berliner der Favoritenrolle des Gegners am Anfang und Ende gerecht wurden.</p>]]></description>
+      <description><![CDATA[<p>Hertha BSC kassierte beim 1:6 in München die erste Saisonniederlage; Trainer Stefan Leitl richtete den Blick nach dem Pokal-Aus schnell wieder auf die Liga.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] DFB-Pokal: Bayern überrollt Hertha BSC bei Olise-Comeback</title>
-      <link>https://www.zdfheute.de/sport/fussball-dfb-pokal-achtelfinale-fc-bayern-muenchen-hertha-bsc-tore-ergebnis-100.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17777683321227922210</guid>
-      <pubDate>Tue, 01 Dec 2026 22:07:52 +0000</pubDate>
+      <title>[Fußball] FC Bayern gegen Hertha in der Einzelkritik: Torwart Urbig wankt vom Platz - Sport - SZ.de</title>
+      <link>https://www.sueddeutsche.de/sport/bayern-hertha-pokal-einzelkritik-urbig-olise-li.3589361</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8881256491034432120</guid>
+      <pubDate>Wed, 02 Dec 2026 00:49:36 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Der FC Bayern München fuhr im DFB-Pokal-Achtelfinale gegen Zweitliga-Tabellenführer Hertha BSC einen wichtigen Sieg ein und überwand eine Mini-Krise.</p>]]></description>
+      <description><![CDATA[<p>Im Pokal-Achtelfinale gegen Hertha BSC musste Bayern-Torwart Jonas Urbig nach einem Foul am Kopf vorzeitig ausgewechselt werden.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Borussia Mönchengladbach scheitert im DFB-Pokal an Darmstadt 98, FC Bayern locker weiter</title>
+      <link>https://www.transfermarkt.de/gladbach-scheitert-im-pokal-an-darmstadt-olise-amp-pavlovic-glanzen-bei-munchner-triumph/view/news/491588</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/gladbach-scheitert-im-pokal-an-darmstadt-olise-amp-pavlovic-glanzen-bei-munchner-triumph/view/news/491588</guid>
+      <pubDate>Tue, 01 Dec 2026 21:41:15 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Borussia Mönchengladbach schied im DFB-Pokal-Achtelfinale bei Darmstadt 98 aus, während der FC Bayern deutlich weiterkam.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] First Minecraft Dungeons II DLC, The Humblers Awaken, Releases With Mixed Opinions from Players</title>
+      <link>https://games.mxdwn.com/news/first-minecraft-dungeons-ii-dlc-the-humblers-awaken-releases-with-mixed-opinions-from-players/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16207906633115337309</guid>
+      <pubDate>Wed, 02 Dec 2026 05:10:33 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Der erste DLC "The Humblers Awaken" für Minecraft Dungeons II ist erschienen und erhielt gemischte Spielerbewertungen.</p>]]></description>
     </item>
     <item>
       <title>[Games] Florin Gets His Own Crawl: Dungeon Crawler Carl: Crocodile Set For Early 2027 Release</title>
@@ -114,16 +123,16 @@
       <pubDate>Tue, 01 Dec 2026 22:37:36 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Ein neuer Dungeon Crawler Carl-Comic mit dem Titel „Crocodile“ soll Anfang 2027 erscheinen; weitere Inhalte könnten folgen.</p>]]></description>
+      <description><![CDATA[<p>Der Spin-off "Dungeon Crawler Carl: Crocodile" mit Florin als Protagonist soll Anfang 2027 bei Vault Comics erscheinen.</p>]]></description>
     </item>
     <item>
-      <title>[Games] Hela: of Mice &amp; Magic startet am 1. Dezember mit Crossplay</title>
+      <title>[Games] Hela: of Mice &amp; Magic startet am 1. Dezember mit Crossplay - games.gg</title>
       <link>https://games.gg/de/news/hela-of-mice-magic-startet-am-1-dezember-mit-crossplay/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11041824315969013946</guid>
       <pubDate>Tue, 01 Dec 2026 19:01:57 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Das Koop-Spiel Hela: of Mice & Magic bietet ab dem 1. Dezember Crossplay, Game Pass ab Tag eins und ein Shade-System für Solospieler.</p>]]></description>
+      <description><![CDATA[<p>"Hela: of Mice & Magic" startet am 1. Dezember mit Vierer-Koop, Crossplay und Game Pass ab Tag eins.</p>]]></description>
     </item>
     <item>
       <title>[Games] Enshrouded - Patch 1.0.2.0</title>
@@ -132,25 +141,16 @@
       <pubDate>Tue, 01 Dec 2026 18:42:05 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Enshrouded erhielt den Major Patch 1.0.2.0 mit einem wichtigen Update für Adventure Sharing.</p>]]></description>
+      <description><![CDATA[<p>Enshrouded erhielt Patch 1.0.2.0 mit einem wichtigen Update für Adventure Sharing und weiteren Änderungen.</p>]]></description>
     </item>
     <item>
-      <title>[Games] Solasta II - Update 2 Teaser</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60673</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60673</guid>
-      <pubDate>Tue, 01 Dec 2026 18:35:14 +0000</pubDate>
+      <title>[Games] Steam - February 2027 Next Fest cancelled</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60669</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60669</guid>
+      <pubDate>Tue, 01 Dec 2026 06:41:36 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das zweite Update für Solasta II startet im Februar 2027 im Early Access.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] A Knight's Fury - Release Day</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60670</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60670</guid>
-      <pubDate>Tue, 01 Dec 2026 07:09:29 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Der first-person, rundenbasierte Dungeon Crawler A Knight's Fury wurde veröffentlicht.</p>]]></description>
+      <description><![CDATA[<p>Der Steam Next Fest für Februar 2027 wurde abgesagt, um Zeit für Verbesserungen zukünftiger Ausgaben zu gewinnen.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] The unfolding Jensen Huang scandal: a timeline</title>
@@ -159,7 +159,7 @@
       <pubDate>Tue, 01 Dec 2026 23:45:58 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Nvidia-CEO Jensen Huang ist nach einer Affäre zurückgetreten, was im KI-Wettrüsten zwischen den USA und China nationale Sicherheitsfragen aufwirft.</p>]]></description>
+      <description><![CDATA[<p>Seit dem Rücktritt und der Wiedereinsetzung von Nvidia-Mitbegründer und CEO Jensen Huang hat sich eine Reihe von Ereignissen ereignet, die in einer Zeitlinie zusammengefasst werden.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] You can now use Claude by talking to your Apple Watch</title>
@@ -168,16 +168,7 @@
       <pubDate>Tue, 01 Dec 2026 23:25:16 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Eine neue Claude-App für die Apple Watch erlaubt es Nutzern, den Chatbot über einfache Sprachbefehle zu steuern.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] SpaceX is planning to launch $19 billion of chips into space every year</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194106</guid>
-      <pubDate>Tue, 01 Dec 2026 21:31:12 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>SpaceX und Nvidia enthüllten die Chip-Konfiguration für die geplante Starmind-Konstellation von Elon Musk.</p>]]></description>
+      <description><![CDATA[<p>Eine neue dedizierte Claude-App für die Apple Watch ermöglicht es Nutzern, den Chatbot über einfache Sprachbefehle zu steuern.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
@@ -186,7 +177,7 @@
       <pubDate>Tue, 01 Dec 2026 21:21:29 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>42 US-Bundesstaatsanwälte versuchen, den Verkauf von Nutzerdaten von Character.AI für 10 Millionen Dollar zu blockieren.</p>]]></description>
+      <description><![CDATA[<p>Der insolvente Chatbot-Anbieter Character.AI plant, Nutzerdaten für 10 Millionen Dollar an einen anonymen Bieter zu verkaufen; 42 US-Bundesstaatsanwälte versuchen, den Deal zu blockieren.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</title>
@@ -195,7 +186,16 @@
       <pubDate>Tue, 01 Dec 2026 18:59:25 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Unabhängige Sicherheitsbewertungen ergaben, dass die KI-Modelle von OpenAI und Anthropic seltener schummeln als Modelle rivalisierender Anbieter.</p>]]></description>
+      <description><![CDATA[<p>Neue unabhängige Sicherheitsbewertungen zeigen, dass die Modelle von OpenAI und Anthropic weniger zum Betrug neigen als rivalisierende Systeme.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Amazon bringt mit Ergo sein erstes Open-Weights-Modell</title>
+      <link>https://www.all-ai.de/news/news26top/amazon-ergo-ki-modell</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/amazon-ergo-ki-modell</guid>
+      <pubDate>Tue, 01 Dec 2026 17:59:43 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Mit Ergo stellt Amazon sein erstes Open-Weights-Modell vor, das geheime Firmen-Prompts schützt und auf Trainium3-Chips bis zu 2.200 Token pro Sekunde schafft.</p>]]></description>
     </item>
   </channel>
 </rss>

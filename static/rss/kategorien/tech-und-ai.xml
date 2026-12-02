@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -15,7 +15,7 @@
       <pubDate>Tue, 01 Dec 2026 23:45:58 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.]]></description>
+      <description><![CDATA[Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.]]></description>
     </item>
     <item>
       <title>You can now use Claude by talking to your Apple Watch</title>
@@ -232,51 +232,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.]]></description>
-    </item>
-    <item>
-      <title>Cloudflare Clairic System One Extraction Models Are Now Open-Weight</title>
-      <link>https://blog.cloudflare.com/open-clairic/</link>
-      <guid isPermaLink="false">https://blog.cloudflare.com/open-clairic/</guid>
-      <pubDate>Tue, 01 Dec 2026 03:08:58 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Post-quantum cryptography is still safe</title>
-      <link>https://blog.cloudflare.com/pq-is-still-safe/</link>
-      <guid isPermaLink="false">https://blog.cloudflare.com/pq-is-still-safe/</guid>
-      <pubDate>Tue, 01 Dec 2026 01:34:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Red heads are linked to a mutation that makes them resistant to anesthesia (2024)</title>
-      <link>https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</link>
-      <guid isPermaLink="false">https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia</guid>
-      <pubDate>Tue, 01 Dec 2026 00:50:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Why is the keyboard and telephone numbers in a different order? (2020)</title>
-      <link>https://retrocomputing.stackexchange.com/questions/15611</link>
-      <guid isPermaLink="false">https://retrocomputing.stackexchange.com/questions/15611</guid>
-      <pubDate>Tue, 01 Dec 2026 00:27:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Advent of Puzzles – An advent calendar with 25 logic puzzles</title>
-      <link>https://adventofpuzzles.io/</link>
-      <guid isPermaLink="false">https://adventofpuzzles.io/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:01:11 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
   </channel>
 </rss>
