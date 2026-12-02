@@ -5,50 +5,23 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Huggingface</link>
     <description>RSS-Feed für die Quelle 'Huggingface' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:40 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-huggingface.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>State of Open Source on Hugging Face: Fall 2026</title>
-      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
-      <pubDate>Mon, 30 Nov 2026 22:15:02 GMT</pubDate>
+      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/allenai/dr-tulu2</guid>
+      <pubDate>Tue, 01 Dec 2026 15:56:55 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
-      <link>https://huggingface.co/blog/allenai/olmicro</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/allenai/olmicro</guid>
-      <pubDate>Mon, 30 Nov 2026 16:17:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
-      <pubDate>Mon, 30 Nov 2026 15:10:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>AutoFA: Towards Targeted AI Improvement</title>
-      <link>https://huggingface.co/blog/nvidia/autofa</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/autofa</guid>
-      <pubDate>Mon, 30 Nov 2026 13:56:10 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Edge AI in wonderland</title>
-      <link>https://huggingface.co/blog/Arm/edge-ai-in-wonderland</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</guid>
-      <pubDate>Mon, 30 Nov 2026 11:16:32 GMT</pubDate>
+      <title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
+      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
+      <pubDate>Tue, 01 Dec 2026 15:50:26 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>
