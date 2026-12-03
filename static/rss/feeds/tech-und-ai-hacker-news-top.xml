@@ -5,9 +5,206 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:16:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://openai.com/index/joint-statement-post-quantum-cryptography/</link>
+      <guid isPermaLink="false">https://openai.com/index/joint-statement-post-quantum-cryptography/</guid>
+      <pubDate>Thu, 03 Dec 2026 03:58:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Agent Harnesses Need Their eBPF</title>
+      <link>https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</link>
+      <guid isPermaLink="false">https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</guid>
+      <pubDate>Thu, 03 Dec 2026 03:55:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>After a year of tinkering, my factory is finally running smoothly</title>
+      <link>https://twitter.com/Steve_Yegge/status/2127977854944288923</link>
+      <guid isPermaLink="false">https://twitter.com/Steve_Yegge/status/2127977854944288923</guid>
+      <pubDate>Wed, 02 Dec 2026 21:52:43 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid isPermaLink="false">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Open-source guitar practice studio with stem extraction and NAM rigs</title>
+      <link>https://guitarist.tools</link>
+      <guid isPermaLink="false">https://guitarist.tools</guid>
+      <pubDate>Wed, 02 Dec 2026 20:40:38 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Anthropic and OpenAI should release their secret internal models</title>
+      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+      <guid isPermaLink="false">https://www.dwarkesh.com/p/no-internal-external-gap</guid>
+      <pubDate>Wed, 02 Dec 2026 20:28:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenSSH Post-Quantum Cryptography</title>
+      <link>https://www.openssh.org/pq.html</link>
+      <guid isPermaLink="false">https://www.openssh.org/pq.html</guid>
+      <pubDate>Wed, 02 Dec 2026 19:42:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>What to Make of the NSA Advisory</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="false">https://words.filippo.io/nsa-advisory/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:24:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Truss: A programming language optimized for agent-written software</title>
+      <link>https://github.com/finiteloop/truss</link>
+      <guid isPermaLink="false">https://github.com/finiteloop/truss</guid>
+      <pubDate>Wed, 02 Dec 2026 18:51:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Zig gets improved float parser/formatter</title>
+      <link>https://codeberg.org/ziglang/zig/pulls/37793</link>
+      <guid isPermaLink="false">https://codeberg.org/ziglang/zig/pulls/37793</guid>
+      <pubDate>Wed, 02 Dec 2026 18:42:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Amber Eye: a Slay the Spire engine approaching top-level play</title>
+      <link>https://8e9f.github.io/amber_eye/</link>
+      <guid isPermaLink="false">https://8e9f.github.io/amber_eye/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:38:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Kagi Us-East4 Outage</title>
+      <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
+      <guid isPermaLink="false">https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</guid>
+      <pubDate>Wed, 02 Dec 2026 18:17:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Laravel Go</title>
+      <link>https://github.com/laravel/go</link>
+      <guid isPermaLink="false">https://github.com/laravel/go</guid>
+      <pubDate>Wed, 02 Dec 2026 18:16:11 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Meta Announces IRL App</title>
+      <link>https://irl.meta.com/</link>
+      <guid isPermaLink="false">https://irl.meta.com/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:07:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The end of freelance web development</title>
+      <link>https://marcarea.com/weblog/2026/11/04/ai-and-me</link>
+      <guid isPermaLink="false">https://marcarea.com/weblog/2026/11/04/ai-and-me</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Subminute CI</title>
+      <link>https://engineering.moab.com/posts/subminute-ci/</link>
+      <guid isPermaLink="false">https://engineering.moab.com/posts/subminute-ci/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:54:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP</title>
+      <link>https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</link>
+      <guid isPermaLink="false">https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</guid>
+      <pubDate>Wed, 02 Dec 2026 16:35:22 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Finding faster quantum algorithms with agents and formal verification</title>
+      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+      <guid isPermaLink="false">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:20:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>NSA advises immediate transition to post-quantum cryptography</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <guid isPermaLink="false">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:52:27 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Nvidia partners with SpaceX to launch datacenters into space</title>
+      <link>https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</link>
+      <guid isPermaLink="false">https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</guid>
+      <pubDate>Wed, 02 Dec 2026 15:41:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU</title>
+      <link>https://pryzmera.com/</link>
+      <guid isPermaLink="false">https://pryzmera.com/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:27:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>GameMaker adopts Godot's AI policy, hoping to establish consistency</title>
+      <link>https://gamemaker.io/en/blog/gamemaker-ai-contributions</link>
+      <guid isPermaLink="false">https://gamemaker.io/en/blog/gamemaker-ai-contributions</guid>
+      <pubDate>Wed, 02 Dec 2026 14:48:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
   </channel>
 </rss>

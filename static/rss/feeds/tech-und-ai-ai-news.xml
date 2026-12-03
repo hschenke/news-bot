@@ -5,80 +5,89 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:16:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Amazon bringt mit Ergo sein erstes Open-Weights-Modell</title>
-      <link>https://www.all-ai.de/news/news26top/amazon-ergo-ki-modell</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/amazon-ergo-ki-modell</guid>
-      <pubDate>Tue, 01 Dec 2026 17:59:43 GMT</pubDate>
+      <title>Google startet Gemini 4 Live und Gemini 4 Live Translate mit 0,39 Sekunden Latenz</title>
+      <link>https://www.all-ai.de/news/news26top/gemini-live-translate-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-live-translate-release</guid>
+      <pubDate>Wed, 02 Dec 2026 17:35:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mit Ergo stellt Amazon sein erstes Open-Weights-Modell vor. Es schützt geheime Firmen-Prompts und schafft auf Trainium3-Chips bis zu 2.200 Token pro Sekunde.]]></description>
+      <description><![CDATA[Google bringt Gemini 4 Live und Live Translate mit 0,39 Sekunden Latenz, proaktivem Video und 2.000 Stimmen. Alle Benchmarks und Details im Überblick.]]></description>
     </item>
     <item>
-      <title>Nvidia kündigt offene Modellfamilie Nemotron 4 und neue Robotik-Modelle an</title>
-      <link>https://www.all-ai.de/news/news26/nvidia-nemotron-4-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/nvidia-nemotron-4-start</guid>
-      <pubDate>Tue, 01 Dec 2026 17:49:56 GMT</pubDate>
+      <title>Vorsicht im Claude-Chat: Wer aus Frust droht, bekommt Besuch von der Polizei</title>
+      <link>https://www.all-ai.de/news/news26/claude-chat-polizei</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/claude-chat-polizei</guid>
+      <pubDate>Wed, 02 Dec 2026 15:40:43 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nvidia stellt auf der GTC die offene Modellfamilie Nemotron 4, den schnellen Vorfilter Nemotron 3.5 Decision und das Robotik-Modell GR00T 2 vor.]]></description>
+      <description><![CDATA[Ein Claude-Nutzer drohte aus Frust im Chat mit Sprengstoff und bekam Besuch von der Polizei samt Spezialeinheit. Warum KI-Unternehmen jetzt schneller melden.]]></description>
     </item>
     <item>
-      <title>Nvidia und Cerebras bündeln ihre Chips für schnellere KI-Agenten</title>
-      <link>https://www.all-ai.de/news/news26/nvidia-cerebras-chips-ki</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/nvidia-cerebras-chips-ki</guid>
-      <pubDate>Tue, 01 Dec 2026 17:43:54 GMT</pubDate>
+      <title>Google bereitet Gemini 4 Live und Gemini 4 Helium vor</title>
+      <link>https://www.all-ai.de/news/news26top/google-gemini4-live-helium</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-gemini4-live-helium</guid>
+      <pubDate>Wed, 02 Dec 2026 15:27:01 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Aus Rivalen werden Partner: Nvidia und Cerebras verbinden Grafikchips und Wafer-Scale-Chips im selben Rack, um KI-Agenten spürbar zu beschleunigen.]]></description>
+      <description><![CDATA[Leaks im Google-Cloud-Katalog und Arena-Tests verraten Googles nächste KI-Modelle: Das Echtzeit-Sprachmodell Gemini 4 Live und das Leichtgewicht Gemini 4 Helium.]]></description>
     </item>
     <item>
-      <title>OpenRouter zeigt, welche Modelle gerade wirklich gut sind</title>
-      <link>https://www.all-ai.de/news/news26top/openrouter-modelle-google-anthropic</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openrouter-modelle-google-anthropic</guid>
-      <pubDate>Tue, 01 Dec 2026 17:35:07 GMT</pubDate>
+      <title>Warum Puma und G-Star jetzt auf das KI-Modell TEXTUR 1 setzen</title>
+      <link>https://www.all-ai.de/news/news26/ki-flux-textur1-puma</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/ki-flux-textur1-puma</guid>
+      <pubDate>Wed, 02 Dec 2026 15:10:17 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google überholt Anthropic erstmals 2026 bei den Ausgaben auf OpenRouter. Warum die Plattform als härtester Praxistest für KI-Modelle wie Gemini 4 gilt.]]></description>
+      <description><![CDATA[Black Forest Labs und Graswald AI starten TEXTUR 1 auf Basis von FLUX 3 Image. Das KI-Modell liefert detailgetreue 4K-Modefotos für Marken wie PUMA und G-STAR.]]></description>
     </item>
     <item>
-      <title>Nvidia-Chef Jensen Huang sagt unter Eid vor dem US-Kongress zur Spionageaffäre aus</title>
-      <link>https://www.all-ai.de/news/news26/nvidia-huang-aussage</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/nvidia-huang-aussage</guid>
-      <pubDate>Tue, 01 Dec 2026 17:30:22 GMT</pubDate>
+      <title>EU verbietet Nacktbildgeneratoren und verschärft Wasserzeichen-Pflicht</title>
+      <link>https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</guid>
+      <pubDate>Wed, 02 Dec 2026 14:59:44 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Vor dem US-Kongress weist Nvidia-Chef Jensen Huang Wissen über Spionage und Chip-Schmuggel unter Eid zurück, wählt seine Worte juristisch aber auffallend vorsichtig.]]></description>
+      <description><![CDATA[Seit dem 2. Dezember 2026 verbietet die EU Nacktbildgeneratoren und macht Wasserzeichen für alle KI-Modelle Pflicht. Was jetzt in Deutschland gilt und welche Strafen drohen.]]></description>
     </item>
     <item>
-      <title>Kyber Galaxy: So fliegt Nvidia mit Musk ins Weltall</title>
-      <link>https://www.all-ai.de/news/news26top/kyber-galaxy-nvidia-musk</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/kyber-galaxy-nvidia-musk</guid>
-      <pubDate>Tue, 01 Dec 2026 12:43:00 GMT</pubDate>
+      <title>OpenAI bringt proaktive ChatGPT-Dots endlich nach Deutschland</title>
+      <link>https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</guid>
+      <pubDate>Wed, 02 Dec 2026 14:54:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nvidia und Elon Musks SpaceX entwickeln mit Kyber Galaxy einen 500-Kilo-Server für das All. Ab 2027 sollen 72 Rubin-Chips im Orbit mit Solarstrom rechnen.]]></description>
+      <description><![CDATA[OpenAI startet seine proaktiven ChatGPT-Dots endlich in Deutschland für Plus, Pro und Firmenkunden. Was die Cloud-Agenten leisten und welche Funktion noch fehlt.]]></description>
     </item>
     <item>
-      <title>Was bei Google Antigravity nach dem heutigen Regel-Update wirklich erlaubt ist</title>
-      <link>https://www.all-ai.de/news/news26top/antigravity-neue-regeln-wichtig</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/antigravity-neue-regeln-wichtig</guid>
-      <pubDate>Tue, 01 Dec 2026 08:40:34 GMT</pubDate>
+      <title>Fünf Millionen Dollar Rechenleistung für einen zehntägigen KI-Wettbewerb</title>
+      <link>https://www.all-ai.de/news/news26/wettbewerb-ki-5-millionen</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/wettbewerb-ki-5-millionen</guid>
+      <pubDate>Wed, 02 Dec 2026 10:58:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nach Ärger um Kontosperren überarbeitet Google die Regeln für Antigravity: Das Hauptkonto bleibt geschützt und externe Agenten-Aufrufe sind erlaubt.]]></description>
+      <description><![CDATA[White Circle veranstaltet mit 14 KI-Partnern wie OpenAI, Meta und Nvidia einen 10-Tage-Wettbewerb für Post-Training. Es warten 5 Millionen $ Compute und 400.000$ Preispool.]]></description>
     </item>
     <item>
-      <title>Anthropic legt Krypto-Forschung offen und erntet Kritik für wochenlange Panikmache</title>
-      <link>https://www.all-ai.de/news/news26top/anthropic-krypto-buuh</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/anthropic-krypto-buuh</guid>
-      <pubDate>Tue, 01 Dec 2026 08:12:00 GMT</pubDate>
+      <title>GPT-6.2 Astra überwindet britischen Cyber-Test mit 50 Dollar</title>
+      <link>https://www.all-ai.de/news/news26/briten-cyber-test-5</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/briten-cyber-test-5</guid>
+      <pubDate>Wed, 02 Dec 2026 10:35:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Anthropic legt seine Krypto-Forschung offen: Warum aktuelle Verschlüsselungen sicher bleiben, was Firmen tun sollten und weshalb auf X scharfe Kritik laut wird.]]></description>
+      <description><![CDATA[OpenAIs GPT-6.2 Astra knackt den bisher schwersten Cyber-Test Großbritanniens beim ersten Anlauf in gut fünf Stunden. Behörden fordern nun schnellere Sicherheits-Updates.]]></description>
+    </item>
+    <item>
+      <title>Ex-Anthropic-Forscher rechnet in offenem Brief mit seinem Arbeitgeber ab</title>
+      <link>https://www.all-ai.de/news/news26top/anthropic-zarkesh-abrechnung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/anthropic-zarkesh-abrechnung</guid>
+      <pubDate>Wed, 02 Dec 2026 09:33:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ex-Anthropic-Teamleiter Shaya Zarkesh warnt vor dem eigenen Kurs des KI-Unternehmens und fordert mehr Zusammenarbeit mit OpenAI und Google.]]></description>
     </item>
   </channel>
 </rss>

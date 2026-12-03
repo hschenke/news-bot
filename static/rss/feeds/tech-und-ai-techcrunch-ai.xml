@@ -5,143 +5,107 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:16:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The unfolding Jensen Huang scandal: a timeline</title>
-      <link>https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3186475</guid>
-      <pubDate>Tue, 01 Dec 2026 23:45:58 GMT</pubDate>
+      <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
+      <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194696</guid>
+      <pubDate>Thu, 03 Dec 2026 02:10:36 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.]]></description>
+      <description><![CDATA[Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.]]></description>
     </item>
     <item>
-      <title>You can now use Claude by talking to your Apple Watch</title>
-      <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194181</guid>
-      <pubDate>Tue, 01 Dec 2026 23:25:16 GMT</pubDate>
+      <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194381</guid>
+      <pubDate>Wed, 02 Dec 2026 20:46:53 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.]]></description>
+      <description><![CDATA[The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.]]></description>
     </item>
     <item>
-      <title>SpaceX is planning to launch $19 billion of chips into space every year</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194106</guid>
-      <pubDate>Tue, 01 Dec 2026 21:31:12 GMT</pubDate>
+      <title>Perplexity caught an autonomous AI hacker trying to steal tokens</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194462</guid>
+      <pubDate>Wed, 02 Dec 2026 19:29:16 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.]]></description>
+      <description><![CDATA[The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.]]></description>
     </item>
     <item>
-      <title>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
-      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194140</guid>
-      <pubDate>Tue, 01 Dec 2026 21:21:29 GMT</pubDate>
+      <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194377</guid>
+      <pubDate>Wed, 02 Dec 2026 17:02:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.]]></description>
+      <description><![CDATA["At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."]]></description>
     </item>
     <item>
-      <title>There’s a lot of open-source robotics data all of a sudden</title>
-      <link>https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194135</guid>
-      <pubDate>Tue, 01 Dec 2026 20:50:04 GMT</pubDate>
+      <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194388</guid>
+      <pubDate>Wed, 02 Dec 2026 16:55:23 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.]]></description>
+      <description><![CDATA[In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.]]></description>
     </item>
     <item>
-      <title>SpaceX wants to power Starmind data center by skirting major source air pollution regulations</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194139</guid>
-      <pubDate>Tue, 01 Dec 2026 20:16:23 GMT</pubDate>
+      <title>Instagram cracks down on undisclosed realistic AI-generated content</title>
+      <link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193981</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.]]></description>
+      <description><![CDATA[AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.]]></description>
     </item>
     <item>
-      <title>Meta’s Muse Charm is officially on sale</title>
-      <link>https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194095</guid>
-      <pubDate>Tue, 01 Dec 2026 20:11:18 GMT</pubDate>
+      <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194280</guid>
+      <pubDate>Wed, 02 Dec 2026 14:35:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.]]></description>
+      <description><![CDATA[OpenAI is also updating ChatGPT mobile app's design with a tab for dots.]]></description>
     </item>
     <item>
-      <title>OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</title>
-      <link>https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194081</guid>
-      <pubDate>Tue, 01 Dec 2026 18:59:25 GMT</pubDate>
+      <title>AWS is making Anthropic Claude available on-premises for the first time</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193596</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.]]></description>
+      <description><![CDATA[By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.]]></description>
     </item>
     <item>
-      <title>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
-      <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193377</guid>
-      <pubDate>Tue, 01 Dec 2026 17:45:00 GMT</pubDate>
+      <title>Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture</title>
+      <link>https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194281</guid>
+      <pubDate>Wed, 02 Dec 2026 13:01:50 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.]]></description>
+      <description><![CDATA[The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.]]></description>
     </item>
     <item>
-      <title>US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</title>
-      <link>https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193920</guid>
-      <pubDate>Tue, 01 Dec 2026 17:15:52 GMT</pubDate>
+      <title>Motional goes driverless in Las Vegas</title>
+      <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194268</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.]]></description>
+      <description><![CDATA[Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.]]></description>
     </item>
     <item>
-      <title>Google expands its tools for publishers as search traffic dries up</title>
-      <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193873</guid>
-      <pubDate>Tue, 01 Dec 2026 16:01:24 GMT</pubDate>
+      <title>Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</title>
+      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194090</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.]]></description>
-    </item>
-    <item>
-      <title>Huang defends China chip strategy, denies national security violations</title>
-      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193921</guid>
-      <pubDate>Tue, 01 Dec 2026 15:10:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.]]></description>
-    </item>
-    <item>
-      <title>FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome</title>
-      <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193271</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.]]></description>
-    </item>
-    <item>
-      <title>India leads Soket’s $27M round after VCs balked at its AI model ambitions</title>
-      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193407</guid>
-      <pubDate>Tue, 01 Dec 2026 08:30:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.]]></description>
-    </item>
-    <item>
-      <title>AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst</title>
-      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193649</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.]]></description>
+      <description><![CDATA[Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.]]></description>
     </item>
   </channel>
 </rss>

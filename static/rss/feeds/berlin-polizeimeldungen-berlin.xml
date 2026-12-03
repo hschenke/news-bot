@@ -5,17 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=Polizeimeldungen+Berlin</link>
     <description>RSS-Feed für die Quelle 'Polizeimeldungen Berlin' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:16:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-polizeimeldungen-berlin.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Tatverdächtige identifiziert</title>
-      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1745318.php</link>
-      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1745318.php</guid>
-      <pubDate>Tue, 01 Dec 2026 09:40:00 GMT</pubDate>
+      <title>Mutmaßlicher Autodieb fährt Eigentümer an</title>
+      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1746705.php</link>
+      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1746705.php</guid>
+      <pubDate>Wed, 02 Dec 2026 11:37:25 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
-      <description><![CDATA[📍 **bezirksübergreifend** – Marzahn-Hellersdorf/Lichtenberg Nr. 1615 Nach entsprechenden Hinweisen aus der Bevölkerung konnten die beiden Tatverdächtigen des versuchten schweren Raubes in der Linie S7 vom 27. Januar 2026 namhaft gemacht werden. Es handelt sich um zwei Jugendliche im Alter von 14 und 15 Jahren. Die weiteren ...]]></description>
+      <description><![CDATA[📍 **Marzahn-Hellersdorf** – Bei dem Versuch, den Diebstahl seines Autos zu verhindern, erlitt ein Senior gestern Abend in Marzahn schwere Verletzungen. Gegen 19:10 Uhr hatte ein bislang Unbekannter auf einem Großraumparkplatz am Blumberger Damm die Tür eines geparkten Toyota geöffnet, was dem 80-jährigen Eigentümer auf sein...]]></description>
+    </item>
+    <item>
+      <title>Zigarettenautomat gesprengt</title>
+      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1746689.php</link>
+      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1746689.php</guid>
+      <pubDate>Wed, 02 Dec 2026 11:27:48 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
+      <description><![CDATA[📍 **Marzahn-Hellersdorf** – In Hellersdorf ist in der vergangenen Nacht ein Zigarettenautomat gesprengt worden. Dem bisherigen Ermittlungsstand zufolge hatten eine Zeugin sowie weitere Anwohner gegen 1:35 Uhr einen lauten Knall in der Schönburger Straße gehört und eine Person beobachtet, die sich mit einem E-Scooter von ein...]]></description>
     </item>
   </channel>
 </rss>

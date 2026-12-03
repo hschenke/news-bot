@@ -5,233 +5,413 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:16:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The unfolding Jensen Huang scandal: a timeline</title>
-      <link>https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3186475</guid>
-      <pubDate>Tue, 01 Dec 2026 23:45:58 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.]]></description>
-    </item>
-    <item>
-      <title>You can now use Claude by talking to your Apple Watch</title>
-      <link>https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194181</guid>
-      <pubDate>Tue, 01 Dec 2026 23:25:16 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.]]></description>
-    </item>
-    <item>
-      <title>SpaceX is planning to launch $19 billion of chips into space every year</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194106</guid>
-      <pubDate>Tue, 01 Dec 2026 21:31:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.]]></description>
-    </item>
-    <item>
-      <title>Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</title>
-      <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194140</guid>
-      <pubDate>Tue, 01 Dec 2026 21:21:29 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.]]></description>
-    </item>
-    <item>
-      <title>There’s a lot of open-source robotics data all of a sudden</title>
-      <link>https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194135</guid>
-      <pubDate>Tue, 01 Dec 2026 20:50:04 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.]]></description>
-    </item>
-    <item>
-      <title>SpaceX wants to power Starmind data center by skirting major source air pollution regulations</title>
-      <link>https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194139</guid>
-      <pubDate>Tue, 01 Dec 2026 20:16:23 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.]]></description>
-    </item>
-    <item>
-      <title>Meta’s Muse Charm is officially on sale</title>
-      <link>https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194095</guid>
-      <pubDate>Tue, 01 Dec 2026 20:11:18 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.]]></description>
-    </item>
-    <item>
-      <title>OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</title>
-      <link>https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194081</guid>
-      <pubDate>Tue, 01 Dec 2026 18:59:25 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.]]></description>
-    </item>
-    <item>
-      <title>Amazon bringt mit Ergo sein erstes Open-Weights-Modell</title>
-      <link>https://www.all-ai.de/news/news26top/amazon-ergo-ki-modell</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/amazon-ergo-ki-modell</guid>
-      <pubDate>Tue, 01 Dec 2026 17:59:43 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mit Ergo stellt Amazon sein erstes Open-Weights-Modell vor. Es schützt geheime Firmen-Prompts und schafft auf Trainium3-Chips bis zu 2.200 Token pro Sekunde.]]></description>
-    </item>
-    <item>
-      <title>Nvidia kündigt offene Modellfamilie Nemotron 4 und neue Robotik-Modelle an</title>
-      <link>https://www.all-ai.de/news/news26/nvidia-nemotron-4-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/nvidia-nemotron-4-start</guid>
-      <pubDate>Tue, 01 Dec 2026 17:49:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nvidia stellt auf der GTC die offene Modellfamilie Nemotron 4, den schnellen Vorfilter Nemotron 3.5 Decision und das Robotik-Modell GR00T 2 vor.]]></description>
-    </item>
-    <item>
-      <title>Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</title>
-      <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193377</guid>
-      <pubDate>Tue, 01 Dec 2026 17:45:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.]]></description>
-    </item>
-    <item>
-      <title>Nvidia und Cerebras bündeln ihre Chips für schnellere KI-Agenten</title>
-      <link>https://www.all-ai.de/news/news26/nvidia-cerebras-chips-ki</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/nvidia-cerebras-chips-ki</guid>
-      <pubDate>Tue, 01 Dec 2026 17:43:54 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Aus Rivalen werden Partner: Nvidia und Cerebras verbinden Grafikchips und Wafer-Scale-Chips im selben Rack, um KI-Agenten spürbar zu beschleunigen.]]></description>
-    </item>
-    <item>
-      <title>OpenRouter zeigt, welche Modelle gerade wirklich gut sind</title>
-      <link>https://www.all-ai.de/news/news26top/openrouter-modelle-google-anthropic</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openrouter-modelle-google-anthropic</guid>
-      <pubDate>Tue, 01 Dec 2026 17:35:07 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google überholt Anthropic erstmals 2026 bei den Ausgaben auf OpenRouter. Warum die Plattform als härtester Praxistest für KI-Modelle wie Gemini 4 gilt.]]></description>
-    </item>
-    <item>
-      <title>Nvidia-Chef Jensen Huang sagt unter Eid vor dem US-Kongress zur Spionageaffäre aus</title>
-      <link>https://www.all-ai.de/news/news26/nvidia-huang-aussage</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/nvidia-huang-aussage</guid>
-      <pubDate>Tue, 01 Dec 2026 17:30:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Vor dem US-Kongress weist Nvidia-Chef Jensen Huang Wissen über Spionage und Chip-Schmuggel unter Eid zurück, wählt seine Worte juristisch aber auffallend vorsichtig.]]></description>
-    </item>
-    <item>
-      <title>US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</title>
-      <link>https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193920</guid>
-      <pubDate>Tue, 01 Dec 2026 17:15:52 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.]]></description>
-    </item>
-    <item>
-      <title>Google expands its tools for publishers as search traffic dries up</title>
-      <link>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193873</guid>
-      <pubDate>Tue, 01 Dec 2026 16:01:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.]]></description>
-    </item>
-    <item>
-      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/allenai/dr-tulu2</guid>
-      <pubDate>Tue, 01 Dec 2026 15:56:55 GMT</pubDate>
+      <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
+      <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/qvac/visionpsy2-blog</guid>
+      <pubDate>Thu, 03 Dec 2026 05:01:31 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>Harness Engineering Through Configuration: What VAKRA Taught CUGA</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</guid>
-      <pubDate>Tue, 01 Dec 2026 15:50:26 GMT</pubDate>
+      <title>Joint statement on transition to post-quantum cryptography</title>
+      <link>https://openai.com/index/joint-statement-post-quantum-cryptography/</link>
+      <guid isPermaLink="false">https://openai.com/index/joint-statement-post-quantum-cryptography/</guid>
+      <pubDate>Thu, 03 Dec 2026 03:58:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Agent Harnesses Need Their eBPF</title>
+      <link>https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</link>
+      <guid isPermaLink="false">https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</guid>
+      <pubDate>Thu, 03 Dec 2026 03:55:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenAI reverses Cursor cutoff after new deal with SpaceX</title>
+      <link>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194696</guid>
+      <pubDate>Thu, 03 Dec 2026 02:10:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.]]></description>
+    </item>
+    <item>
+      <title>After a year of tinkering, my factory is finally running smoothly</title>
+      <link>https://twitter.com/Steve_Yegge/status/2127977854944288923</link>
+      <guid isPermaLink="false">https://twitter.com/Steve_Yegge/status/2127977854944288923</guid>
+      <pubDate>Wed, 02 Dec 2026 21:52:43 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</title>
+      <link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
+      <guid isPermaLink="false">https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:26:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</title>
+      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194381</guid>
+      <pubDate>Wed, 02 Dec 2026 20:46:53 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.]]></description>
+    </item>
+    <item>
+      <title>Show HN: Open-source guitar practice studio with stem extraction and NAM rigs</title>
+      <link>https://guitarist.tools</link>
+      <guid isPermaLink="false">https://guitarist.tools</guid>
+      <pubDate>Wed, 02 Dec 2026 20:40:38 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Anthropic and OpenAI should release their secret internal models</title>
+      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+      <guid isPermaLink="false">https://www.dwarkesh.com/p/no-internal-external-gap</guid>
+      <pubDate>Wed, 02 Dec 2026 20:28:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenSSH Post-Quantum Cryptography</title>
+      <link>https://www.openssh.org/pq.html</link>
+      <guid isPermaLink="false">https://www.openssh.org/pq.html</guid>
+      <pubDate>Wed, 02 Dec 2026 19:42:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Perplexity caught an autonomous AI hacker trying to steal tokens</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194462</guid>
+      <pubDate>Wed, 02 Dec 2026 19:29:16 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.]]></description>
+    </item>
+    <item>
+      <title>What to Make of the NSA Advisory</title>
+      <link>https://words.filippo.io/nsa-advisory/</link>
+      <guid isPermaLink="false">https://words.filippo.io/nsa-advisory/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:24:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Truss: A programming language optimized for agent-written software</title>
+      <link>https://github.com/finiteloop/truss</link>
+      <guid isPermaLink="false">https://github.com/finiteloop/truss</guid>
+      <pubDate>Wed, 02 Dec 2026 18:51:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Zig gets improved float parser/formatter</title>
+      <link>https://codeberg.org/ziglang/zig/pulls/37793</link>
+      <guid isPermaLink="false">https://codeberg.org/ziglang/zig/pulls/37793</guid>
+      <pubDate>Wed, 02 Dec 2026 18:42:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Amber Eye: a Slay the Spire engine approaching top-level play</title>
+      <link>https://8e9f.github.io/amber_eye/</link>
+      <guid isPermaLink="false">https://8e9f.github.io/amber_eye/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:38:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Kagi Us-East4 Outage</title>
+      <link>https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</link>
+      <guid isPermaLink="false">https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95</guid>
+      <pubDate>Wed, 02 Dec 2026 18:17:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Laravel Go</title>
+      <link>https://github.com/laravel/go</link>
+      <guid isPermaLink="false">https://github.com/laravel/go</guid>
+      <pubDate>Wed, 02 Dec 2026 18:16:11 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Meta Announces IRL App</title>
+      <link>https://irl.meta.com/</link>
+      <guid isPermaLink="false">https://irl.meta.com/</guid>
+      <pubDate>Wed, 02 Dec 2026 18:07:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The end of freelance web development</title>
+      <link>https://marcarea.com/weblog/2026/11/04/ai-and-me</link>
+      <guid isPermaLink="false">https://marcarea.com/weblog/2026/11/04/ai-and-me</guid>
+      <pubDate>Wed, 02 Dec 2026 18:00:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Subminute CI</title>
+      <link>https://engineering.moab.com/posts/subminute-ci/</link>
+      <guid isPermaLink="false">https://engineering.moab.com/posts/subminute-ci/</guid>
+      <pubDate>Wed, 02 Dec 2026 17:54:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google startet Gemini 4 Live und Gemini 4 Live Translate mit 0,39 Sekunden Latenz</title>
+      <link>https://www.all-ai.de/news/news26top/gemini-live-translate-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-live-translate-release</guid>
+      <pubDate>Wed, 02 Dec 2026 17:35:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google bringt Gemini 4 Live und Live Translate mit 0,39 Sekunden Latenz, proaktivem Video und 2.000 Stimmen. Alle Benchmarks und Details im Überblick.]]></description>
+    </item>
+    <item>
+      <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194377</guid>
+      <pubDate>Wed, 02 Dec 2026 17:02:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA["At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context."]]></description>
+    </item>
+    <item>
+      <title>Nvidia CEO Jensen Huang’s hearing in a word: Yikes</title>
+      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194388</guid>
+      <pubDate>Wed, 02 Dec 2026 16:55:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.]]></description>
+    </item>
+    <item>
+      <title>B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP</title>
+      <link>https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</link>
+      <guid isPermaLink="false">https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396</guid>
+      <pubDate>Wed, 02 Dec 2026 16:35:22 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Finding faster quantum algorithms with agents and formal verification</title>
+      <link>https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</link>
+      <guid isPermaLink="false">https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:20:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Instagram cracks down on undisclosed realistic AI-generated content</title>
+      <link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193981</guid>
+      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.]]></description>
+    </item>
+    <item>
+      <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
+      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/allenai/molmoweb2</guid>
+      <pubDate>Wed, 02 Dec 2026 15:59:23 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>Huang defends China chip strategy, denies national security violations</title>
-      <link>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193921</guid>
-      <pubDate>Tue, 01 Dec 2026 15:10:22 GMT</pubDate>
+      <title>NSA advises immediate transition to post-quantum cryptography</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <guid isPermaLink="false">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:52:27 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.]]></description>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome</title>
-      <link>https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193271</guid>
-      <pubDate>Tue, 01 Dec 2026 14:00:00 GMT</pubDate>
+      <title>Nvidia partners with SpaceX to launch datacenters into space</title>
+      <link>https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</link>
+      <guid isPermaLink="false">https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880</guid>
+      <pubDate>Wed, 02 Dec 2026 15:41:51 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.]]></description>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Kyber Galaxy: So fliegt Nvidia mit Musk ins Weltall</title>
-      <link>https://www.all-ai.de/news/news26top/kyber-galaxy-nvidia-musk</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/kyber-galaxy-nvidia-musk</guid>
-      <pubDate>Tue, 01 Dec 2026 12:43:00 GMT</pubDate>
+      <title>Vorsicht im Claude-Chat: Wer aus Frust droht, bekommt Besuch von der Polizei</title>
+      <link>https://www.all-ai.de/news/news26/claude-chat-polizei</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/claude-chat-polizei</guid>
+      <pubDate>Wed, 02 Dec 2026 15:40:43 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nvidia und Elon Musks SpaceX entwickeln mit Kyber Galaxy einen 500-Kilo-Server für das All. Ab 2027 sollen 72 Rubin-Chips im Orbit mit Solarstrom rechnen.]]></description>
+      <description><![CDATA[Ein Claude-Nutzer drohte aus Frust im Chat mit Sprengstoff und bekam Besuch von der Polizei samt Spezialeinheit. Warum KI-Unternehmen jetzt schneller melden.]]></description>
     </item>
     <item>
-      <title>Was bei Google Antigravity nach dem heutigen Regel-Update wirklich erlaubt ist</title>
-      <link>https://www.all-ai.de/news/news26top/antigravity-neue-regeln-wichtig</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/antigravity-neue-regeln-wichtig</guid>
-      <pubDate>Tue, 01 Dec 2026 08:40:34 GMT</pubDate>
+      <title>Show HN: Pryzmera – Fast PDF viewer fully rendering on the GPU</title>
+      <link>https://pryzmera.com/</link>
+      <guid isPermaLink="false">https://pryzmera.com/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:27:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google bereitet Gemini 4 Live und Gemini 4 Helium vor</title>
+      <link>https://www.all-ai.de/news/news26top/google-gemini4-live-helium</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-gemini4-live-helium</guid>
+      <pubDate>Wed, 02 Dec 2026 15:27:01 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nach Ärger um Kontosperren überarbeitet Google die Regeln für Antigravity: Das Hauptkonto bleibt geschützt und externe Agenten-Aufrufe sind erlaubt.]]></description>
+      <description><![CDATA[Leaks im Google-Cloud-Katalog und Arena-Tests verraten Googles nächste KI-Modelle: Das Echtzeit-Sprachmodell Gemini 4 Live und das Leichtgewicht Gemini 4 Helium.]]></description>
     </item>
     <item>
-      <title>India leads Soket’s $27M round after VCs balked at its AI model ambitions</title>
-      <link>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193407</guid>
-      <pubDate>Tue, 01 Dec 2026 08:30:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.]]></description>
-    </item>
-    <item>
-      <title>Anthropic legt Krypto-Forschung offen und erntet Kritik für wochenlange Panikmache</title>
-      <link>https://www.all-ai.de/news/news26top/anthropic-krypto-buuh</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/anthropic-krypto-buuh</guid>
-      <pubDate>Tue, 01 Dec 2026 08:12:00 GMT</pubDate>
+      <title>Warum Puma und G-Star jetzt auf das KI-Modell TEXTUR 1 setzen</title>
+      <link>https://www.all-ai.de/news/news26/ki-flux-textur1-puma</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/ki-flux-textur1-puma</guid>
+      <pubDate>Wed, 02 Dec 2026 15:10:17 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Anthropic legt seine Krypto-Forschung offen: Warum aktuelle Verschlüsselungen sicher bleiben, was Firmen tun sollten und weshalb auf X scharfe Kritik laut wird.]]></description>
+      <description><![CDATA[Black Forest Labs und Graswald AI starten TEXTUR 1 auf Basis von FLUX 3 Image. Das KI-Modell liefert detailgetreue 4K-Modefotos für Marken wie PUMA und G-STAR.]]></description>
     </item>
     <item>
-      <title>AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst</title>
-      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3193649</guid>
-      <pubDate>Tue, 01 Dec 2026 08:00:00 GMT</pubDate>
+      <title>EVA-Bench Goes Multilingual: What English Scores Don't Tell You</title>
+      <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</guid>
+      <pubDate>Wed, 02 Dec 2026 15:06:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>EU verbietet Nacktbildgeneratoren und verschärft Wasserzeichen-Pflicht</title>
+      <link>https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</guid>
+      <pubDate>Wed, 02 Dec 2026 14:59:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Seit dem 2. Dezember 2026 verbietet die EU Nacktbildgeneratoren und macht Wasserzeichen für alle KI-Modelle Pflicht. Was jetzt in Deutschland gilt und welche Strafen drohen.]]></description>
+    </item>
+    <item>
+      <title>OpenAI bringt proaktive ChatGPT-Dots endlich nach Deutschland</title>
+      <link>https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</guid>
+      <pubDate>Wed, 02 Dec 2026 14:54:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI startet seine proaktiven ChatGPT-Dots endlich in Deutschland für Plus, Pro und Firmenkunden. Was die Cloud-Agenten leisten und welche Funktion noch fehlt.]]></description>
+    </item>
+    <item>
+      <title>GameMaker adopts Godot's AI policy, hoping to establish consistency</title>
+      <link>https://gamemaker.io/en/blog/gamemaker-ai-contributions</link>
+      <guid isPermaLink="false">https://gamemaker.io/en/blog/gamemaker-ai-contributions</guid>
+      <pubDate>Wed, 02 Dec 2026 14:48:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenAI rolls out Dots agent to ChatGPT Plus</title>
+      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194280</guid>
+      <pubDate>Wed, 02 Dec 2026 14:35:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.]]></description>
+      <description><![CDATA[OpenAI is also updating ChatGPT mobile app's design with a tab for dots.]]></description>
+    </item>
+    <item>
+      <title>AWS is making Anthropic Claude available on-premises for the first time</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3193596</guid>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.]]></description>
+    </item>
+    <item>
+      <title>Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture</title>
+      <link>https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194281</guid>
+      <pubDate>Wed, 02 Dec 2026 13:01:50 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.]]></description>
+    </item>
+    <item>
+      <title>Motional goes driverless in Las Vegas</title>
+      <link>https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194268</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.]]></description>
+    </item>
+    <item>
+      <title>Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</title>
+      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194090</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.]]></description>
+    </item>
+    <item>
+      <title>Fünf Millionen Dollar Rechenleistung für einen zehntägigen KI-Wettbewerb</title>
+      <link>https://www.all-ai.de/news/news26/wettbewerb-ki-5-millionen</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/wettbewerb-ki-5-millionen</guid>
+      <pubDate>Wed, 02 Dec 2026 10:58:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[White Circle veranstaltet mit 14 KI-Partnern wie OpenAI, Meta und Nvidia einen 10-Tage-Wettbewerb für Post-Training. Es warten 5 Millionen $ Compute und 400.000$ Preispool.]]></description>
+    </item>
+    <item>
+      <title>GPT-6.2 Astra überwindet britischen Cyber-Test mit 50 Dollar</title>
+      <link>https://www.all-ai.de/news/news26/briten-cyber-test-5</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/briten-cyber-test-5</guid>
+      <pubDate>Wed, 02 Dec 2026 10:35:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAIs GPT-6.2 Astra knackt den bisher schwersten Cyber-Test Großbritanniens beim ersten Anlauf in gut fünf Stunden. Behörden fordern nun schnellere Sicherheits-Updates.]]></description>
+    </item>
+    <item>
+      <title>Ex-Anthropic-Forscher rechnet in offenem Brief mit seinem Arbeitgeber ab</title>
+      <link>https://www.all-ai.de/news/news26top/anthropic-zarkesh-abrechnung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/anthropic-zarkesh-abrechnung</guid>
+      <pubDate>Wed, 02 Dec 2026 09:33:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ex-Anthropic-Teamleiter Shaya Zarkesh warnt vor dem eigenen Kurs des KI-Unternehmens und fordert mehr Zusammenarbeit mit OpenAI und Google.]]></description>
     </item>
   </channel>
 </rss>
