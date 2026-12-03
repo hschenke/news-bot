@@ -5,9 +5,27 @@
     <link>https://holli-news-bot.streamlit.app</link>
     <description>Alle aggregierten Nachrichten aus sämtlichen Kategorien und Quellen im News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:16:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:01:41 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/all.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Fußball] Barcelona gewinnt Topspiel gegen Atlético – Real Madrid bleibt auf den Fersen</title>
+      <link>https://www.transfermarkt.de/barcelona-gewinnt-topspiel-gegen-atletico-real-madrid-bleibt-auf-den-fersen/view/news/491663</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/barcelona-gewinnt-topspiel-gegen-atletico-real-madrid-bleibt-auf-den-fersen/view/news/491663</guid>
+      <pubDate>Thu, 03 Dec 2026 05:48:50 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Der FC Barcelona hat mit einem 2:1-Erfolg gegen Atlético Madrid die Tabellenführung in LaLiga gefestigt. Mit 14 Siegen aus 15 Spielen ist Hansi Flick mit seiner Mannschaft auf dem Weg...]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Premier League: Liverpool siegt, Wirtz trifft, Man United verliert erneut</title>
+      <link>https://www.transfermarkt.de/premier-league-liverpool-und-man-city-nutzen-arsenal-patzer-wirtz-trifft-sehenswert/view/news/491662</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/premier-league-liverpool-und-man-city-nutzen-arsenal-patzer-wirtz-trifft-sehenswert/view/news/491662</guid>
+      <pubDate>Thu, 03 Dec 2026 05:32:45 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Am Mittwochabend waren in der Premier League zahlreiche Topteams im Einsatz. Der FC Liverpool feierte gegen den AFC Sunderland einen Heimsieg (2:1), bei dem Florian Wirtz seine starke Form mit...]]></description>
+    </item>
     <item>
       <title>[Tech &amp; AI] VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
       <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
@@ -900,15 +918,6 @@
       <description><![CDATA[Seit dem 2. Dezember 2026 verbietet die EU Nacktbildgeneratoren und macht Wasserzeichen für alle KI-Modelle Pflicht. Was jetzt in Deutschland gilt und welche Strafen drohen.]]></description>
     </item>
     <item>
-      <title>[Fußball] VfB Stuttgart bis Jahresende ohne Chabot – Jeltsch wackelt</title>
-      <link>https://www.transfermarkt.de/stuttgart-bis-jahresende-ohne-abwehrboss-chabot-jeltsch-gegen-elversberg-fraglich/view/news/491632</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/stuttgart-bis-jahresende-ohne-abwehrboss-chabot-jeltsch-gegen-elversberg-fraglich/view/news/491632</guid>
-      <pubDate>Wed, 02 Dec 2026 14:57:42 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der VfB Stuttgart muss für den Rest des Jahres auf Abwehrboss Jeff Chabot verzichten. Der 28-Jährige erlitt beim Aufwärmen vor dem DFB-Pokal-Achtelfinale gegen Dynamo Dresden (2:1)...]]></description>
-    </item>
-    <item>
       <title>[Berlin] ROLLER öffnet am Sonntag (6.12.) mit 20 Prozent Rabatt - TAG24</title>
       <link>https://www.tag24.de/anzeige/roller-moebel-berlin-steglitz-mahlsdorf-adlergestell-verkaufsoffener-sonntag-06-12-2026-rabatt-guenstig-3553939-amp</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5108046706914590700</guid>
@@ -916,15 +925,6 @@
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[ROLLER Berlin öffnet am Sonntag (6.12.) in Steglitz, Mahlsdorf und am Adlergestell von 13 bis 18 Uhr. Es gibt 20 Prozent auf den Einkauf plus ...]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Schalke-Krise: Aussprache zwischen Muslic &amp; Kapitänen – Das sagt Karaman</title>
-      <link>https://www.transfermarkt.de/aussprache-zwischen-muslic-und-schalke-kapitanen-so-beschreibt-karaman-das-treffen/view/news/491612</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/aussprache-zwischen-muslic-und-schalke-kapitanen-so-beschreibt-karaman-das-treffen/view/news/491612</guid>
-      <pubDate>Wed, 02 Dec 2026 14:54:15 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Nach dem blamablen 1:8 bei Mitaufsteiger SC Paderborn und der folgenden Brandrede gegen die eigene Mannschaft wurde die externe Kritik an Trainer Miron Muslic vom FC Schalke 04 zuletzt immer...]]></description>
     </item>
     <item>
       <title>[Berlin] Ausbildung zum Kaufmann im Einzelhandel/ Verkäufer m/w/d | Jobsuche der BA</title>

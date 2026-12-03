@@ -5,9 +5,27 @@
     <link>https://holli-news-bot.streamlit.app/?category=Fu%C3%9Fball&amp;feed=Transfermarkt</link>
     <description>RSS-Feed für die Quelle 'Transfermarkt' (Kategorie: Fußball).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:16:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:01:41 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/fussball-transfermarkt.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Barcelona gewinnt Topspiel gegen Atlético – Real Madrid bleibt auf den Fersen</title>
+      <link>https://www.transfermarkt.de/barcelona-gewinnt-topspiel-gegen-atletico-real-madrid-bleibt-auf-den-fersen/view/news/491663</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/barcelona-gewinnt-topspiel-gegen-atletico-real-madrid-bleibt-auf-den-fersen/view/news/491663</guid>
+      <pubDate>Thu, 03 Dec 2026 05:48:50 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Der FC Barcelona hat mit einem 2:1-Erfolg gegen Atlético Madrid die Tabellenführung in LaLiga gefestigt. Mit 14 Siegen aus 15 Spielen ist Hansi Flick mit seiner Mannschaft auf dem Weg...]]></description>
+    </item>
+    <item>
+      <title>Premier League: Liverpool siegt, Wirtz trifft, Man United verliert erneut</title>
+      <link>https://www.transfermarkt.de/premier-league-liverpool-und-man-city-nutzen-arsenal-patzer-wirtz-trifft-sehenswert/view/news/491662</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/premier-league-liverpool-und-man-city-nutzen-arsenal-patzer-wirtz-trifft-sehenswert/view/news/491662</guid>
+      <pubDate>Thu, 03 Dec 2026 05:32:45 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Am Mittwochabend waren in der Premier League zahlreiche Topteams im Einsatz. Der FC Liverpool feierte gegen den AFC Sunderland einen Heimsieg (2:1), bei dem Florian Wirtz seine starke Form mit...]]></description>
+    </item>
     <item>
       <title>DFB-Pokal: Eintracht Frankfurt wirft BVB raus – FC Augsburg dreht Partie</title>
       <link>https://www.transfermarkt.de/ebnoutalib-eiskalt-frankfurt-wirft-bvb-raus-augsburg-dreht-partie-in-bochum/view/news/491653</link>
@@ -79,24 +97,6 @@
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
       <description><![CDATA[Nach seinem Karriereende als Profifußballer schlägt Toni Leistner ein neues Kapitel auf. Der frühere Innenverteidiger wird Sportlicher Leiter der BSG Chemie Leipzig aus der...]]></description>
-    </item>
-    <item>
-      <title>VfB Stuttgart bis Jahresende ohne Chabot – Jeltsch wackelt</title>
-      <link>https://www.transfermarkt.de/stuttgart-bis-jahresende-ohne-abwehrboss-chabot-jeltsch-gegen-elversberg-fraglich/view/news/491632</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/stuttgart-bis-jahresende-ohne-abwehrboss-chabot-jeltsch-gegen-elversberg-fraglich/view/news/491632</guid>
-      <pubDate>Wed, 02 Dec 2026 14:57:42 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der VfB Stuttgart muss für den Rest des Jahres auf Abwehrboss Jeff Chabot verzichten. Der 28-Jährige erlitt beim Aufwärmen vor dem DFB-Pokal-Achtelfinale gegen Dynamo Dresden (2:1)...]]></description>
-    </item>
-    <item>
-      <title>Schalke-Krise: Aussprache zwischen Muslic &amp; Kapitänen – Das sagt Karaman</title>
-      <link>https://www.transfermarkt.de/aussprache-zwischen-muslic-und-schalke-kapitanen-so-beschreibt-karaman-das-treffen/view/news/491612</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/aussprache-zwischen-muslic-und-schalke-kapitanen-so-beschreibt-karaman-das-treffen/view/news/491612</guid>
-      <pubDate>Wed, 02 Dec 2026 14:54:15 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Nach dem blamablen 1:8 bei Mitaufsteiger SC Paderborn und der folgenden Brandrede gegen die eigene Mannschaft wurde die externe Kritik an Trainer Miron Muslic vom FC Schalke 04 zuletzt immer...]]></description>
     </item>
   </channel>
 </rss>

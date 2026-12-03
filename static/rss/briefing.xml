@@ -5,62 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:17:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:03:31 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Tech &amp; AI] Google startet Gemini 4 Live und Gemini 4 Live Translate mit 0,39 Sekunden Latenz</title>
-      <link>https://www.all-ai.de/news/news26top/gemini-live-translate-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-live-translate-release</guid>
-      <pubDate>Wed, 02 Dec 2026 17:35:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Google veröffentlicht Gemini 4 Live und Live Translate mit 0,39 Sekunden Latenz, proaktivem Video-Support und 2.000 Stimmen. Alle Benchmarks und Details sind im Artikel aufgeführt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] EU verbietet Nacktbildgeneratoren und verschärft Wasserzeichen-Pflicht</title>
-      <link>https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</guid>
-      <pubDate>Wed, 02 Dec 2026 14:59:44 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Seit dem 2. Dezember 2026 verbietet die EU Nacktbildgeneratoren und macht Wasserzeichen für alle KI-Modelle verpflichtend. Der Artikel erläutert, was in Deutschland gilt und welche Strafen drohen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] OpenAI bringt proaktive ChatGPT-Dots endlich nach Deutschland</title>
-      <link>https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</guid>
-      <pubDate>Wed, 02 Dec 2026 14:54:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>OpenAI startet seine proaktiven ChatGPT-Dots in Deutschland für Plus-, Pro- und Firmenkunden. Der Artikel beschreibt die Funktionen der Cloud-Agenten und welche Funktion noch fehlt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Nvidia CEO Jensen Huang's hearing in a word: Yikes</title>
-      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194388</guid>
-      <pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>In seiner 12-stündigen geschlossenen Anhörung gab Huang Chip-Umleitungen nach China zu und bestätigte, dass JD Vance Druck auf Nvidias Board ausübte, ihn wieder einzusetzen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'</title>
-      <link>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194381</guid>
-      <pubDate>Wed, 02 Dec 2026 20:46:53 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Senator Sanders warnt vor einer KI-Katastrophe für die Menschheit, während Nvidia-CEO Jensen Huang vor verschiedenen Gesetzgebern aussagt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Herthas Pokal-Aus: Nicht dieser eine, aber kein schlechter Tag</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-dfb-pokal-hertha-bsc-bayern-muenchen-analyse-leitl-kompany.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-dfb-pokal-hertha-bsc-bayern-muenchen-analyse-leitl-kompany.html</guid>
-      <pubDate>Wed, 02 Dec 2026 09:14:30 +0000</pubDate>
+      <title>[Berlin] Eurocup-Aus für die Alba-Basketballerinnen</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-alba-berlin-eurocup-geas-mailand.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-alba-berlin-eurocup-geas-mailand.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:23:00 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Hertha BSC verliert das DFB-Pokal-Achtelfinale beim FC Bayern mit 1:6, kann aus der Leistung aber positive Aspekte für die Liga mitnehmen.</p>]]></description>
+      <description><![CDATA[<p>Die Basketball-Frauen von Alba Berlin haben im Eurocup-Wettbewerb die Playoffs verpasst. Sie verloren ihr letztes Gruppenspiel gegen GEAS Mailand und beendeten die Gruppenphase als Tabellen-Schlusslicht.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] CHL: Eisbären nach Hinspiel-Sieg gegen Pardubice auf Halbfinal-Kurs</title>
@@ -69,25 +24,7 @@
       <pubDate>Wed, 02 Dec 2026 20:34:00 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Eisbären Berlin gewinnen das Viertelfinal-Hinspiel der Champions Hockey League gegen Pardubice mit 7:3 und haben erstmals die Chance auf das Halbfinale.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Das ist ab 2028 geplant – monatelange Sperrungen, 120 Baumfällungen und neue Verkehrsführung</title>
-      <link>https://alles-mahlsdorf.de/strassenbahnausbau-in-mahlsdorf-das-ist-ab-2028-geplant-monatelange-sperrungen-120-baumfaellungen-und-neue-verkehrsfuehrung/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10127742321354155550</guid>
-      <pubDate>Wed, 02 Dec 2026 19:12:04 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Der Bahnhof Mahlsdorf wird grundlegend umgestaltet, rund 120 Bäume fallen dem Straßenbahnausbau zum Opfer, monatelange Sperrungen sind geplant.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Eurocup-Aus für die Alba-Basketballerinnen</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-alba-berlin-eurocup-geas-mailand.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-alba-berlin-eurocup-geas-mailand.html</guid>
-      <pubDate>Wed, 02 Dec 2026 21:23:00 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Basketball-Frauen von Alba Berlin verpassen die Eurocup-Playoffs nach einer Niederlage gegen GEAS Mailand und beenden die Gruppenphase als Tabellenletzter.</p>]]></description>
+      <description><![CDATA[<p>In der Champions League könnten die Eisbären erstmals in ihrer Vereinsgeschichte das Halbfinale erreichen. Mit einem 7:3 im Viertelfinal-Hinspiel gegen Pardubice schufen sich die Berliner eine ausgezeichnete Ausgangsposition.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Mutmaßlicher Autodieb fährt Eigentümer an</title>
@@ -96,97 +33,25 @@
       <pubDate>Wed, 02 Dec 2026 11:37:25 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
-      <description><![CDATA[<p>Ein 80-Jähriger stellt sich einem Autodieb auf einem Parkplatz am Blumberger Damm in den Weg, wird angefahren und schwer verletzt; der Täter flüchtet.</p>]]></description>
+      <description><![CDATA[<p>Ein 80-jähriger Mann versuchte in Marzahn den Diebstahl seines Toyota zu verhindern und wurde vom Täter angefahren. Der Senior erlitt schwere Verletzungen, der Täter flüchtete.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] FC Bayern vs. Hertha: Vincent Kompany - "Mit diesem Zweikampf bin ich nicht einverstanden"</title>
-      <link>https://ran.joyn.de/sports/fussball/dfb-pokal/fc-bayern-vs-hertha-vincent-kompany-mit-diesem-zweikampf-bin-ich-nicht-einverstanden-die-stimmen-zum-spiel-225554</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5275970808881442707</guid>
-      <pubDate>Wed, 02 Dec 2026 23:35:02 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Bayern-Trainer Kompany kritisiert Hertha-Stürmer Gustaf Nilsson scharf für dessen Foul an Torwart Jonas Urbig, der eine Schädelprellung erlitt.</p>]]></description>
+      <title>[Berlin] Zigarettenautomat gesprengt</title>
+      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1746689.php</link>
+      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1746689.php</guid>
+      <pubDate>Wed, 02 Dec 2026 11:27:48 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
+      <description><![CDATA[<p>In Hellersdorf wurde in der Nacht ein Zigarettenautomat gesprengt. Zeugen hörten gegen 1:35 Uhr einen lauten Knall und beobachteten eine Person, die sich mit einem E-Scooter entfernte.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Nach Foul am Bayern-Torhüter: Hertha-Stürmer entschuldigt sich bei Urbig</title>
-      <link>https://fcbinside.de/2026/12/02/nach-foul-am-bayern-torhueter-hertha-stuermer-entschuldigt-sich-bei-urbig/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11768632894386822616</guid>
-      <pubDate>Wed, 02 Dec 2026 22:03:27 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha-Stürmer Gustaf Nilsson entschuldigt sich nach seinem harten Einsteigen gegen Bayern-Keeper Jonas Urbig, der mit Schädelprellung ausgewechselt werden musste.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Urbig erleidet Schädelprellung und wackelt gegen Paderborn</title>
-      <link>https://www.focus.de/sport/fussball/urbig-erleidet-schaedelprellung-gegen-hertha-und-wackelt-gegen-paderborn_d8902d90-256b-4bc1-a36c-deef81a0ca4c.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8217135042903116994</guid>
-      <pubDate>Wed, 02 Dec 2026 20:56:43 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Bayern-Torwart Jonas Urbig zog sich beim 6:1-Sieg gegen Hertha eine Schädelprellung zu und ist für das Spiel gegen Paderborn fraglich.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] RB Leipzig wirft Bayer Leverkusen aus DFB-Pokal</title>
-      <link>https://www.transfermarkt.de/matchwinner-nkunku-leipzig-wirft-leverkusen-aus-pokal-entscheidung-in-verlangerung/view/news/491650</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/matchwinner-nkunku-leipzig-wirft-leverkusen-aus-pokal-entscheidung-in-verlangerung/view/news/491650</guid>
-      <pubDate>Wed, 02 Dec 2026 19:40:05 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>RB Leipzig setzt seinen positiven Trend fort und erreicht durch einen Sieg in der Verlängerung das Viertelfinale des DFB-Pokals gegen Bayer Leverkusen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] DFB-Pokal: Eintracht Frankfurt wirft BVB raus – FC Augsburg dreht Partie</title>
-      <link>https://www.transfermarkt.de/ebnoutalib-eiskalt-frankfurt-wirft-bvb-raus-augsburg-dreht-partie-in-bochum/view/news/491653</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/ebnoutalib-eiskalt-frankfurt-wirft-bvb-raus-augsburg-dreht-partie-in-bochum/view/news/491653</guid>
-      <pubDate>Wed, 02 Dec 2026 21:50:20 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Borussia Dortmund scheidet im Achtelfinale bei Eintracht Frankfurt aus, während der FC Augsburg in Bochum das Viertelfinale erreicht.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] State of Decay 3 - Early Access on March 2, 2027</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60680</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60680</guid>
-      <pubDate>Wed, 02 Dec 2026 21:42:52 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>State of Decay 3 erscheint am 2. März 2027 im Early Access, veröffentlicht von Secret Mode, während Undead Labs als unabhängiges Studio fungiert.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Hark the Ghoul Sets a January 21, 2027 Launch and Updates Its Steam Demo</title>
-      <link>https://popgeeks.com/hark-the-ghoul-launch-ps5-xbox-switch/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10648781517873821407</guid>
-      <pubDate>Wed, 02 Dec 2026 17:06:57 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Der First-Person-Dungeon-Crawler Hark the Ghoul von Deep Denizens und Publisher Kwalee startet am 21. Januar 2027 für PC, PS5, Xbox Series und Switch.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Arisen Force: Vonimir - Release Date: January 17, 2027</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60675</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60675</guid>
-      <pubDate>Wed, 02 Dec 2026 06:21:47 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das Action-RPG Arisen Force: Vonimir erscheint am 17. Januar 2027, Spieler sammeln Verbündete, kämpfen gegen Schatten und lüften die Geheimnisse von Vonimir.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Betrayal at Krondor - Again - Beta Version 0.85 available</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60677</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60677</guid>
-      <pubDate>Wed, 02 Dec 2026 06:36:15 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das kostenlose Open-Source-Remake von Betrayal at Krondor auf Unity-Basis ist in Beta 0.85 vollständig spielbar und sucht Tester.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Zenless Zone Zero - Version 3.4 released</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60676</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60676</guid>
-      <pubDate>Wed, 02 Dec 2026 06:27:57 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Zenless Zone Zero Version 3.4 "Sunbringer EP - Triple Threat" wurde veröffentlicht.</p>]]></description>
+      <title>[Berlin] Herthas Pokal-Aus: Nicht dieser eine, aber kein schlechter Tag</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-dfb-pokal-hertha-bsc-bayern-muenchen-analyse-leitl-kompany.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-dfb-pokal-hertha-bsc-bayern-muenchen-analyse-leitl-kompany.html</guid>
+      <pubDate>Wed, 02 Dec 2026 09:14:30 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Hertha BSC unterlag im DFB-Pokal-Achtelfinale beim FC Bayern mit 1:6. Trotz der deutlichen Niederlage ziehen die Berliner positive Schlüsse aus der Leistung gegen den Rekordmeister.</p>]]></description>
     </item>
     <item>
       <title>[Fun] Ein Taxi-Passagier tippt dem Fahrer auf die</title>
@@ -196,6 +61,141 @@
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
       <description><![CDATA[<p>Ein Taxi-Passagier tippt dem Fahrer auf die Schulter, um etwas zu fragen. Der Fahrer schreit laut auf, verliert die Kontrolle über den Wagen, verfehlt knapp einen entgegenkommenden Bus, schießt über den Gehsteig und kommt wenige Zentimeter vor einem Schaufenster zum stehen. Für ein paar Sekunden ist alles ruhig, dann schreit der Taxifahrer laut los: "Machen Sie das nie wieder! Sie haben mich ja zu Tode erschreckt!" Der Fahrgast ist ganz baff und entschuldigt sich verwundert: "Ich konnte ja nicht wissen, dass Sie sich wegen eines Schultertippens dermaßen erschrecken." "Naja", meint der Fahrer etwas ruhiger, "heute ist mein erster Tag als Taxifahrer. Die letzten 25 Jahre bin ich einen Leichenwagen gefahren."</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] FC Bayern vs. Hertha: Vincent Kompany - "Mit diesem Zweikampf bin ich nicht einverstanden"</title>
+      <link>https://ran.joyn.de/sports/fussball/dfb-pokal/fc-bayern-vs-hertha-vincent-kompany-mit-diesem-zweikampf-bin-ich-nicht-einverstanden-die-stimmen-zum-spiel-225554</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5275970808881442707</guid>
+      <pubDate>Wed, 02 Dec 2026 23:35:02 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Bayern-Trainer Vincent Kompany kritisierte nach dem 6:1-Pokalsieg gegen Hertha BSC das Foul von Hertha-Stürmer Gustaf Nilsson an Torhüter Jonas Urbig scharf. Urbig erlitt eine Schädelprellung.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Nach Foul am Bayern-Torhüter: Hertha-Stürmer entschuldigt sich bei Urbig</title>
+      <link>https://fcbinside.de/2026/12/02/nach-foul-am-bayern-torhueter-hertha-stuermer-entschuldigt-sich-bei-urbig/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11768632894386822616</guid>
+      <pubDate>Wed, 02 Dec 2026 22:03:27 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha-Stürmer Gustaf Nilsson entschuldigte sich nach dem DFB-Pokalspiel beim verletzten Bayern-Keeper Jonas Urbig. Dieser erlitt durch das Foul eine Schädelprellung und fällt für das Spiel gegen Paderborn aus.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Hertha BSC verhängt Stadionverbote gegen eigene Fans und erntet heftige Kritik</title>
+      <link>https://www.tag24.de/sport/fussball/verein/hertha-bsc/hertha-bsc-verhaengt-stadionverbote-gegen-eigene-fans-und-erntet-heftige-kritik-3554365</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4989148883612649997</guid>
+      <pubDate>Wed, 02 Dec 2026 20:39:09 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha BSC sprach Stadionverbote gegen eigene Fans aus, die beim Spiel gegen Schalke 04 im Januar durch einen Polizeieinsatz verletzt wurden. Fanorganisationen werfen dem Verein vor, Geschädigte zu Tätern zu machen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Toni Leistner wird Sportlicher Leiter bei Chemie Leipzig</title>
+      <link>https://www.transfermarkt.de/leistner-wird-sportlicher-leiter-bei-chemie-leipzig-mit-meinen-ideen-etwas-bewegen-quot-/view/news/491635</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/leistner-wird-sportlicher-leiter-bei-chemie-leipzig-mit-meinen-ideen-etwas-bewegen-quot-/view/news/491635</guid>
+      <pubDate>Wed, 02 Dec 2026 15:43:18 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Ex-Hertha-Kapitän Toni Leistner übernimmt ab 1. Januar 2027 den Posten des Sportlichen Leiters bei der BSG Chemie Leipzig. Der 36-Jährige beendet damit seine aktive Karriere und wechselt in die Vereinsführung.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] RB Leipzig wirft Bayer Leverkusen aus DFB-Pokal</title>
+      <link>https://www.transfermarkt.de/matchwinner-nkunku-leipzig-wirft-leverkusen-aus-pokal-entscheidung-in-verlaengerung/view/news/491650</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/matchwinner-nkunku-leipzig-wirft-leverkusen-aus-pokal-entscheidung-in-verlaengerung/view/news/491650</guid>
+      <pubDate>Thu, 03 Dec 2026 06:03:31 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://holli-news-bot.streamlit.app">KI-Briefing</source>
+      <description><![CDATA[<p>RB Leipzig erreichte durch einen Sieg in der Verlängerung gegen Bayer Leverkusen das Viertelfinale im DFB-Pokal. Die Mannschaft von Trainer Martín Demichelis setzt ihren positiven Trend fort.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] State of Decay 3 - Early Access on March 2, 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60680</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60680</guid>
+      <pubDate>Wed, 02 Dec 2026 21:42:52 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>State of Decay 3 wird am 2. März 2027 in den Early Access starten. Das Spiel wird nun von Secret Mode veröffentlicht, während Undead Labs als unabhängiges Studio weiterentwickelt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Hark the Ghoul Sets a January 21, 2027 Launch</title>
+      <link>https://popgeeks.com/hark-the-ghoul-launch-ps5-xbox-switch/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10648781517873821407</guid>
+      <pubDate>Wed, 02 Dec 2026 17:06:57 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Der First-Person-Dungeon-Crawler Hark the Ghoul von Deep Denizens und Publisher Kwalee erscheint am 21. Januar 2027 für PC, PS5, Xbox Series und Switch. Ein aktualisiertes Steam-Demo ist verfügbar.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Arisen Force: Vonimir - Release Date: January 17, 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60675</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60675</guid>
+      <pubDate>Wed, 02 Dec 2026 06:21:47 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das Action-RPG Arisen Force: Vonimir wird am 17. Januar 2027 veröffentlicht. Spieler sammeln Verbündete, kämpfen gegen Schatten und decken die Geheimnisse von Vonimir in einer Pixel-Art-Welt auf.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Betrayal at Krondor - Again - Beta Version 0.85 available</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60677</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60677</guid>
+      <pubDate>Wed, 02 Dec 2026 06:36:15 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das kostenlose Open-Source-Remake von Betrayal at Krondor auf Unity-Basis ist in Beta-Version 0.85 vollständig spielbar. Entwickler Joris van Eijden sucht Beta-Tester für das End-to-End-spielbare Remake.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Dotemu nimmt das Indie-Publishing-Label The Arcade Crew unter sein Dach</title>
+      <link>https://www.cosmocover.com/de/newsroom/dotemu-nimmt-das-indie-publishing-label-the-arcade-crew-und-dessen-portfolio-unter-sein-dach-um-eine-einheitliche-marke-fuer-genrepraegende-unterhaltung-zu-schaffen/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5669278952090060010</guid>
+      <pubDate>Wed, 02 Dec 2026 19:24:16 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Dotemu übernimmt das Indie-Label The Arcade Crew mitsamt Portfolio, um eine einheitliche Marke für genreprägende Unterhaltung zu schaffen. Zum Portfolio gehört u.a. der Auto-Battler "Bad House" mit Dungeon-Crawler-Elementen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Google startet Gemini 4 Live und Gemini 4 Live Translate mit 0,39 Sekunden Latenz</title>
+      <link>https://www.all-ai.de/news/news26top/gemini-live-translate-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-live-translate-release</guid>
+      <pubDate>Wed, 02 Dec 2026 17:35:00 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Google veröffentlicht Gemini 4 Live und Live Translate mit 0,39 Sekunden Latenz, proaktivem Video-Support und 2.000 Stimmen. Alle Benchmarks und Details sind verfügbar.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] EU verbietet Nacktbildgeneratoren und verschärft Wasserzeichen-Pflicht</title>
+      <link>https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</guid>
+      <pubDate>Wed, 02 Dec 2026 14:59:44 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Seit dem 2. Dezember 2026 verbietet die EU Nacktbildgeneratoren und macht Wasserzeichen für alle KI-Modelle verpflichtend. In Deutschland gelten nun neue Regelungen mit entsprechenden Strafen bei Verstößen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] OpenAI bringt proaktive ChatGPT-Dots endlich nach Deutschland</title>
+      <link>https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</guid>
+      <pubDate>Wed, 02 Dec 2026 14:54:00 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>OpenAI startet seine proaktiven ChatGPT-Dots in Deutschland für Plus-, Pro- und Firmenkunden. Die Cloud-Agenten übernehmen Aufgaben autonom, eine Funktion fehlt jedoch noch.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Nvidia CEO Jensen Huang's hearing in a word: Yikes</title>
+      <link>https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3194388</guid>
+      <pubDate>Wed, 02 Dec 2026 16:55:23 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>In seiner 12-stündigen geschlossenen Anhörung gab Huang Chip-Umleitungen nach China zu. Er bestätigte auch, dass JD Vance Druck auf Nvidias Board ausübte, ihn wieder einzusetzen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] NSA advises immediate transition to post-quantum cryptography</title>
+      <link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
+      <guid isPermaLink="false">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:52:27 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[<p>Die NSA empfiehlt den sofortigen Übergang zu post-quanten-kryptografischen Verfahren zum Schutz nationaler Sicherheitssysteme. Die Dringlichkeit resultiert aus Fortschritten bei Quantencomputern.</p>]]></description>
     </item>
   </channel>
 </rss>
