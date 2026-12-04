@@ -5,89 +5,89 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:01:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:01:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Google startet Gemini 4 Live und Gemini 4 Live Translate mit 0,39 Sekunden Latenz</title>
-      <link>https://www.all-ai.de/news/news26top/gemini-live-translate-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-live-translate-release</guid>
-      <pubDate>Wed, 02 Dec 2026 17:35:00 GMT</pubDate>
+      <title>Flux 3.1 Image: Das schnellste Bildmodell ist besser als Nano Banana 2.1</title>
+      <link>https://www.all-ai.de/news/news26top/flux-3-1-release-schnell-stark</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/flux-3-1-release-schnell-stark</guid>
+      <pubDate>Thu, 03 Dec 2026 20:41:22 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google bringt Gemini 4 Live und Live Translate mit 0,39 Sekunden Latenz, proaktivem Video und 2.000 Stimmen. Alle Benchmarks und Details im Überblick.]]></description>
+      <description><![CDATA[Black Forest Labs veröffentlicht Flux 3.1 Image mit 3-Sekunden-Generierung, 4K-Bearbeitung und zehn Referenzbildern. Im Ranking schlägt es Nano Banana 2.1.]]></description>
     </item>
     <item>
-      <title>Vorsicht im Claude-Chat: Wer aus Frust droht, bekommt Besuch von der Polizei</title>
-      <link>https://www.all-ai.de/news/news26/claude-chat-polizei</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/claude-chat-polizei</guid>
-      <pubDate>Wed, 02 Dec 2026 15:40:43 GMT</pubDate>
+      <title>MiniMax-M4 Release: Starkes Modell läuft auf chinesischer Hardware</title>
+      <link>https://www.all-ai.de/news/news26top/minimax-m4-open-weight-china</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/minimax-m4-open-weight-china</guid>
+      <pubDate>Thu, 03 Dec 2026 20:35:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein Claude-Nutzer drohte aus Frust im Chat mit Sprengstoff und bekam Besuch von der Polizei samt Spezialeinheit. Warum KI-Unternehmen jetzt schneller melden.]]></description>
+      <description><![CDATA[MiniMax-M4 kombiniert 2,74 Billionen Parameter mit SSD-Offloading, schlägt auf Huawei-Chips den Nvidia GB300 und startet günstig über die API.]]></description>
     </item>
     <item>
-      <title>Google bereitet Gemini 4 Live und Gemini 4 Helium vor</title>
-      <link>https://www.all-ai.de/news/news26top/google-gemini4-live-helium</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-gemini4-live-helium</guid>
-      <pubDate>Wed, 02 Dec 2026 15:27:01 GMT</pubDate>
+      <title>Cloudflare zieht Post-Quanten-Schutz wegen KI-Fortschritten um zwei Jahre vor</title>
+      <link>https://www.all-ai.de/news/news26/cloudflare-quanten-2027</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/cloudflare-quanten-2027</guid>
+      <pubDate>Thu, 03 Dec 2026 15:18:29 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Leaks im Google-Cloud-Katalog und Arena-Tests verraten Googles nächste KI-Modelle: Das Echtzeit-Sprachmodell Gemini 4 Live und das Leichtgewicht Gemini 4 Helium.]]></description>
+      <description><![CDATA[Cloudflare zieht seinen Umstieg auf Post-Quanten-Kryptografie nach einer KI-Warnung von NSA und CISA auf 2027 vor. Warum das plötzliche Tempo aufhorchen lässt.]]></description>
     </item>
     <item>
-      <title>Warum Puma und G-Star jetzt auf das KI-Modell TEXTUR 1 setzen</title>
-      <link>https://www.all-ai.de/news/news26/ki-flux-textur1-puma</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/ki-flux-textur1-puma</guid>
-      <pubDate>Wed, 02 Dec 2026 15:10:17 GMT</pubDate>
+      <title>Mistral bringt mit Crashtral seine erste Physik-KI für Auto-Crashtests</title>
+      <link>https://www.all-ai.de/news/news26top/mistral-crash-crashtral-ki</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mistral-crash-crashtral-ki</guid>
+      <pubDate>Thu, 03 Dec 2026 15:05:40 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Black Forest Labs und Graswald AI starten TEXTUR 1 auf Basis von FLUX 3 Image. Das KI-Modell liefert detailgetreue 4K-Modefotos für Marken wie PUMA und G-STAR.]]></description>
+      <description><![CDATA[Mit Crashtral bringt Mistral seine erste Physik-KI für Auto-Crashtests. Das Modell berechnet Frontalaufprälle in Sekunden und erscheint 2027 als Open Weights.]]></description>
     </item>
     <item>
-      <title>EU verbietet Nacktbildgeneratoren und verschärft Wasserzeichen-Pflicht</title>
-      <link>https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/eu-dezember-neue-gesetze</guid>
-      <pubDate>Wed, 02 Dec 2026 14:59:44 GMT</pubDate>
+      <title>Warum eine KI-Warnung der US-Behörden den Bitcoin-Kurs drückt</title>
+      <link>https://www.all-ai.de/news/news26top/bitcoin-ki-warnung-kurs</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/bitcoin-ki-warnung-kurs</guid>
+      <pubDate>Thu, 03 Dec 2026 10:33:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Seit dem 2. Dezember 2026 verbietet die EU Nacktbildgeneratoren und macht Wasserzeichen für alle KI-Modelle Pflicht. Was jetzt in Deutschland gilt und welche Strafen drohen.]]></description>
+      <description><![CDATA[Bitcoin fällt wieder auf 51.000€ wie im März 2021. Neue KI-Fortschritte bei der Kryptoanalyse, ETF-Abflüsse und US-Zinsängste setzen den Kurs unter Druck.]]></description>
     </item>
     <item>
-      <title>OpenAI bringt proaktive ChatGPT-Dots endlich nach Deutschland</title>
-      <link>https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/open-chatgpt-dots-deutschland</guid>
-      <pubDate>Wed, 02 Dec 2026 14:54:00 GMT</pubDate>
+      <title>Chinas Zentralbank warnt vor KI-Schulden und Schattenbanken</title>
+      <link>https://www.all-ai.de/news/news26/china-bank-warnung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/china-bank-warnung</guid>
+      <pubDate>Thu, 03 Dec 2026 10:03:10 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI startet seine proaktiven ChatGPT-Dots endlich in Deutschland für Plus, Pro und Firmenkunden. Was die Cloud-Agenten leisten und welche Funktion noch fehlt.]]></description>
+      <description><![CDATA[Chinas Zentralbankchef Pan Gongsheng warnt vor riskanten KI-Krediten über Schattenbanken und erklärt, warum der KI-Boom die Geldpolitik erschwert.]]></description>
     </item>
     <item>
-      <title>Fünf Millionen Dollar Rechenleistung für einen zehntägigen KI-Wettbewerb</title>
-      <link>https://www.all-ai.de/news/news26/wettbewerb-ki-5-millionen</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/wettbewerb-ki-5-millionen</guid>
-      <pubDate>Wed, 02 Dec 2026 10:58:00 GMT</pubDate>
+      <title>Drei KI-Agenten reden 1.000 Runden miteinander und landen beim Durchschnitt der Durchschnitte</title>
+      <link>https://www.all-ai.de/news/beitrage2026/ki-agenten-schleife-studie-nature</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-agenten-schleife-studie-nature</guid>
+      <pubDate>Thu, 03 Dec 2026 09:43:14 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[White Circle veranstaltet mit 14 KI-Partnern wie OpenAI, Meta und Nvidia einen 10-Tage-Wettbewerb für Post-Training. Es warten 5 Millionen $ Compute und 400.000$ Preispool.]]></description>
+      <description><![CDATA[Eine Nature-Studie lässt drei KI-Agenten bis zu 1.000 Runden frei reden. Alle 13 Versuche, den drohenden Ideen-Kollaps zu stoppen, scheitern.]]></description>
     </item>
     <item>
-      <title>GPT-6.2 Astra überwindet britischen Cyber-Test mit 50 Dollar</title>
-      <link>https://www.all-ai.de/news/news26/briten-cyber-test-5</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/briten-cyber-test-5</guid>
-      <pubDate>Wed, 02 Dec 2026 10:35:00 GMT</pubDate>
+      <title>Warum acht Tech-Rivalen gemeinsam die Internet-Verschlüsselung umbauen wollen</title>
+      <link>https://www.all-ai.de/news/news26top/tech-internet-verschluesselung-umbau</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/tech-internet-verschluesselung-umbau</guid>
+      <pubDate>Thu, 03 Dec 2026 09:25:18 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAIs GPT-6.2 Astra knackt den bisher schwersten Cyber-Test Großbritanniens beim ersten Anlauf in gut fünf Stunden. Behörden fordern nun schnellere Sicherheits-Updates.]]></description>
+      <description><![CDATA[Acht Tech-Konzerne von OpenAI bis Apple fordern nach einer US-Warnung schnellere Post-Quanten-Verschlüsselung. Worum es geht und warum Rivalen hier vereint sind.]]></description>
     </item>
     <item>
-      <title>Ex-Anthropic-Forscher rechnet in offenem Brief mit seinem Arbeitgeber ab</title>
-      <link>https://www.all-ai.de/news/news26top/anthropic-zarkesh-abrechnung</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/anthropic-zarkesh-abrechnung</guid>
-      <pubDate>Wed, 02 Dec 2026 09:33:00 GMT</pubDate>
+      <title>OpenAI und SpaceX einigen sich über Modelle für Grok-Build</title>
+      <link>https://www.all-ai.de/news/news26/openai-spacex-grok-editor</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-spacex-grok-editor</guid>
+      <pubDate>Thu, 03 Dec 2026 09:16:17 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ex-Anthropic-Teamleiter Shaya Zarkesh warnt vor dem eigenen Kurs des KI-Unternehmens und fordert mehr Zusammenarbeit mit OpenAI und Google.]]></description>
+      <description><![CDATA[Kehrtwende nach dem Cursor-Streit: OpenAI und SpaceX schließen eine neue Vereinbarung. Alle Modelle inklusive Astra bleiben dauerhaft in Build verfügbar.]]></description>
     </item>
   </channel>
 </rss>
