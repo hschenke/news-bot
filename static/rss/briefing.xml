@@ -5,17 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:03:03 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:08:37 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Berlin] Mehr Platz in der S75, Rückkehr des 5-Minuten-Takts auf der S5: So will der Senat den ...</title>
+      <title>[Berlin] Mehr Platz in der S75, Rückkehr des 5-Minuten-Takts auf der S5: So will der Senat den Nahverkehr in Marzahn-Hellersdorf ausbauen</title>
       <link>https://marzahn-hellersdorf.com/mehr-platz-in-der-s75-rueckkehr-des-5-minuten-takts-auf-der-s5-so-will-der-senat-den-nahverkehr-in-marzahn-hellersdorf-ausbauen/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16895122234286153057</guid>
       <pubDate>Fri, 04 Dec 2026 05:39:30 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Der Senat plant den Ausbau des Nahverkehrs in Marzahn-Hellersdorf mit mehr Kapazitäten auf der S75 und der Wiedereinführung des 5-Minuten-Takts auf der S5. Für die geplante Straßenbahn nach Mahlsdorf ist Baustart 2028 vorgesehen, wobei rund 120 Bäume gefällt werden müssen.</p>]]></description>
+      <description><![CDATA[<p>Der Senat plant den Ausbau des Nahverkehrs in Marzahn-Hellersdorf mit mehr Kapazitäten auf der S75 und der Wiedereinführung des 5-Minuten-Takts auf der S5. Für die geplante Straßenbahn nach Mahlsdorf ist Baustart 2028 vorgesehen, wofür rund 120 Bäume gefällt werden müssen.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Rassistische Beleidigungen und Tritt in Marzahn – Staatsschutz ermittelt gegen 39-Jährigen</title>
@@ -24,7 +24,7 @@
       <pubDate>Fri, 04 Dec 2026 05:29:55 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>In Marzahn beleidigte ein 39-Jähriger einen 53-Jährigen rassistisch und trat eine 31-Jährige, die helfen wollte. Der Staatsschutz ermittelt wegen Volksverhetzung und Körperverletzung.</p>]]></description>
+      <description><![CDATA[<p>In der Walter-Felsenstein-Straße beleidigte ein 39-Jähriger einen 53-Jährigen rassistisch und trat einer 31-jährigen Helferin gegen das Schienbein. Der Staatsschutz hat die Ermittlungen übernommen.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Tal-Center Marzahn: Bis zu 515 Wohnungen möglich – Zeitplan für Bebauungsplan weiter offen</title>
@@ -33,7 +33,7 @@
       <pubDate>Thu, 03 Dec 2026 23:18:15 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Auf dem Gelände des Tal-Centers in Marzahn könnten bis zu 515 Wohnungen entstehen. Der Zeitplan für den Bebauungsplan ist weiterhin offen.</p>]]></description>
+      <description><![CDATA[<p>Auf dem Gelände des ehemaligen Tal-Centers in Marzahn könnten bis zu 515 Wohnungen entstehen. Der Zeitplan für den Bebauungsplan ist jedoch weiterhin offen.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Union empfängt HSV: Die Rettungsmission von Thorup beginnt</title>
@@ -42,7 +42,7 @@
       <pubDate>Thu, 03 Dec 2026 18:19:03 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Union Berlin hat Trainer Mauro Lustrinelli entlassen und Jess Thorup als Nachfolger präsentiert. Am Samstag (15:30 Uhr) empfängt das Team den HSV, in Köpenick hofft man auf einen positiven Trainereffekt.</p>]]></description>
+      <description><![CDATA[<p>Union Berlin hat sich von Trainer Mauro Lustrinelli getrennt und Jess Thorup als neuen Coach vorgestellt. Am Samstag (15:30 Uhr) steht das Heimspiel gegen den Hamburger SV an, bei dem der Trainereffekt wirken soll.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Füchsen Berlin droht Champions-League-Aus nach Niederlage gegen PSG</title>
@@ -51,7 +51,7 @@
       <pubDate>Thu, 03 Dec 2026 20:17:58 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Füchse Berlin verloren in der Handball-Champions-League gegen Paris Saint-Germain und stehen vor dem vorzeitigen Aus in der Königsklasse.</p>]]></description>
+      <description><![CDATA[<p>Die Füchse Berlin unterlagen Paris Saint-Germain in der Handball-Champions-League und stehen vor dem vorzeitigen Aus in der Königsklasse.</p>]]></description>
     </item>
     <item>
       <title>[Fun] Eine Frau fährt mit dem Fahrrad durch die</title>
@@ -63,40 +63,13 @@
       <description><![CDATA[<p>Eine Frau fährt mit dem Fahrrad durch die Stadt. Auf dem Gepäckträger hat sie zwei Säcke. Der eine Sack hat ein Loch, aus dem fallen dauernd Euromünzen raus. Zwei Polizisten bemerken das und machen die Frau darauf aufmerksam. Die Frau erstrickt: "Da muss ich schnell den ganzen Weg zurückfahren und die Dinger wieder einsammeln." "Moment mal", sagt einer der Polizisten, "woher haben Sie das Geld eigentlich? Irgendwo geklaut?" "Nee!", sagt die Frau, "wissen Sie, ich habe einen Schrebergarten, direkt neben dem Fußballstadion. Die Leute kommen immer und pinkeln in meinen Garten. Da habe ich mich eben mal mit der Heckenschere hingestellt und gesagt: Entweder zwei Euro, oder aber das gute Stück ist ab." Die Polizisten lachen: "Gute Idee!", sagt der eine, "aber was ist denn in dem anderen Sack?" "Naja", sagt die Frau, "es haben eben nicht alle bezahlt!"</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Hannover - Hertha Tipp, KI-Prognose &amp; Quoten | 05.12.2026 - Wettfreunde.net</title>
-      <link>https://www.wettfreunde.net/zweite-liga-tipps/hannover-hertha-tipp-ki-prognose-quoten-05-12-2026/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12190286946247284968</guid>
-      <pubDate>Fri, 04 Dec 2026 04:06:30 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Am Samstagabend trifft Spitzenreiter Hertha BSC in der 2. Bundesliga auf Hannover 96. Experten-Prognosen, Statistiken und Value-Quoten für die Partie werden analysiert.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Vincent Kompany bestätigt den Ausfall von Jonas Urbig gegen Paderborn. Der Torhüter ...</title>
-      <link>https://www.instagram.com/p/DgeyieiCBlR/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16319509758214868615</guid>
-      <pubDate>Thu, 03 Dec 2026 23:57:01 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Bayern-Torwart Jonas Urbig musste im DFB-Pokal-Achtelfinale gegen Hertha BSC in der 60. Minute benommen ausgewechselt werden. Trainer Vincent Kompany bestätigte seinen Ausfall für das Spiel gegen Paderborn.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Hertha II gegen Altglienicke witterungsbedingt abgesagt | sportschau.de</title>
-      <link>https://www.sportschau.de/regional/rbb/rbb-hertha-ii-gegen-altglienicke-witterungsbedingt-abgesagt-100.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15920393618153240064</guid>
-      <pubDate>Thu, 03 Dec 2026 23:35:36 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Das Regionalligaspiel von Hertha BSC II gegen den BFC Altglienicke wurde witterungsbedingt abgesagt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Ex-Hertha-Star Toni Leistner wird Sportchef in Leipzig - Berlin</title>
+      <title>[Fußball] Ex-Hertha-Star Toni Leistner wird Sportchef in Leipzig</title>
       <link>https://berlin.t-online.de/region/berlin/id_101559452/ex-hertha-star-toni-leistner-wird-sportchef-in-leipzig.html</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5761979153843212545</guid>
       <pubDate>Thu, 03 Dec 2026 22:19:01 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Der 36-jährige Ex-Profi Toni Leistner, der für Hertha BSC und Union Berlin spielte, wird Sportlicher Leiter beim SV Meppen. Er unterschrieb einen Vertrag bis 2028 mit Option auf Verlängerung.</p>]]></description>
+      <description><![CDATA[<p>Der 36-jährige Ex-Profi Toni Leistner, der für Hertha BSC und Union Berlin spielte, wird Sportlicher Leiter beim SV Meppen in der Regionalliga. Er erhält einen Vertrag bis 2028 mit Option auf Verlängerung.</p>]]></description>
     </item>
     <item>
       <title>[Fußball] Hertha verbannt 17 eigene Fans – Fanhilfe rechnet mit der Geschäftsführung ab</title>
@@ -108,6 +81,33 @@
       <description><![CDATA[<p>Elf Monate nach dem Polizeieinsatz gegen die Ostkurve verhängte Hertha BSC mehrjährige Stadionverbote gegen 17 Anhänger. Die Fanhilfe kritisiert das Vorgehen der Geschäftsführung scharf.</p>]]></description>
     </item>
     <item>
+      <title>[Fußball] Hannover 96 gegen Hertha BSC live im TV und Stream: Hier sehen Sie die 2. Bundesliga</title>
+      <link>https://www.fr.de/sport/fussball/hannover-96-gegen-hertha-live-im-tv-und-stream-hier-sehen-sie-die-bundesliga-94618116.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10427877392876283455</guid>
+      <pubDate>Thu, 03 Dec 2026 16:22:30 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Spitzenreiter Hertha BSC gastiert am Samstagabend (20:30 Uhr) bei Hannover 96. Das Spiel wird live im TV und Stream übertragen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Hertha BSC: Mads Pedersen ist rattenscharf auf Hannovers Wagner</title>
+      <link>https://www.bz-berlin.de/berlin-sport/hertha-bsc/hertha-bsc-mads-pedersen-ist-rattenscharf-auf-hannovers-wagner-6b1189415761721afdd6e54c</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8349909306932808374</guid>
+      <pubDate>Thu, 03 Dec 2026 16:49:25 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha-Verteidiger Mads Pedersen trifft am Samstag auf seinen Ex-Trainer Sandro Wagner, gegen den er im Sommer noch bei der Nationalmannschaft spielte. Pedersen bezeichnet das Duell als brisantes Wiedersehen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] 2. Liga: Darum hinkt Aufstiegsfavorit VfL Wolfsburg hinter Hertha hinterher</title>
+      <link>https://www.ndr.de/sport/fussball/Zweite-Bundesliga-Woelfe-VfL-Wolfsburg-Datenanalyse,wolfsburg-1828.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1425226988975573299</guid>
+      <pubDate>Thu, 03 Dec 2026 17:36:53 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Während Hertha BSC die 2. Bundesliga dominiert, enttäuscht Aufstiegsfavorit VfL Wolfsburg. Eine Datenanalyse zeigt die Gründe für den schwachen Start der Wölfe.</p>]]></description>
+    </item>
+    <item>
       <title>[Games] AetherCycle - Early Access Release</title>
       <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60690</link>
       <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60690</guid>
@@ -117,22 +117,13 @@
       <description><![CDATA[<p>Das First-Person-Action-RPG AetherCycle startet heute in den Early Access. Es bietet schnelle Kämpfe, Charakterentwicklung, Fähigkeiten und loot-basierte Ausrüstungsprogression.</p>]]></description>
     </item>
     <item>
-      <title>[Games] Broken Sword - The Smoking Mirror: Reforged launches this January - Gamemeca</title>
+      <title>[Games] Broken Sword - The Smoking Mirror: Reforged launches this January</title>
       <link>https://www.gamemeca.com/en/view.php?gid=1784809</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9051279044118762278</guid>
       <pubDate>Thu, 03 Dec 2026 22:20:57 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Die überarbeitete Version des Klassikers "Broken Sword - The Smoking Mirror: Reforged" erscheint im Januar 2027.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Acornia: Mirror Worlds comes to Switch 2 March 4th, 2027, new trailer released</title>
-      <link>https://gonintendo.com/contents/67848-acornia-mirror-worlds-comes-to-switch-2-march-4th-2027-new-trailer-released</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4243663026026337773</guid>
-      <pubDate>Thu, 03 Dec 2026 21:36:59 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Das Dungeon-Crawler-Action-Adventure "Acornia: Mirror Worlds" wird am 4. März 2027 für die Nintendo Switch 2 veröffentlicht. Ein neuer Trailer wurde veröffentlicht.</p>]]></description>
+      <description><![CDATA[<p>Das klassische Adventure Broken Sword - The Smoking Mirror erscheint im Januar 2027 als "Reforged"-Neuauflage mit überarbeiteter Grafik und Steuerung.</p>]]></description>
     </item>
     <item>
       <title>[Games] Hawthorn - Early Access on January 21, 2027</title>
@@ -150,16 +141,25 @@
       <pubDate>Thu, 03 Dec 2026 06:20:09 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das J-RPG "Edge of Memories" erscheint heute. Die Bevölkerung von Avaris wird von der "Corrosion" heimgesucht, einer Seuche, die Infizierte in monströse Abscheulichkeiten verwandelt. Spieler schlüpfen in die Rolle der Nomadin Eline.</p>]]></description>
+      <description><![CDATA[<p>Das J-RPG Edge of Memories erscheint heute. Die Bevölkerung von Avaris wird von der "Corrosion" befallen, die alles in groteske Abscheulichkeiten mutiert. Man spielt die Nomadin Eline.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
+      <title>[Games] Arkane Lyon: Käufer gefunden? Neue Hoffnung für Marvel's Blade</title>
+      <link>https://www.pcgames.de/Marvels-Blade-Spiel-74455/News/Arkane-Studios-Lyon-Microsoft-Xbox-1561723/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4591192334814461299</guid>
+      <pubDate>Thu, 03 Dec 2026 16:16:01 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>Nach Unsicherheiten um die Zukunft von Arkane Lyon (Dishonored, Deathloop, Dark Messiah) gibt es Berichte über einen gefundenen Käufer, was Hoffnung für das Marvel's Blade-Projekt macht.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Nvidia CEO Jensen Huang's credibility takes a beating in the Senate</title>
       <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195196</guid>
       <pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Senatoren beider Parteien stellten Nvidia-CEO Jensen Huangs Glaubwürdigkeit in Frage, drängten ihn zu Chip-Schmuggel nach China, seiner Beziehung zu Trump und einer Affäre mit einer ehemaligen Megaspeed-Führungskraft.</p>]]></description>
+      <description><![CDATA[<p>Senatoren beider Parteien konfrontierten Nvidia-CEO Jensen Huang mit Vorwürfen zum Chip-Schmuggel nach China, seiner Beziehung zu Trump und einer Affäre mit einer ehemaligen Megaspeed-Führungskraft.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Jensen Huang lied to Congress and should be prosecuted, Warren says</title>
@@ -168,16 +168,7 @@
       <pubDate>Fri, 04 Dec 2026 00:14:12 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Senats-Banking-Ausschefs-Vorsitzende Elizabeth Warren (Demokraten) kündigte an, mit Kollegen über eine Überweisung Huangs an das Justizministerium wegen möglicher strafrechtlicher Verfolgung zu sprechen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"</title>
-      <link>https://futurism.com/artificial-intelligence/openai-financial-trouble</link>
-      <guid isPermaLink="false">https://futurism.com/artificial-intelligence/openai-financial-trouble</guid>
-      <pubDate>Fri, 04 Dec 2026 04:14:12 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[<p>OpenAI hat Berichten zufolge Schwierigkeiten, frisches Kapital aufzunehmen. Investoren zeigen sich zurückhaltender, die KI-Euphorie kühlt ab.</p>]]></description>
+      <description><![CDATA[<p>Senatorin Elizabeth Warren (Demokraten) kündigte an, mit Kollegen über eine Überweisung an das Justizministerium zu sprechen, um eine mögliche strafrechtliche Verfolgung Huangs wegen Falschaussage vor dem Kongress zu prüfen.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Flux 3.1 Image: Das schnellste Bildmodell ist besser als Nano Banana 2.1</title>
@@ -186,7 +177,7 @@
       <pubDate>Thu, 03 Dec 2026 20:41:22 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Black Forest Labs veröffentlichte Flux 3.1 Image mit 3-Sekunden-Generierung, 4K-Bearbeitung und zehn Referenzbildern. Im Ranking schlägt es Nano Banana 2.1.</p>]]></description>
+      <description><![CDATA[<p>Black Forest Labs veröffentlichte Flux 3.1 Image mit 3-Sekunden-Generierung, 4K-Bearbeitung und Unterstützung für zehn Referenzbilder. Im Ranking schlägt es Nano Banana 2.1.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] MiniMax-M4 Release: Starkes Modell läuft auf chinesischer Hardware</title>
@@ -195,7 +186,16 @@
       <pubDate>Thu, 03 Dec 2026 20:35:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>MiniMax-M4 kombiniert 2,74 Billionen Parameter mit SSD-Offloading, schlägt auf Huawei-Chips den Nvidia GB300 und startet günstig über die API.</p>]]></description>
+      <description><![CDATA[<p>MiniMax-M4 kombiniert 2,74 Billionen Parameter mit SSD-Offloading, übertrifft auf Huawei-Chips den Nvidia GB300 und startet günstig über die API.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Cloudflare zieht Post-Quanten-Schutz wegen KI-Fortschritten um zwei Jahre vor</title>
+      <link>https://www.all-ai.de/news/news26/cloudflare-quanten-2027</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/cloudflare-quanten-2027</guid>
+      <pubDate>Thu, 03 Dec 2026 15:18:29 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Cloudflare beschleunigt seinen Umstieg auf Post-Quanten-Kryptografie nach einer KI-Warnung von NSA und CISA auf das Jahr 2027.</p>]]></description>
     </item>
   </channel>
 </rss>

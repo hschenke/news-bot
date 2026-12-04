@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:01:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:05:56 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Keeping HTTPS Connections Safe in Chrome</title>
+      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
+      <guid isPermaLink="false">https://blog.google/security/keeping-https-connections-safe-in-chrome/</guid>
+      <pubDate>Fri, 04 Dec 2026 05:16:56 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
     <item>
       <title>Memtest86 v9.10 adds NUMA support for multi-socket servers</title>
       <link>https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</link>
@@ -220,15 +229,6 @@
       <link>https://blog.cloudflare.com/project-quantum-leap/</link>
       <guid isPermaLink="false">https://blog.cloudflare.com/project-quantum-leap/</guid>
       <pubDate>Thu, 03 Dec 2026 12:26:38 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: Custom X64-86 Operating System Written from Scratch</title>
-      <link>https://github.com/adriantips/boltossource</link>
-      <guid isPermaLink="false">https://github.com/adriantips/boltossource</guid>
-      <pubDate>Thu, 03 Dec 2026 06:51:12 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>

@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app</link>
     <description>Alle aggregierten Nachrichten aus sämtlichen Kategorien und Quellen im News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:01:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:05:56 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/all.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -34,6 +34,15 @@
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[... Mahlsdorf, Kaulsdorf, Biesdorf, Marzahn & Hellersdorf. Informationen ... Mahlsdorf (560) Marzahn (2561) Neubau (69) PKW (63) Polizei (1314) ...]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Keeping HTTPS Connections Safe in Chrome</title>
+      <link>https://blog.google/security/keeping-https-connections-safe-in-chrome/</link>
+      <guid isPermaLink="false">https://blog.google/security/keeping-https-connections-safe-in-chrome/</guid>
+      <pubDate>Fri, 04 Dec 2026 05:16:56 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>[Games] AetherCycle - Early Access Release</title>
@@ -1204,15 +1213,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[The indie RPG Aurel Tactics will be released in Q2 2027: Aurel Trailers Reveal Trailer Aurel Tactics is a classic turn-based tactical RPG. Command a company of twelve through the campaign, change their classes and skills at camp, make choices that permanently alter the campaign, and rewind time when making a fatal mistake against strong enemies....]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Show HN: Custom X64-86 Operating System Written from Scratch</title>
-      <link>https://github.com/adriantips/boltossource</link>
-      <guid isPermaLink="false">https://github.com/adriantips/boltossource</guid>
-      <pubDate>Thu, 03 Dec 2026 06:51:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>[Games] Dungeon Master - Gameplay</title>
