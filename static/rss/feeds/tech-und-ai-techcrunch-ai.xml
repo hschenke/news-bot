@@ -5,107 +5,62 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
-      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195196</guid>
-      <pubDate>Fri, 04 Dec 2026 00:35:52 GMT</pubDate>
+      <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
+      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195652</guid>
+      <pubDate>Sat, 05 Dec 2026 01:29:08 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.]]></description>
+      <description><![CDATA[Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."]]></description>
     </item>
     <item>
-      <title>Jensen Huang lied to Congress and should be prosecuted, Warren says</title>
-      <link>https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195185</guid>
-      <pubDate>Fri, 04 Dec 2026 00:14:12 GMT</pubDate>
+      <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
+      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195443</guid>
+      <pubDate>Sat, 05 Dec 2026 00:14:47 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.]]></description>
+      <description><![CDATA[Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.]]></description>
     </item>
     <item>
-      <title>Vibe-coding startups look to advertising for growth, but spam risks loom</title>
-      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194990</guid>
-      <pubDate>Thu, 03 Dec 2026 22:22:38 GMT</pubDate>
+      <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
+      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195549</guid>
+      <pubDate>Fri, 04 Dec 2026 22:07:35 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.]]></description>
+      <description><![CDATA[You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.]]></description>
     </item>
     <item>
-      <title>The most important indicator in AI hasn’t turned red yet</title>
-      <link>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194410</guid>
-      <pubDate>Thu, 03 Dec 2026 19:59:55 GMT</pubDate>
+      <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
+      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195408</guid>
+      <pubDate>Fri, 04 Dec 2026 21:02:42 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.]]></description>
+      <description><![CDATA[OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.]]></description>
     </item>
     <item>
-      <title>Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</title>
-      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194858</guid>
-      <pubDate>Thu, 03 Dec 2026 19:52:11 GMT</pubDate>
+      <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
+      <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195389</guid>
+      <pubDate>Fri, 04 Dec 2026 18:52:15 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.]]></description>
+      <description><![CDATA[Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.]]></description>
     </item>
     <item>
-      <title>‘The board did not ask me to leave,’ Jensen Huang says</title>
-      <link>https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194874</guid>
-      <pubDate>Thu, 03 Dec 2026 17:36:34 GMT</pubDate>
+      <title>The biggest obstacle to runaway AI is paying for compute</title>
+      <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195095</guid>
+      <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.]]></description>
-    </item>
-    <item>
-      <title>Huang explains why Nvidia banned Megaspeed in June 2025</title>
-      <link>https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194880</guid>
-      <pubDate>Thu, 03 Dec 2026 16:40:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.]]></description>
-    </item>
-    <item>
-      <title>Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup</title>
-      <link>https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194863</guid>
-      <pubDate>Thu, 03 Dec 2026 16:27:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Aikido's revenue has grown 400% in 10 months to about $100 million.]]></description>
-    </item>
-    <item>
-      <title>Warren tears into Nvidia’s Huang over China chip sales and Trump ties</title>
-      <link>https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194851</guid>
-      <pubDate>Thu, 03 Dec 2026 15:48:02 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.]]></description>
-    </item>
-    <item>
-      <title>Dew’s new web browser is an Arc alternative with AI agents</title>
-      <link>https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194749</guid>
-      <pubDate>Thu, 03 Dec 2026 15:17:42 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.]]></description>
-    </item>
-    <item>
-      <title>Amid reorganization, Automattic buys an AI design tool for WordPress</title>
-      <link>https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3194755</guid>
-      <pubDate>Thu, 03 Dec 2026 14:20:33 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.]]></description>
+      <description><![CDATA[A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.]]></description>
     </item>
   </channel>
 </rss>

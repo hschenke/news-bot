@@ -5,23 +5,14 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Huggingface</link>
     <description>RSS-Feed für die Quelle 'Huggingface' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-huggingface.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
-      <link>https://huggingface.co/blog/qwen4</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/qwen4</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
-      <link>https://huggingface.co/blog/allenai/molmo3</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/allenai/molmo3</guid>
-      <pubDate>Thu, 03 Dec 2026 15:55:32 GMT</pubDate>
+      <title>Ash: a leading Physical AI model built for the edge</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>

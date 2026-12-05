@@ -5,89 +5,71 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:05:56 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Flux 3.1 Image: Das schnellste Bildmodell ist besser als Nano Banana 2.1</title>
-      <link>https://www.all-ai.de/news/news26top/flux-3-1-release-schnell-stark</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/flux-3-1-release-schnell-stark</guid>
-      <pubDate>Thu, 03 Dec 2026 20:41:22 GMT</pubDate>
+      <title>KI-Tempolimit: Anthropic und OpenAI werden sich niemals einigen</title>
+      <link>https://www.all-ai.de/news/news26/anthropic-openai-kurs-ki</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-openai-kurs-ki</guid>
+      <pubDate>Fri, 04 Dec 2026 20:16:15 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Black Forest Labs veröffentlicht Flux 3.1 Image mit 3-Sekunden-Generierung, 4K-Bearbeitung und zehn Referenzbildern. Im Ranking schlägt es Nano Banana 2.1.]]></description>
+      <description><![CDATA[Anthropic veröffentlicht interne Claude-Daten und kritisiert OpenAIs Vorschlag für ein KI-Tempolimit per Pretraining-Loss. Dahinter steckt ein ernstes Sicherheitsrisiko.]]></description>
     </item>
     <item>
-      <title>MiniMax-M4 Release: Starkes Modell läuft auf chinesischer Hardware</title>
-      <link>https://www.all-ai.de/news/news26top/minimax-m4-open-weight-china</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/minimax-m4-open-weight-china</guid>
-      <pubDate>Thu, 03 Dec 2026 20:35:00 GMT</pubDate>
+      <title>Deutsches KI-Unternehmen baut mit FLUNG 8B ein völlig anderes Sprachmodell</title>
+      <link>https://www.all-ai.de/news/news26top/black-forest-labs-flung-8b-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/black-forest-labs-flung-8b-start</guid>
+      <pubDate>Fri, 04 Dec 2026 19:54:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[MiniMax-M4 kombiniert 2,74 Billionen Parameter mit SSD-Offloading, schlägt auf Huawei-Chips den Nvidia GB300 und startet günstig über die API.]]></description>
+      <description><![CDATA[Black Forest Labs veröffentlicht mit FLUNG 8B ein deutsches Sprachmodell auf Basis von Bild-KI-Technik. Es formt ganze Textblöcke aus Rauschen und schreibt deutlich schneller.]]></description>
     </item>
     <item>
-      <title>Cloudflare zieht Post-Quanten-Schutz wegen KI-Fortschritten um zwei Jahre vor</title>
-      <link>https://www.all-ai.de/news/news26/cloudflare-quanten-2027</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/cloudflare-quanten-2027</guid>
-      <pubDate>Thu, 03 Dec 2026 15:18:29 GMT</pubDate>
+      <title>Bill Gates fordert vom US-Kongress eine 100-Tage-Agenda für KI</title>
+      <link>https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</guid>
+      <pubDate>Fri, 04 Dec 2026 09:13:24 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Cloudflare zieht seinen Umstieg auf Post-Quanten-Kryptografie nach einer KI-Warnung von NSA und CISA auf 2027 vor. Warum das plötzliche Tempo aufhorchen lässt.]]></description>
+      <description><![CDATA[In einem offenen Brief an den 120. US-Kongress schlägt Bill Gates sieben KI-Schritte für die ersten 100 Tage vor, von Sicherheitstests bis zum Jugendschutz.]]></description>
     </item>
     <item>
-      <title>Mistral bringt mit Crashtral seine erste Physik-KI für Auto-Crashtests</title>
-      <link>https://www.all-ai.de/news/news26top/mistral-crash-crashtral-ki</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mistral-crash-crashtral-ki</guid>
-      <pubDate>Thu, 03 Dec 2026 15:05:40 GMT</pubDate>
+      <title>Google bringt MedGemma 2 für den Offline-Einsatz in Kliniken</title>
+      <link>https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</guid>
+      <pubDate>Fri, 04 Dec 2026 07:53:56 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mit Crashtral bringt Mistral seine erste Physik-KI für Auto-Crashtests. Das Modell berechnet Frontalaufprälle in Sekunden und erscheint 2027 als Open Weights.]]></description>
+      <description><![CDATA[Google veröffentlicht MedGemma 2 auf Basis von Gemma 4. Das offene KI-Modell liest Patientenakten per FHIR aus, zitiert Leitlinien und läuft komplett offline.]]></description>
     </item>
     <item>
-      <title>Warum eine KI-Warnung der US-Behörden den Bitcoin-Kurs drückt</title>
-      <link>https://www.all-ai.de/news/news26top/bitcoin-ki-warnung-kurs</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/bitcoin-ki-warnung-kurs</guid>
-      <pubDate>Thu, 03 Dec 2026 10:33:00 GMT</pubDate>
+      <title>Nvidia-Chef Jensen Huang: Zwölf Stunden Verhör und null Glaubwürdigkeit</title>
+      <link>https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</guid>
+      <pubDate>Fri, 04 Dec 2026 07:40:20 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Bitcoin fällt wieder auf 51.000€ wie im März 2021. Neue KI-Fortschritte bei der Kryptoanalyse, ETF-Abflüsse und US-Zinsängste setzen den Kurs unter Druck.]]></description>
+      <description><![CDATA[Chip-Schmuggel nach China, eine verheimlichte Affäre und 25 Millionen Dollar für das Weiße Haus: Alle wichtigen Fakten zu Jensen Huangs Anhörungen im US-Kongress.]]></description>
     </item>
     <item>
-      <title>Chinas Zentralbank warnt vor KI-Schulden und Schattenbanken</title>
-      <link>https://www.all-ai.de/news/news26/china-bank-warnung</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/china-bank-warnung</guid>
-      <pubDate>Thu, 03 Dec 2026 10:03:10 GMT</pubDate>
+      <title>Qwen4-35B-A3B schlägt dreimal größere KI-Modelle auf einer Grafikkarte</title>
+      <link>https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</guid>
+      <pubDate>Fri, 04 Dec 2026 07:15:01 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Chinas Zentralbankchef Pan Gongsheng warnt vor riskanten KI-Krediten über Schattenbanken und erklärt, warum der KI-Boom die Geldpolitik erschwert.]]></description>
+      <description><![CDATA[Alibaba veröffentlicht Qwen4-35B-A3B unter Apache 2.0. Das multimodale Open-Weight-Modell bietet 1 Million Tokens Kontext, läuft auf einer GPU und schlägt größere Konkurrenten.]]></description>
     </item>
     <item>
-      <title>Drei KI-Agenten reden 1.000 Runden miteinander und landen beim Durchschnitt der Durchschnitte</title>
-      <link>https://www.all-ai.de/news/beitrage2026/ki-agenten-schleife-studie-nature</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-agenten-schleife-studie-nature</guid>
-      <pubDate>Thu, 03 Dec 2026 09:43:14 GMT</pubDate>
+      <title>Anthropic steigt per Schnellverfahren in den Nasdaq-100 auf</title>
+      <link>https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</guid>
+      <pubDate>Fri, 04 Dec 2026 06:57:46 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Eine Nature-Studie lässt drei KI-Agenten bis zu 1.000 Runden frei reden. Alle 13 Versuche, den drohenden Ideen-Kollaps zu stoppen, scheitern.]]></description>
-    </item>
-    <item>
-      <title>Warum acht Tech-Rivalen gemeinsam die Internet-Verschlüsselung umbauen wollen</title>
-      <link>https://www.all-ai.de/news/news26top/tech-internet-verschluesselung-umbau</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/tech-internet-verschluesselung-umbau</guid>
-      <pubDate>Thu, 03 Dec 2026 09:25:18 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Acht Tech-Konzerne von OpenAI bis Apple fordern nach einer US-Warnung schnellere Post-Quanten-Verschlüsselung. Worum es geht und warum Rivalen hier vereint sind.]]></description>
-    </item>
-    <item>
-      <title>OpenAI und SpaceX einigen sich über Modelle für Grok-Build</title>
-      <link>https://www.all-ai.de/news/news26/openai-spacex-grok-editor</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-spacex-grok-editor</guid>
-      <pubDate>Thu, 03 Dec 2026 09:16:17 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Kehrtwende nach dem Cursor-Streit: OpenAI und SpaceX schließen eine neue Vereinbarung. Alle Modelle inklusive Astra bleiben dauerhaft in Build verfügbar.]]></description>
+      <description><![CDATA[Das KI-Unternehmen Anthropic rückt am 21. Dezember per »Fast Entry«-Regel in den Nasdaq-100 auf. Damit wird die Aktie Teil von über 200 Indexprodukten.]]></description>
     </item>
   </channel>
 </rss>
