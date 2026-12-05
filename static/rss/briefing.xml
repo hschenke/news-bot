@@ -5,35 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:03:08 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:34:09 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Berlin] Gesellschaften planen Milliarden-Investitionen, beziffern Rückstand aber nicht</title>
-      <link>https://marzahn-hellersdorf.com/sanierungsstau-bei-berlins-landeswohnungen-gesellschaften-planen-milliarden-investitionen-beziffern-rueckstand-aber-nicht/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17421061231386152241</guid>
-      <pubDate>Fri, 04 Dec 2026 22:13:10 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Berlins landeseigene Wohnungsgesellschaften planen milliardenschwere Investitionen in die Sanierung ihres Bestands, nennen aber keine konkrete Summe für den bestehenden Sanierungsstau.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Eishockey: Eisbären verlieren in Nürnberg und bangen um Ronning</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-nuernberg-ice-tigers-eisbaeren-berlin.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-nuernberg-ice-tigers-eisbaeren-berlin.html</guid>
-      <pubDate>Fri, 04 Dec 2026 21:25:37 +0000</pubDate>
+      <title>[Berlin] Bundesliga live: Stoppt Union gegen den HSV die Negativserie?</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-1-fc-union-hamburger-sv-hsv-audio-stream-liveticker-spielbericht.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-1-fc-union-hamburger-sv-hsv-audio-stream-liveticker-spielbericht.html</guid>
+      <pubDate>Sat, 05 Dec 2026 14:25:02 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Eisbären Berlin unterlagen den Nürnberg Ice Tigers in der DEL und müssen um den verletzten Stürmer Marcel Ronning bangen.</p>]]></description>
+      <description><![CDATA[<p>Der 1. FC Union empfängt bei der Premiere von Trainer Thorup den Hamburger SV, einen direkten Konkurrenten im Kampf um den Klassenerhalt. Im Audiostream und Liveticker kann verfolgt werden, ob den Köpenickern ihr erster Sieg seit Mitte Oktober gelingt.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Cottbus zeigt Comeback-Qualitäten und bezwingt Osnabrück</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-2-liga-fc-energie-cottbus-vfl-osnabrueck-audiostream-liveticker-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-2-liga-fc-energie-cottbus-vfl-osnabrueck-audiostream-liveticker-spielbericht.html</guid>
-      <pubDate>Fri, 04 Dec 2026 20:56:42 +0000</pubDate>
+      <title>[Berlin] Sechsmal "Jabadabadu": So brachte Leitl seine Spieler zum Lachen</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-leitl-wagner-bayern-vorbericht.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-leitl-wagner-bayern-vorbericht.html</guid>
+      <pubDate>Fri, 04 Dec 2026 14:56:08 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Energie Cottbus gewann das Aufsteigerduell in der 2. Bundesliga gegen den VfL Osnabrück mit 2:1 und verließ damit den letzten Tabellenplatz.</p>]]></description>
+      <description><![CDATA[<p>Hertha-Trainer Stefan Leitl ließ vor dem Zweitliga-Spiel in Hannover die Bayern-Torhymne sechsmal laufen, um die 1:6-Pokalpleite in München aufzuarbeiten. Der unkonventionelle Kniff soll das Team vor dem Duell beim Tabellenachten lockern.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] 10-Minuten-Takt für die TRAM in Mahlsdorf: Planunterlagen liegen aus</title>
@@ -42,16 +33,25 @@
       <pubDate>Fri, 04 Dec 2026 15:17:12 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Die BVG plant den zweigleisigen Ausbau der Straßenbahn durch den Ortskern Mahlsdorf entlang der Hönower Straße und des Hultschiner Damms für einen 10-Minuten-Takt.</p>]]></description>
+      <description><![CDATA[<p>Die BVG plant den zweigleisigen Ausbau der Straßenbahn durch den Ortskern Mahlsdorf entlang der Hönower Straße und des Hultschiner Damms. Die Planunterlagen liegen nun öffentlich aus.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Zigarettenautomat gesprengt und geplündert</title>
-      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1747791.php</link>
-      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1747791.php</guid>
-      <pubDate>Fri, 04 Dec 2026 10:29:55 +0000</pubDate>
+      <title>[Berlin] Cottbus schlägt Osnabrück: Energie versteht den Abstiegskampf</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</guid>
+      <pubDate>Sat, 05 Dec 2026 10:10:00 +0000</pubDate>
       <category>Berlin</category>
-      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
-      <description><![CDATA[<p>In Hellersdorf wurde in der Nacht ein Zigarettenautomat in der Riesaer Straße gesprengt; Zeugen beobachteten, wie Täter Zigarettenschachteln aus dem beschädigten Automaten entnahmen.</p>]]></description>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Nach acht Spielen ohne Sieg hat der FC Energie Cottbus in der 2. Bundesliga wieder gewonnen. Beim 2:1 gegen den VfL Osnabrück drehte die Mannschaft von Trainer Claus-Dieter Wollitz erstmals in dieser Saison einen Rückstand.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Eishockey: Eisbären verlieren in Nürnberg und bangen um Ronning</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-nuernberg-ice-tigers-eisbaeren-berlin.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-nuernberg-ice-tigers-eisbaeren-berlin.html</guid>
+      <pubDate>Fri, 04 Dec 2026 21:25:37 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Die Eisbären Berlin unterlagen den Nürnberg Ice Tigers in der DEL. Zudem muss das Team um den verletzten Stürmer Ty Ronning bangen, der sich im Spiel verletzte.</p>]]></description>
     </item>
     <item>
       <title>[Fun] Drei Pfarrer am Himmelstor. Sagt Petrus:</title>
@@ -63,22 +63,31 @@
       <description><![CDATA[<p>Drei Pfarrer am Himmelstor. Sagt Petrus: "Nur weil ihr Pfarrer seid, kann ich euch nicht einfach so reinlassen. Nennt mir erst eure Sünden." Der erste Pfarrer: "Na ja, ich habe meine Haushälterin durchs Schlüsselloch beim Anziehen beobachtet." Petrus: "O.k., komm rein!" Der zweite: "Ich habe meiner Putzfrau an den Busen und Po gefasst." Petrus: "Na ja, komm rein." Der dritte: "Ich habe beim ALDI einer Angestellten, die auf der Leiter stand, unter den Rock geschaut, und weil sie kein Höschen anhatte, hab ich sie dort einmal gestreichelt." Petrus: "Tut mit leid, in dem Fall können wir dich hier nicht reinlassen." Der dritte resigniert: "Das habe ich mir schon gedacht, bei ALDI lassen sie mich auch nicht mehr rein."</p>]]></description>
     </item>
     <item>
+      <title>[Fußball] "Schönfärberei war bei Hertha oft der Anfang vom Ende aller hochfliegenden Pläne"</title>
+      <link>https://www.morgenpost.de/berlin/article413847599/schoenfaerberei-war-bei-hertha-oft-der-anfang-vom-ende-aller-hochfliegenden-plaene.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17119215570627556495</guid>
+      <pubDate>Sat, 05 Dec 2026 06:37:31 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Leserbriefe an die Berliner Morgenpost thematisieren die Pokalpleite von Hertha BSC beim FC Bayern München und warnen vor verfrühter Euphorie trotz Tabellenführung in der 2. Bundesliga.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Hannover 96 vs. Hertha BSC: 2. Bundesliga heute live im TV sehen</title>
+      <link>https://berlin.t-online.de/region/berlin/id_101557274/hannover-96-vs-hertha-bsc-2-bundesliga-heute-live-im-tv-sehen.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6735497512289634297</guid>
+      <pubDate>Sat, 05 Dec 2026 06:23:23 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha BSC tritt als Tabellenführer der 2. Bundesliga am Samstagabend (20.30 Uhr) bei Hannover 96 an. Die Partie wird live bei RTL übertragen.</p>]]></description>
+    </item>
+    <item>
       <title>[Fußball] Fußball: Union-Premiere für Trainer Thorup - Hertha bei 96 gefordert</title>
       <link>https://www.zeit.de/news/2026-12/05/union-premiere-fuer-trainer-thorup-hertha-bei-96-gefordert</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15528485686329025287</guid>
       <pubDate>Sat, 05 Dec 2026 02:37:58 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC tritt als Tabellenführer der 2. Bundesliga beim formstarken Hannover 96 an und will die Serie von fünf Siegen in Folge fortsetzen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Hertha BSC: Mit FC Bayern-Hymne gegen Pokal-Enttäuschung</title>
-      <link>https://www.ligaportal.at/international/2-deutsche-bundesliga/96048-hertha-mit-bayern-hymne-gegen-pokal-enttaeuschung</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9254171799726731845</guid>
-      <pubDate>Sat, 05 Dec 2026 02:09:49 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Trainer Stefan Leitl ließ die Bayern-Torhymne "Stern des Südens" nach der 1:6-Pokalniederlage sechsmal in der Kabine spielen, um die Mannschaft wieder aufzubauen.</p>]]></description>
+      <description><![CDATA[<p>Hertha BSC will in Hannover seinen Vorsprung an der Tabellenspitze der 2. Bundesliga verteidigen. Parallel feiert der 1. FC Union Berlin die Premiere von Neu-Trainer Thorup gegen den HSV.</p>]]></description>
     </item>
     <item>
       <title>[Fußball] Sechsmal die Bayern-Torhymne: Leitls besonderer Kabinen-Kniff</title>
@@ -87,7 +96,7 @@
       <pubDate>Fri, 04 Dec 2026 20:55:23 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha-Coach Stefan Leitl nutzte die FC-Bayern-Hymne als unkonventionelle Methode, um die 1:6-Pokalpleite mental zu verarbeiten und das Team für das Ligaspiel in Hannover einzustellen.</p>]]></description>
+      <description><![CDATA[<p>Hertha-Trainer Stefan Leitl ließ vor dem Abschlusstraining für das Spiel in Hannover die FC-Bayern-Torhymne "Stern des Südens" sechsmal abspielen, um die 1:6-Pokalniederlage mental zu verarbeiten.</p>]]></description>
     </item>
     <item>
       <title>[Fußball] Das Knie! Dieser Stürmer von Hertha BSC fehlt bis auf Weiteres</title>
@@ -96,79 +105,79 @@
       <pubDate>Fri, 04 Dec 2026 17:04:07 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Stürmer Luca Schuler erlitt eine Knieverletzung und fällt für Hertha BSC bis auf Weiteres aus; der Verein spricht von einem "etwas längeren Ausfall".</p>]]></description>
+      <description><![CDATA[<p>Hertha BSC muss auf Stürmer Luca Schuler verzichten, der sich eine Knieverletzung zugezogen hat. Der Ausfall wird als "sicherlich etwas längerer Ausfall" eingeschätzt.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Cottbus gewinnt Aufsteigerduell gegen Osnabrück – Stille Nullnummer in Bielefeld</title>
-      <link>https://www.transfermarkt.de/cottbus-gewinnt-aufsteigerduell-gegen-osnabruck-stille-nullnummer-in-bielefeld/view/news/491790</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/cottbus-gewinnt-aufsteigerduell-gegen-osnabruck-stille-nullnummer-in-bielefeld/view/news/491790</guid>
-      <pubDate>Fri, 04 Dec 2026 19:37:24 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Energie Cottbus besiegte den VfL Osnabrück mit 2:1 und gab die Rote Laterne in der 2. Bundesliga ab; Arminia Bielefeld und Preußen Münster trennten sich 0:0.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Icewind Dale mit 25: Wie Interplays fokussierter Dungeon-Crawler zum Geheimtipp der Infinity Engine wurde</title>
-      <link>https://news.lavx.hu/de/article/icewind-dale-mit-25-wie-interplays-fokussierter-dungeon-crawler-zum-geheimtipp-der-infinity-engine-wurde</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2776411261482561266</guid>
-      <pubDate>Fri, 04 Dec 2026 21:42:04 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Zum 25. Jubiläum wird Icewind Dale als fokussierter, in nur zehn Monaten entwickelter Dungeon-Crawler gewürdigt, der sich zum Kulttitel der Infinity Engine entwickelte.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] New Diablo Mod Lets You Play in First-Person</title>
-      <link>https://opencritic.com/news/40843/new-diablo-mod-lets-you-play-in-first-person</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15853484592283910848</guid>
-      <pubDate>Fri, 04 Dec 2026 21:11:07 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Ein Modder-Team hat den klassischen Diablo 1 auf der DevilutionX-Engine in eine First-Person-Perspektive versetzt und plant bald einen öffentlichen Release.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Magic the Gathering hat eine eigene Manga-Reihe, die garantiert nicht das ist, was ihr erwartet</title>
-      <link>https://www.gamepro.de/artikel/manga-reihe-magic-the-gathering-romance,3458850.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4799867941300803601</guid>
-      <pubDate>Fri, 04 Dec 2026 20:34:23 +0000</pubDate>
+      <title>[Games] Neuer Trailer zum Remake von Heroes of Might and Magic 3 stellt die Fraktion Castle vor</title>
+      <link>https://de.vgtimes.com/gaming-news/176820-heroes-of-might-and-magic-iii-remake-trailer-puts-the-castle-faction-in-focus.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3273197116098130701</guid>
+      <pubDate>Fri, 04 Dec 2026 21:35:34 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Der offizielle Magic-Manga entpuppt sich überraschend als Highschool-RomCom statt der erwarteten Fantasy-Epos um Magie und Kreaturen.</p>]]></description>
+      <description><![CDATA[<p>Ubisoft veröffentlichte einen neuen Trailer zum Remake von Heroes of Might and Magic 3, der die Castle-Fraktion (Schloss) als eine der acht spielbaren Fraktionen detailliert vorstellt.</p>]]></description>
     </item>
     <item>
-      <title>[Games] VtM - Eternal Whispers - Preview @ IGN</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60696</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60696</guid>
-      <pubDate>Fri, 04 Dec 2026 19:57:45 +0000</pubDate>
+      <title>[Games] The Expanse: Osiris Reborn - Combat Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60702</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60702</guid>
+      <pubDate>Sat, 05 Dec 2026 12:26:37 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>IGN hat Vampire: The Masquerade - Eternal Whispers getestet, ein Disco Elysium-inspiriertes RPG mit Vampir-Thematik.</p>]]></description>
+      <description><![CDATA[<p>Ein neuer Combat-Trailer zum RPG "The Expanse: Osiris Reborn" wurde im Rahmen der PC Gaming Show: Most Wanted 2026 veröffentlicht und zeigt das Kampfsystem des Spiels.</p>]]></description>
     </item>
     <item>
-      <title>[Games] Dinghai: The Ocean Pillar - Released</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60695</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60695</guid>
-      <pubDate>Fri, 04 Dec 2026 18:18:40 +0000</pubDate>
+      <title>[Games] Swords of the Savage Coast - Announced for November 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</guid>
+      <pubDate>Sat, 05 Dec 2026 12:23:07 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das Action-RPG-Roguelike Dinghai: The Ocean Pillar, basierend auf dem Klassiker "Classic of Mountains and Seas", wurde veröffentlicht.</p>]]></description>
+      <description><![CDATA[<p>Das isometrische CRPG "Swords of the Savage Coast" wurde für November 2027 angekündigt. Spieler schlüpfen in die Rolle eines gefürchteten Kapitäns in einer brutalen Bronzezeit-Welt.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195652</guid>
-      <pubDate>Sat, 05 Dec 2026 01:29:08 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Nvidia verzögert seinen Quartalsbericht und macht in der SEC-Einreichung "material weaknesses in internal controls" sowie den "tone at the top" für die Verzögerung verantwortlich.</p>]]></description>
+      <title>[Games] Silver Palace - Version 1.0 Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</guid>
+      <pubDate>Sat, 05 Dec 2026 12:02:43 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das RPG "Silver Palace" wird am 14. Dezember 2026 in Version 1.0 erscheinen. Der Release-Trailer "Burned to Cinders" wurde veröffentlicht.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] OpenAI's annualized revenue reportedly hovers at $50B</title>
-      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195443</guid>
-      <pubDate>Sat, 05 Dec 2026 00:14:47 +0000</pubDate>
+      <title>[Games] Diablo 1 first-person mod is now complete and a public release is coming soon</title>
+      <link>https://www.tweaktown.com/news/115102/diablo-1-first-person-mod-is-now-complete-and-a-public-release-is-coming-soon/index.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2625233013467474552</guid>
+      <pubDate>Fri, 04 Dec 2026 15:10:17 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Modder Drelvak hat Diablo 1 auf dem DevilutionX-Framework vollständig in einen First-Person-Dungeon-Crawler verwandelt. Eine öffentliche Veröffentlichung steht kurz bevor.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
+      <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</guid>
+      <pubDate>Sat, 05 Dec 2026 14:10:31 +0000</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>OpenAI soll einen annualisierten Umsatz von rund 50 Milliarden Dollar erreichen; das Wachstum stagnierte zuletzt aufgrund von Abrechnungsproblemen mit zwei neuen Frontier-Modellen.</p>]]></description>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>MI6-Chefin Blaise Metreweli warnte in Doha vor sich selbst verbessernden KI-Modellen und forderte verpflichtende Tests vor jedem Release sowie Krisen-Hotlines mit China.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Geheimprotokoll der Anhörung: 260 Erinnerungslücken von Nvidia-Chef Jensen Huang</title>
+      <link>https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</guid>
+      <pubDate>Sat, 05 Dec 2026 10:36:28 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Das freigegebene 253-Seiten-Protokoll der Kongress-Anhörung zeigt 260 Erinnerungslücken von Nvidia-Chef Jensen Huang sowie neue Details zu Geräten, Chats und der Blackwell-Architektur.</p>]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
+      <link>https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</guid>
+      <pubDate>Sat, 05 Dec 2026 10:15:00 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Nvidia verpasst erstmals seit 20 Jahren die Frist für seinen Quartalsbericht. Interne Kontrollschwächen und Prüfungen an der Spitze drücken die Aktie um 8%.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
@@ -177,7 +186,7 @@
       <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>TSMC investiert zusätzliche 100 Milliarden Dollar in seine Chipfabrik in Arizona, um der enormen globalen Nachfrage nach Halbleitern gerecht zu werden.</p>]]></description>
+      <description><![CDATA[<p>TSMC investiert weitere 100 Milliarden US-Dollar in seine neue Chipfabrik in Arizona, um der enormen globalen Nachfrage nach Halbleitern gerecht zu werden.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Deutsches KI-Unternehmen baut mit FLUNG 8B ein völlig anderes Sprachmodell</title>
@@ -186,16 +195,7 @@
       <pubDate>Fri, 04 Dec 2026 19:54:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Black Forest Labs veröffentlichte FLUNG 8B, ein deutsches Sprachmodell basierend auf Bild-KI-Technik, das Textblöcke aus Rauschen formt und deutlich schneller generiert.</p>]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Qwen4-35B-A3B schlägt dreimal größere KI-Modelle auf einer Grafikkarte</title>
-      <link>https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</guid>
-      <pubDate>Fri, 04 Dec 2026 07:15:01 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Alibaba veröffentlichte Qwen4-35B-A3B unter Apache 2.0; das multimodale Open-Weight-Modell mit 1 Million Tokens Kontext läuft auf einer GPU und übertrifft größere Konkurrenten.</p>]]></description>
+      <description><![CDATA[<p>Black Forest Labs veröffentlichte mit FLUNG 8B ein deutsches Sprachmodell auf Basis von Bild-KI-Technik. Es formt ganze Textblöcke aus Rauschen und schreibt deutlich schneller als herkömmliche Modelle.</p>]]></description>
     </item>
   </channel>
 </rss>

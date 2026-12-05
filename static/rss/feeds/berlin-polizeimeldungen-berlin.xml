@@ -5,17 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=Polizeimeldungen+Berlin</link>
     <description>RSS-Feed für die Quelle 'Polizeimeldungen Berlin' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-polizeimeldungen-berlin.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Zigarettenautomat gesprengt und geplündert</title>
-      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1747791.php</link>
-      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1747791.php</guid>
-      <pubDate>Fri, 04 Dec 2026 10:29:55 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
-      <description><![CDATA[📍 **Marzahn-Hellersdorf** – In der vergangenen Nacht ist in Hellersdorf ein Zigarettenautomat aufgesprengt worden. Mehrere Zeuginnen und Zeugen in der Riesaer Straße wurden gegen 0:30 Uhr durch einen lauten Knall aus dem Schlaf gerissen und beobachteten anschließend, wie Zigarettenschachteln aus dem beschädigten Automaten g...]]></description>
-    </item>
+
   </channel>
 </rss>

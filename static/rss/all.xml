@@ -5,9 +5,387 @@
     <link>https://holli-news-bot.streamlit.app</link>
     <description>Alle aggregierten Nachrichten aus sämtlichen Kategorien und Quellen im News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/all.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Berlin] Bundesliga live: Stoppt Union gegen den HSV die Negativserie?</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-1-fc-union-hamburger-sv-hsv-audio-stream-liveticker-spielbericht.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-1-fc-union-hamburger-sv-hsv-audio-stream-liveticker-spielbericht.html</guid>
+      <pubDate>Sat, 05 Dec 2026 14:25:02 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[Der 1. FC Union empfängt bei der Premiere von Trainer Thorup den Hamburger SV, einen direkten Konkurrenten im Kampf um den Klassenerhalt. Im Audiostream und Liveticker können Sie verfolgen, ob den Köpenickern ihr erster Sieg seit Mitte Oktober gelingt.]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Fanprotest bei Manchester United eskaliert: Mannschaftsbus blockiert</title>
+      <link>https://www.transfermarkt.de/fanprotest-bei-man-united-eskaliert-spieler-in-carrington-eingeschlossen-berrada-soll-gehen/view/news/491813</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/fanprotest-bei-man-united-eskaliert-spieler-in-carrington-eingeschlossen-berrada-soll-gehen/view/news/491813</guid>
+      <pubDate>Sat, 05 Dec 2026 14:11:17 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Die Proteste der Fans bei Manchester United haben eine neue Eskalationsstufe erreicht. Am Samstagmittag hinderten Dutzende Anhänger das Team der Red Devils an der Abfahrt zum Heimspiel gegen...]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
+      <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</guid>
+      <pubDate>Sat, 05 Dec 2026 14:10:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[MI6-Chefin Blaise Metreweli warnt in Doha vor sich selbst verbessernden KI-Modellen, fordert Pflicht-Tests vor jedem Release und Krisen-Hotlines mit China.]]></description>
+    </item>
+    <item>
+      <title>[Fußball] 2. Bundesliga: Holstein Kiel bringt KSC-Coach Senft in Bedrängnis – Bochum gewinnt in Nürnberg</title>
+      <link>https://www.transfermarkt.de/perfekte-kieler-woche-bringt-ksc-coach-senft-in-bedrangnis-bochum-gewinnt-3-1-in-nurnberg/view/news/491812</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/perfekte-kieler-woche-bringt-ksc-coach-senft-in-bedrangnis-bochum-gewinnt-3-1-in-nurnberg/view/news/491812</guid>
+      <pubDate>Sat, 05 Dec 2026 13:57:17 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Holstein Kiel befindet sich unter dem neuen Trainer Mitch Kniat weiter im Aufwind. Nach dem Heimsieg gegen den 1.FC Kaiserslautern (3:0) und dem Pokal-Coup gegen den 1. FC Köln (5:2) gewannen...]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Website where an animated cat generates your password</title>
+      <link>https://www.catpassword.com</link>
+      <guid isPermaLink="false">https://www.catpassword.com</guid>
+      <pubDate>Sat, 05 Dec 2026 13:49:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Why not rewrite ESLint in Rust?</title>
+      <link>https://github.com/eslint/eslint/discussions/21626</link>
+      <guid isPermaLink="false">https://github.com/eslint/eslint/discussions/21626</guid>
+      <pubDate>Sat, 05 Dec 2026 13:19:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] EmuStudio 0.50 – write and debug code on vintage computers</title>
+      <link>https://www.emustudio.net/</link>
+      <guid isPermaLink="false">https://www.emustudio.net/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:07:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] OpenSSH: "switch default key type generated to ECDSA NISTP384"</title>
+      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
+      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
+      <pubDate>Sat, 05 Dec 2026 12:51:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Show HN: Post-quantum secure boot for the ESP32 and Pico 2</title>
+      <link>https://github.com/microtun/microtun-boot</link>
+      <guid isPermaLink="false">https://github.com/microtun/microtun-boot</guid>
+      <pubDate>Sat, 05 Dec 2026 12:50:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] OpenEMR Electronic Health Record Platform Under Siege</title>
+      <link>https://www.vulncheck.com/blog/openemr-under-siege</link>
+      <guid isPermaLink="false">https://www.vulncheck.com/blog/openemr-under-siege</guid>
+      <pubDate>Sat, 05 Dec 2026 12:37:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Games] The Expanse: Osiris Reborn - Combat Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60702</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60702</guid>
+      <pubDate>Sat, 05 Dec 2026 12:26:37 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Learn more about the combat of The Expanse: Osiris Reborn: The Expanse Osiris Reborn combat trailer – PC Gaming Show: Most Wanted 2026]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Drop the FFN – A Column Attention Transformer for TinyStories</title>
+      <link>https://github.com/jiaminres/drop-the-ffn</link>
+      <guid isPermaLink="false">https://github.com/jiaminres/drop-the-ffn</guid>
+      <pubDate>Sat, 05 Dec 2026 12:25:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Games] Swords of the Savage Coast - Announced for November 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</guid>
+      <pubDate>Sat, 05 Dec 2026 12:23:07 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The isometric RPG Swords of the Savage Coast has been announced for November 2027: Swords of the Savage Coast Trailer - A Bronze Age CRPG Become a feared captain in a brutal isometric CRPG set upon the Savage Coast - a world of blood-soaked seas, decaying empires, and ancient horrors buried beneath myth....]]></description>
+    </item>
+    <item>
+      <title>[Games] Silver Palace - Version 1.0 Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</guid>
+      <pubDate>Sat, 05 Dec 2026 12:02:43 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Silver Palace will be released on December 14: Silver Palace | Version 1.0 Trailer - Burned to Cinders]]></description>
+    </item>
+    <item>
+      <title>[Games] Solasta II - Preview @ MG</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60699</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60699</guid>
+      <pubDate>Sat, 05 Dec 2026 11:59:38 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Mortismal Gaming checked out Solasta II: Solasta 2 - Update 2 Delayed But Bringing New Races, Level Cap & Content]]></description>
+    </item>
+    <item>
+      <title>[Games] Fate/EXTRA Record - Demo on December 18</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60698</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60698</guid>
+      <pubDate>Sat, 05 Dec 2026 11:57:17 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[PC Gamer reports that a demo for Fate/EXTRA Record will be available on December 18: Fate/Extra Record demo release date trailer]]></description>
+    </item>
+    <item>
+      <title>[Fußball] RB Leipzig will wieder eine 2. Mannschaft: „Übergang in den Männerfußball verbessern“</title>
+      <link>https://www.transfermarkt.de/rb-leipzig-will-wieder-eine-2-mannschaft-ubergang-in-den-mannerfussball-verbessern-quot-/view/news/491810</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/rb-leipzig-will-wieder-eine-2-mannschaft-ubergang-in-den-mannerfussball-verbessern-quot-/view/news/491810</guid>
+      <pubDate>Sat, 05 Dec 2026 11:35:50 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Bundesligist RB Leipzig will erstmals seit 2017 wieder eine zweite Mannschaft an den Start schicken. Damit soll der „Übergang vom Nachwuchs- in den Männerfußball“...]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] I'm Done Playing with My Python</title>
+      <link>https://grandimam.net/posts/i-m-done-playing-with-my-python/</link>
+      <guid isPermaLink="false">https://grandimam.net/posts/i-m-done-playing-with-my-python/</guid>
+      <pubDate>Sat, 05 Dec 2026 11:21:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Newcastle United verlängert mit Kapitän Burn – Auch unter Jaissle gesetzt</title>
+      <link>https://www.transfermarkt.de/newcastle-united-verlangert-mit-kapitan-burn-auch-unter-jaissle-gesetzt/view/news/491809</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/newcastle-united-verlangert-mit-kapitan-burn-auch-unter-jaissle-gesetzt/view/news/491809</guid>
+      <pubDate>Sat, 05 Dec 2026 11:04:45 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Dan Burn hat seinen auslaufenden Vertrag bei Newcastle United bis 2028 verlängert. Die Magpies bestätigten die Unterschrift ihres Kapitäns unter das neue Arbeitspapier am Samstag....]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <guid isPermaLink="false">https://blog.euhe.eu/posts/second-hand-router-backdoor/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:43:18 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Attention Costs $100k</title>
+      <link>https://tornikeo.com/your-attention-costs-100k/</link>
+      <guid isPermaLink="false">https://tornikeo.com/your-attention-costs-100k/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:41:53 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Geheimprotokoll der Anhörung: 260 Erinnerungslücken von Nvidia-Chef Jensen Huang</title>
+      <link>https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</guid>
+      <pubDate>Sat, 05 Dec 2026 10:36:28 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Das freigegebene 253-Seiten-Protokoll der Kongress-Anhörung zeigt 260 Erinnerungslücken von Nvidia-Chef Jensen Huang sowie neue Details zu Geräten, Chats und Blackwell.]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Endrick will zu AC Milan – Real Madrid erteilt Wechselverbot</title>
+      <link>https://www.transfermarkt.de/endrick-will-zu-milan-real-erteilt-wechselverbot-trotz-stammplatz-auf-der-bank/view/news/491807</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/endrick-will-zu-milan-real-erteilt-wechselverbot-trotz-stammplatz-auf-der-bank/view/news/491807</guid>
+      <pubDate>Sat, 05 Dec 2026 10:19:27 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[José Mourinho hat seit seiner Rückkehr zu Real Madrid stets betont, dass Sturm-Youngster Endrick nicht abgegeben werden soll. Dabei setzt der Portugiese höchstens sporadisch auf...]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
+      <link>https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</guid>
+      <pubDate>Sat, 05 Dec 2026 10:15:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Nvidia verpasst erstmals seit 20 Jahren die Frist für seinen Quartalsbericht. Interne Kontrollschwächen und Prüfungen an der Spitze drücken die Aktie um 8%.]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Cottbus schlägt Osnabrück: Energie versteht den Abstiegskampf</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</guid>
+      <pubDate>Sat, 05 Dec 2026 10:10:00 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[Nach acht Spielen ohne Sieg hat der FC Energie Cottbus wieder eine Partie in der 2. Bundesliga gewonnen. Beim 2:1 gegen den VfL Osnabrück drehte die Mannschaft von Trainer Claus-Dieter Wollitz erstmals in dieser Saison einen Rückstand.]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] YouTube streicht teilweise Monetarisierung für KI-Songs und schützt Singstimmen</title>
+      <link>https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</guid>
+      <pubDate>Sat, 05 Dec 2026 09:56:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[YouTube schließt rein KI-generierte Songs von Abo-Auszahlungen aus und startet eine automatische Erkennung für geklonte Singstimmen auf YouTube Music.]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Google Antigravity Update bringt Browser Use in die Cloud</title>
+      <link>https://www.all-ai.de/news/news26/google-antigravity-update-12</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-antigravity-update-12</guid>
+      <pubDate>Sat, 05 Dec 2026 09:17:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google rüstet Antigravity v2.38.0 auf: Remote Agents beherrschen jetzt Browser Use mit Live-Stream, Schwärme und eigene API-Keys. Alle Details zum Tempo-Schub.]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Emotionaler Ulreich: „Wer meine Geschichte kennt“ – Eberl stellt sich vor Karl</title>
+      <link>https://www.transfermarkt.de/emotionaler-ulreich-wer-meine-geschichte-kennt-quot-eberl-stellt-sich-vor-karl/view/news/491805</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/emotionaler-ulreich-wer-meine-geschichte-kennt-quot-eberl-stellt-sich-vor-karl/view/news/491805</guid>
+      <pubDate>Sat, 05 Dec 2026 09:12:40 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Es war ein großer Fußball-Abend für Sven Ulreich – und ein besonders emotionaler dazu. Nach der Glanzleistung beim zähen 1:0 des FC Bayern München gegen den SC...]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] MiniMax M4 springt auf 47 Punkte und übernimmt die chinesische Spitze</title>
+      <link>https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</guid>
+      <pubDate>Sat, 05 Dec 2026 09:04:22 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[MiniMax M4 springt im Artificial Analysis Index auf 47 Punkte, überholt GLM-5.4 und schlägt Kimi K3.1 Pro beim Preis pro Aufgabe deutlich.]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Autonomer Fahrrad-Roboter rast über Mountainbike-Trail</title>
+      <link>https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</guid>
+      <pubDate>Sat, 05 Dec 2026 08:49:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ein Fahrrad-Roboter des RAI Institute und der ETH Zürich rast autonom mit über 18 km/h über den Allmend Trail. Wie das Zweirad ohne Fernsteuerung Balance hält.]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Tornike Kvaratskhelia: Warum der FC Bayern den Bruder vom PSG-Star will</title>
+      <link>https://www.transfermarkt.de/tornike-kvaratskhelia-auf-den-spuren-seines-bruders-im-bayern-fokus-und-unter-druck/view/news/491375</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/tornike-kvaratskhelia-auf-den-spuren-seines-bruders-im-bayern-fokus-und-unter-druck/view/news/491375</guid>
+      <pubDate>Sat, 05 Dec 2026 08:45:00 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Er könne eines Tages ein noch besserer Fußballer werden als er selbst, sagte Khvicha Kvaratskhelia (25) zuletzt über seinen jüngeren Bruder Tornike. Die ohnehin schon...]]></description>
+    </item>
+    <item>
+      <title>[Games] Symphony of War II: Dominion - Preview</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60697</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60697</guid>
+      <pubDate>Sat, 05 Dec 2026 08:25:26 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[TitaniumLegman checked out the upcoming Symphony of War II: Dominion: Symphony of War 2: Dominion IS COMING | Reveal Trailer Breakdown]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] California to require businesses to provide customers with human support</title>
+      <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
+      <guid isPermaLink="false">https://calmatters.digitaldemocracy.org/bills/b-29278</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:58 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] Google Play Integrity locks out alternative operating systems</title>
+      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
+      <guid isPermaLink="false">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</guid>
+      <pubDate>Sat, 05 Dec 2026 06:44:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Fußball] „Schönfärberei war bei Hertha oft der Anfang vom Ende aller hochfliegenden Pläne“</title>
+      <link>https://www.morgenpost.de/berlin/article413847599/schoenfaerberei-war-bei-hertha-oft-der-anfang-vom-ende-aller-hochfliegenden-plaene.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17119215570627556495</guid>
+      <pubDate>Sat, 05 Dec 2026 06:37:31 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Leserbriefe an die Berliner Morgenpost: Eine Auswahl von Zuschriften zur Pokalpleite von Hertha BSC, zu Radwegen und zum Tod einer ...]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] NSA, NIST, and post-quantum cryptography</title>
+      <link>https://blog.cr.yp.to/20220805-nsa.html</link>
+      <guid isPermaLink="false">https://blog.cr.yp.to/20220805-nsa.html</guid>
+      <pubDate>Sat, 05 Dec 2026 06:29:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Hannover 96 vs. Hertha BSC: 2. Bundesliga heute live im TV sehen - t-online – Berlin</title>
+      <link>https://berlin.t-online.de/region/berlin/id_101557274/hannover-96-vs-hertha-bsc-2-bundesliga-heute-live-im-tv-sehen.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6735497512289634297</guid>
+      <pubDate>Sat, 05 Dec 2026 06:23:23 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Live im TV: Hertha BSC spielt in der 2. Bundesliga gegen Hannover 96. So kann man das Spiel am Samstag verfolgen.]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Wer überträgt Hannover 96 gegen Hertha BSC heute live im Free-TV und Stream? - Kicker</title>
+      <link>https://www.kicker.de/wer-uebertraegt-hannover-96-gegen-hertha-bsc-heute-live-im-free-tv-und-stream-1277825/artikel</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1132121789219970192</guid>
+      <pubDate>Sat, 05 Dec 2026 06:05:25 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Nach dem Ausscheiden im DFB-Pokal steht für Hertha BSC in der Liga die Auswärtsreise nach Hannover an. Wo ihr die Partie heute live im TV und ...]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Eintracht Mahlsdorf vs. Siedenbollentin | NOFV- Oberliga Nord | 16. Spieltag</title>
+      <link>https://prinz.de/events/eintracht-mahlsdorf-vs-siedenbollentin-nofv-oberliga-nord-16-spieltag/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2827602267490936695</guid>
+      <pubDate>Sat, 05 Dec 2026 06:01:07 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Eintracht Mahlsdorf vs. Siedenbollentin | NOFV- Oberliga Nord | 16. Spieltag · Nächster Termin · Vorverkauf.]]></description>
+    </item>
+    <item>
+      <title>[Tech &amp; AI] FreeHand</title>
+      <link>https://microsoft.github.io/FreeHand/</link>
+      <guid isPermaLink="false">https://microsoft.github.io/FreeHand/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:29:40 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Games] Persevere and this RPG will pay off | Paisley Daily Express - newspaper - Magzter</title>
+      <link>https://www.magzter.com/stories/newspaper/Paisley-Daily-Express/PERSEVERE-AND-THIS-RPG-WILL-PAY-OFF</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4132123618955918888</guid>
+      <pubDate>Sat, 05 Dec 2026 05:24:18 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[It was a first person dungeon crawler that earned itself cult status and a few sequels but has been left in the past like dusty treasure while the ...]]></description>
+    </item>
+    <item>
+      <title>[Games] SHUG: Monsterkarten verlieren mitten in der Herstellung ihren weißen Rahmen</title>
+      <link>https://www.brettspiel-news.de/index.php/de/magazin-fuer-brettspieler-start/16632-shug-monsterkarten-verlieren-mitten-in-der-herstellung-ihren-wei-en-rahmen</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9831054975021508703</guid>
+      <pubDate>Sat, 05 Dec 2026 05:02:40 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[Als Mischung aus Partyspiel und Dungeon-Crawler beschreiben die Macher SHUG: Als einfaches Landvolk streift die Runde durch ein verrücktes „Ol ...]]></description>
+    </item>
     <item>
       <title>[Tech &amp; AI] BetterSPICE is a free, open-source SPICE circuit simulator</title>
       <link>https://bspicesim.com/</link>
@@ -25,6 +403,15 @@
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Syrisch-Lieferung &amp; Takeaway in Berlin-Mahlsdorf | Bestelle bei Lieferando</title>
+      <link>https://www.lieferando.de/lieferdienst/berlin-mahlsdorf/syrisch</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11901275890655222303</guid>
+      <pubDate>Sat, 05 Dec 2026 03:30:42 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Bestelle Syrisch von Takeaways und Restaurants in deiner Nähe in Berlin-Mahlsdorf. Wähle aus einer Vielzahl von Restaurants – geliefert direkt bis ...]]></description>
     </item>
     <item>
       <title>[Fußball] Fußball: Union-Premiere für Trainer Thorup - Hertha bei 96 gefordert | DIE ZEIT</title>
@@ -153,6 +540,15 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
+      <title>[Games] Sollte ich Total War und Heroes of Might and Magic spielen, um mich auf Version 1.0 vorzubereiten?</title>
+      <link>https://www.reddit.com/r/PathOfExile2/comments/1ycxgdl/should_i_play_total_war_and_heroes_of_might_and/?tl=de</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8673030936701207340</guid>
+      <pubDate>Fri, 04 Dec 2026 22:22:50 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Ich habe eigentlich keines dieser beiden Spiele wirklich gespielt. Ich habe Heroes zwar mal ausprobiert, aber nie richtig gespielt, und Total War ...]]></description>
+    </item>
+    <item>
       <title>[Berlin] Gesellschaften planen Milliarden-Investitionen, beziffern Rückstand aber nicht</title>
       <link>https://marzahn-hellersdorf.com/sanierungsstau-bei-berlins-landeswohnungen-gesellschaften-planen-milliarden-investitionen-beziffern-rueckstand-aber-nicht/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17421061231386152241</guid>
@@ -160,15 +556,6 @@
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Und so liegt über Mahlsdorf an Winterabenden vielleicht noch immer ein Hauch von Traumsand – leise, freundlich und pünktlich zur Schlafenszeit.]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls</title>
-      <link>https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</link>
-      <guid isPermaLink="false">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</guid>
-      <pubDate>Fri, 04 Dec 2026 22:12:40 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
@@ -216,6 +603,15 @@
       <description><![CDATA[Jimmy Maher's latest Digital Antiquarian essay revisits Icewind Dale, the 2000 CRPG that shipped in ten months, sold hundreds of thousands of ...]]></description>
     </item>
     <item>
+      <title>[Games] Neuer Trailer zum Remake von Heroes of Might and Magic 3 stellt die Fraktion Castle vor</title>
+      <link>https://de.vgtimes.com/gaming-news/176820-heroes-of-might-and-magic-iii-remake-trailer-puts-the-castle-faction-in-focus.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3273197116098130701</guid>
+      <pubDate>Fri, 04 Dec 2026 21:35:34 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Ubisoft hat einen neuen Trailer zum Remake von Heroes of Might and Magic 3 veröffentlicht, der eine der acht spielbaren Fraktionen in den ...]]></description>
+    </item>
+    <item>
       <title>[Fußball] Ulreich rettet Sieg gegen SC Paderborn: FC Bayern macht BVB Druck</title>
       <link>https://www.transfermarkt.de/ulreich-rettet-sieg-gegen-paderborn-fahrige-bayern-machen-bvb-druck/view/news/491801</link>
       <guid isPermaLink="false">https://www.transfermarkt.de/ulreich-rettet-sieg-gegen-paderborn-fahrige-bayern-machen-bvb-druck/view/news/491801</guid>
@@ -232,15 +628,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] I just heard from a reliable source that ECC P-256 was broken</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</link>
-      <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</guid>
-      <pubDate>Fri, 04 Dec 2026 21:25:29 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>[Berlin] Spiele &amp; Ergebnisse - Abgesagt - Berlin - FuPa ⚽️</title>
@@ -324,6 +711,15 @@
       <description><![CDATA[Anthropic veröffentlicht interne Claude-Daten und kritisiert OpenAIs Vorschlag für ein KI-Tempolimit per Pretraining-Loss. Dahinter steckt ein ernstes Sicherheitsrisiko.]]></description>
     </item>
     <item>
+      <title>[Games] UbisoftDE on X: "Glaube als Schild. Stahl als Antwort. 🛡️ Werft in unserem neuen Trailer zu ...</title>
+      <link>https://x.com/UbisoftDE/status/2128897117477282036</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15106722804790781828</guid>
+      <pubDate>Fri, 04 Dec 2026 20:11:10 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[... Might & Magic III ... 🛡️ Werft in unserem neuen Trailer zu Heroes of Might & Magic III Remake einen genauen Blick auf die Schloss-Fraktion!]]></description>
+    </item>
+    <item>
       <title>[Fußball] FC Bayern: Eberl dämpft Erwartungen an Winter-Transfers</title>
       <link>https://www.transfermarkt.de/eberl-dampft-erwartungen-an-winter-transfers-beim-fc-bayern-budget-habe-ich-noch-nicht-quot-/view/news/491798</link>
       <guid isPermaLink="false">https://www.transfermarkt.de/eberl-dampft-erwartungen-an-winter-transfers-beim-fc-bayern-budget-habe-ich-noch-nicht-quot-/view/news/491798</guid>
@@ -387,15 +783,6 @@
       <description><![CDATA[Energie Cottbus hat in der 2. Bundesliga die Rote Laterne abgegeben. Am 14. Spieltag kam die zuvor seit acht Spielen ohne Sieg agierende Mannschaft von Trainer Claus-Dieter Wollitz zu einem 2:1...]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Measuring model capabilities for pacing the frontier</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-      <pubDate>Fri, 04 Dec 2026 19:32:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>[Games] Heroes of Might &amp; Magic III Board Game Set &amp; Expansions in Köln - Kleinanzeigen</title>
       <link>https://www.kleinanzeigen.de/s-anzeige/heroes-of-might-magic-iii-board-game-set-expansions/3590321585-23-951</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17172336725047243907</guid>
@@ -421,15 +808,6 @@
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Einfamilienhaus zum Kauf (Haus/Kauf): 5 Zimmer - 125 qm - Mahlsdorf (Hellersdorf) bei ImmobilienScout24 (Scout-ID: 173029781)]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Rust (game) is being rewritten in C#</title>
-      <link>https://rust.facepunch.com/news/skin-deep#RustEngine</link>
-      <guid isPermaLink="false">https://rust.facepunch.com/news/skin-deep#RustEngine</guid>
-      <pubDate>Fri, 04 Dec 2026 18:57:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
@@ -459,15 +837,6 @@
       <description><![CDATA[Hertha-Trainer Stefan Leitl trifft mit dem Spitzenreiter am Wochenende auf seinen früheren Arbeitgeber, der sich sportlich im Aufwind befindet.]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Darling: Steam, WebKit and the Road to Mac OS 9</title>
-      <link>https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</link>
-      <guid isPermaLink="false">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:28:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>[Berlin] Spielinfo | Eintracht Mahlsdorf II - Pfeffersport : | 17. Spieltag | Landesliga Berlin Staffel 2 2026/27</title>
       <link>https://www.kicker.de/ama-500981125/spielinfo/eintracht-mahlsdorf-ii/pfeffersport</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:561138531882910284</guid>
@@ -484,15 +853,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[The rogue-like Dinghai: The Ocean Pillar has been released: Dinghai: The Ocean Pillar - Official Launch Trailer Dinghai: The Ocean Pillar is an action RPG-roguelike set in the mythic world of the Classic of Mountains and Seas, where ancient gods, demons, and forgotten powers collide....]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Our next chapter: Thunderbird Technologies Corporation</title>
-      <link>https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</link>
-      <guid isPermaLink="false">https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:12:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>[Berlin] Spielinfo | Eintracht Mahlsdorf II - SC Union 06 Berlin : | 30. Spieltag - Kicker</title>
@@ -531,15 +891,6 @@
       <description><![CDATA[He's also an avid horror fiction writer, gamer, and has a Dungeons and Dragons habit that he tries (and fails) to keep in check. Sign in to your ...]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Open Source Volumetric Capture</title>
-      <link>https://ritmps.github.io/chumps/</link>
-      <guid isPermaLink="false">https://ritmps.github.io/chumps/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:01:59 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>[Berlin] FC Internationale 1980 : | 21. Spieltag | U19 Verbandsliga Berlin 2026/27 - Kicker</title>
       <link>https://www.kicker.de/ama-500986873/spielinfo</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12395881391997114156</guid>
@@ -556,15 +907,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Fußball] U17-WM: Salinas führt Argentinien weiter – Spanien mit neuem Torrekord</title>
-      <link>https://www.transfermarkt.de/joker-salinas-fuhrt-argentinien-mit-dreierpack-ins-viertelfinale-spanien-erreicht-torrekord/view/news/491732</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/joker-salinas-fuhrt-argentinien-mit-dreierpack-ins-viertelfinale-spanien-erreicht-torrekord/view/news/491732</guid>
-      <pubDate>Fri, 04 Dec 2026 17:54:47 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Dieser Artikel erschien um 10:06 Uhr und wurde nach den weiteren Achtelfinals aktualisiert. Facundo Salinas war am Donnerstag der große Gewinner des ersten Achtelfinaltags bei der...]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Into which trinitarian heresy hath ye fallen?</title>
@@ -621,24 +963,6 @@
       <description><![CDATA[Hertha BSC muss erst einmal auf Luca Schuler verzichten. Der Stürmer erlitt eine Knieverletzung und wird den Berlinern bis auf Weiteres fehlen.]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] The spectrum between coding and vibe coding</title>
-      <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
-      <guid isPermaLink="false">https://dmitryfrank.com/articles/ai_for_coding_in_2026</guid>
-      <pubDate>Fri, 04 Dec 2026 16:33:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Fußball] 1. FC Köln muss im restlichen Jahr ohne Schmied auskommen – Schwäbe zurück</title>
-      <link>https://www.transfermarkt.de/koln-muss-im-restlichen-jahr-ohne-schmied-auskommen-schwabe-meldet-sich-zuruck/view/news/491781</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/koln-muss-im-restlichen-jahr-ohne-schmied-auskommen-schwabe-meldet-sich-zuruck/view/news/491781</guid>
-      <pubDate>Fri, 04 Dec 2026 16:26:08 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der 1. FC Köln muss in den drei restlichen Partien des Jahres ohne Joël Schmied auskommen. Der Innenverteidiger erlitt beim DFB-Pokalaus bei Holstein Kiel eine Muskelverletzung, wie...]]></description>
-    </item>
-    <item>
       <title>[Fußball] Hertha BSC gegen Hannover zurück im Alltag: Was die Torhymnen-Therapie zeigt</title>
       <link>https://www.morgenpost.de/sport/hertha/article413860480/vor-zweitliga-rueckkehr-in-hannover-torhymnen-therapie-bei-hertha-bsc.html</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5003765124132686155</guid>
@@ -675,15 +999,6 @@
       <description><![CDATA[You can fight alongside Stella in the Processional of the Damned DLC for Warhammer 40,000: Rogue Trader: Warhammer 40,000: Rogue Trader - Official Processional of the Damned DLC Stella Companion Trailer]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</title>
-      <link>https://github.com/weavon/weavon</link>
-      <guid isPermaLink="false">https://github.com/weavon/weavon</guid>
-      <pubDate>Fri, 04 Dec 2026 16:03:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>[Games] Genshin Impact - Version 7.3 Special Program</title>
       <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60693</link>
       <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60693</guid>
@@ -700,15 +1015,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Fortuna Köln verpflichtet Torhüter Schreiber – Empfahl sich über Probetrainings</title>
-      <link>https://www.transfermarkt.de/fortuna-koln-verpflichtet-vereinslosen-torhuter-schreiber-empfahl-sich-uber-probetrainings/view/news/491776</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/fortuna-koln-verpflichtet-vereinslosen-torhuter-schreiber-empfahl-sich-uber-probetrainings/view/news/491776</guid>
-      <pubDate>Fri, 04 Dec 2026 15:55:51 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Nach dem krankheitsbedingten Ausfall von Lennart Winkler (Pfeiffersches Drüsenfieber) und der Knieverletzung von Lennart Stollenwerk hat Drittligist Fortuna Köln reagiert und einen neuen...]]></description>
     </item>
     <item>
       <title>[Berlin] U23 FORDERT SPITZENREITER – U19, U17 UND HANSA-FRAUEN MIT LETZTEM SPIEL ...</title>
@@ -756,24 +1062,6 @@
       <description><![CDATA[Bei Hertha BSC wurde am Dienstag die Euphorie rund um eine mögliche ungeschlagene Saison gestoppt. Und jetzt fällt auch noch ein Stürmer verletzt ...]]></description>
     </item>
     <item>
-      <title>[Fußball] 2. Fußball-Bundesliga: Bayern abgehakt: Hertha will in Hannover unangenehm werden</title>
-      <link>https://www.zeit.de/news/2026-12/04/bayern-abgehakt-hertha-will-in-hannover-unangenehm-werden</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2698442338910512699</guid>
-      <pubDate>Fri, 04 Dec 2026 15:38:54 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Hertha BSC hat die hohe 1:6-Niederlage im DFB-Pokal bei Bayern München zu den Akten gelegt und will in der 2. Fußball-Bundesliga den nächsten ...]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Leitl verrät Kabinen-Geheimnis: So kurios macht er Hertha nach Bayern-Klatsche wieder heiß</title>
-      <link>https://www.tag24.de/sport/fussball/verein/hertha-bsc/leitl-verraet-kabinen-geheimnis-so-kurios-macht-er-hertha-nach-bayern-klatsche-wieder-heiss-3554823</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10562006631388601051</guid>
-      <pubDate>Fri, 04 Dec 2026 15:37:35 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Hertha BSC will nach der ersten Pflichtspiel-Niederlage zurück in die Erfolgsspur. Am Samstag geht es zum formstarken Hannover 96. | TAG24.]]></description>
-    </item>
-    <item>
       <title>[Berlin] FC Internationale 1980 : | 24. Spieltag | U17 Landesliga Berlin Staffel 2 2026/27 - kicker</title>
       <link>https://www.kicker.at/ama-500985514/spielinfo</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13544453380556585286</guid>
@@ -801,24 +1089,6 @@
       <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>[Fußball] Klopp mit DFB-Team im besten Topf: 54 Nationen wollen 24 EM-Tickets</title>
-      <link>https://www.transfermarkt.de/klopp-mit-dfb-team-im-besten-topf-54-nationen-wollen-24-em-tickets/view/news/491760</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/klopp-mit-dfb-team-im-besten-topf-54-nationen-wollen-24-em-tickets/view/news/491760</guid>
-      <pubDate>Fri, 04 Dec 2026 15:29:47 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Mit der Auslosung der Qualifikationsgruppen wird auch der Weg der deutschen Nationalmannschaft zur EM 2028 bestimmt. Die Auswahl von Bundestrainer Jürgen Klopp ist bei der rund...]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Hertha BSC vor Auswärtsspiel: Hannover in starker Form - Wochenblatt Reporter</title>
-      <link>https://www.wochenblatt-reporter.de/c-sport/hertha-bsc-vor-auswaertsspiel-hannover-in-starker-form_a962680</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6323986361479297949</guid>
-      <pubDate>Fri, 04 Dec 2026 15:21:24 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Fußball. Hertha BSC tritt auswärts bei Hannover 96 an. Die Niedersachsen holten aus ihren vergangenen vier Partien zehn Punkte und stehen vor dem ...]]></description>
-    </item>
-    <item>
       <title>[Berlin] FC Concordia Wilhelmsruh : | 13. Spieltag | U15 Bezirksliga Berlin Staffel 3 2026/27 - kicker</title>
       <link>https://www.kicker.de/ama-500982007/spielinfo</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:324631245380695122</guid>
@@ -835,15 +1105,6 @@
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Was geplant ist: Die BVG will die Straßenbahn durch den Ortskern Mahlsdorf zweigleisig ausbauen. Entlang der Hönower Straße und des Hultschiner ...]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Wax: A User-Friendly Syntax for WebAssembly</title>
-      <link>https://tarides.com/blog/2026-11-26-wax/</link>
-      <guid isPermaLink="false">https://tarides.com/blog/2026-11-26-wax/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:12:21 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>[Berlin] Zum Nikolaus (6.12.) gibt's in diesen ROLLER-Märkten kräftige Rabatte - TAG24</title>
@@ -864,15 +1125,6 @@
       <description><![CDATA[Modder Drelvak has finished recreating Diablo 1 in first-person on the DevilutionX framework, adding a new dimension to the classic PC dungeon crawler]]></description>
     </item>
     <item>
-      <title>[Games] Cassette Beasts 2002 von Raw Fury erscheint am 4. März 2027 auf Konsolen und PC</title>
-      <link>https://www.hartware.de/2026/12/04/cassette-beasts-2002-von-raw-fury-erscheint-am-4-maerz-2027-auf-konsolen-und-pc/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2321843588131164835</guid>
-      <pubDate>Fri, 04 Dec 2026 15:08:41 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[Außerdem wurden neue Updates für den Dungeon-Crawler Deep Dish Dungeon und das Mystery-Detektivspiel The Séance of Blake Manor angekündigt. 28.08 ...]]></description>
-    </item>
-    <item>
       <title>[Berlin] Fußball: Union-Frauen gelingt knapper Sieg im Testspiel gegen Viktoria</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-fussball-frauen-union-viktoria-testspiel.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-fussball-frauen-union-viktoria-testspiel.html</guid>
@@ -891,24 +1143,6 @@
       <description><![CDATA[Gegen den FC Bayern kann mal verlieren. Besonders wenn es wie im Falle von Hertha BSC die erste Niederlage seit einem halben Jahr ist. Und doch stellt sich die Frage, ob das 1:6 im Pokal zuvor unerschütterliche Selbstbewusstsein der Berliner vor dem Duell mit Hannover 96 zumindest angeknackst hat.]]></description>
     </item>
     <item>
-      <title>[Berlin] Andere Woche, gleiche Enttäuschung. Sorry an alle Mahlsdorfer Supporter, die uns ... - Instagram</title>
-      <link>https://www.instagram.com/p/DggQNahEdhp/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1618989050113543867</guid>
-      <pubDate>Fri, 04 Dec 2026 14:45:26 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Photo by FSV BW Mahlsdorf/Waldesruh 1.Herren on December 03, 2026.]]></description>
-    </item>
-    <item>
-      <title>[Fußball] TSG Hoffenheim zieht Einspruch zurück: Kabaks Sperre bleibt bestehen</title>
-      <link>https://www.transfermarkt.de/hoffenheim-zieht-einspruch-zuruck-kabaks-vier-spiele-sperre-bleibt-bestehen/view/news/491767</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/hoffenheim-zieht-einspruch-zuruck-kabaks-vier-spiele-sperre-bleibt-bestehen/view/news/491767</guid>
-      <pubDate>Fri, 04 Dec 2026 14:43:28 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Ozan Kabak von der TSG 1899 Hoffenheim bleibt für vier Bundesliga-Spiele gesperrt. Wie die Kraichgauer mitteilten, nahm der Verein im Rahmen der mündlichen Verhandlung in Frankfurt...]]></description>
-    </item>
-    <item>
       <title>[Berlin] Grand-Prix-Finale: Hocke/Kunkel wollen die nächste Sensation</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-eiskunstlauft-hocke-kunkel-grand-prix-finale-china-vorbereitung-helsinki.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-eiskunstlauft-hocke-kunkel-grand-prix-finale-china-vorbereitung-helsinki.html</guid>
@@ -916,168 +1150,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Nachdem Annika Hocke und Robert Kunkel überraschend Gold in Helsinki gewonnen haben, steht nun in China das Grand-Prix-Finale an – das sportlich stärkste Turnier des Eiskunstlaufs. Dort will das Berliner Duo wieder überzeugen, aber vor allem das Publikum begeistern.]]></description>
-    </item>
-    <item>
-      <title>[Fußball] FC Bayern bindet Torwarttalent David Podar-Stiube – Vor Bundesliga-Premiere</title>
-      <link>https://www.transfermarkt.de/fc-bayern-bindet-torwarttalent-podar-stiube-mit-16-als-ulreich-ersatz-auf-der-bank/view/news/491764</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/fc-bayern-bindet-torwarttalent-podar-stiube-mit-16-als-ulreich-ersatz-auf-der-bank/view/news/491764</guid>
-      <pubDate>Fri, 04 Dec 2026 14:26:05 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der FC Bayern hat den Vertrag von David Podar-Stiube vorzeitig um zwei Jahre verlängert. Das 16 Jahre alte Torwarttalent, das schon zum erweiterten Kreis der Profimannschaft gehört,...]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Spielinfo | 1. FC Wacker Lankwitz III | 19. Spieltag | U15 Kreisklasse C Berlin Staffel 2 2026/27</title>
-      <link>https://www.kicker.de/ama-500982954/spielinfo</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2164880541736296724</guid>
-      <pubDate>Fri, 04 Dec 2026 14:23:05 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[BSV Eintracht Mahlsdorf III. BSV Eintracht Mahlsdorf III. BSV Eintracht Mahlsdorf III. Sa. 14:00 · FC Viktoria Berlin VIII. FC ...]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Marktwerte Eredivisie: Ex-BVB-Profi Julian Brandt erneut abgewertet</title>
-      <link>https://www.transfermarkt.de/marktwerte-niederlande-brandt-erneut-abgewertet-van-bommel-springt-in-top-5/view/news/491571</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/marktwerte-niederlande-brandt-erneut-abgewertet-van-bommel-springt-in-top-5/view/news/491571</guid>
-      <pubDate>Fri, 04 Dec 2026 14:11:12 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[In der niederländischen Eredivisie gibt es nach dem Marktwert-Update im Dezember einen neuen Gesamtführenden: Anis Hadj Moussa, der seinen Feyenoord-Teamkollegen Givairo Read...]]></description>
-    </item>
-    <item>
-      <title>[Games] Heroes of Might and Magic® 4: Complete 50% Rabatt - GOG.com</title>
-      <link>https://www.gog.com/de/game/heroes_of_might_and_magic_4_complete%26title=www.gog.com?page=175</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6111199487959851354</guid>
-      <pubDate>Fri, 04 Dec 2026 13:08:52 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Windows (10, 11), 1.8 GHz, 2 GB RAM, 3D graphics card compatible with DirectX 9.0c, DirectX 9.0c... Spiellänge.]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] The biggest obstacle to runaway AI is paying for compute</title>
-      <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195095</guid>
-      <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.]]></description>
-    </item>
-    <item>
-      <title>[Games] Alles zu might - Spieletests, News, Infos, Cheats - Spielemagazin.de</title>
-      <link>https://www.spielemagazin.de/search.php?search=might%20&amp;%20magic%20elemental%20guardians</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2175192057706455689</guid>
-      <pubDate>Fri, 04 Dec 2026 12:06:24 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Might and Magic Heroes Online · Helden des Schwerts und der Magie - Erkunde neue Welten am Computer! · Archivsuche · Neue Forenposts.]]></description>
-    </item>
-    <item>
-      <title>[Games] Ubisoft kündigt Might &amp; Magic für Mobilgeräte an | Spielemagazin.de</title>
-      <link>https://www.spielemagazin.de/spiele/news/ubisoft-kuendigt-might-amp-magic-fuer-mobilgeraete-an/39895</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4717991010590994080</guid>
-      <pubDate>Fri, 04 Dec 2026 12:01:05 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Mit Might & Magic Elemental Guardians kündigt der französische Publisher ein neues Free-to-play-Rollenspiel speziell für Mobilgeräte an, das ...]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Got PQC?</title>
-      <link>https://www.gotpqc.com</link>
-      <guid isPermaLink="false">https://www.gotpqc.com</guid>
-      <pubDate>Fri, 04 Dec 2026 11:50:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Games] With its brilliant cel-shaded art style, this co-op action-RPG makes dungeon crawling with ...</title>
-      <link>https://tech.yahoo.com/gaming/articles/brilliant-cel-shaded-art-style-202547308.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:18325779411706761011</guid>
-      <pubDate>Fri, 04 Dec 2026 11:09:33 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[Shadows of Chroma Tower is a multiplayer dungeon crawler with a wicked art style and the promise of considerable roleplaying depth. Up to 10 ...]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Zigarettenautomat gesprengt und geplündert</title>
-      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1747791.php</link>
-      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1747791.php</guid>
-      <pubDate>Fri, 04 Dec 2026 10:29:55 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
-      <description><![CDATA[📍 **Marzahn-Hellersdorf** – In der vergangenen Nacht ist in Hellersdorf ein Zigarettenautomat aufgesprengt worden. Mehrere Zeuginnen und Zeugen in der Riesaer Straße wurden gegen 0:30 Uhr durch einen lauten Knall aus dem Schlaf gerissen und beobachteten anschließend, wie Zigarettenschachteln aus dem beschädigten Automaten g...]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] An OS with no threads: The Actor Model</title>
-      <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
-      <guid isPermaLink="false">https://www.timdbg.com/posts/dbgos-actor-model/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:34:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Bill Gates fordert vom US-Kongress eine 100-Tage-Agenda für KI</title>
-      <link>https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</guid>
-      <pubDate>Fri, 04 Dec 2026 09:13:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[In einem offenen Brief an den 120. US-Kongress schlägt Bill Gates sieben KI-Schritte für die ersten 100 Tage vor, von Sicherheitstests bis zum Jugendschutz.]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Google bringt MedGemma 2 für den Offline-Einsatz in Kliniken</title>
-      <link>https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</guid>
-      <pubDate>Fri, 04 Dec 2026 07:53:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google veröffentlicht MedGemma 2 auf Basis von Gemma 4. Das offene KI-Modell liest Patientenakten per FHIR aus, zitiert Leitlinien und läuft komplett offline.]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Nvidia-Chef Jensen Huang: Zwölf Stunden Verhör und null Glaubwürdigkeit</title>
-      <link>https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</guid>
-      <pubDate>Fri, 04 Dec 2026 07:40:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Chip-Schmuggel nach China, eine verheimlichte Affäre und 25 Millionen Dollar für das Weiße Haus: Alle wichtigen Fakten zu Jensen Huangs Anhörungen im US-Kongress.]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Intellectual Debt After Generative AI</title>
-      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
-      <guid isPermaLink="false">https://www.noemamag.com/intellectual-debt-after-generative-ai/</guid>
-      <pubDate>Fri, 04 Dec 2026 07:24:44 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Qwen4-35B-A3B schlägt dreimal größere KI-Modelle auf einer Grafikkarte</title>
-      <link>https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</guid>
-      <pubDate>Fri, 04 Dec 2026 07:15:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Alibaba veröffentlicht Qwen4-35B-A3B unter Apache 2.0. Das multimodale Open-Weight-Modell bietet 1 Million Tokens Kontext, läuft auf einer GPU und schlägt größere Konkurrenten.]]></description>
-    </item>
-    <item>
-      <title>[Tech &amp; AI] Anthropic steigt per Schnellverfahren in den Nasdaq-100 auf</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</guid>
-      <pubDate>Fri, 04 Dec 2026 06:57:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das KI-Unternehmen Anthropic rückt am 21. Dezember per »Fast Entry«-Regel in den Nasdaq-100 auf. Damit wird die Aktie Teil von über 200 Indexprodukten.]]></description>
-    </item>
-    <item>
-      <title>[Games] Heroes of Might and Magic III: The Board Game Core Game (EN) - Berliner Zinnfiguren</title>
-      <link>https://www.zinnfigur.com/Vollfiguren/Wargaming/Archon-Studio/Heroes-of-Might-and-Magic-III-The-Board-Game-Core-Game-EN.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9458088595479985380</guid>
-      <pubDate>Fri, 04 Dec 2026 06:29:37 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Heroes of Might & Magic III®: The Board Game ist ein abenteuerorientiertes Strategiespiel für 13 Spieler, das in einem kultigen Fantasy-Universum ...]]></description>
     </item>
   </channel>
 </rss>

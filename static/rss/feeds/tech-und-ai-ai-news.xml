@@ -5,9 +5,72 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
+      <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</guid>
+      <pubDate>Sat, 05 Dec 2026 14:10:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[MI6-Chefin Blaise Metreweli warnt in Doha vor sich selbst verbessernden KI-Modellen, fordert Pflicht-Tests vor jedem Release und Krisen-Hotlines mit China.]]></description>
+    </item>
+    <item>
+      <title>Geheimprotokoll der Anhörung: 260 Erinnerungslücken von Nvidia-Chef Jensen Huang</title>
+      <link>https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</guid>
+      <pubDate>Sat, 05 Dec 2026 10:36:28 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Das freigegebene 253-Seiten-Protokoll der Kongress-Anhörung zeigt 260 Erinnerungslücken von Nvidia-Chef Jensen Huang sowie neue Details zu Geräten, Chats und Blackwell.]]></description>
+    </item>
+    <item>
+      <title>Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
+      <link>https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</guid>
+      <pubDate>Sat, 05 Dec 2026 10:15:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Nvidia verpasst erstmals seit 20 Jahren die Frist für seinen Quartalsbericht. Interne Kontrollschwächen und Prüfungen an der Spitze drücken die Aktie um 8%.]]></description>
+    </item>
+    <item>
+      <title>YouTube streicht teilweise Monetarisierung für KI-Songs und schützt Singstimmen</title>
+      <link>https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</guid>
+      <pubDate>Sat, 05 Dec 2026 09:56:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[YouTube schließt rein KI-generierte Songs von Abo-Auszahlungen aus und startet eine automatische Erkennung für geklonte Singstimmen auf YouTube Music.]]></description>
+    </item>
+    <item>
+      <title>Google Antigravity Update bringt Browser Use in die Cloud</title>
+      <link>https://www.all-ai.de/news/news26/google-antigravity-update-12</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-antigravity-update-12</guid>
+      <pubDate>Sat, 05 Dec 2026 09:17:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google rüstet Antigravity v2.38.0 auf: Remote Agents beherrschen jetzt Browser Use mit Live-Stream, Schwärme und eigene API-Keys. Alle Details zum Tempo-Schub.]]></description>
+    </item>
+    <item>
+      <title>MiniMax M4 springt auf 47 Punkte und übernimmt die chinesische Spitze</title>
+      <link>https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</guid>
+      <pubDate>Sat, 05 Dec 2026 09:04:22 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[MiniMax M4 springt im Artificial Analysis Index auf 47 Punkte, überholt GLM-5.4 und schlägt Kimi K3.1 Pro beim Preis pro Aufgabe deutlich.]]></description>
+    </item>
+    <item>
+      <title>Autonomer Fahrrad-Roboter rast über Mountainbike-Trail</title>
+      <link>https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</guid>
+      <pubDate>Sat, 05 Dec 2026 08:49:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ein Fahrrad-Roboter des RAI Institute und der ETH Zürich rast autonom mit über 18 km/h über den Allmend Trail. Wie das Zweirad ohne Fernsteuerung Balance hält.]]></description>
+    </item>
     <item>
       <title>KI-Tempolimit: Anthropic und OpenAI werden sich niemals einigen</title>
       <link>https://www.all-ai.de/news/news26/anthropic-openai-kurs-ki</link>
@@ -25,51 +88,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Black Forest Labs veröffentlicht mit FLUNG 8B ein deutsches Sprachmodell auf Basis von Bild-KI-Technik. Es formt ganze Textblöcke aus Rauschen und schreibt deutlich schneller.]]></description>
-    </item>
-    <item>
-      <title>Bill Gates fordert vom US-Kongress eine 100-Tage-Agenda für KI</title>
-      <link>https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</guid>
-      <pubDate>Fri, 04 Dec 2026 09:13:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[In einem offenen Brief an den 120. US-Kongress schlägt Bill Gates sieben KI-Schritte für die ersten 100 Tage vor, von Sicherheitstests bis zum Jugendschutz.]]></description>
-    </item>
-    <item>
-      <title>Google bringt MedGemma 2 für den Offline-Einsatz in Kliniken</title>
-      <link>https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</guid>
-      <pubDate>Fri, 04 Dec 2026 07:53:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google veröffentlicht MedGemma 2 auf Basis von Gemma 4. Das offene KI-Modell liest Patientenakten per FHIR aus, zitiert Leitlinien und läuft komplett offline.]]></description>
-    </item>
-    <item>
-      <title>Nvidia-Chef Jensen Huang: Zwölf Stunden Verhör und null Glaubwürdigkeit</title>
-      <link>https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</guid>
-      <pubDate>Fri, 04 Dec 2026 07:40:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Chip-Schmuggel nach China, eine verheimlichte Affäre und 25 Millionen Dollar für das Weiße Haus: Alle wichtigen Fakten zu Jensen Huangs Anhörungen im US-Kongress.]]></description>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3B schlägt dreimal größere KI-Modelle auf einer Grafikkarte</title>
-      <link>https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</guid>
-      <pubDate>Fri, 04 Dec 2026 07:15:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Alibaba veröffentlicht Qwen4-35B-A3B unter Apache 2.0. Das multimodale Open-Weight-Modell bietet 1 Million Tokens Kontext, läuft auf einer GPU und schlägt größere Konkurrenten.]]></description>
-    </item>
-    <item>
-      <title>Anthropic steigt per Schnellverfahren in den Nasdaq-100 auf</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</guid>
-      <pubDate>Fri, 04 Dec 2026 06:57:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das KI-Unternehmen Anthropic rückt am 21. Dezember per »Fast Entry«-Regel in den Nasdaq-100 auf. Damit wird die Aktie Teil von über 200 Indexprodukten.]]></description>
     </item>
   </channel>
 </rss>

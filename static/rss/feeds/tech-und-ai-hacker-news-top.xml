@@ -5,9 +5,135 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Website where an animated cat generates your password</title>
+      <link>https://www.catpassword.com</link>
+      <guid isPermaLink="false">https://www.catpassword.com</guid>
+      <pubDate>Sat, 05 Dec 2026 13:49:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Why not rewrite ESLint in Rust?</title>
+      <link>https://github.com/eslint/eslint/discussions/21626</link>
+      <guid isPermaLink="false">https://github.com/eslint/eslint/discussions/21626</guid>
+      <pubDate>Sat, 05 Dec 2026 13:19:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>EmuStudio 0.50 – write and debug code on vintage computers</title>
+      <link>https://www.emustudio.net/</link>
+      <guid isPermaLink="false">https://www.emustudio.net/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:07:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenSSH: "switch default key type generated to ECDSA NISTP384"</title>
+      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
+      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
+      <pubDate>Sat, 05 Dec 2026 12:51:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Post-quantum secure boot for the ESP32 and Pico 2</title>
+      <link>https://github.com/microtun/microtun-boot</link>
+      <guid isPermaLink="false">https://github.com/microtun/microtun-boot</guid>
+      <pubDate>Sat, 05 Dec 2026 12:50:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenEMR Electronic Health Record Platform Under Siege</title>
+      <link>https://www.vulncheck.com/blog/openemr-under-siege</link>
+      <guid isPermaLink="false">https://www.vulncheck.com/blog/openemr-under-siege</guid>
+      <pubDate>Sat, 05 Dec 2026 12:37:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Drop the FFN – A Column Attention Transformer for TinyStories</title>
+      <link>https://github.com/jiaminres/drop-the-ffn</link>
+      <guid isPermaLink="false">https://github.com/jiaminres/drop-the-ffn</guid>
+      <pubDate>Sat, 05 Dec 2026 12:25:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>I'm Done Playing with My Python</title>
+      <link>https://grandimam.net/posts/i-m-done-playing-with-my-python/</link>
+      <guid isPermaLink="false">https://grandimam.net/posts/i-m-done-playing-with-my-python/</guid>
+      <pubDate>Sat, 05 Dec 2026 11:21:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <guid isPermaLink="false">https://blog.euhe.eu/posts/second-hand-router-backdoor/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:43:18 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Attention Costs $100k</title>
+      <link>https://tornikeo.com/your-attention-costs-100k/</link>
+      <guid isPermaLink="false">https://tornikeo.com/your-attention-costs-100k/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:41:53 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>California to require businesses to provide customers with human support</title>
+      <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
+      <guid isPermaLink="false">https://calmatters.digitaldemocracy.org/bills/b-29278</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:58 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google Play Integrity locks out alternative operating systems</title>
+      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
+      <guid isPermaLink="false">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</guid>
+      <pubDate>Sat, 05 Dec 2026 06:44:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>NSA, NIST, and post-quantum cryptography</title>
+      <link>https://blog.cr.yp.to/20220805-nsa.html</link>
+      <guid isPermaLink="false">https://blog.cr.yp.to/20220805-nsa.html</guid>
+      <pubDate>Sat, 05 Dec 2026 06:29:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>FreeHand</title>
+      <link>https://microsoft.github.io/FreeHand/</link>
+      <guid isPermaLink="false">https://microsoft.github.io/FreeHand/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:29:40 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
     <item>
       <title>BetterSPICE is a free, open-source SPICE circuit simulator</title>
       <link>https://bspicesim.com/</link>
@@ -72,15 +198,6 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls</title>
-      <link>https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</link>
-      <guid isPermaLink="false">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</guid>
-      <pubDate>Fri, 04 Dec 2026 22:12:40 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>OpenAI's matrix multiplication paper solved a harder problem in computer science</title>
       <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
       <guid isPermaLink="false">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
@@ -90,64 +207,10 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>I just heard from a reliable source that ECC P-256 was broken</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</link>
-      <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</guid>
-      <pubDate>Fri, 04 Dec 2026 21:25:29 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Measuring model capabilities for pacing the frontier</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-      <pubDate>Fri, 04 Dec 2026 19:32:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Rust (game) is being rewritten in C#</title>
-      <link>https://rust.facepunch.com/news/skin-deep#RustEngine</link>
-      <guid isPermaLink="false">https://rust.facepunch.com/news/skin-deep#RustEngine</guid>
-      <pubDate>Fri, 04 Dec 2026 18:57:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Darling: Steam, WebKit and the Road to Mac OS 9</title>
-      <link>https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</link>
-      <guid isPermaLink="false">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:28:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Our next chapter: Thunderbird Technologies Corporation</title>
-      <link>https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</link>
-      <guid isPermaLink="false">https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:12:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Claude still falls for old jailbreak exploits</title>
       <link>https://spectrum.ieee.org/anthropic-ipo-security</link>
       <guid isPermaLink="false">https://spectrum.ieee.org/anthropic-ipo-security</guid>
       <pubDate>Fri, 04 Dec 2026 18:03:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Open Source Volumetric Capture</title>
-      <link>https://ritmps.github.io/chumps/</link>
-      <guid isPermaLink="false">https://ritmps.github.io/chumps/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:01:59 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -171,24 +234,6 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>The spectrum between coding and vibe coding</title>
-      <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
-      <guid isPermaLink="false">https://dmitryfrank.com/articles/ai_for_coding_in_2026</guid>
-      <pubDate>Fri, 04 Dec 2026 16:33:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</title>
-      <link>https://github.com/weavon/weavon</link>
-      <guid isPermaLink="false">https://github.com/weavon/weavon</guid>
-      <pubDate>Fri, 04 Dec 2026 16:03:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Did AI rediscover a cryptographic attack NSA had known since 2015?</title>
       <link>https://an.dywa.ng/ecc.html</link>
       <guid isPermaLink="false">https://an.dywa.ng/ecc.html</guid>
@@ -202,42 +247,6 @@
       <link>https://cleanyour.tv</link>
       <guid isPermaLink="false">https://cleanyour.tv</guid>
       <pubDate>Fri, 04 Dec 2026 15:44:29 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
-      <link>https://tarides.com/blog/2026-11-26-wax/</link>
-      <guid isPermaLink="false">https://tarides.com/blog/2026-11-26-wax/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:12:21 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Got PQC?</title>
-      <link>https://www.gotpqc.com</link>
-      <guid isPermaLink="false">https://www.gotpqc.com</guid>
-      <pubDate>Fri, 04 Dec 2026 11:50:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>An OS with no threads: The Actor Model</title>
-      <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
-      <guid isPermaLink="false">https://www.timdbg.com/posts/dbgos-actor-model/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:34:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Intellectual Debt After Generative AI</title>
-      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
-      <guid isPermaLink="false">https://www.noemamag.com/intellectual-debt-after-generative-ai/</guid>
-      <pubDate>Fri, 04 Dec 2026 07:24:44 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>

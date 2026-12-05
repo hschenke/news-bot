@@ -5,9 +5,198 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
+      <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</guid>
+      <pubDate>Sat, 05 Dec 2026 14:10:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[MI6-Chefin Blaise Metreweli warnt in Doha vor sich selbst verbessernden KI-Modellen, fordert Pflicht-Tests vor jedem Release und Krisen-Hotlines mit China.]]></description>
+    </item>
+    <item>
+      <title>Website where an animated cat generates your password</title>
+      <link>https://www.catpassword.com</link>
+      <guid isPermaLink="false">https://www.catpassword.com</guid>
+      <pubDate>Sat, 05 Dec 2026 13:49:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Why not rewrite ESLint in Rust?</title>
+      <link>https://github.com/eslint/eslint/discussions/21626</link>
+      <guid isPermaLink="false">https://github.com/eslint/eslint/discussions/21626</guid>
+      <pubDate>Sat, 05 Dec 2026 13:19:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>EmuStudio 0.50 – write and debug code on vintage computers</title>
+      <link>https://www.emustudio.net/</link>
+      <guid isPermaLink="false">https://www.emustudio.net/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:07:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenSSH: "switch default key type generated to ECDSA NISTP384"</title>
+      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
+      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
+      <pubDate>Sat, 05 Dec 2026 12:51:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Post-quantum secure boot for the ESP32 and Pico 2</title>
+      <link>https://github.com/microtun/microtun-boot</link>
+      <guid isPermaLink="false">https://github.com/microtun/microtun-boot</guid>
+      <pubDate>Sat, 05 Dec 2026 12:50:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenEMR Electronic Health Record Platform Under Siege</title>
+      <link>https://www.vulncheck.com/blog/openemr-under-siege</link>
+      <guid isPermaLink="false">https://www.vulncheck.com/blog/openemr-under-siege</guid>
+      <pubDate>Sat, 05 Dec 2026 12:37:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Drop the FFN – A Column Attention Transformer for TinyStories</title>
+      <link>https://github.com/jiaminres/drop-the-ffn</link>
+      <guid isPermaLink="false">https://github.com/jiaminres/drop-the-ffn</guid>
+      <pubDate>Sat, 05 Dec 2026 12:25:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>I'm Done Playing with My Python</title>
+      <link>https://grandimam.net/posts/i-m-done-playing-with-my-python/</link>
+      <guid isPermaLink="false">https://grandimam.net/posts/i-m-done-playing-with-my-python/</guid>
+      <pubDate>Sat, 05 Dec 2026 11:21:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>My second-hand 5G router came with a Tailscale backdoor named after me</title>
+      <link>https://blog.euhe.eu/posts/second-hand-router-backdoor/</link>
+      <guid isPermaLink="false">https://blog.euhe.eu/posts/second-hand-router-backdoor/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:43:18 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Attention Costs $100k</title>
+      <link>https://tornikeo.com/your-attention-costs-100k/</link>
+      <guid isPermaLink="false">https://tornikeo.com/your-attention-costs-100k/</guid>
+      <pubDate>Sat, 05 Dec 2026 10:41:53 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Geheimprotokoll der Anhörung: 260 Erinnerungslücken von Nvidia-Chef Jensen Huang</title>
+      <link>https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</guid>
+      <pubDate>Sat, 05 Dec 2026 10:36:28 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Das freigegebene 253-Seiten-Protokoll der Kongress-Anhörung zeigt 260 Erinnerungslücken von Nvidia-Chef Jensen Huang sowie neue Details zu Geräten, Chats und Blackwell.]]></description>
+    </item>
+    <item>
+      <title>Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
+      <link>https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</guid>
+      <pubDate>Sat, 05 Dec 2026 10:15:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Nvidia verpasst erstmals seit 20 Jahren die Frist für seinen Quartalsbericht. Interne Kontrollschwächen und Prüfungen an der Spitze drücken die Aktie um 8%.]]></description>
+    </item>
+    <item>
+      <title>YouTube streicht teilweise Monetarisierung für KI-Songs und schützt Singstimmen</title>
+      <link>https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</guid>
+      <pubDate>Sat, 05 Dec 2026 09:56:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[YouTube schließt rein KI-generierte Songs von Abo-Auszahlungen aus und startet eine automatische Erkennung für geklonte Singstimmen auf YouTube Music.]]></description>
+    </item>
+    <item>
+      <title>Google Antigravity Update bringt Browser Use in die Cloud</title>
+      <link>https://www.all-ai.de/news/news26/google-antigravity-update-12</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-antigravity-update-12</guid>
+      <pubDate>Sat, 05 Dec 2026 09:17:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google rüstet Antigravity v2.38.0 auf: Remote Agents beherrschen jetzt Browser Use mit Live-Stream, Schwärme und eigene API-Keys. Alle Details zum Tempo-Schub.]]></description>
+    </item>
+    <item>
+      <title>MiniMax M4 springt auf 47 Punkte und übernimmt die chinesische Spitze</title>
+      <link>https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</guid>
+      <pubDate>Sat, 05 Dec 2026 09:04:22 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[MiniMax M4 springt im Artificial Analysis Index auf 47 Punkte, überholt GLM-5.4 und schlägt Kimi K3.1 Pro beim Preis pro Aufgabe deutlich.]]></description>
+    </item>
+    <item>
+      <title>Autonomer Fahrrad-Roboter rast über Mountainbike-Trail</title>
+      <link>https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</guid>
+      <pubDate>Sat, 05 Dec 2026 08:49:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ein Fahrrad-Roboter des RAI Institute und der ETH Zürich rast autonom mit über 18 km/h über den Allmend Trail. Wie das Zweirad ohne Fernsteuerung Balance hält.]]></description>
+    </item>
+    <item>
+      <title>California to require businesses to provide customers with human support</title>
+      <link>https://calmatters.digitaldemocracy.org/bills/b-29278</link>
+      <guid isPermaLink="false">https://calmatters.digitaldemocracy.org/bills/b-29278</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:58 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google Play Integrity locks out alternative operating systems</title>
+      <link>https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</link>
+      <guid isPermaLink="false">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</guid>
+      <pubDate>Sat, 05 Dec 2026 06:44:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>NSA, NIST, and post-quantum cryptography</title>
+      <link>https://blog.cr.yp.to/20220805-nsa.html</link>
+      <guid isPermaLink="false">https://blog.cr.yp.to/20220805-nsa.html</guid>
+      <pubDate>Sat, 05 Dec 2026 06:29:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>FreeHand</title>
+      <link>https://microsoft.github.io/FreeHand/</link>
+      <guid isPermaLink="false">https://microsoft.github.io/FreeHand/</guid>
+      <pubDate>Sat, 05 Dec 2026 05:29:40 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
     <item>
       <title>BetterSPICE is a free, open-source SPICE circuit simulator</title>
       <link>https://bspicesim.com/</link>
@@ -90,15 +279,6 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls</title>
-      <link>https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</link>
-      <guid isPermaLink="false">https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645</guid>
-      <pubDate>Fri, 04 Dec 2026 22:12:40 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
       <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195549</guid>
@@ -112,15 +292,6 @@
       <link>https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</link>
       <guid isPermaLink="false">https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/</guid>
       <pubDate>Fri, 04 Dec 2026 22:01:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>I just heard from a reliable source that ECC P-256 was broken</title>
-      <link>https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</link>
-      <guid isPermaLink="false">https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html</guid>
-      <pubDate>Fri, 04 Dec 2026 21:25:29 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -153,24 +324,6 @@
       <description><![CDATA[Black Forest Labs veröffentlicht mit FLUNG 8B ein deutsches Sprachmodell auf Basis von Bild-KI-Technik. Es formt ganze Textblöcke aus Rauschen und schreibt deutlich schneller.]]></description>
     </item>
     <item>
-      <title>Measuring model capabilities for pacing the frontier</title>
-      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
-      <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
-      <pubDate>Fri, 04 Dec 2026 19:32:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Rust (game) is being rewritten in C#</title>
-      <link>https://rust.facepunch.com/news/skin-deep#RustEngine</link>
-      <guid isPermaLink="false">https://rust.facepunch.com/news/skin-deep#RustEngine</guid>
-      <pubDate>Fri, 04 Dec 2026 18:57:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
       <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195389</guid>
@@ -180,37 +333,10 @@
       <description><![CDATA[Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.]]></description>
     </item>
     <item>
-      <title>Darling: Steam, WebKit and the Road to Mac OS 9</title>
-      <link>https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</link>
-      <guid isPermaLink="false">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:28:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Our next chapter: Thunderbird Technologies Corporation</title>
-      <link>https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</link>
-      <guid isPermaLink="false">https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:12:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Claude still falls for old jailbreak exploits</title>
       <link>https://spectrum.ieee.org/anthropic-ipo-security</link>
       <guid isPermaLink="false">https://spectrum.ieee.org/anthropic-ipo-security</guid>
       <pubDate>Fri, 04 Dec 2026 18:03:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Open Source Volumetric Capture</title>
-      <link>https://ritmps.github.io/chumps/</link>
-      <guid isPermaLink="false">https://ritmps.github.io/chumps/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:01:59 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -229,24 +355,6 @@
       <link>https://blesswrong.com</link>
       <guid isPermaLink="false">https://blesswrong.com</guid>
       <pubDate>Fri, 04 Dec 2026 17:48:54 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>The spectrum between coding and vibe coding</title>
-      <link>https://dmitryfrank.com/articles/ai_for_coding_in_2026</link>
-      <guid isPermaLink="false">https://dmitryfrank.com/articles/ai_for_coding_in_2026</guid>
-      <pubDate>Fri, 04 Dec 2026 16:33:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</title>
-      <link>https://github.com/weavon/weavon</link>
-      <guid isPermaLink="false">https://github.com/weavon/weavon</guid>
-      <pubDate>Fri, 04 Dec 2026 16:03:19 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -277,96 +385,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Wax: A User-Friendly Syntax for WebAssembly</title>
-      <link>https://tarides.com/blog/2026-11-26-wax/</link>
-      <guid isPermaLink="false">https://tarides.com/blog/2026-11-26-wax/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:12:21 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>The biggest obstacle to runaway AI is paying for compute</title>
-      <link>https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195095</guid>
-      <pubDate>Fri, 04 Dec 2026 13:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.]]></description>
-    </item>
-    <item>
-      <title>Got PQC?</title>
-      <link>https://www.gotpqc.com</link>
-      <guid isPermaLink="false">https://www.gotpqc.com</guid>
-      <pubDate>Fri, 04 Dec 2026 11:50:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>An OS with no threads: The Actor Model</title>
-      <link>https://www.timdbg.com/posts/dbgos-actor-model/</link>
-      <guid isPermaLink="false">https://www.timdbg.com/posts/dbgos-actor-model/</guid>
-      <pubDate>Fri, 04 Dec 2026 09:34:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Bill Gates fordert vom US-Kongress eine 100-Tage-Agenda für KI</title>
-      <link>https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/bill-gates-ki-100-tage-agenda</guid>
-      <pubDate>Fri, 04 Dec 2026 09:13:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[In einem offenen Brief an den 120. US-Kongress schlägt Bill Gates sieben KI-Schritte für die ersten 100 Tage vor, von Sicherheitstests bis zum Jugendschutz.]]></description>
-    </item>
-    <item>
-      <title>Google bringt MedGemma 2 für den Offline-Einsatz in Kliniken</title>
-      <link>https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-medgemma-2-offline-start</guid>
-      <pubDate>Fri, 04 Dec 2026 07:53:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google veröffentlicht MedGemma 2 auf Basis von Gemma 4. Das offene KI-Modell liest Patientenakten per FHIR aus, zitiert Leitlinien und läuft komplett offline.]]></description>
-    </item>
-    <item>
-      <title>Nvidia-Chef Jensen Huang: Zwölf Stunden Verhör und null Glaubwürdigkeit</title>
-      <link>https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-huang-verhoer-ergebnis</guid>
-      <pubDate>Fri, 04 Dec 2026 07:40:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Chip-Schmuggel nach China, eine verheimlichte Affäre und 25 Millionen Dollar für das Weiße Haus: Alle wichtigen Fakten zu Jensen Huangs Anhörungen im US-Kongress.]]></description>
-    </item>
-    <item>
-      <title>Intellectual Debt After Generative AI</title>
-      <link>https://www.noemamag.com/intellectual-debt-after-generative-ai/</link>
-      <guid isPermaLink="false">https://www.noemamag.com/intellectual-debt-after-generative-ai/</guid>
-      <pubDate>Fri, 04 Dec 2026 07:24:44 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3B schlägt dreimal größere KI-Modelle auf einer Grafikkarte</title>
-      <link>https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/qwen-4-35b-open-start</guid>
-      <pubDate>Fri, 04 Dec 2026 07:15:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Alibaba veröffentlicht Qwen4-35B-A3B unter Apache 2.0. Das multimodale Open-Weight-Modell bietet 1 Million Tokens Kontext, läuft auf einer GPU und schlägt größere Konkurrenten.]]></description>
-    </item>
-    <item>
-      <title>Anthropic steigt per Schnellverfahren in den Nasdaq-100 auf</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-nasdaq-100-start</guid>
-      <pubDate>Fri, 04 Dec 2026 06:57:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das KI-Unternehmen Anthropic rückt am 21. Dezember per »Fast Entry«-Regel in den Nasdaq-100 auf. Damit wird die Aktie Teil von über 200 Indexprodukten.]]></description>
     </item>
   </channel>
 </rss>
