@@ -5,152 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:34:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:02:43 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Berlin] Bundesliga live: Stoppt Union gegen den HSV die Negativserie?</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-1-fc-union-hamburger-sv-hsv-audio-stream-liveticker-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-1-fc-union-hamburger-sv-hsv-audio-stream-liveticker-spielbericht.html</guid>
-      <pubDate>Sat, 05 Dec 2026 14:25:02 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Der 1. FC Union empfängt bei der Premiere von Trainer Thorup den Hamburger SV, einen direkten Konkurrenten im Kampf um den Klassenerhalt. Im Audiostream und Liveticker kann verfolgt werden, ob den Köpenickern ihr erster Sieg seit Mitte Oktober gelingt.</p>]]></description>
+      <title>[Tech &amp; AI] OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195735</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>OpenAI und Anthropic veröffentlichten eine gemeinsame Stellungnahme zu neueren Kryptografie-Forschungen, die bei Bundesbehörden Alarm ausgelöst hatten. Beide Unternehmen betonen, dass keine unmittelbare Bedrohung bestehe.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Sechsmal "Jabadabadu": So brachte Leitl seine Spieler zum Lachen</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-leitl-wagner-bayern-vorbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-leitl-wagner-bayern-vorbericht.html</guid>
-      <pubDate>Fri, 04 Dec 2026 14:56:08 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Hertha-Trainer Stefan Leitl ließ vor dem Zweitliga-Spiel in Hannover die Bayern-Torhymne sechsmal laufen, um die 1:6-Pokalpleite in München aufzuarbeiten. Der unkonventionelle Kniff soll das Team vor dem Duell beim Tabellenachten lockern.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] 10-Minuten-Takt für die TRAM in Mahlsdorf: Planunterlagen liegen aus</title>
-      <link>https://stefan-ziller.eu/2026/10-minuten-takt-fuer-die-tram-in-mahlsdorf-planunterlagen-liegen-aus/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16220269295986789260</guid>
-      <pubDate>Fri, 04 Dec 2026 15:17:12 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Die BVG plant den zweigleisigen Ausbau der Straßenbahn durch den Ortskern Mahlsdorf entlang der Hönower Straße und des Hultschiner Damms. Die Planunterlagen liegen nun öffentlich aus.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Cottbus schlägt Osnabrück: Energie versteht den Abstiegskampf</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</guid>
-      <pubDate>Sat, 05 Dec 2026 10:10:00 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Nach acht Spielen ohne Sieg hat der FC Energie Cottbus in der 2. Bundesliga wieder gewonnen. Beim 2:1 gegen den VfL Osnabrück drehte die Mannschaft von Trainer Claus-Dieter Wollitz erstmals in dieser Saison einen Rückstand.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Eishockey: Eisbären verlieren in Nürnberg und bangen um Ronning</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-nuernberg-ice-tigers-eisbaeren-berlin.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-nuernberg-ice-tigers-eisbaeren-berlin.html</guid>
-      <pubDate>Fri, 04 Dec 2026 21:25:37 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Eisbären Berlin unterlagen den Nürnberg Ice Tigers in der DEL. Zudem muss das Team um den verletzten Stürmer Ty Ronning bangen, der sich im Spiel verletzte.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fun] Drei Pfarrer am Himmelstor. Sagt Petrus:</title>
-      <link>https://www.hahaha.de/witze/politik-gesellschaft/kirche/8279/drei-pfarrer-am-himmelstor-sagt-petrus.html</link>
-      <guid isPermaLink="false">https://www.hahaha.de/witze/politik-gesellschaft/kirche/8279/drei-pfarrer-am-himmelstor-sagt-petrus.html</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fun</category>
-      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
-      <description><![CDATA[<p>Drei Pfarrer am Himmelstor. Sagt Petrus: "Nur weil ihr Pfarrer seid, kann ich euch nicht einfach so reinlassen. Nennt mir erst eure Sünden." Der erste Pfarrer: "Na ja, ich habe meine Haushälterin durchs Schlüsselloch beim Anziehen beobachtet." Petrus: "O.k., komm rein!" Der zweite: "Ich habe meiner Putzfrau an den Busen und Po gefasst." Petrus: "Na ja, komm rein." Der dritte: "Ich habe beim ALDI einer Angestellten, die auf der Leiter stand, unter den Rock geschaut, und weil sie kein Höschen anhatte, hab ich sie dort einmal gestreichelt." Petrus: "Tut mit leid, in dem Fall können wir dich hier nicht reinlassen." Der dritte resigniert: "Das habe ich mir schon gedacht, bei ALDI lassen sie mich auch nicht mehr rein."</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] "Schönfärberei war bei Hertha oft der Anfang vom Ende aller hochfliegenden Pläne"</title>
-      <link>https://www.morgenpost.de/berlin/article413847599/schoenfaerberei-war-bei-hertha-oft-der-anfang-vom-ende-aller-hochfliegenden-plaene.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17119215570627556495</guid>
-      <pubDate>Sat, 05 Dec 2026 06:37:31 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Leserbriefe an die Berliner Morgenpost thematisieren die Pokalpleite von Hertha BSC beim FC Bayern München und warnen vor verfrühter Euphorie trotz Tabellenführung in der 2. Bundesliga.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Hannover 96 vs. Hertha BSC: 2. Bundesliga heute live im TV sehen</title>
-      <link>https://berlin.t-online.de/region/berlin/id_101557274/hannover-96-vs-hertha-bsc-2-bundesliga-heute-live-im-tv-sehen.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6735497512289634297</guid>
-      <pubDate>Sat, 05 Dec 2026 06:23:23 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC tritt als Tabellenführer der 2. Bundesliga am Samstagabend (20.30 Uhr) bei Hannover 96 an. Die Partie wird live bei RTL übertragen.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Fußball: Union-Premiere für Trainer Thorup - Hertha bei 96 gefordert</title>
-      <link>https://www.zeit.de/news/2026-12/05/union-premiere-fuer-trainer-thorup-hertha-bei-96-gefordert</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15528485686329025287</guid>
-      <pubDate>Sat, 05 Dec 2026 02:37:58 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC will in Hannover seinen Vorsprung an der Tabellenspitze der 2. Bundesliga verteidigen. Parallel feiert der 1. FC Union Berlin die Premiere von Neu-Trainer Thorup gegen den HSV.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Sechsmal die Bayern-Torhymne: Leitls besonderer Kabinen-Kniff</title>
-      <link>https://www.kicker.de/sechsmal-die-bayern-torhymne-leitls-besonderer-kabinen-kniff-1277782/artikel</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4418662232722399505</guid>
-      <pubDate>Fri, 04 Dec 2026 20:55:23 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha-Trainer Stefan Leitl ließ vor dem Abschlusstraining für das Spiel in Hannover die FC-Bayern-Torhymne "Stern des Südens" sechsmal abspielen, um die 1:6-Pokalniederlage mental zu verarbeiten.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Das Knie! Dieser Stürmer von Hertha BSC fehlt bis auf Weiteres</title>
-      <link>https://www.tag24.de/sport/fussball/verein/hertha-bsc/das-knie-dieser-hertha-star-fehlt-der-alten-dame-bis-auf-weiteres-3554970</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2664845533551529737</guid>
-      <pubDate>Fri, 04 Dec 2026 17:04:07 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC muss auf Stürmer Luca Schuler verzichten, der sich eine Knieverletzung zugezogen hat. Der Ausfall wird als "sicherlich etwas längerer Ausfall" eingeschätzt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Neuer Trailer zum Remake von Heroes of Might and Magic 3 stellt die Fraktion Castle vor</title>
-      <link>https://de.vgtimes.com/gaming-news/176820-heroes-of-might-and-magic-iii-remake-trailer-puts-the-castle-faction-in-focus.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3273197116098130701</guid>
-      <pubDate>Fri, 04 Dec 2026 21:35:34 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Ubisoft veröffentlichte einen neuen Trailer zum Remake von Heroes of Might and Magic 3, der die Castle-Fraktion (Schloss) als eine der acht spielbaren Fraktionen detailliert vorstellt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] The Expanse: Osiris Reborn - Combat Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60702</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60702</guid>
-      <pubDate>Sat, 05 Dec 2026 12:26:37 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Ein neuer Combat-Trailer zum RPG "The Expanse: Osiris Reborn" wurde im Rahmen der PC Gaming Show: Most Wanted 2026 veröffentlicht und zeigt das Kampfsystem des Spiels.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Swords of the Savage Coast - Announced for November 2027</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</guid>
-      <pubDate>Sat, 05 Dec 2026 12:23:07 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das isometrische CRPG "Swords of the Savage Coast" wurde für November 2027 angekündigt. Spieler schlüpfen in die Rolle eines gefürchteten Kapitäns in einer brutalen Bronzezeit-Welt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Silver Palace - Version 1.0 Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</guid>
-      <pubDate>Sat, 05 Dec 2026 12:02:43 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das RPG "Silver Palace" wird am 14. Dezember 2026 in Version 1.0 erscheinen. Der Release-Trailer "Burned to Cinders" wurde veröffentlicht.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Diablo 1 first-person mod is now complete and a public release is coming soon</title>
-      <link>https://www.tweaktown.com/news/115102/diablo-1-first-person-mod-is-now-complete-and-a-public-release-is-coming-soon/index.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2625233013467474552</guid>
-      <pubDate>Fri, 04 Dec 2026 15:10:17 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Modder Drelvak hat Diablo 1 auf dem DevilutionX-Framework vollständig in einen First-Person-Dungeon-Crawler verwandelt. Eine öffentliche Veröffentlichung steht kurz bevor.</p>]]></description>
+      <title>[Tech &amp; AI] YouTube says it's cutting off 'fully AI' tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195729</guid>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>YouTube schließt rein KI-generierte Musik von den Auszahlungen für Abonnenten aus, entfernt oder demonetisiert diese Tracks jedoch nicht vollständig. Die Plattform führt zudem eine automatische Erkennung für geklonte Singstimmen auf YouTube Music ein.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
@@ -168,7 +42,7 @@
       <pubDate>Sat, 05 Dec 2026 10:36:28 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Das freigegebene 253-Seiten-Protokoll der Kongress-Anhörung zeigt 260 Erinnerungslücken von Nvidia-Chef Jensen Huang sowie neue Details zu Geräten, Chats und der Blackwell-Architektur.</p>]]></description>
+      <description><![CDATA[<p>Das freigegebene 253-seitige Protokoll der Kongress-Anhörung dokumentiert 260 Erinnerungslücken von Nvidia-CEO Jensen Huang sowie neue Details zu Geräten, Chats und der Blackwell-Architektur.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
@@ -177,25 +51,151 @@
       <pubDate>Sat, 05 Dec 2026 10:15:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Nvidia verpasst erstmals seit 20 Jahren die Frist für seinen Quartalsbericht. Interne Kontrollschwächen und Prüfungen an der Spitze drücken die Aktie um 8%.</p>]]></description>
+      <description><![CDATA[<p>Nvidia verpasste erstmals seit 20 Jahren die Frist für seinen Quartalsbericht; interne Kontrollschwächen und Prüfungen an der Spitze drückten die Aktie um 8 % nach unten.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195549</guid>
-      <pubDate>Fri, 04 Dec 2026 22:07:35 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>TSMC investiert weitere 100 Milliarden US-Dollar in seine neue Chipfabrik in Arizona, um der enormen globalen Nachfrage nach Halbleitern gerecht zu werden.</p>]]></description>
+      <title>[Berlin] Torhüter-Tor beendet Herthas 100-Punkte-Traum in Hannover</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-audio-stream-liveticker-spielbericht.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-audio-stream-liveticker-spielbericht.html</guid>
+      <pubDate>Sat, 05 Dec 2026 22:29:24 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Hertha BSC verspielte eine 3:2-Führung kurz vor Schluss; Hannover-96-Keeper Leo Weinkauf traf in der Nachspielzeit zum 3:3-Endstand und beendete den 100-Punkte-Traum der Berliner.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Deutsches KI-Unternehmen baut mit FLUNG 8B ein völlig anderes Sprachmodell</title>
-      <link>https://www.all-ai.de/news/news26top/black-forest-labs-flung-8b-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/black-forest-labs-flung-8b-start</guid>
-      <pubDate>Fri, 04 Dec 2026 19:54:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Black Forest Labs veröffentlichte mit FLUNG 8B ein deutsches Sprachmodell auf Basis von Bild-KI-Technik. Es formt ganze Textblöcke aus Rauschen und schreibt deutlich schneller als herkömmliche Modelle.</p>]]></description>
+      <title>[Berlin] 1:2 gegen HSV: Auch Thorup bringt Union-Nimbus noch nicht zurück</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-union-hsv-jess-thorup-debuet-niederlage-ilic-koehn-analyse.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-union-hsv-jess-thorup-debuet-niederlage-ilic-koehn-analyse.html</guid>
+      <pubDate>Sat, 05 Dec 2026 18:24:00 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Union Berlin unterlag dem HSV 1:2; Trainer Jess Thorup verpasste bei seinem Debüt den ersten Punktgewinn, da Hamburg in der Schlussphase traf. Die Abstiegssorgen bleiben akut.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Volleyball: BR Volleys siegen auch in Karlsruhe glatt</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/volleyball-bundesliga-ssc-baden-karlsruhe-berlin-recycling-volleys.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/volleyball-bundesliga-ssc-baden-karlsruhe-berlin-recycling-volleys.html</guid>
+      <pubDate>Sat, 05 Dec 2026 21:02:31 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Die Berlin Recycling Volleys gewannen ihr Bundesliga-Auswärtsspiel beim SSC Karlsruhe deutlich und setzen ihre Erfolgsserie fort.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Handball: Füchse überrollen Erlangen bei Pokal-Generalprobe</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-hbl-hc-erlangen-fuechse-berlin-spielbericht.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-hbl-hc-erlangen-fuechse-berlin-spielbericht.html</guid>
+      <pubDate>Sat, 05 Dec 2026 20:40:46 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[<p>Die Füchse Berlin entschieden das Bundesliga-Duell beim HC Erlangen klar für sich und stimmen sich damit optimal auf das anstehende Pokalspiel ein.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Optik Rathenow und Berliner AK verpassen Sprung an die Spitze - FuPa</title>
+      <link>https://www.fupa.net/news/optik-rathenow-und-berliner-ak-verpassen-sprung-an-die-spitze-3233228</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8063046306991759059</guid>
+      <pubDate>Sat, 05 Dec 2026 18:01:46 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Beide Teams liegen einen Zähler hinter Spitzenreiter BSV Eintracht Mahlsdorf in der Oberliga Nordost; Lichtenberg folgt mit 20 Punkten auf Rang fünf.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Hannover 96 beendet Herthas 100-Punkte-Traum in letzter Sekunde</title>
+      <link>https://www.transfermarkt.de/torwart-weinkauf-trifft-in-letzter-sekunde-hannover-beendet-herthas-100-punkte-traum/view/news/491825</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/torwart-weinkauf-trifft-in-letzter-sekunde-hannover-beendet-herthas-100-punkte-traum/view/news/491825</guid>
+      <pubDate>Sat, 05 Dec 2026 21:28:20 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Hannover 96 erkämpfte ein 3:3 gegen Tabellenführer Hertha BSC; den späten Ausgleich erzielte Torwart Leo Weinkauf, der mit aufgerückt war.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Eintracht feiert dank Chaïbi Heimsieg gegen Werder – SGE zieht mit Bremern gleich</title>
+      <link>https://www.transfermarkt.de/eintracht-feiert-dank-chaibi-heimsieg-gegen-werder-frankfurt-zieht-mit-bremen-gleich/view/news/491823</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/eintracht-feiert-dank-chaibi-heimsieg-gegen-werder-frankfurt-zieht-mit-bremen-gleich/view/news/491823</guid>
+      <pubDate>Sat, 05 Dec 2026 19:14:21 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Eintracht Frankfurt gewann das Samstagabendspiel gegen Werder Bremen 2:1 (1:1) und feierte den vierten Bundesliga-Heimsieg in Folge.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Man United schlägt Coventry nach Fanprotesten – Blitzstart von Cunha</title>
+      <link>https://www.transfermarkt.de/nach-chaos-tag-amp-beinahe-absage-man-united-schlagt-coventry-blitzstart-von-cunha/view/news/491818</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/nach-chaos-tag-amp-beinahe-absage-man-united-schlagt-coventry-blitzstart-von-cunha/view/news/491818</guid>
+      <pubDate>Sat, 05 Dec 2026 18:44:17 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Manchester United setzte sich nach verzögerter Anpfiff (Blockade des Mannschaftsbusses durch Fans) gegen Coventry City durch; Matheus Cunha traf früh.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Schick-Hattrick kurz vor Schluss: Gladbach gibt Führung bei Bayer spät aus der Hand</title>
+      <link>https://www.transfermarkt.de/schick-hattrick-kurz-vor-schluss-gladbach-gibt-fuhrung-bei-bayer-spat-aus-der-hand/view/news/491817</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/schick-hattrick-kurz-vor-schluss-gladbach-gibt-fuhrung-bei-bayer-spat-aus-der-hand/view/news/491817</guid>
+      <pubDate>Sat, 05 Dec 2026 16:35:56 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Borussia Mönchengladbach führte lange bei Bayer Leverkusen, kassierte aber durch einen Hattrick von Joker Patrik Schick noch eine deutliche Niederlage.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] RB Leipzig will wieder eine 2. Mannschaft: „Übergang in den Männerfußball verbessern“</title>
+      <link>https://www.transfermarkt.de/rb-leipzig-will-wieder-eine-2-mannschaft-ubergang-in-den-mannerfussball-verbessern-quot-/view/news/491810</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/rb-leipzig-will-wieder-eine-2-mannschaft-ubergang-in-den-mannerfussball-verbessern-quot-/view/news/491810</guid>
+      <pubDate>Sat, 05 Dec 2026 11:35:50 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Bundesligist RB Leipzig plant erstmals seit 2017 wieder eine zweite Mannschaft, um den Übergang vom Nachwuchs in den Profifußball zu verbessern.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Shadows Of Chroma Tower : Le Dungeon Crawler Coop Arrive En Accès Anticipé En 2027</title>
+      <link>https://nofrag.com/shadows-of-chroma-tower-le-dungeon-crawler-coop-arrive-en-acces-anticipe-en-2027/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7492152105523285695</guid>
+      <pubDate>Sat, 05 Dec 2026 15:19:16 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Der kooperative Dungeon-Crawler „Shadows of Chroma Tower“ (ursprünglich PvPvE, nun reines PvE) soll 2027 in den Early Access starten.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Swords of the Savage Coast - Announced for November 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</guid>
+      <pubDate>Sat, 05 Dec 2026 12:23:07 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das isometrische CRPG „Swords of the Savage Coast“ wurde für November 2027 angekündigt; Spieler schlüpfen in die Rolle eines gefürchteten Kapitäns in einer brutalen Bronzezeitalter-Welt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Silver Palace - Version 1.0 Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</guid>
+      <pubDate>Sat, 05 Dec 2026 12:02:43 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>„Silver Palace“ erscheint am 14. Dezember in der Version 1.0; der Trailer zeigt das finale Release-Build.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Solasta II - Preview @ MG</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60699</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60699</guid>
+      <pubDate>Sat, 05 Dec 2026 11:59:38 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Mortismal Gaming hat Solasta II getestet; Update 2 verzögert sich, bringt aber neue Rassen, eine erhöhte Level-Cap und zusätzlichen Content.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Fate/EXTRA Record - Demo on December 18</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60698</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60698</guid>
+      <pubDate>Sat, 05 Dec 2026 11:57:17 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>PC Gamer berichtet, dass am 18. Dezember eine Demo für Fate/EXTRA Record veröffentlicht wird.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fun] Erste Vorlesung der Medizinstudenten im ersten</title>
+      <link>https://www.hahaha.de/witze/berufe/aerzte/137/erste-vorlesung-der-medizinstudenten-im-ersten.html</link>
+      <guid isPermaLink="false">https://www.hahaha.de/witze/berufe/aerzte/137/erste-vorlesung-der-medizinstudenten-im-ersten.html</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Fun</category>
+      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
+      <description><![CDATA[<p>Erste Vorlesung der Medizinstudenten im ersten Semester. Professor: "Meine Damen und Herren, zwei Dinge zeichnen einen guten Arzt aus. Erstens: die Fähigkeit Ekel zu überwinden, zweitens: messerscharfe Beobachtungsgabe. Wir fangen heute mit der Ekelüberwindung an." Sprach's und taucht seinen Finger in ein Glas mit ekeliger, stinkender, grün-gelber Flüssigkeit. Er zieht den Finger wieder raus und leckt ihn zum Entsetzen der Studenten ab. Er nimmt das Glas, geht zur ersten Sitzreihe und stellt es vor einem Stundenten auf den Tisch. Der ziert sich eine Weile, taucht aber dann doch schließlich seinen Finger in das Glas und leckt ihn ab. Meint der Professor: "Ihren Ekel haben Sie zwar überwunden, aber Ihre Beobachtungsgabe lässt doch sehr zu wünschen übrig. Denn ich habe den Zeigefinger eingetaucht und den Mittelfinger abgeleckt."</p>]]></description>
     </item>
   </channel>
 </rss>

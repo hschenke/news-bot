@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:01:24 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Opus 5.6 gegen Gemini 4 Krypton im Dezember-Rennen um Platz eins</title>
+      <link>https://www.all-ai.de/news/beitrage2026/opus-5-6-gemini-krypton-dezember</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/opus-5-6-gemini-krypton-dezember</guid>
+      <pubDate>Sat, 05 Dec 2026 18:18:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Neue Leaks zeigen Tests zu Claude Opus 5.6, Gemini 4 Krypton, Cobalt und Nano Banana 3. Welche KI-Modelle jetzt im Dezember starten könnten und was dahintersteckt.]]></description>
+    </item>
     <item>
       <title>MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
       <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
@@ -70,24 +79,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Ein Fahrrad-Roboter des RAI Institute und der ETH Zürich rast autonom mit über 18 km/h über den Allmend Trail. Wie das Zweirad ohne Fernsteuerung Balance hält.]]></description>
-    </item>
-    <item>
-      <title>KI-Tempolimit: Anthropic und OpenAI werden sich niemals einigen</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-openai-kurs-ki</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-openai-kurs-ki</guid>
-      <pubDate>Fri, 04 Dec 2026 20:16:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Anthropic veröffentlicht interne Claude-Daten und kritisiert OpenAIs Vorschlag für ein KI-Tempolimit per Pretraining-Loss. Dahinter steckt ein ernstes Sicherheitsrisiko.]]></description>
-    </item>
-    <item>
-      <title>Deutsches KI-Unternehmen baut mit FLUNG 8B ein völlig anderes Sprachmodell</title>
-      <link>https://www.all-ai.de/news/news26top/black-forest-labs-flung-8b-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/black-forest-labs-flung-8b-start</guid>
-      <pubDate>Fri, 04 Dec 2026 19:54:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Black Forest Labs veröffentlicht mit FLUNG 8B ein deutsches Sprachmodell auf Basis von Bild-KI-Technik. Es formt ganze Textblöcke aus Rauschen und schreibt deutlich schneller.]]></description>
     </item>
   </channel>
 </rss>

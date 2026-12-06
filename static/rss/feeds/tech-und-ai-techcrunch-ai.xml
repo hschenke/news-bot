@@ -5,53 +5,35 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:01:24 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-      <link>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195652</guid>
-      <pubDate>Sat, 05 Dec 2026 01:29:08 GMT</pubDate>
+      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195735</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:40 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."]]></description>
+      <description><![CDATA[OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.]]></description>
     </item>
     <item>
-      <title>OpenAI’s annualized revenue reportedly hovers at $50B</title>
-      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195443</guid>
-      <pubDate>Sat, 05 Dec 2026 00:14:47 GMT</pubDate>
+      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195729</guid>
+      <pubDate>Sat, 05 Dec 2026 18:51:03 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.]]></description>
+      <description><![CDATA[YouTube stopped short of removing or fully demonetizing AI-generated music.]]></description>
     </item>
     <item>
-      <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</title>
-      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195549</guid>
-      <pubDate>Fri, 04 Dec 2026 22:07:35 GMT</pubDate>
+      <title>Jensen Huang does not recall</title>
+      <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195721</guid>
+      <pubDate>Sat, 05 Dec 2026 16:45:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.]]></description>
-    </item>
-    <item>
-      <title>OpenAI is restricting its independent evaluators, Apollo Research exec says</title>
-      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195408</guid>
-      <pubDate>Fri, 04 Dec 2026 21:02:42 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.]]></description>
-    </item>
-    <item>
-      <title>Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</title>
-      <link>https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195389</guid>
-      <pubDate>Fri, 04 Dec 2026 18:52:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.]]></description>
+      <description><![CDATA[Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:30:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:01:24 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -61,42 +61,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[TitaniumLegman checked out the upcoming Symphony of War II: Dominion: Symphony of War 2: Dominion IS COMING | Reveal Trailer Breakdown]]></description>
-    </item>
-    <item>
-      <title>VtM - Eternal Whispers - Preview @ IGN</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60696</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60696</guid>
-      <pubDate>Fri, 04 Dec 2026 19:57:45 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[IGN checked out Vampire: The Masquerade - Eternal Whispers: Vampire: The Masquerade - Eternal Whispers Is a Disco Elysium-Inspired RPG with Fangs | IGN Preview]]></description>
-    </item>
-    <item>
-      <title>Dinghai: The Ocean Pillar - Released</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60695</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60695</guid>
-      <pubDate>Fri, 04 Dec 2026 18:18:40 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The rogue-like Dinghai: The Ocean Pillar has been released: Dinghai: The Ocean Pillar - Official Launch Trailer Dinghai: The Ocean Pillar is an action RPG-roguelike set in the mythic world of the Classic of Mountains and Seas, where ancient gods, demons, and forgotten powers collide....]]></description>
-    </item>
-    <item>
-      <title>Rogue Trader - Stella Companion Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60694</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60694</guid>
-      <pubDate>Fri, 04 Dec 2026 16:06:24 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[You can fight alongside Stella in the Processional of the Damned DLC for Warhammer 40,000: Rogue Trader: Warhammer 40,000: Rogue Trader - Official Processional of the Damned DLC Stella Companion Trailer]]></description>
-    </item>
-    <item>
-      <title>Genshin Impact - Version 7.3 Special Program</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60693</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60693</guid>
-      <pubDate>Fri, 04 Dec 2026 16:00:42 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Genshin Impact version 7.3 will be released on December 16, 2026: Genshin Impact Version 7.3 Special Program New Codes: THEWORLDSHELOVESCRYOARCHONAFSTHEHEADMAID Thanks Alrik Fassbauer!]]></description>
     </item>
   </channel>
 </rss>
