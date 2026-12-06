@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:02:43 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:34:26 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -15,7 +15,7 @@
       <pubDate>Sat, 05 Dec 2026 20:22:40 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>OpenAI und Anthropic veröffentlichten eine gemeinsame Stellungnahme zu neueren Kryptografie-Forschungen, die bei Bundesbehörden Alarm ausgelöst hatten. Beide Unternehmen betonen, dass keine unmittelbare Bedrohung bestehe.</p>]]></description>
+      <description><![CDATA[<p>OpenAI und Anthropic veröffentlichten eine gemeinsame Stellungnahme zu neueren Kryptografie-Forschungen, die bei Bundesbehörden Alarm ausgelöst hatten. Beide Unternehmen betonen, dass die Schwachstellen keine unmittelbare Bedrohung darstellen.</p>]]></description>
     </item>
     <item>
       <title>[Tech &amp; AI] YouTube says it's cutting off 'fully AI' tracks from subscription payouts</title>
@@ -24,34 +24,34 @@
       <pubDate>Sat, 05 Dec 2026 18:51:03 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>YouTube schließt rein KI-generierte Musik von den Auszahlungen für Abonnenten aus, entfernt oder demonetisiert diese Tracks jedoch nicht vollständig. Die Plattform führt zudem eine automatische Erkennung für geklonte Singstimmen auf YouTube Music ein.</p>]]></description>
+      <description><![CDATA[<p>YouTube stoppt die Auszahlung von Abonnement-Einnahmen an vollständig KI-generierte Musiktitel, entfernt diese aber nicht vollständig von der Plattform. Die Maßnahme betrifft nur die Monetarisierung über YouTube Premium.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
-      <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</guid>
-      <pubDate>Sat, 05 Dec 2026 14:10:31 +0000</pubDate>
+      <title>[Tech &amp; AI] Jensen Huang does not recall</title>
+      <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195721</guid>
+      <pubDate>Sat, 05 Dec 2026 16:45:11 +0000</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>MI6-Chefin Blaise Metreweli warnte in Doha vor sich selbst verbessernden KI-Modellen und forderte verpflichtende Tests vor jedem Release sowie Krisen-Hotlines mit China.</p>]]></description>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Nvidia-CEO Jensen Huang antwortete bei seiner nicht-öffentlichen Anhörung im US-Kongress 138-mal mit "I do not recall" und 122-mal mit "I don't know". Die Aussageverweigerung betraf Details zu Chinesischen KI-Chip-Exporten.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Geheimprotokoll der Anhörung: 260 Erinnerungslücken von Nvidia-Chef Jensen Huang</title>
-      <link>https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</guid>
-      <pubDate>Sat, 05 Dec 2026 10:36:28 +0000</pubDate>
+      <title>[Tech &amp; AI] Opus 5.6 gegen Gemini 4 Krypton im Dezember-Rennen um Platz eins</title>
+      <link>https://www.all-ai.de/news/beitrage2026/opus-5-6-gemini-krypton-dezember</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/opus-5-6-gemini-krypton-dezember</guid>
+      <pubDate>Sat, 05 Dec 2026 18:18:41 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Das freigegebene 253-seitige Protokoll der Kongress-Anhörung dokumentiert 260 Erinnerungslücken von Nvidia-CEO Jensen Huang sowie neue Details zu Geräten, Chats und der Blackwell-Architektur.</p>]]></description>
+      <description><![CDATA[<p>Neue Leaks zeigen Benchmark-Tests zu Claude Opus 5.6, Gemini 4 Krypton, Cobalt und Nano Banana 3. Der Artikel analysiert, welche KI-Modelle im Dezember starten könnten und was hinter den Codenamen steckt.</p>]]></description>
     </item>
     <item>
-      <title>[Tech &amp; AI] Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
-      <link>https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</guid>
-      <pubDate>Sat, 05 Dec 2026 10:15:00 +0000</pubDate>
+      <title>[Tech &amp; AI] Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <pubDate>Sat, 05 Dec 2026 17:22:31 +0000</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Nvidia verpasste erstmals seit 20 Jahren die Frist für seinen Quartalsbericht; interne Kontrollschwächen und Prüfungen an der Spitze drückten die Aktie um 8 % nach unten.</p>]]></description>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[<p>Anthropic und OpenAI veröffentlichen eine gemeinsame Erklärung zu aktuellen Fortschritten in der Kryptografie-Forschung. Beide Unternehmen koordinieren ihre Kommunikation zu Sicherheitsimplikationen neuer mathematischer Erkenntnisse.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Torhüter-Tor beendet Herthas 100-Punkte-Traum in Hannover</title>
@@ -60,16 +60,34 @@
       <pubDate>Sat, 05 Dec 2026 22:29:24 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Hertha BSC verspielte eine 3:2-Führung kurz vor Schluss; Hannover-96-Keeper Leo Weinkauf traf in der Nachspielzeit zum 3:3-Endstand und beendete den 100-Punkte-Traum der Berliner.</p>]]></description>
+      <description><![CDATA[<p>Hertha BSC führte bei Hannover 96 bis kurz vor Schluss mit 3:2, doch 96-Keeper Leo Weinkauf traf in der Nachspielzeit per Kopf zum 3:3-Endstand. Der späte Ausgleich beendet die Serie von 13 Siegen zum Saisonstart.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] 1:2 gegen HSV: Auch Thorup bringt Union-Nimbus noch nicht zurück</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-union-hsv-jess-thorup-debuet-niederlage-ilic-koehn-analyse.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-union-hsv-jess-thorup-debuet-niederlage-ilic-koehn-analyse.html</guid>
-      <pubDate>Sat, 05 Dec 2026 18:24:00 +0000</pubDate>
+      <title>[Berlin] Hertha in Hannover: Wie eine Außenwette von "Wetten, dass..?"</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13168884460084088815</guid>
+      <pubDate>Sun, 06 Dec 2026 08:45:41 +0000</pubDate>
       <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Union Berlin unterlag dem HSV 1:2; Trainer Jess Thorup verpasste bei seinem Debüt den ersten Punktgewinn, da Hamburg in der Schlussphase traf. Die Abstiegssorgen bleiben akut.</p>]]></description>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hannover 96 und Hertha BSC lieferten sich einen wilden Schlagabtausch mit vielen Chancen auf beiden Seiten. Trotz des späten Ausgleichs zeigte Hertha, warum sie als echtes Spitzenteam der 2. Bundesliga gelten.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] 63-Jährige verstirbt nach Unfall in Friedrichshagen – Autofahrer hatte sie überrollt</title>
+      <link>https://marzahn-hellersdorf.com/63-jaehrige-verstirbt-nach-unfall-in-friedrichshagen-autofahrer-hatte-sie-ueberrollt/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6310580659656927</guid>
+      <pubDate>Sun, 06 Dec 2026 10:38:21 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Eine 63-jährige Fußgängerin wurde in Friedrichshagen von einem Pkw erfasst und tödlich verletzt. Der Autofahrer hatte die Frau überrollt, die Polizei ermittelt zum Unfallhergang.</p>]]></description>
+    </item>
+    <item>
+      <title>[Berlin] Toter nach Brand in Wohnmobil in Friedrichshagen – LKA ermittelt</title>
+      <link>https://marzahn-hellersdorf.com/toter-nach-brand-in-wohnmobil-in-friedrichshagen-lka-ermittelt/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14495740595290786031</guid>
+      <pubDate>Sun, 06 Dec 2026 10:32:38 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Bei einem Brand in einem Wohnmobil in Friedrichshagen wurde eine Person tot aufgefunden. Das Landeskriminalamt hat die Ermittlungen zur Brandursache aufgenommen.</p>]]></description>
     </item>
     <item>
       <title>[Berlin] Volleyball: BR Volleys siegen auch in Karlsruhe glatt</title>
@@ -78,115 +96,97 @@
       <pubDate>Sat, 05 Dec 2026 21:02:31 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Berlin Recycling Volleys gewannen ihr Bundesliga-Auswärtsspiel beim SSC Karlsruhe deutlich und setzen ihre Erfolgsserie fort.</p>]]></description>
+      <description><![CDATA[<p>Die Berlin Recycling Volleys gewannen ihr Auswärtsspiel beim SSC Karlsruhe in drei Sätzen (3:0). Damit setzen die Berliner ihre Siegesserie in der Volleyball-Bundesliga fort.</p>]]></description>
     </item>
     <item>
-      <title>[Berlin] Handball: Füchse überrollen Erlangen bei Pokal-Generalprobe</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-hbl-hc-erlangen-fuechse-berlin-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-hbl-hc-erlangen-fuechse-berlin-spielbericht.html</guid>
-      <pubDate>Sat, 05 Dec 2026 20:40:46 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[<p>Die Füchse Berlin entschieden das Bundesliga-Duell beim HC Erlangen klar für sich und stimmen sich damit optimal auf das anstehende Pokalspiel ein.</p>]]></description>
-    </item>
-    <item>
-      <title>[Berlin] Optik Rathenow und Berliner AK verpassen Sprung an die Spitze - FuPa</title>
-      <link>https://www.fupa.net/news/optik-rathenow-und-berliner-ak-verpassen-sprung-an-die-spitze-3233228</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8063046306991759059</guid>
-      <pubDate>Sat, 05 Dec 2026 18:01:46 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Beide Teams liegen einen Zähler hinter Spitzenreiter BSV Eintracht Mahlsdorf in der Oberliga Nordost; Lichtenberg folgt mit 20 Punkten auf Rang fünf.</p>]]></description>
-    </item>
-    <item>
-      <title>[Fußball] Hannover 96 beendet Herthas 100-Punkte-Traum in letzter Sekunde</title>
-      <link>https://www.transfermarkt.de/torwart-weinkauf-trifft-in-letzter-sekunde-hannover-beendet-herthas-100-punkte-traum/view/news/491825</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/torwart-weinkauf-trifft-in-letzter-sekunde-hannover-beendet-herthas-100-punkte-traum/view/news/491825</guid>
-      <pubDate>Sat, 05 Dec 2026 21:28:20 +0000</pubDate>
+      <title>[Fußball] Hannover-Torwart schießt 3:3 gegen Hertha BSC: „Das werde ich nie vergessen“</title>
+      <link>https://www.focus.de/sport/fussball/hannover-torwart-schiesst-3-3-gegen-hertha-bsc-das-werde-ich-nie-vergessen_12e7e408-bd58-4026-9f34-9eff0c5d91cd.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15873526796653923681</guid>
+      <pubDate>Sun, 06 Dec 2026 12:26:37 +0000</pubDate>
       <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Hannover 96 erkämpfte ein 3:3 gegen Tabellenführer Hertha BSC; den späten Ausgleich erzielte Torwart Leo Weinkauf, der mit aufgerückt war.</p>]]></description>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hannovers Torwart Leo Weinkauf erzielte in der 90.+6 Minute per Kopfball den 3:3-Ausgleich gegen Tabellenführer Hertha BSC. Weinkauf bezeichnete den Treffer später als Karriere-Highlight, das er "nie vergessen" werde.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Eintracht feiert dank Chaïbi Heimsieg gegen Werder – SGE zieht mit Bremern gleich</title>
+      <title>[Fußball] Hertha fehlen zwei Stürmer! Einer sogar für Monate</title>
+      <link>https://www.bz-berlin.de/berlin-sport/hertha-bsc/hertha-fehlen-zwei-stuermer-einer-sogar-fuer-monate-6b1521fe5dd56e60f2c8f43f</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10615360340315579628</guid>
+      <pubDate>Sun, 06 Dec 2026 12:25:08 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Nach Luca Schuler fällt nun auch Gustaf Nilsson länger aus. Trainer Stefan Leitl muss vor dem nächsten Spiel gegen den KSC mit massiven Personalproblemen im Sturm planen, Nilsson fehlt voraussichtlich monatelang.</p>]]></description>
+    </item>
+    <item>
+      <title>[Fußball] Eintracht Frankfurt feiert dank Chaïbi Heimsieg gegen Werder Bremen</title>
       <link>https://www.transfermarkt.de/eintracht-feiert-dank-chaibi-heimsieg-gegen-werder-frankfurt-zieht-mit-bremen-gleich/view/news/491823</link>
       <guid isPermaLink="false">https://www.transfermarkt.de/eintracht-feiert-dank-chaibi-heimsieg-gegen-werder-frankfurt-zieht-mit-bremen-gleich/view/news/491823</guid>
       <pubDate>Sat, 05 Dec 2026 19:14:21 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Eintracht Frankfurt gewann das Samstagabendspiel gegen Werder Bremen 2:1 (1:1) und feierte den vierten Bundesliga-Heimsieg in Folge.</p>]]></description>
+      <description><![CDATA[<p>Eintracht Frankfurt gewann das Samstagabend-Spiel gegen Werder Bremen verdient mit 2:1 (1:1). Farès Chaïbi erzielte den Siegtreffer, Frankfurt zieht in der Tabelle mit Bremen gleich.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Man United schlägt Coventry nach Fanprotesten – Blitzstart von Cunha</title>
+      <title>[Fußball] Manchester United schlägt Coventry nach Fanprotesten – Blitzstart von Cunha</title>
       <link>https://www.transfermarkt.de/nach-chaos-tag-amp-beinahe-absage-man-united-schlagt-coventry-blitzstart-von-cunha/view/news/491818</link>
       <guid isPermaLink="false">https://www.transfermarkt.de/nach-chaos-tag-amp-beinahe-absage-man-united-schlagt-coventry-blitzstart-von-cunha/view/news/491818</guid>
       <pubDate>Sat, 05 Dec 2026 18:44:17 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Manchester United setzte sich nach verzögerter Anpfiff (Blockade des Mannschaftsbusses durch Fans) gegen Coventry City durch; Matheus Cunha traf früh.</p>]]></description>
+      <description><![CDATA[<p>Das Heimspiel gegen Coventry City stand wegen einer Blockade des Mannschaftsbusses durch Fans auf der Kippe. Mit großer Verspätung gewann United dennoch, Matheus Cunha sorgte für den frühen Führungstreffer.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] Schick-Hattrick kurz vor Schluss: Gladbach gibt Führung bei Bayer spät aus der Hand</title>
-      <link>https://www.transfermarkt.de/schick-hattrick-kurz-vor-schluss-gladbach-gibt-fuhrung-bei-bayer-spat-aus-der-hand/view/news/491817</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/schick-hattrick-kurz-vor-schluss-gladbach-gibt-fuhrung-bei-bayer-spat-aus-der-hand/view/news/491817</guid>
-      <pubDate>Sat, 05 Dec 2026 16:35:56 +0000</pubDate>
+      <title>[Fußball] Hannover 96 beendet 100-Punkte-Traum von Hertha BSC in letzter Sekunde</title>
+      <link>https://www.transfermarkt.de/torwart-weinkauf-trifft-in-letzter-sekunde-hannover-beendet-herthas-100-punkte-traum/view/news/491825</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/torwart-weinkauf-trifft-in-letzter-sekunde-hannover-beendet-herthas-100-punkte-traum/view/news/491825</guid>
+      <pubDate>Sat, 05 Dec 2026 21:28:20 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Borussia Mönchengladbach führte lange bei Bayer Leverkusen, kassierte aber durch einen Hattrick von Joker Patrik Schick noch eine deutliche Niederlage.</p>]]></description>
+      <description><![CDATA[<p>Hannover 96 erkämpfte sich durch den Treffer von Torwart Leo Weinkauf in der Nachspielzeit ein 3:3-Unentschieden gegen Spitzenreiter Hertha BSC. Der 100-Punkte-Rekord der Berliner ist damit unerreichbar.</p>]]></description>
     </item>
     <item>
-      <title>[Fußball] RB Leipzig will wieder eine 2. Mannschaft: „Übergang in den Männerfußball verbessern“</title>
-      <link>https://www.transfermarkt.de/rb-leipzig-will-wieder-eine-2-mannschaft-ubergang-in-den-mannerfussball-verbessern-quot-/view/news/491810</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/rb-leipzig-will-wieder-eine-2-mannschaft-ubergang-in-den-mannerfussball-verbessern-quot-/view/news/491810</guid>
-      <pubDate>Sat, 05 Dec 2026 11:35:50 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Bundesligist RB Leipzig plant erstmals seit 2017 wieder eine zweite Mannschaft, um den Übergang vom Nachwuchs in den Profifußball zu verbessern.</p>]]></description>
+      <title>[Games] Cassette Beasts 2002 - Announced for March 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60706</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60706</guid>
+      <pubDate>Sun, 06 Dec 2026 06:06:45 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das Monster-Sammel-RPG Cassette Beasts 2002 wurde für März 2027 angekündigt. Spieler können 250+ Bestien aufnehmen, bekämpfen und fusionieren, während sie mit vielfältigen Begleitern durch die Welt reisen.</p>]]></description>
     </item>
     <item>
-      <title>[Games] Shadows Of Chroma Tower : Le Dungeon Crawler Coop Arrive En Accès Anticipé En 2027</title>
-      <link>https://nofrag.com/shadows-of-chroma-tower-le-dungeon-crawler-coop-arrive-en-acces-anticipe-en-2027/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7492152105523285695</guid>
-      <pubDate>Sat, 05 Dec 2026 15:19:16 +0000</pubDate>
+      <title>[Games] VCMI – PC-Recomp von Heroes of Might and Magic III</title>
+      <link>https://recomplauncher.com/game/vcmi?lang=de</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16110501221949523704</guid>
+      <pubDate>Sat, 05 Dec 2026 20:47:05 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>VCMI ist eine Open-Source-Nachbildung der Heroes of Might & Magic III-Engine mit erweiterten Möglichkeiten. Das Projekt ermöglicht Vanilla-Stadtbelagerungen im erweiterten Modus und läuft plattformübergreifend.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] fHeroes2 – PC-Recomp von Heroes of Might and Magic II</title>
+      <link>https://recomplauncher.com/game/fheroes2?lang=de</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11581486719845708391</guid>
+      <pubDate>Sat, 05 Dec 2026 20:29:54 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>fheroes2 stellt die Heroes of Might and Magic II-Engine als Open-Source-Multiplattform-Projekt neu dar. Der Code wurde von Grund auf neu geschrieben und ist für moderne Systeme optimiert.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] Heroes of Might and Magic III Remake: Ritter und Erzengel ziehen in die Schlacht</title>
+      <link>https://www.xboxdynasty.de/news/heroes-of-might-and-magic-iii-remake/ritter-und-erzengel-ziehen-in-die-schlacht/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2167973924149017079</guid>
+      <pubDate>Sat, 05 Dec 2026 15:19:40 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>Das Heroes of Might and Magic III Remake präsentiert die Burg-Fraktion mit Rittern, Greifen und Erzengeln in einem neuen Gameplay-Video. Die Grafik wurde vollständig überarbeitet.</p>]]></description>
+    </item>
+    <item>
+      <title>[Games] LitGirls: Bookbound Dungeons Thai language support after 90k wishlists</title>
+      <link>https://thisisgamethailand.com/games/console-pc/pc/litgirls-bookbound-dungeons-thai-language/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3256705193687559417</guid>
+      <pubDate>Sun, 06 Dec 2026 05:36:03 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Der kooperative Dungeon-Crawler „Shadows of Chroma Tower“ (ursprünglich PvPvE, nun reines PvE) soll 2027 in den Early Access starten.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Swords of the Savage Coast - Announced for November 2027</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60701</guid>
-      <pubDate>Sat, 05 Dec 2026 12:23:07 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das isometrische CRPG „Swords of the Savage Coast“ wurde für November 2027 angekündigt; Spieler schlüpfen in die Rolle eines gefürchteten Kapitäns in einer brutalen Bronzezeitalter-Welt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Silver Palace - Version 1.0 Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60700</guid>
-      <pubDate>Sat, 05 Dec 2026 12:02:43 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>„Silver Palace“ erscheint am 14. Dezember in der Version 1.0; der Trailer zeigt das finale Release-Build.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Solasta II - Preview @ MG</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60699</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60699</guid>
-      <pubDate>Sat, 05 Dec 2026 11:59:38 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Mortismal Gaming hat Solasta II getestet; Update 2 verzögert sich, bringt aber neue Rassen, eine erhöhte Level-Cap und zusätzlichen Content.</p>]]></description>
-    </item>
-    <item>
-      <title>[Games] Fate/EXTRA Record - Demo on December 18</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60698</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60698</guid>
-      <pubDate>Sat, 05 Dec 2026 11:57:17 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>PC Gamer berichtet, dass am 18. Dezember eine Demo für Fate/EXTRA Record veröffentlicht wird.</p>]]></description>
+      <description><![CDATA[<p>Der Dungeon-Crawler-RPG LitGirls: Bookbound Dungeons erhält Thai-Sprachunterstützung nach über 90.000 Wishlist-Einträgen. Das Spiel interpretiert klassische Literaturfiguren als Anime-Mädchen neu.</p>]]></description>
     </item>
     <item>
       <title>[Fun] Erste Vorlesung der Medizinstudenten im ersten</title>

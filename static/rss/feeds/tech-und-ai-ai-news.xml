@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:01:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:31:51 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -16,69 +16,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Neue Leaks zeigen Tests zu Claude Opus 5.6, Gemini 4 Krypton, Cobalt und Nano Banana 3. Welche KI-Modelle jetzt im Dezember starten könnten und was dahintersteckt.]]></description>
-    </item>
-    <item>
-      <title>MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
-      <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</guid>
-      <pubDate>Sat, 05 Dec 2026 14:10:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[MI6-Chefin Blaise Metreweli warnt in Doha vor sich selbst verbessernden KI-Modellen, fordert Pflicht-Tests vor jedem Release und Krisen-Hotlines mit China.]]></description>
-    </item>
-    <item>
-      <title>Geheimprotokoll der Anhörung: 260 Erinnerungslücken von Nvidia-Chef Jensen Huang</title>
-      <link>https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</guid>
-      <pubDate>Sat, 05 Dec 2026 10:36:28 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das freigegebene 253-Seiten-Protokoll der Kongress-Anhörung zeigt 260 Erinnerungslücken von Nvidia-Chef Jensen Huang sowie neue Details zu Geräten, Chats und Blackwell.]]></description>
-    </item>
-    <item>
-      <title>Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
-      <link>https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</guid>
-      <pubDate>Sat, 05 Dec 2026 10:15:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nvidia verpasst erstmals seit 20 Jahren die Frist für seinen Quartalsbericht. Interne Kontrollschwächen und Prüfungen an der Spitze drücken die Aktie um 8%.]]></description>
-    </item>
-    <item>
-      <title>YouTube streicht teilweise Monetarisierung für KI-Songs und schützt Singstimmen</title>
-      <link>https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</guid>
-      <pubDate>Sat, 05 Dec 2026 09:56:10 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[YouTube schließt rein KI-generierte Songs von Abo-Auszahlungen aus und startet eine automatische Erkennung für geklonte Singstimmen auf YouTube Music.]]></description>
-    </item>
-    <item>
-      <title>Google Antigravity Update bringt Browser Use in die Cloud</title>
-      <link>https://www.all-ai.de/news/news26/google-antigravity-update-12</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-antigravity-update-12</guid>
-      <pubDate>Sat, 05 Dec 2026 09:17:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google rüstet Antigravity v2.38.0 auf: Remote Agents beherrschen jetzt Browser Use mit Live-Stream, Schwärme und eigene API-Keys. Alle Details zum Tempo-Schub.]]></description>
-    </item>
-    <item>
-      <title>MiniMax M4 springt auf 47 Punkte und übernimmt die chinesische Spitze</title>
-      <link>https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</guid>
-      <pubDate>Sat, 05 Dec 2026 09:04:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[MiniMax M4 springt im Artificial Analysis Index auf 47 Punkte, überholt GLM-5.4 und schlägt Kimi K3.1 Pro beim Preis pro Aufgabe deutlich.]]></description>
-    </item>
-    <item>
-      <title>Autonomer Fahrrad-Roboter rast über Mountainbike-Trail</title>
-      <link>https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</guid>
-      <pubDate>Sat, 05 Dec 2026 08:49:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein Fahrrad-Roboter des RAI Institute und der ETH Zürich rast autonom mit über 18 km/h über den Allmend Trail. Wie das Zweirad ohne Fernsteuerung Balance hält.]]></description>
     </item>
   </channel>
 </rss>

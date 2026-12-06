@@ -5,23 +5,68 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:01:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:31:51 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Pioneer Head Unit Animations</title>
-      <link>https://github.com/youxufkhan/carozerra</link>
-      <guid isPermaLink="false">https://github.com/youxufkhan/carozerra</guid>
-      <pubDate>Sun, 06 Dec 2026 05:08:43 GMT</pubDate>
+      <title>LLM UI Smells and How to Avoid Them</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>New York court bars Kalshi from offering sports bets to users under 21</title>
-      <link>https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</link>
-      <guid isPermaLink="false">https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</guid>
-      <pubDate>Sun, 06 Dec 2026 04:38:39 GMT</pubDate>
+      <title>An Antikythera Field Trip</title>
+      <link>https://analogue.press/p/an-antikythera-field-trip</link>
+      <guid isPermaLink="false">https://analogue.press/p/an-antikythera-field-trip</guid>
+      <pubDate>Sun, 06 Dec 2026 12:57:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Local models are good enough now</title>
+      <link>https://www.potluria.com/blog/local-models-are-good-enough-now</link>
+      <guid isPermaLink="false">https://www.potluria.com/blog/local-models-are-good-enough-now</guid>
+      <pubDate>Sun, 06 Dec 2026 12:32:50 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Intel confirms Hyper-Threading flaw in several CPUs</title>
+      <link>https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</link>
+      <guid isPermaLink="false">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</guid>
+      <pubDate>Sun, 06 Dec 2026 07:53:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Minisign 2 Is Here</title>
+      <link>https://00f.net/2026/12/04/minisign2/</link>
+      <guid isPermaLink="false">https://00f.net/2026/12/04/minisign2/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:49:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected</title>
+      <link>https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</link>
+      <guid isPermaLink="false">https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</guid>
+      <pubDate>Sun, 06 Dec 2026 06:12:48 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>OpenSSH adds support for composite ML-DSA 87 / ECDSA p384</title>
+      <link>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</link>
+      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</guid>
+      <pubDate>Sun, 06 Dec 2026 05:37:18 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -31,15 +76,6 @@
       <link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
       <guid isPermaLink="false">https://microsoft.ai/news/mai-transcribe-2-5/</guid>
       <pubDate>Sun, 06 Dec 2026 04:03:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Practical Quantum Safe Bitcoin</title>
-      <link>https://github.com/EspressoSystems/PQSB</link>
-      <guid isPermaLink="false">https://github.com/EspressoSystems/PQSB</guid>
-      <pubDate>Sun, 06 Dec 2026 03:01:19 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -90,15 +126,6 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Claude Coke: Would Al agents buy cocaine from the dark web?</title>
-      <link>https://ghollbeck.github.io/claude-coke-blog/</link>
-      <guid isPermaLink="false">https://ghollbeck.github.io/claude-coke-blog/</guid>
-      <pubDate>Sun, 06 Dec 2026 00:06:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>I gave Claude a $100 drone and some instructions</title>
       <link>https://oleksgorpynich.com/blog/claude-drone</link>
       <guid isPermaLink="false">https://oleksgorpynich.com/blog/claude-drone</guid>
@@ -108,64 +135,10 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>“I know better than you”: Evaluating silent instruction overrides</title>
-      <link>https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</link>
-      <guid isPermaLink="false">https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612</guid>
-      <pubDate>Sat, 05 Dec 2026 22:28:18 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>RSS Still Works</title>
-      <link>https://toolbox.rss.here.now/</link>
-      <guid isPermaLink="false">https://toolbox.rss.here.now/</guid>
-      <pubDate>Sat, 05 Dec 2026 21:37:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Royal Society Publishing Photography Competition Finalists 2026</title>
-      <link>https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</link>
-      <guid isPermaLink="false">https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/</guid>
-      <pubDate>Sat, 05 Dec 2026 21:37:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>OpenBridge, a modern standard for industrial UIs</title>
       <link>https://www.openbridge.no</link>
       <guid isPermaLink="false">https://www.openbridge.no</guid>
       <pubDate>Sat, 05 Dec 2026 21:31:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>I'm archiving the GTK bindings</title>
-      <link>https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601</link>
-      <guid isPermaLink="false">https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601</guid>
-      <pubDate>Sat, 05 Dec 2026 21:14:57 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Science fiction for people who hate science fiction</title>
-      <link>https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/</link>
-      <guid isPermaLink="false">https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/</guid>
-      <pubDate>Sat, 05 Dec 2026 21:10:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Cryptography rumors are getting more specific</title>
-      <link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link>
-      <guid isPermaLink="false">https://www.johndcook.com/blog/2026/12/05/dlp-attack/</guid>
-      <pubDate>Sat, 05 Dec 2026 20:59:58 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -250,78 +223,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>MI6-Chefin sieht akute KI-Gefahren und fordert Pflicht-Tests vor jedem Release</title>
-      <link>https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mi6-ki-basis-gefahr</guid>
-      <pubDate>Sat, 05 Dec 2026 14:10:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[MI6-Chefin Blaise Metreweli warnt in Doha vor sich selbst verbessernden KI-Modellen, fordert Pflicht-Tests vor jedem Release und Krisen-Hotlines mit China.]]></description>
-    </item>
-    <item>
-      <title>OpenSSH: "switch default key type generated to ECDSA NISTP384"</title>
-      <link>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</link>
-      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</guid>
-      <pubDate>Sat, 05 Dec 2026 12:51:07 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Geheimprotokoll der Anhörung: 260 Erinnerungslücken von Nvidia-Chef Jensen Huang</title>
-      <link>https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/nvidia-geheimprotokoll-jensen-huang</guid>
-      <pubDate>Sat, 05 Dec 2026 10:36:28 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das freigegebene 253-Seiten-Protokoll der Kongress-Anhörung zeigt 260 Erinnerungslücken von Nvidia-Chef Jensen Huang sowie neue Details zu Geräten, Chats und Blackwell.]]></description>
-    </item>
-    <item>
-      <title>Nvidias Quartalsbericht: Wenn der Hund die Hausaufgaben gefressen hat</title>
-      <link>https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-quartal-probleme</guid>
-      <pubDate>Sat, 05 Dec 2026 10:15:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nvidia verpasst erstmals seit 20 Jahren die Frist für seinen Quartalsbericht. Interne Kontrollschwächen und Prüfungen an der Spitze drücken die Aktie um 8%.]]></description>
-    </item>
-    <item>
-      <title>YouTube streicht teilweise Monetarisierung für KI-Songs und schützt Singstimmen</title>
-      <link>https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/youtube-ki-songs-monetarisierung</guid>
-      <pubDate>Sat, 05 Dec 2026 09:56:10 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[YouTube schließt rein KI-generierte Songs von Abo-Auszahlungen aus und startet eine automatische Erkennung für geklonte Singstimmen auf YouTube Music.]]></description>
-    </item>
-    <item>
-      <title>Google Antigravity Update bringt Browser Use in die Cloud</title>
-      <link>https://www.all-ai.de/news/news26/google-antigravity-update-12</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-antigravity-update-12</guid>
-      <pubDate>Sat, 05 Dec 2026 09:17:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google rüstet Antigravity v2.38.0 auf: Remote Agents beherrschen jetzt Browser Use mit Live-Stream, Schwärme und eigene API-Keys. Alle Details zum Tempo-Schub.]]></description>
-    </item>
-    <item>
-      <title>MiniMax M4 springt auf 47 Punkte und übernimmt die chinesische Spitze</title>
-      <link>https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/minimax-m4-china-spitze</guid>
-      <pubDate>Sat, 05 Dec 2026 09:04:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[MiniMax M4 springt im Artificial Analysis Index auf 47 Punkte, überholt GLM-5.4 und schlägt Kimi K3.1 Pro beim Preis pro Aufgabe deutlich.]]></description>
-    </item>
-    <item>
-      <title>Autonomer Fahrrad-Roboter rast über Mountainbike-Trail</title>
-      <link>https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/fahrrad-roboter-trail-mountainbike</guid>
-      <pubDate>Sat, 05 Dec 2026 08:49:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein Fahrrad-Roboter des RAI Institute und der ETH Zürich rast autonom mit über 18 km/h über den Allmend Trail. Wie das Zweirad ohne Fernsteuerung Balance hält.]]></description>
     </item>
   </channel>
 </rss>

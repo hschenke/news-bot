@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=Rbb+Sport</link>
     <description>RSS-Feed für die Quelle 'Rbb Sport' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:01:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:31:51 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-rbb-sport.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hertha in Hannover: Wie eine Außenwette von "Wetten, dass..?"</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:30:00 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[Hannover 96 und Hertha BSC liefern sich einen wilden Schlagabtausch und die Gäste viele Gründe, warum sie trotz des späten Ausgleichs ein echtes Spitzenteam sind.]]></description>
+    </item>
     <item>
       <title>Torhüter-Tor beendet Herthas 100-Punkte-Traum in Hannover</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-fussball-hertha-bsc-hannover-96-audio-stream-liveticker-spielbericht.html</link>
@@ -70,15 +79,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Cottbus schlägt Osnabrück: Energie versteht den Abstiegskampf</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-vfl-osnabrueck-analyse-abstiegskampf-wollitz.html</guid>
-      <pubDate>Sat, 05 Dec 2026 10:10:00 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[Nach acht Spielen ohne Sieg hat der FC Energie Cottbus wieder eine Partie in der 2. Bundesliga gewonnen. Beim 2:1 gegen den VfL Osnabrück drehte die Mannschaft von Trainer Claus-Dieter Wollitz erstmals in dieser Saison einen Rückstand.]]></description>
     </item>
   </channel>
 </rss>
