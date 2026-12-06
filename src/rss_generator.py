@@ -39,16 +39,58 @@ def slugify(text: str) -> str:
     return text or "feed"
 
 
-def format_feed_item_title(title: str, category: str | None = None) -> str:
-    """Formatiert einen Artikel-Titel mit vorangestelltem Kategorie-Präfix in eckigen Klammern [Kategorie].
+_IGNORED_FEED_TITLES: frozenset[str] = frozenset({"unbekannt"})
 
-    Verhindert doppelte Präfixe und ignoriert leere Kategorien sowie 'Allgemein'.
+
+def _strip_bracket_prefix(text: str, prefix: str) -> str:
+    """Entfernt ein führendes Klammer-Präfix sauber, ohne anschließende Wörter abzuschneiden."""
+    if text.startswith(prefix) and (
+        len(text) == len(prefix)
+        or text[len(prefix)].isspace()
+        or text[len(prefix)] == "["
+    ):
+        return text[len(prefix):].lstrip()
+    return text
+
+
+def format_feed_item_title(
+    title: str,
+    category: str | None = None,
+    feed_title: str | None = None,
+) -> str:
+    """Formatiert einen Artikel-Titel mit vorangestellter Kategorie und optionalem Feed-Titel in eckigen Klammern.
+
+    Format: ``[Kategorie] [Feed-Titel] Titel``.
+    Verhindert doppelte Präfixe und ignoriert leere Werte, Kategorie 'Allgemein' sowie 'Unbekannt'.
     """
-    clean_title = (title or "Kein Titel").strip()
+    clean_title = (title or "").strip() or "Kein Titel"
     clean_cat = (category or "").strip()
-    if clean_cat and clean_cat != "Allgemein" and not clean_title.startswith(f"[{clean_cat}]"):
-        return f"[{clean_cat}] {clean_title}"
-    return clean_title
+    clean_feed = (feed_title or "").strip()
+
+    use_cat = bool(clean_cat and clean_cat != "Allgemein")
+    use_feed = bool(clean_feed and clean_feed.lower() not in _IGNORED_FEED_TITLES)
+    if use_cat and use_feed and clean_feed.lower() == clean_cat.lower():
+        use_feed = False
+
+    cat_prefix = f"[{clean_cat}]"
+    feed_prefix = f"[{clean_feed}]"
+
+    remainder = clean_title
+    if use_cat:
+        remainder = _strip_bracket_prefix(remainder, cat_prefix)
+    if use_feed:
+        remainder = _strip_bracket_prefix(remainder, feed_prefix)
+
+    prefixes: list[str] = []
+    if use_cat:
+        prefixes.append(cat_prefix)
+    if use_feed:
+        prefixes.append(feed_prefix)
+
+    if not prefixes:
+        return clean_title
+    prefix_str = " ".join(prefixes)
+    return f"{prefix_str} {remainder}" if remainder else prefix_str
 
 
 def format_rfc822(date_input: Any = None) -> str:
@@ -392,11 +434,12 @@ def _export_global_feed(
     all_cdn_url = f"{cdn_prefix}/{all_filename}"
     all_raw_url = f"{raw_prefix}/{all_filename}"
 
-    # Artikel für den Gesamt-Feed mit Kategorie-Präfix [Kategorie] im Titel versehen (wie bei KI-Briefing Feed)
+    # Artikel für den Gesamt-Feed mit Präfix [Kategorie] [Feed-Titel] im Titel versehen (wie bei KI-Briefing Feed)
     global_items: list[dict[str, Any]] = []
     for art in sorted_all_articles:
         category = (art.get("category") or "").strip()
-        display_title = format_feed_item_title(art.get("title", ""), category)
+        feed_title = (art.get("source") or "").strip()
+        display_title = format_feed_item_title(art.get("title", ""), category, feed_title)
 
         global_item = dict(art)
         global_item["title"] = display_title
@@ -788,14 +831,12 @@ def export_briefing_rss(
             art_title = art.get("title") or "Kein Titel"
             ai_summary = art.get("summary") or ""
 
-            # Präfix [Kategorie] im Titel für sofortigen Kontext im RSS-Reader
-            display_title = format_feed_item_title(art_title, category)
-
             meta = _find_article_meta(link)
             pub_date = format_rfc822(datetime.now(timezone.utc))
             source_name = "KI-Briefing"
             source_url = base_url
             guid = link
+            feed_title: str | None = None
 
             if meta:
                 if meta.get("published_parsed") or meta.get("published"):
@@ -804,10 +845,14 @@ def export_briefing_rss(
                     pub_date = format_rfc822(meta.get("timestamp"))
                 if meta.get("source"):
                     source_name = meta["source"]
+                    feed_title = str(meta["source"]).strip()
                 if meta.get("source_url"):
                     source_url = meta["source_url"]
                 if meta.get("guid"):
                     guid = meta["guid"]
+
+            # Präfix [Kategorie] [Feed-Titel] im Titel für sofortigen Kontext im RSS-Reader
+            display_title = format_feed_item_title(art_title, category, feed_title)
 
             # Prägnante Zusammenfassung als HTML-Absatz
             if ai_summary:
