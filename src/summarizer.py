@@ -54,6 +54,13 @@ DEFAULT_SYSTEM_INSTRUCTION: str = (
 )
 
 
+_BUDGET_MODE_BADGES: dict[str, str] = {
+    "free": "🆓 Free",
+    "paid": "💳 Paid",
+    "hybrid": "⚡ Hybrid",
+}
+
+
 @dataclass(frozen=True)
 class BriefingResult:
     """Strukturiertes Ergebnis einer KI-Briefing-Generierung über `ai_brain` inkl. Modell- & Tier-Metadaten."""
@@ -62,13 +69,21 @@ class BriefingResult:
     model_used: str
     tier_used: str = ""
     backend: str = "ai_brain"
+    budget_mode: str = ""
+
+    @property
+    def budget_badge(self) -> str:
+        """Liefert das passende Badge für den genutzten Budget-Modus (`free`/`paid`/`hybrid`)."""
+        return _BUDGET_MODE_BADGES.get(self.budget_mode.strip().lower(), "")
 
     @property
     def display_label(self) -> str:
         """Formatiert eine kompakte Modell-/Tier-Anzeige für Logs, Datenbank und UI."""
         tier_label = self.tier_used.capitalize() if self.tier_used else "Auto"
         model_label = self.model_used or "AI-Brain"
-        return f"{model_label} · AI-Brain ({tier_label})"
+        base = f"{model_label} · AI-Brain ({tier_label})"
+        badge = self.budget_badge
+        return f"{base} · {badge}" if badge else base
 
 
 _last_briefing_result: BriefingResult | None = None
@@ -87,7 +102,7 @@ def is_ai_brain_configured() -> bool:
 
 
 def load_ai_brain_policy() -> tuple[AppBrainPolicy, str | None]:
-    """Lädt die gespeicherte `AppBrainPolicy` für News-Bot oder liefert Free-Only-Defaults."""
+    """Lädt die gespeicherte `AppBrainPolicy` für News-Bot oder liefert News-Bot Defaults."""
     default_policy = default_app_policy("news-bot")
     if not is_ai_brain_configured():
         return default_policy, None
@@ -105,7 +120,6 @@ def load_ai_brain_policy() -> tuple[AppBrainPolicy, str | None]:
 def save_ai_brain_policy(
     llm_tier: BrainTier | str,
     search_tier: BrainTier | str,
-    allow_paid: bool = False,
 ) -> AppBrainPolicy:
     """Validiert und speichert die `AppBrainPolicy` zentral via `ai_brain` (maps_mode='off')."""
     if ai_brain is None or not ai_brain.is_configured():
@@ -122,17 +136,15 @@ def save_ai_brain_policy(
     policy = AppBrainPolicy(
         llm_tier=resolved_llm,
         search_tier=resolved_search,
-        allow_paid=bool(allow_paid),
         maps_mode="off",
     )
     with ai_brain.connect() as brain:
         saved = brain.set_app_policy(policy)
 
     logger.info(
-        "AI-Brain Policy gespeichert: llm_tier=%s, search_tier=%s, allow_paid=%s, maps_mode=%s",
+        "AI-Brain Policy gespeichert: llm_tier=%s, search_tier=%s, maps_mode=%s",
         saved.llm_tier.value,
         saved.search_tier.value,
-        saved.allow_paid,
         saved.maps_mode,
     )
     return saved
@@ -490,10 +502,10 @@ def _build_briefing_prompt_and_urls(
 def _generate_via_ai_brain(
     prompt: str,
     system_instruction: str,
-) -> tuple[str, str, str]:
+) -> tuple[str, str, str, str]:
     """
     Führt die Briefing-Synthese ausschließlich über das zentrale `ai_brain`-Framework (`tier="auto"`) aus.
-    Gibt bei Erfolg `(text, model_used, tier_used)` zurück; wirft bei fehlendem Key oder Fehler `BrainError`.
+    Gibt bei Erfolg `(text, model_used, tier_used, budget_mode)` zurück; wirft bei fehlendem Key oder Fehler `BrainError`.
     """
     if ai_brain is None or not ai_brain.is_configured():
         raise BrainAuthError("AI-Brain ist nicht konfiguriert (AI_BRAIN_KEY fehlt).")
@@ -504,7 +516,6 @@ def _generate_via_ai_brain(
                 prompt,
                 tier="auto",
                 system_instruction=system_instruction,
-                allow_paid=None,
             )
     except BrainError:
         logger.exception("AI-Brain Briefing-Aufruf fehlgeschlagen.")
@@ -517,13 +528,15 @@ def _generate_via_ai_brain(
     model_used = str(getattr(result, "model_used", "") or "ai_brain").strip()
     raw_tier = getattr(result, "tier", "")
     tier_used = raw_tier.value if hasattr(raw_tier, "value") else str(raw_tier or "auto").strip()
+    budget_mode = str(getattr(result, "budget_mode", "") or "").strip().lower()
     logger.info(
-        "AI-Brain Briefing erfolgreich generiert (Modell: %s, Tier: %s, %d Zeichen).",
+        "AI-Brain Briefing erfolgreich generiert (Modell: %s, Tier: %s, Budget: %s, %d Zeichen).",
         model_used,
         tier_used,
+        budget_mode or "auto",
         len(raw_text),
     )
-    return raw_text, model_used, tier_used
+    return raw_text, model_used, tier_used, budget_mode
 
 
 def generate_news_briefing(
@@ -582,7 +595,7 @@ def generate_news_briefing(
         active_directives=active_directives,
     )
 
-    raw_text, model_used, tier_used = _generate_via_ai_brain(
+    raw_text, model_used, tier_used, budget_mode = _generate_via_ai_brain(
         prompt,
         system_instruction=active_system_instruction,
     )
@@ -596,6 +609,7 @@ def generate_news_briefing(
         model_used=model_used,
         tier_used=tier_used,
         backend="ai_brain",
+        budget_mode=budget_mode,
     )
     _last_briefing_result = res
     return res

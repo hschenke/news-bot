@@ -78,14 +78,14 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
             st.markdown("**Status:** ⚪ AI-Brain Offline")
             st.caption(
                 "`AI_BRAIN_KEY` nicht konfiguriert – hinterlege das Secret in `.env` bzw. "
-                "Streamlit Secrets, um AI-Briefings sowie Tiers & Budget zu aktivieren."
+                "Streamlit Secrets, um AI-Briefings sowie Tiers zu aktivieren."
             )
             policy = default_app_policy("news-bot")
             load_err = None
 
         if load_err:
             st.warning(
-                f"AI-Brain Policy konnte nicht geladen werden ({load_err}) – zeige Free-Only-Defaults."
+                f"AI-Brain Policy konnte nicht geladen werden ({load_err}) – zeige News-Bot Defaults."
             )
 
         llm_idx = _TIER_OPTIONS.index(policy.llm_tier) if policy.llm_tier in _TIER_OPTIONS else 1
@@ -114,16 +114,9 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
                 disabled=controls_disabled,
             )
 
-        allow_paid = st.checkbox(
-            "💳 Paid-Modelle bei Bedarf erlauben (allow_paid)",
-            value=bool(policy.allow_paid),
-            key="chk_ai_brain_allow_paid",
-            disabled=controls_disabled,
-        )
-        budget_label = "Paid" if allow_paid else "Free"
         st.caption(
-            f"Budget: **{budget_label}** · Ohne Haken strikt 0 % Kosten (Free-Only). "
-            "Streamlit UI & täglicher GitHub Actions Worker nutzen automatisch dieselbe Policy."
+            "Streamlit UI & täglicher GitHub Actions Worker nutzen automatisch dieselbe Policy. "
+            "Paid-Steuerung und Budgetlimit laufen zentral über das Bot-Dashboard (Tab 💰 Verbrauch)."
         )
 
         if is_admin and online:
@@ -138,7 +131,6 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
                         saved = save_ai_brain_policy(
                             llm_tier=selected_llm_tier,
                             search_tier=selected_search_tier,
-                            allow_paid=allow_paid,
                         )
                     except BrainError as exc:
                         logger.warning("AI-Brain Optionen konnten nicht gespeichert werden: %s", exc)
@@ -146,14 +138,12 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
                     else:
                         st.session_state["_ai_brain_policy"] = saved
                         st.session_state["_ai_brain_policy_ts"] = time.monotonic()
-                        saved_budget = "Paid" if saved.allow_paid else "Free"
                         set_dismissible_notice(
                             "ki_notice",
                             (
                                 f"AI-Brain Optionen gespeichert: "
                                 f"AI-Briefing {_TIER_LABELS[saved.llm_tier]} · "
-                                f"Websearch {_TIER_LABELS[saved.search_tier]} · "
-                                f"Budget {saved_budget}"
+                                f"Websearch {_TIER_LABELS[saved.search_tier]}"
                             ),
                             icon="🧠",
                         )
@@ -180,7 +170,8 @@ def _restore_old_prompts_in_state() -> None:
     invalidate_config_cache()
     try:
         old_prompts = load_prompts()
-    except Exception:
+    except Exception as exc:  # noqa: BLE001 - Fallback auf Standard-Prompts
+        logger.debug("Alte Prompts konnten nicht geladen werden: %s", exc)
         old_prompts = {}
     old_main = (old_prompts.get("custom_main_prompt") or "").strip() or DEFAULT_MAIN_PROMPT_TEMPLATE.strip()
     old_dir = (old_prompts.get("custom_prompt_directives") or "").strip() or DEFAULT_DIRECTIVES.strip()
@@ -224,7 +215,7 @@ def render_ki_tab(
         except Exception as exc:  # noqa: BLE001 - Storage-Ausfall darf UI-Rendering nicht blockieren
             logger.debug("Failed to load latest briefing from storage: %s", exc)
 
-    # Expander 1: AI-Brain Optionen (Fast / Standard / Deep & Free / Paid)
+    # Expander 1: AI-Brain Optionen (Fast / Standard / Deep)
     ai_brain_online = _render_ai_brain_options(is_admin=is_admin)
 
     # Expander 2: Prompt Configuration (for Admin and read-only for others)
