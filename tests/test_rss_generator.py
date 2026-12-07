@@ -156,7 +156,7 @@ class TestRssGenerator(unittest.TestCase):
             self.assertEqual(len(items), 2)
 
             item1 = items[0]
-            self.assertEqual(item1.find("title").text, "[Tech & AI] [Tech News Daily] Neues KI-Modell")
+            self.assertEqual(item1.find("title").text, "[Tech News Daily] Neues KI-Modell")
             self.assertEqual(item1.find("link").text, "https://example.com/ai")
             self.assertEqual(item1.find("category").text, "Tech & AI")
             self.assertEqual(item1.find("source").text, "Tech News Daily")
@@ -164,8 +164,9 @@ class TestRssGenerator(unittest.TestCase):
             self.assertIn("Revolutionäre Architektur veröffentlicht.", item1.find("description").text)
 
             item2 = items[1]
-            self.assertEqual(item2.find("title").text, "[Tech & AI] Hardware Innovation")
+            self.assertEqual(item2.find("title").text, "Hardware Innovation")
             self.assertEqual(item2.find("link").text, "https://example.com/hardware")
+            self.assertEqual(item2.find("category").text, "Tech & AI")
             self.assertEqual(item2.find("source").text, "KI-Briefing")
 
     def test_export_briefing_rss_fallback_when_no_links(self):
@@ -230,70 +231,42 @@ class TestRssGenerator(unittest.TestCase):
     def test_format_feed_item_title(self):
         from src.rss_generator import format_feed_item_title
 
-        # Reguläre Kategorie (abwärtskompatibel ohne feed_title)
-        self.assertEqual(format_feed_item_title("Brand in Mitte", "Berlin"), "[Berlin] Brand in Mitte")
-        # Kategorie mit Sonderzeichen (&)
-        self.assertEqual(format_feed_item_title("Bitcoin steigt", "Finanzen & Coins"), "[Finanzen & Coins] Bitcoin steigt")
-        # Bereits mit gleicher Kategorie geklammert -> keine Duplikate
-        self.assertEqual(format_feed_item_title("[Berlin] Brand in Mitte", "Berlin"), "[Berlin] Brand in Mitte")
-        # Anderes Präfix vorhanden -> Kategorie wird dennoch vorangestellt
-        self.assertEqual(format_feed_item_title("[Eilmeldung] Brand in Mitte", "Berlin"), "[Berlin] [Eilmeldung] Brand in Mitte")
-        # Kategorie 'Allgemein' oder leer -> kein Präfix
-        self.assertEqual(format_feed_item_title("Nachricht", "Allgemein"), "Nachricht")
-        self.assertEqual(format_feed_item_title("Nachricht", ""), "Nachricht")
-        self.assertEqual(format_feed_item_title("Nachricht", None), "Nachricht")
-        # Leerer Titel Fallback
-        self.assertEqual(format_feed_item_title("", "Berlin"), "[Berlin] Kein Titel")
-
-        # Kategorie + Feed-Titel
+        # Regulärer Feed-Titel
         self.assertEqual(
-            format_feed_item_title("Got PQC?", "Tech & AI", "Hacker News (Top)"),
-            "[Tech & AI] [Hacker News (Top)] Got PQC?",
+            format_feed_item_title("Got PQC?", "Hacker News (Top)"),
+            "[Hacker News (Top)] Got PQC?",
         )
         # Sonderzeichen (&) im Feed-Titel
         self.assertEqual(
-            format_feed_item_title("Patch Notes", "Games", "Might & Magic Alert"),
-            "[Games] [Might & Magic Alert] Patch Notes",
+            format_feed_item_title("Patch Notes", "Might & Magic Alert"),
+            "[Might & Magic Alert] Patch Notes",
         )
-        # Idempotenz bei bereits komplettem Präfix [Kategorie] [Feed-Titel]
+        # Idempotenz bei bereits vorhandenem [Feed-Titel]
         self.assertEqual(
-            format_feed_item_title("[Berlin] [Mahlsdorf] Brand", "Berlin", "Mahlsdorf"),
-            "[Berlin] [Mahlsdorf] Brand",
+            format_feed_item_title("[Mahlsdorf] Brand", "Mahlsdorf"),
+            "[Mahlsdorf] Brand",
         )
-        # Bereits vorhandenes [Kategorie]-Präfix + neuer Feed-Titel
+        # Anderes Präfix im Titel bleibt nach [Feed-Titel] erhalten
         self.assertEqual(
-            format_feed_item_title("[Berlin] Brand", "Berlin", "Mahlsdorf"),
-            "[Berlin] [Mahlsdorf] Brand",
+            format_feed_item_title("[Eilmeldung] Brand", "Mahlsdorf"),
+            "[Mahlsdorf] [Eilmeldung] Brand",
         )
-        # Bereits vorhandenes [Feed-Titel]-Präfix + Kategorie & Feed-Titel
-        self.assertEqual(
-            format_feed_item_title("[Mahlsdorf] Brand", "Berlin", "Mahlsdorf"),
-            "[Berlin] [Mahlsdorf] Brand",
-        )
-        # Anderes Präfix im Titel bleibt nach [Kategorie] [Feed-Titel] erhalten
-        self.assertEqual(
-            format_feed_item_title("[Eilmeldung] Brand", "Berlin", "Mahlsdorf"),
-            "[Berlin] [Mahlsdorf] [Eilmeldung] Brand",
-        )
-        # Kategorie 'Allgemein' / leer / None mit Feed-Titel -> nur [Feed-Titel]
-        self.assertEqual(format_feed_item_title("Nachricht", "Allgemein", "Heise"), "[Heise] Nachricht")
-        self.assertEqual(format_feed_item_title("Nachricht", "", "Heise"), "[Heise] Nachricht")
-        self.assertEqual(format_feed_item_title("Nachricht", None, "Heise"), "[Heise] Nachricht")
-        # Ignorierter Feed-Titel ('Unbekannt', '', None) -> nur [Kategorie]
-        self.assertEqual(format_feed_item_title("Nachricht", "Berlin", "Unbekannt"), "[Berlin] Nachricht")
-        self.assertEqual(format_feed_item_title("Nachricht", "Berlin", ""), "[Berlin] Nachricht")
-        self.assertEqual(format_feed_item_title("Nachricht", "Berlin", None), "[Berlin] Nachricht")
-        # Identischer Feed-Titel und Kategorie (case-insensitive) -> kein doppeltes Präfix
-        self.assertEqual(format_feed_item_title("Nachricht", "Berlin", "berlin"), "[Berlin] Nachricht")
-        # Leerer / Whitespace-Titel mit Kategorie & Feed-Titel
-        self.assertEqual(format_feed_item_title("   ", "Games", "RPG-Watch"), "[Games] [RPG-Watch] Kein Titel")
+        # Ignorierter / leerer Feed-Titel ('Unbekannt', '', None) -> kein Präfix
+        self.assertEqual(format_feed_item_title("Nachricht", "Unbekannt"), "Nachricht")
+        self.assertEqual(format_feed_item_title("Nachricht", ""), "Nachricht")
+        self.assertEqual(format_feed_item_title("Nachricht", None), "Nachricht")
+        # Leerer / Whitespace-Titel mit Feed-Titel
+        self.assertEqual(format_feed_item_title("   ", "RPG-Watch"), "[RPG-Watch] Kein Titel")
+        self.assertEqual(format_feed_item_title("", "Berlin"), "[Berlin] Kein Titel")
+        # Titel entspricht exakt dem Präfix
+        self.assertEqual(format_feed_item_title("[Mahlsdorf]", "Mahlsdorf"), "[Mahlsdorf]")
         # Wortanfang nach Klammer ohne Leerzeichen wird nicht fälschlich abgeschnitten
         self.assertEqual(
-            format_feed_item_title("[Berlin]er Zeitung", "Berlin", "Rbb"),
-            "[Berlin] [Rbb] [Berlin]er Zeitung",
+            format_feed_item_title("[Berlin]er Zeitung", "Berlin"),
+            "[Berlin] [Berlin]er Zeitung",
         )
 
-    def test_export_global_feed_with_category_brackets(self):
+    def test_export_global_feed_with_feed_title_brackets(self):
         import tempfile
         from pathlib import Path
         import xml.etree.ElementTree as ET
@@ -308,7 +281,7 @@ class TestRssGenerator(unittest.TestCase):
                 "timestamp": 1000.0,
             },
             {
-                "title": "[Finanzen & Coins] Neuer ETF zugelassen",
+                "title": "[Handelsblatt] Neuer ETF zugelassen",
                 "link": "https://example.com/finanzen/1",
                 "category": "Finanzen & Coins",
                 "source": "Handelsblatt",
@@ -357,12 +330,15 @@ class TestRssGenerator(unittest.TestCase):
             self.assertEqual(len(items), 5)
 
             # Items sind sortiert nach timestamp absteigend:
-            # 1. Finanzen (ts=2000)
-            self.assertEqual(items[0].find("title").text, "[Finanzen & Coins] [Handelsblatt] Neuer ETF zugelassen")
+            # 1. Finanzen (ts=2000, kein doppeltes Präfix, <category> bleibt erhalten)
+            self.assertEqual(items[0].find("title").text, "[Handelsblatt] Neuer ETF zugelassen")
+            self.assertEqual(items[0].find("category").text, "Finanzen & Coins")
             # 2. Games (ts=1500, inkl. XML-Escaping für '&')
-            self.assertEqual(items[1].find("title").text, "[Games] [Might & Magic Alert] Patch Notes 1.2")
+            self.assertEqual(items[1].find("title").text, "[Might & Magic Alert] Patch Notes 1.2")
+            self.assertEqual(items[1].find("category").text, "Games")
             # 3. Berlin (ts=1000)
-            self.assertEqual(items[2].find("title").text, "[Berlin] [Polizeimeldungen Berlin] Großbrand unter Kontrolle")
+            self.assertEqual(items[2].find("title").text, "[Polizeimeldungen Berlin] Großbrand unter Kontrolle")
+            self.assertEqual(items[2].find("category").text, "Berlin")
             # 4. Allgemein mit Quelle (ts=700)
             self.assertEqual(items[3].find("title").text, "[Heise] Wichtige Systemmeldung")
             # 5. Allgemein ohne Quelle (ts=500)

@@ -55,42 +55,22 @@ def _strip_bracket_prefix(text: str, prefix: str) -> str:
 
 def format_feed_item_title(
     title: str,
-    category: str | None = None,
     feed_title: str | None = None,
 ) -> str:
-    """Formatiert einen Artikel-Titel mit vorangestellter Kategorie und optionalem Feed-Titel in eckigen Klammern.
+    """Formatiert einen Artikel-Titel mit vorangestelltem Feed-Titel in eckigen Klammern.
 
-    Format: ``[Kategorie] [Feed-Titel] Titel``.
-    Verhindert doppelte Präfixe und ignoriert leere Werte, Kategorie 'Allgemein' sowie 'Unbekannt'.
+    Format: ``[Feed-Titel] Titel``.
+    Verhindert doppelte Präfixe und ignoriert leere Werte sowie 'Unbekannt'.
     """
     clean_title = (title or "").strip() or "Kein Titel"
-    clean_cat = (category or "").strip()
     clean_feed = (feed_title or "").strip()
 
-    use_cat = bool(clean_cat and clean_cat != "Allgemein")
-    use_feed = bool(clean_feed and clean_feed.lower() not in _IGNORED_FEED_TITLES)
-    if use_cat and use_feed and clean_feed.lower() == clean_cat.lower():
-        use_feed = False
-
-    cat_prefix = f"[{clean_cat}]"
-    feed_prefix = f"[{clean_feed}]"
-
-    remainder = clean_title
-    if use_cat:
-        remainder = _strip_bracket_prefix(remainder, cat_prefix)
-    if use_feed:
-        remainder = _strip_bracket_prefix(remainder, feed_prefix)
-
-    prefixes: list[str] = []
-    if use_cat:
-        prefixes.append(cat_prefix)
-    if use_feed:
-        prefixes.append(feed_prefix)
-
-    if not prefixes:
+    if not clean_feed or clean_feed.lower() in _IGNORED_FEED_TITLES:
         return clean_title
-    prefix_str = " ".join(prefixes)
-    return f"{prefix_str} {remainder}" if remainder else prefix_str
+
+    feed_prefix = f"[{clean_feed}]"
+    remainder = _strip_bracket_prefix(clean_title, feed_prefix)
+    return f"{feed_prefix} {remainder}" if remainder else feed_prefix
 
 
 def format_rfc822(date_input: Any = None) -> str:
@@ -434,12 +414,12 @@ def _export_global_feed(
     all_cdn_url = f"{cdn_prefix}/{all_filename}"
     all_raw_url = f"{raw_prefix}/{all_filename}"
 
-    # Artikel für den Gesamt-Feed mit Präfix [Kategorie] [Feed-Titel] im Titel versehen (wie bei KI-Briefing Feed)
+    # Artikel für den Gesamt-Feed mit Präfix [Feed-Titel] im Titel versehen (wie bei KI-Briefing Feed)
     global_items: list[dict[str, Any]] = []
     for art in sorted_all_articles:
         category = (art.get("category") or "").strip()
         feed_title = (art.get("source") or "").strip()
-        display_title = format_feed_item_title(art.get("title", ""), category, feed_title)
+        display_title = format_feed_item_title(art.get("title", ""), feed_title=feed_title)
 
         global_item = dict(art)
         global_item["title"] = display_title
@@ -851,8 +831,8 @@ def export_briefing_rss(
                 if meta.get("guid"):
                     guid = meta["guid"]
 
-            # Präfix [Kategorie] [Feed-Titel] im Titel für sofortigen Kontext im RSS-Reader
-            display_title = format_feed_item_title(art_title, category, feed_title)
+            # Präfix [Feed-Titel] im Titel für sofortigen Kontext im RSS-Reader
+            display_title = format_feed_item_title(art_title, feed_title=feed_title)
 
             # Prägnante Zusammenfassung als HTML-Absatz
             if ai_summary:
