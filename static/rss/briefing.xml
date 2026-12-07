@@ -2,10 +2,10 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — Tägliches KI-Briefing</title>
-    <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
+    <link>/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:02:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:37:29 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -21,7 +21,7 @@
       <title>[Tech &amp; AI] [AI News] KI wird immer halluzinieren, Menschen auch!</title>
       <link>https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</link>
       <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</guid>
-      <pubDate>Sun, 06 Dec 2026 21:05:35 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 22:05:35 +0100</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[<p>Aktuelle KI-Modelle halluzinieren nur noch selten, während Menschen sich mit voller Überzeugung falsch erinnern; der Artikel analysiert, warum Kontrolle vom Risiko abhängt.</p>]]></description>
@@ -30,7 +30,7 @@
       <title>[Tech &amp; AI] [AI News] Sam Altman sieht die Welt vor der Singularität und fordert eine KI-Bremse</title>
       <link>https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</link>
       <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</guid>
-      <pubDate>Sun, 06 Dec 2026 20:03:11 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 21:03:11 +0100</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[<p>OpenAI-Chef Sam Altman warnt vor der nahenden technologischen Singularität und fordert gleichzeitig Bremsmechanismen für KI-Entwicklung, mit Aussagen zu Verschlüsselung und Schwarmintelligenz.</p>]]></description>
@@ -57,7 +57,7 @@
       <title>[Fußball] [Hertha Alert] 2. Liga: Hannovers Torwart krönt irres Top-Spiel gegen Hertha</title>
       <link>https://www.rbb24.de/sport/av/av24/video-fussball-zweite-bundesliga-hannover-96-hertha-bsc-sportschau-highlights.html</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13007535292016575454</guid>
-      <pubDate>Sun, 06 Dec 2026 23:11:01 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
       <description><![CDATA[<p>Hertha BSC führt in Hannover, kassiert aber in der Nachspielzeit durch Torwart Leo Weinkauf den 3:3-Ausgleichstreffer und verpasst den 100-Punkte-Rekord.</p>]]></description>
@@ -66,7 +66,7 @@
       <title>[Fußball] [Transfermarkt] "Spiel des Jahrhunderts": Betis schlägt Atlético – Ez Abde erzielt das 11. Tor in der 99. Minute</title>
       <link>https://www.transfermarkt.de/-spiel-des-jahrhunderts-quot-betis-schlagt-atletico-ez-abde-erzielt-das-11-tor-in-der-99-minute/view/news/491850</link>
       <guid isPermaLink="false">https://www.transfermarkt.de/-spiel-des-jahrhunderts-quot-betis-schlagt-atletico-ez-abde-erzielt-das-11-tor-in-der-99-minute/view/news/491850</guid>
-      <pubDate>Mon, 07 Dec 2026 05:29:10 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 06:29:10 +0100</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
       <description><![CDATA[<p>Real Betis Sevilla besiegt Atlético Madrid in einem 11-Tore-Spektakel nach 99 Minuten mit dem entscheidenden Treffer in der Nachspielzeit.</p>]]></description>
@@ -75,7 +75,7 @@
       <title>[Fußball] [Hertha Alert] Hertha BSC hat ein Sturm-Problem – bekommt dieser Youngster seine Chance?</title>
       <link>https://www.fussballdaten.de/news/hertha-bsc-sturm-problem-bekommt-dieser-youngster-seine-chance/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6495318995862130708</guid>
-      <pubDate>Mon, 07 Dec 2026 01:24:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
       <description><![CDATA[<p>Nach Ausfällen von Luca Schuler und weiteren Stürmern muss Hertha BSC auf Nachwuchstalente im Angriff setzen.</p>]]></description>
@@ -84,7 +84,7 @@
       <title>[Fußball] [Transfermarkt] Bundesliga: BVB zittert sich zum Revierderby-Sieg – Schalke mit Negativrekord</title>
       <link>https://www.transfermarkt.de/bvb-zittert-sich-zum-revierderby-sieg-und-ist-wieder-erster-schlagerei-vor-anpfiff/view/news/491832</link>
       <guid isPermaLink="false">https://www.transfermarkt.de/bvb-zittert-sich-zum-revierderby-sieg-und-ist-wieder-erster-schlagerei-vor-anpfiff/view/news/491832</guid>
-      <pubDate>Sun, 06 Dec 2026 16:24:26 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:24:26 +0100</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
       <description><![CDATA[<p>Borussia Dortmund gewinnt das Revierderby gegen Schalke 04 durch ein Tor von Serhou Guirassy und übernimmt die Tabellenführung.</p>]]></description>
@@ -93,7 +93,7 @@
       <title>[Fußball] [Transfermarkt] 2. Liga: 1. FC Magdeburg zeigt VfL Wolfsburg die Grenzen auf</title>
       <link>https://www.transfermarkt.de/magdeburg-zeigt-wolfsburg-die-grenzen-auf-st-pauli-dreht-partie-darmstadt-jubelt/view/news/491831</link>
       <guid isPermaLink="false">https://www.transfermarkt.de/magdeburg-zeigt-wolfsburg-die-grenzen-auf-st-pauli-dreht-partie-darmstadt-jubelt/view/news/491831</guid>
-      <pubDate>Sun, 06 Dec 2026 14:33:32 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 15:33:32 +0100</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
       <description><![CDATA[<p>Der 1. FC Magdeburg gewinnt das Top-Spiel beim VfL Wolfsburg deutlich und verteidigt seinen direkten Aufstiegsplatz in der 2. Bundesliga.</p>]]></description>
@@ -102,7 +102,7 @@
       <title>[Games] [Dungeon crawler] EXCLUSIVE: Brian Michael Bendis reveals Magneto's Nazi-hunting adventure with Winter Soldier</title>
       <link>https://aiptcomics.com/2026/12/06/brian-michael-bendis-magneto-winter-soldier/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13973498112805762750</guid>
-      <pubDate>Mon, 07 Dec 2026 00:25:45 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
       <description><![CDATA[<p>Der Comic "Magneto: End of Days" spielt in den 1960ern in Kuba, wo Magneto auf den Winter Soldier trifft und Nazis jagt.</p>]]></description>
@@ -120,7 +120,7 @@
       <title>[Games] [RPG-Watch] Enshrouded - Review @ MG</title>
       <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60707</link>
       <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60707</guid>
-      <pubDate>Sun, 06 Dec 2026 14:33:25 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:29 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[<p>Mortismal Gaming hat Enshrouded nach 100% Durchspielzeit getestet und bewertet.</p>]]></description>
@@ -138,7 +138,7 @@
       <title>[Games] [Dungeon crawler] Atlus talks remakes of Persona 1 and Persona 2</title>
       <link>https://mynintendonews.com/2026/12/06/atlus-talks-remakes-of-persona-1-and-persona-2/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13504623399738070107</guid>
-      <pubDate>Sun, 06 Dec 2026 13:13:42 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:29 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
       <description><![CDATA[<p>Atlus deutet Remakes der ersten beiden Persona-Teile an, nachdem ein Teaser auf der Persona Q-Website entdeckt wurde.</p>]]></description>
@@ -147,7 +147,7 @@
       <title>[Fun] [Witz des Tages] Eine Mutter fährt mit ihrer 8-jährigen Tochter</title>
       <link>https://www.hahaha.de/witze/menschen/allgemein/15349/eine-mutter-faehrt-mit-ihrer-8-jaehrigen-tochter.html</link>
       <guid isPermaLink="false">https://www.hahaha.de/witze/menschen/allgemein/15349/eine-mutter-faehrt-mit-ihrer-8-jaehrigen-tochter.html</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:29 +0000</pubDate>
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
       <description><![CDATA[<p>Eine Mutter fährt mit ihrer 8-jährigen Tochter im Bus. An einer Haltestelle stehen einige Nutten und halten nach Kundschaft Ausschau. "Mami, was sind das da für Frauen?" "Das sind Ehefrauen, die auf ihre Männer warten!" Dreht sich der Busfahrer herum und sagt: "Erzählen Sie dem Kind doch nicht so eine Scheiße! Das sind Nutten, die für Kohle ficken!" "Mami, wenn die ficken, dann kriegen die doch auch Babys. Was wird denn aus denen?" Sagt die Mutter: "Busfahrer!"</p>]]></description>
@@ -156,7 +156,7 @@
       <title>[Berlin] [Rbb Sport] Hertha in Hannover: Wie eine Außenwette von "Wetten, dass..?"</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</guid>
-      <pubDate>Sun, 06 Dec 2026 09:30:00 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 10:30:00 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[<p>Hertha BSC spielt lange gut, kassiert aber in der Nachspielzeit durch Hannovers Torwart Leo Weinkauf den 3:3-Ausgleich und verpasst den 100-Punkte-Rekord.</p>]]></description>
@@ -165,7 +165,7 @@
       <title>[Berlin] [Rbb Sport] DBBL-Pokal: Alba-Basketballerinnen ziehen ins Viertelfinale ein</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:58:00 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:58:00 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[<p>Die Basketballerinnen von Alba Berlin erreichen das Viertelfinale im DBBL-Pokal.</p>]]></description>
@@ -174,7 +174,7 @@
       <title>[Berlin] [Rbb Sport] Joyce Hübner beendet ihre 459 Marathons durch 2059 Städte</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:52:22 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:52:22 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[<p>Die 38-jährige Ultra-Läuferin Joyce Hübner erreicht nach 495 Marathons durch 2059 deutsche Städte das Berliner Olympiastadion.</p>]]></description>
@@ -183,7 +183,7 @@
       <title>[Berlin] [Rbb Sport] Weniger Mädchen in Sportvereinen: Wie Spielerinnen am Ball bleiben</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</guid>
-      <pubDate>Mon, 07 Dec 2026 05:42:06 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 06:42:06 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[<p>Mädchen hören in der Jugend häufiger mit Vereinssport auf als Jungen; zwei Berliner Basketballvereine zeigen Strategien, um Mädchen im Sport zu halten.</p>]]></description>
@@ -192,7 +192,7 @@
       <title>[Berlin] [Mahlsdorf] Windräder an der Landesgrenze: Was die Pläne für die Krummendammer Heide für Waldesruh und Mahlsdorf bedeuten</title>
       <link>https://marzahn-hellersdorf.com/windraeder-an-der-landesgrenze-was-die-plaene-fuer-die-krummendammer-heide-fuer-waldesruh-und-mahlsdorf-bedeuten/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2733201375179884217</guid>
-      <pubDate>Sun, 06 Dec 2026 18:57:35 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:29 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[<p>Geplante Windräder in der Krummendammer Heide an der Landesgrenze zu Brandenburg betreffen Anwohner in Mahlsdorf und Waldesruh, die Stellung nehmen können.</p>]]></description>

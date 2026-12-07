@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — Berlin</title>
-    <link>https://holli-news-bot.streamlit.app/?category=Berlin</link>
+    <link>/?category=Berlin</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Berlin' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:01:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:37:28 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/berlin.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Weniger Mädchen in Sportvereinen: Wie Spielerinnen am Ball bleiben</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</guid>
-      <pubDate>Mon, 07 Dec 2026 05:42:06 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 06:42:06 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Mädchen hören in der Jugend öfter mit dem Vereinssport auf als Jungs. Das hat viele verschiedene Gründe. Über zwei Klubs, die sich bemühen, Mädchen im Basketball zu halten.]]></description>
@@ -21,7 +21,7 @@
       <title>DBBL-Pokal: Alba-Basketballerinnen ziehen ins Viertelfinale ein</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:58:00 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:58:00 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
@@ -30,7 +30,7 @@
       <title>Joyce Hübner beendet ihre 459 Marathons durch 2059 Städte</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:52:22 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:52:22 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Trotz Rückschlägen und Minusgraden erreicht die 38-Jährige Ultra-Läuferin Joyce Hübner nach 495 Marathons durch 2059 deutsche Städte das Berliner Olympiastadion – und freut sich vor allem auf freie Tage ohne festen Plan.]]></description>
@@ -39,7 +39,7 @@
       <title>Wohnung oder Haus - Miete oder Kauf - Mahlsdorf und Umgebung in Berlin - Kleinanzeigen</title>
       <link>https://www.kleinanzeigen.de/s-anzeige/wohnung-oder-haus-miete-oder-kauf-mahlsdorf-und-umgebung/3592480543-196-3512</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5728971856403585670</guid>
-      <pubDate>Sun, 06 Dec 2026 19:52:15 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Wohnung oder kleines Haus gesucht – Mahlsdorf, Kaulsdorf, Waldesruh, Hoppegarten Wir...,Wohnung oder Haus - Miete oder Kauf - Mahlsdorf und ...]]></description>
@@ -48,7 +48,7 @@
       <title>Handball-EM: Berlinerin Njinkeu glänzt gegen Serbien</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-frauen-europameisterschaft-deutschland-serbien-farrelle-njinkeu.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-frauen-europameisterschaft-deutschland-serbien-farrelle-njinkeu.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:39:15 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:39:15 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
@@ -57,7 +57,7 @@
       <title>Hansa Rostock II holt 0:3 gegen Spitzenreiter auf – Paul Stock gibt Comeback nach einem Jahr</title>
       <link>https://www.ostsee-zeitung.de/sport/regional/hansa-rostock-ii-holt-0-3-gegen-spitzenreiter-auf-paul-stock-gibt-comeback-nach-einem-jahr-TXHUW4INT5CNPJOSKARLYWCXKI.html</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6170885742815975976</guid>
-      <pubDate>Sun, 06 Dec 2026 19:25:34 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[... Mahlsdorf zum Einsatz. Die Drittligareserve zeigte beim Remis zwei unterschiedliche Halbzeiten ... Er spielte für die zweite Mannschaft in der NOFV- ...]]></description>
@@ -66,7 +66,7 @@
       <title>Windräder an der Landesgrenze: Was die Pläne für die Krummendammer Heide für ...</title>
       <link>https://marzahn-hellersdorf.com/windraeder-an-der-landesgrenze-was-die-plaene-fuer-die-krummendammer-heide-fuer-waldesruh-und-mahlsdorf-bedeuten/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2733201375179884217</guid>
-      <pubDate>Sun, 06 Dec 2026 18:57:35 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Wer in Mahlsdorf oder im benachbarten Waldesruh wohnt und zu den geplanten Windrädern in der Krummendammer Heide Stellung nehmen möchte, ...]]></description>
@@ -75,7 +75,7 @@
       <title>DEL: Eisbären gehen gegen Köln unter</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-koelner-haie-spielbericht.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-koelner-haie-spielbericht.html</guid>
-      <pubDate>Sun, 06 Dec 2026 18:14:46 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 19:14:46 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Viele Fehler, ein geschwächter Kader und späte Gegentore: Die Eisbären Berlin verlieren ihr Heimspiel gegen die Kölner Haie mit 1:4 und kassieren die zweite Niederlage in Folge.]]></description>
@@ -84,7 +84,7 @@
       <title>Nikolaus bei den Delay Mädels Danke an Denise für die leckeren Weihnachtsplätzchen ...</title>
       <link>https://www.instagram.com/p/DgnW8tSqg6d/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14740524536626588504</guid>
-      <pubDate>Sun, 06 Dec 2026 17:42:45 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Photo by BSV Eintracht Mahlsdorf e.V. on November ...]]></description>
@@ -93,7 +93,7 @@
       <title>Frost, Glätte und Schneeregen: Ungemütlicher Nikolausabend in Marzahn-Hellersdorf - Facebook</title>
       <link>https://www.facebook.com/groups/wirhellersdorfer/posts/4750336541854864/</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10564450964195068112</guid>
-      <pubDate>Sun, 06 Dec 2026 17:28:08 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Frost, Glätte und Schneeregen: Ungemütlicher Nikolausabend in Marzahn-Hellersdorf #Biesdorf #Hellersdorf #Kaulsdorf #Mahlsdorf #Marzahn #Wetter.]]></description>
@@ -102,7 +102,7 @@
       <title>Basketball-Bundesliga: Alba Berlin siegt nach Aufholjagd bei MBC</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-bundesliga-bbl-mitteldeutscher-bc-mbc-alba-berlin-spielbericht.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-bundesliga-bbl-mitteldeutscher-bc-mbc-alba-berlin-spielbericht.html</guid>
-      <pubDate>Sun, 06 Dec 2026 17:04:50 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 18:04:50 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
@@ -111,7 +111,7 @@
       <title>FC Hansa Rostock II - BSV Eintracht Mahlsdorf 3:3 | 14. Spieltag | Oberliga NOFV-Nord 2026/27</title>
       <link>https://www.kicker.de/ama-501179925/schema/hansa-rostock-ii/eintracht-mahlsdorf</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1357703460257581940</guid>
-      <pubDate>Sun, 06 Dec 2026 16:40:09 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[FC Hansa Rostock II - BSV Eintracht Mahlsdorf: Schema zum Spiel vom 14. Spieltag der Oberliga NOFV-Nord 2026/27.]]></description>
@@ -120,7 +120,7 @@
       <title>Eiskunstlauf: Kommen Hase/Volodin zurück auf Grand-Prix-Thron?</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/eiskunstlauf-grand-prix-finale-china-chongqing-hase-volodin-hocke-kunkel-kurzprogramm-kuer-favoriten-livestream-sportschau.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eiskunstlauf-grand-prix-finale-china-chongqing-hase-volodin-hocke-kunkel-kurzprogramm-kuer-favoriten-livestream-sportschau.html</guid>
-      <pubDate>Sun, 06 Dec 2026 16:38:13 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:38:13 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Beim Grand-Prix-Finale in China (10. bis 12. Dezember) stehen zwei Berliner Eiskunstlauf-Paare besonders im Blickpunkt: Hase/Volodin wollen nach Bronze im Vorjahr zurück auf den Thron, Hocke/Kunkel freuen sich auf eine Premiere. rbb|24 fasst Wissenswertes rund um das Saison-Highlight zusammen.]]></description>
@@ -129,7 +129,7 @@
       <title>Regionalliga: BFC Dynamo punktet in Leipzig, Babelsberg in Jena</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-regionalliga-nordost-bfc-preussen-chemnitzer-fc-carl-zeiss-jena-sv-babelsberg-03-chemie-leipzig-bfc-dynamo-spielbericht.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-regionalliga-nordost-bfc-preussen-chemnitzer-fc-carl-zeiss-jena-sv-babelsberg-03-chemie-leipzig-bfc-dynamo-spielbericht.html</guid>
-      <pubDate>Sun, 06 Dec 2026 16:18:57 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:18:57 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
@@ -138,7 +138,7 @@
       <title>Spielinfo | SV Lichtenberg 47 - FSV Optik Rathenow : | 26. Spieltag | Oberliga NOFV-Nord 2026/27</title>
       <link>https://www.kicker.ch/ama-501180036/spielinfo/sv-lichtenberg-47/optik-rathenow</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15288911991387201688</guid>
-      <pubDate>Sun, 06 Dec 2026 16:16:25 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[14.02. 13:30 · BSV Eintracht Mahlsdorf. Mahlsdorf. kicker Abo. Print-Abo · kicker+ (inkl. eMagazine) · Einzelhefte bestellen · kicker ...]]></description>
@@ -147,7 +147,7 @@
       <title>Weltcup: Berlinerin Buckwitz fährt im Zweierbob auf Platz zwei</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/wintersport-bob-weltcup-zweierbob-lisa-buckwitz-viererbob-friedrich-georg-fleischhauer.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/wintersport-bob-weltcup-zweierbob-lisa-buckwitz-viererbob-friedrich-georg-fleischhauer.html</guid>
-      <pubDate>Sun, 06 Dec 2026 16:10:00 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:10:00 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
@@ -156,7 +156,7 @@
       <title>Liveticker - FC Hansa Rostock II : Eintracht Mahlsdorf - Transfermarkt</title>
       <link>https://www.transfermarkt.de/ticker/begegnung/live/5036739</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8818040007829145643</guid>
-      <pubDate>Sun, 06 Dec 2026 15:50:38 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Eintracht Mahlsdorf E. Mahlsdorf · deadline-day banner. Liveticker. Zuletzt aktualisiert: 07:00:00. -. Warten auf den Anstoß. Fenster schließen.]]></description>
@@ -165,7 +165,7 @@
       <title>F.C. Hansa Rostock U23 holt Remis – dank Bock - Fussball.de</title>
       <link>https://www.fussball.de/mgc.newsdetail/-/article-uuid/032U2DOO4S000000VS5489C0VUH8H9CM</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9699455434719320464</guid>
-      <pubDate>Sun, 06 Dec 2026 15:47:26 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Die BSV Eintracht Mahlsdorf erfüllte jedoch die Erwartungen nicht. Der Tabellenprimus erwischte einen Auftakt nach Maß und ging vor 58 Zuschauern ...]]></description>
@@ -174,7 +174,7 @@
       <title>Thonet in Mahlsdorf Berlin | kleinanzeigen.de</title>
       <link>https://www.kleinanzeigen.de/s-mahlsdorf/thonet/k0l27140</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10205365225902335207</guid>
-      <pubDate>Sun, 06 Dec 2026 15:44:25 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Kleinanzeigen: Thonet - Jetzt in Berlin Mahlsdorf finden oder inserieren! - kleinanzeigen.de.]]></description>
@@ -183,7 +183,7 @@
       <title>3-Zimmer Etagenwohnung 1.265 € zur Miete Mahlsdorf, Berlin - ImmoScout24</title>
       <link>https://www.immobilienscout24.de/expose/173351528</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5330081321069004127</guid>
-      <pubDate>Sun, 06 Dec 2026 14:58:40 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Etagenwohnung (Wohnung/Miete): 3 Zimmer - 86,6 qm - Herweghstraße 17, 12623 Berlin, Mahlsdorf (Hellersdorf) bei ImmobilienScout24 (Scout-ID: ...]]></description>
@@ -192,7 +192,7 @@
       <title>Gewerbefläche 120 m² am S-Bhf Mahlsdorf</title>
       <link>https://www.immobilienscout24.de/expose/173349075</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13049941070371927676</guid>
-      <pubDate>Sun, 06 Dec 2026 14:58:30 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Wohn- und Geschäftsgebäude zur Miete (Büro/Praxis): 120 qm - Mahlsdorf (Hellersdorf) bei ImmobilienScout24 (Scout-ID: 173349075)]]></description>
@@ -201,7 +201,7 @@
       <title>Mahlsdorf verspielt Drei-Tore-Führung, Makkabi schockt Zehlendorf - FuPa</title>
       <link>https://www.fupa.net/news/mahlsdorf-verspielt-drei-tore-fuehrung-makkabi-schockt-zehlendorf-3233228</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3125622819970703043</guid>
-      <pubDate>Sun, 06 Dec 2026 14:05:46 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Der BSV Eintracht Mahlsdorf geht als Tabellenführer in die letzten beiden Spieltage des Kalenderjahres, doch der Vorsprung an der Spitze der NOFV- ...]]></description>
@@ -210,7 +210,7 @@
       <title>Kia Sportage 2.7 V6 4×4 Automatik in Berlin - Mahlsdorf</title>
       <link>https://www.kleinanzeigen.de/s-anzeige/kia-sportage-2-7-v6-4-4-automatik/3592049894-216-27141</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15268300481661892314</guid>
-      <pubDate>Sun, 06 Dec 2026 13:52:02 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Kia Sportage 2.7 V6 4×4 Automatik. 3.000 € VB. Finanzierung berechnen. 12623 Mahlsdorf. 06.12.2026 ...]]></description>
@@ -219,7 +219,7 @@
       <title>SUPERHEROES. Jamal Musiala. Florian Wirtz. - The immersive Experience. - Passau Ticket</title>
       <link>https://www.passau-ticket.de/kategorien/sport/3060192-superheroes-jamal-musiala-florian-wirtzthe-immersive-experience.html</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17697708259444527390</guid>
-      <pubDate>Sun, 06 Dec 2026 13:39:16 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[BSV Eintracht Mahlsdorf | NOFV Oberliga-Nord · 1. FC Magdeburg ...]]></description>
@@ -228,7 +228,7 @@
       <title>Regalbrett in Mahlsdorf Berlin | kleinanzeigen.de</title>
       <link>https://www.kleinanzeigen.de/s-mahlsdorf/regalbrett/k0l27140</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2532649138153803793</guid>
-      <pubDate>Sun, 06 Dec 2026 13:26:17 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Rhombusleiste Holzbank Regalbrett Altholz Garderobe Katzenbaum. 14. Berlin. 27.11.2026 · Bretter Regalbretter Brett L/B 53/38 sehr stabil. 4. Berlin.]]></description>
@@ -237,7 +237,7 @@
       <title>Spiele &amp; Ergebnisse - Live - Brandenburg - FuPa</title>
       <link>https://www.fupa.net/region/brandenburg/matches/live?date=2026-12-06</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7972749914946946636</guid>
-      <pubDate>Sun, 06 Dec 2026 13:17:26 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[BSV Eintracht MahlsdorfMahlsdorf. 2. 3. PUSH. Tennis Borussia BerlinTeBe Berlin.]]></description>
@@ -246,7 +246,7 @@
       <title>Ausstellungen Veranstaltungen | Ferienwohnung Eichler</title>
       <link>https://www.ferienwohnungeichler.de/ausstellungen-veranstaltungen</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2570875819522814835</guid>
-      <pubDate>Sun, 06 Dec 2026 13:15:14 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Mahlsdorf - Das Gründerzeitmuseum (Dauerausstellung). Das Gründerzeitmuseum im Gutshaus Mahlsdorf wurde am 1. August 1960 von Charlotte von ...]]></description>
@@ -255,7 +255,7 @@
       <title>Spiele &amp; Ergebnisse - Live - Berlin - FuPa</title>
       <link>https://www.fupa.net/region/berlin/matches/live?date=2026-12-06</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:403189459674260156</guid>
-      <pubDate>Sun, 06 Dec 2026 12:25:19 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[BSV Eintracht MahlsdorfMahlsdorf. 0. 1. PUSH. Tabelle · Berlin-Liga. 17 ... BSV Eintracht MahlsdorfMahlsdorf II. 1. 1. PUSH. Delay ...]]></description>
@@ -264,19 +264,73 @@
       <title>Schülerjob, Heimarbeit, Mini- &amp; Nebenjobs in Mahlsdorf Berlin | kleinanzeigen.de</title>
       <link>https://www.kleinanzeigen.de/s-heimarbeit-mini-nebenjobs/mahlsdorf/sch%C3%BClerjob/k0c107l27140</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7943280963034364308</guid>
-      <pubDate>Sun, 06 Dec 2026 11:09:43 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
       <description><![CDATA[Kleinanzeigen: Schülerjob, Heimarbeit, Mini- & Nebenjobs - Jetzt in Berlin Mahlsdorf finden oder inserieren! - kleinanzeigen.de.]]></description>
     </item>
     <item>
+      <title>Weihnachtssingen in Hellersdorf: Chor „Soundcompass“ lädt ins Caféstanie</title>
+      <link>https://marzahn-hellersdorf.com/veranstaltungen/weihnachtssingen-in-hellersdorf-chor-soundcompass-laedt-ins-cafestanie/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17901193859117909518</guid>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Ein Stück dieser Abendgeschichte wurde in Mahlsdorf geschrieben. Im ehemaligen Kino Lichtburg entstanden von 1959 bis zur Wende mehr als 1.000 Filme ...]]></description>
+    </item>
+    <item>
+      <title>63-Jährige verstirbt nach Unfall in Friedrichshagen – Autofahrer hatte sie überrollt</title>
+      <link>https://marzahn-hellersdorf.com/63-jaehrige-verstirbt-nach-unfall-in-friedrichshagen-autofahrer-hatte-sie-ueberrollt/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6310580659656927</guid>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[... Mahlsdorf, Kaulsdorf, Biesdorf, Marzahn & Hellersdorf. Informationen ... Mahlsdorf (561) Marzahn (2565) Neubau (69) PKW (63) Polizei (1319) ...]]></description>
+    </item>
+    <item>
+      <title>Toter nach Brand in Wohnmobil in Friedrichshagen – LKA ermittelt</title>
+      <link>https://marzahn-hellersdorf.com/toter-nach-brand-in-wohnmobil-in-friedrichshagen-lka-ermittelt/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14495740595290786031</guid>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[... Mahlsdorf, Kaulsdorf, Biesdorf, Marzahn & Hellersdorf. Informationen ... Mahlsdorf (561) Marzahn (2565) Neubau (69) PKW (63) Polizei (1318) ...]]></description>
+    </item>
+    <item>
+      <title>Bürohund statt Bürokratie: In Marzahn-Hellersdorf wird mit Pfote verwaltet - Berliner Kurier</title>
+      <link>https://www.berliner-kurier.de/article/bezirksamt-marzahn-hellersdorf-buerohunde-10663756</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9815758239922782537</guid>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[... Mahlsdorf. Haus-Drama um Tochter von Box-Legende Ulli Wegner: „Mir ist zum Heulen zumute“ · 658.000 Euro Unterschied – für dieselben 70 Quadratmeter ...]]></description>
+    </item>
+    <item>
       <title>Hertha in Hannover: Wie eine Außenwette von "Wetten, dass..?"</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</guid>
-      <pubDate>Sun, 06 Dec 2026 09:30:00 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 10:30:00 +0100</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Hannover 96 und Hertha BSC liefern sich einen wilden Schlagabtausch und die Gäste viele Gründe, warum sie trotz des späten Ausgleichs ein echtes Spitzenteam sind.]]></description>
+    </item>
+    <item>
+      <title>Verkaufsoffener Sonntag am Nikolaustag: Hier kann man heute in Marzahn-Hellersdorf einkaufen</title>
+      <link>https://marzahn-hellersdorf.com/verkaufsoffener-sonntag-am-nikolaustag-hier-kann-man-heute-in-marzahn-hellersdorf-einkaufen/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11209948555078525982</guid>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[In Mahlsdorf öffnet SB-Möbel Boss ebenfalls von 13 bis 18 Uhr. Porta an der Straße Alt-Mahlsdorf 85 öffnet heute um 13 Uhr. Wann das Haus schließt ...]]></description>
+    </item>
+    <item>
+      <title>C - Juniorinnen - FSV Blau-Weiß Mahlsdorf/Waldesruh e.V.</title>
+      <link>https://www.bwmw.club/frauen/c-juniorinnen/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11568197451913638578</guid>
+      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Trainingszeiten: Mittwoch: 18:00 Uhr bis 19:30 Uhr Freitag: 16:30 – 18:00 Uhr. auf dem Sportplatz Waldesruh, in der Waldesruher Str. 40.]]></description>
     </item>
   </channel>
 </rss>
