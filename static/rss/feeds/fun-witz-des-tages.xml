@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — Witz des Tages (Fun)</title>
-    <link>/?category=Fun&amp;feed=Witz+des+Tages</link>
+    <link>https://holli-news-bot.streamlit.app/?category=Fun&amp;feed=Witz+des+Tages</link>
     <description>RSS-Feed für die Quelle 'Witz des Tages' (Kategorie: Fun).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/fun-witz-des-tages.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Eine Mutter fährt mit ihrer 8-jährigen Tochter</title>
       <link>https://www.hahaha.de/witze/menschen/allgemein/15349/eine-mutter-faehrt-mit-ihrer-8-jaehrigen-tochter.html</link>
       <guid isPermaLink="false">https://www.hahaha.de/witze/menschen/allgemein/15349/eine-mutter-faehrt-mit-ihrer-8-jaehrigen-tochter.html</guid>
-      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
       <description><![CDATA[Eine Mutter fährt mit ihrer 8-jährigen Tochter im Bus. An einer Haltestelle stehen einige Nutten und halten nach Kundschaft Ausschau. "Mami, was sind das da für Frauen?" "Das sind Ehefrauen, die auf ihre Männer warten!" Dreht sich der Busfahrer herum und sagt: "Erzählen Sie dem Kind doch nicht so eine Scheiße! Das sind Nutten, die für Kohle ficken!" "Mami, wenn die ficken, dann kriegen die doch auch Babys. Was wird denn aus denen?" Sagt die Mutter: "Busfahrer!"]]></description>

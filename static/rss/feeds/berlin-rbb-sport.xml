@@ -2,44 +2,62 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — Rbb Sport (Berlin)</title>
-    <link>/?category=Berlin&amp;feed=Rbb+Sport</link>
+    <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=Rbb+Sport</link>
     <description>RSS-Feed für die Quelle 'Rbb Sport' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-rbb-sport.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Weniger Mädchen in Sportvereinen: Wie Spielerinnen am Ball bleiben</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</guid>
-      <pubDate>Mon, 07 Dec 2026 06:42:06 +0100</pubDate>
+      <title>Das sind Union Berlins Hoffnungsträger im Abstiegskampf</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-thorup-kemlein-querfeld-uduokhai-ilic-latte-lath.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-thorup-kemlein-querfeld-uduokhai-ilic-latte-lath.html</guid>
+      <pubDate>Mon, 07 Dec 2026 16:40:31 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[Mädchen hören in der Jugend öfter mit dem Vereinssport auf als Jungs. Das hat viele verschiedene Gründe. Über zwei Klubs, die sich bemühen, Mädchen im Basketball zu halten.]]></description>
+      <description><![CDATA[Union Berlin steckt im Tabellenkeller fest. Einen neuen Trainer haben die Köpenicker bereits gefunden, jetzt suchen sie in den eigenen Reihen nach spielerischen Hofnungsträgern. Eine Handvoll Vorschläge.]]></description>
     </item>
     <item>
-      <title>DBBL-Pokal: Alba-Basketballerinnen ziehen ins Viertelfinale ein</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</guid>
-      <pubDate>Sun, 06 Dec 2026 20:58:00 +0100</pubDate>
+      <title>Fußball: Hertha verlängert mit Keeper Gersbeck</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hertha-bsc-marius-gersbeck-verlaengert-vertrag.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hertha-bsc-marius-gersbeck-verlaengert-vertrag.html</guid>
+      <pubDate>Mon, 07 Dec 2026 16:01:49 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>Joyce Hübner beendet ihre 459 Marathons durch 2059 Städte</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</guid>
-      <pubDate>Sun, 06 Dec 2026 20:52:22 +0100</pubDate>
+      <title>Weniger Mädchen in Sportvereinen: Wie Spielerinnen am Ball bleiben</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</guid>
+      <pubDate>Mon, 07 Dec 2026 14:09:17 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[Trotz Rückschlägen und Minusgraden erreicht die 38-Jährige Ultra-Läuferin Joyce Hübner nach 495 Marathons durch 2059 deutsche Städte das Berliner Olympiastadion – und freut sich vor allem auf freie Tage ohne festen Plan.]]></description>
+      <description><![CDATA[Mädchen hören in der Jugend öfter mit dem Vereinssport auf als Jungs. Das hat viele verschiedene Gründe. Über zwei Klubs, die sich bemühen, Mädchen im Basketball zu halten.]]></description>
+    </item>
+    <item>
+      <title>Joyce Hübner beendet ihre 459 Marathons durch 2.059 Städte</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</guid>
+      <pubDate>Mon, 07 Dec 2026 10:32:00 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[Trotz Rückschlägen und Minusgraden erreicht Ultra-Läuferin Joyce Hübner nach 495 Marathons durch 2.059 deutsche Städte das Berliner Olympiastadion – und freut sich vor allem auf freie Tage ohne festen Plan.]]></description>
+    </item>
+    <item>
+      <title>DBBL-Pokal: Alba-Basketballerinnen ziehen ins Viertelfinale ein</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-frauen-pokal-alba-berlin-herner-tc.html</guid>
+      <pubDate>Sun, 06 Dec 2026 19:58:00 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
+      <description><![CDATA[]]></description>
     </item>
     <item>
       <title>Handball-EM: Berlinerin Njinkeu glänzt gegen Serbien</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-frauen-europameisterschaft-deutschland-serbien-farrelle-njinkeu.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-frauen-europameisterschaft-deutschland-serbien-farrelle-njinkeu.html</guid>
-      <pubDate>Sun, 06 Dec 2026 20:39:15 +0100</pubDate>
+      <pubDate>Sun, 06 Dec 2026 19:39:00 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[]]></description>
@@ -48,55 +66,10 @@
       <title>DEL: Eisbären gehen gegen Köln unter</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-koelner-haie-spielbericht.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-koelner-haie-spielbericht.html</guid>
-      <pubDate>Sun, 06 Dec 2026 19:14:46 +0100</pubDate>
+      <pubDate>Sun, 06 Dec 2026 18:14:46 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
       <description><![CDATA[Viele Fehler, ein geschwächter Kader und späte Gegentore: Die Eisbären Berlin verlieren ihr Heimspiel gegen die Kölner Haie mit 1:4 und kassieren die zweite Niederlage in Folge.]]></description>
-    </item>
-    <item>
-      <title>Basketball-Bundesliga: Alba Berlin siegt nach Aufholjagd bei MBC</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-bundesliga-bbl-mitteldeutscher-bc-mbc-alba-berlin-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-bundesliga-bbl-mitteldeutscher-bc-mbc-alba-berlin-spielbericht.html</guid>
-      <pubDate>Sun, 06 Dec 2026 18:04:50 +0100</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Eiskunstlauf: Kommen Hase/Volodin zurück auf Grand-Prix-Thron?</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/eiskunstlauf-grand-prix-finale-china-chongqing-hase-volodin-hocke-kunkel-kurzprogramm-kuer-favoriten-livestream-sportschau.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eiskunstlauf-grand-prix-finale-china-chongqing-hase-volodin-hocke-kunkel-kurzprogramm-kuer-favoriten-livestream-sportschau.html</guid>
-      <pubDate>Sun, 06 Dec 2026 17:38:13 +0100</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[Beim Grand-Prix-Finale in China (10. bis 12. Dezember) stehen zwei Berliner Eiskunstlauf-Paare besonders im Blickpunkt: Hase/Volodin wollen nach Bronze im Vorjahr zurück auf den Thron, Hocke/Kunkel freuen sich auf eine Premiere. rbb|24 fasst Wissenswertes rund um das Saison-Highlight zusammen.]]></description>
-    </item>
-    <item>
-      <title>Regionalliga: BFC Dynamo punktet in Leipzig, Babelsberg in Jena</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-regionalliga-nordost-bfc-preussen-chemnitzer-fc-carl-zeiss-jena-sv-babelsberg-03-chemie-leipzig-bfc-dynamo-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-regionalliga-nordost-bfc-preussen-chemnitzer-fc-carl-zeiss-jena-sv-babelsberg-03-chemie-leipzig-bfc-dynamo-spielbericht.html</guid>
-      <pubDate>Sun, 06 Dec 2026 17:18:57 +0100</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Weltcup: Berlinerin Buckwitz fährt im Zweierbob auf Platz zwei</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/wintersport-bob-weltcup-zweierbob-lisa-buckwitz-viererbob-friedrich-georg-fleischhauer.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/wintersport-bob-weltcup-zweierbob-lisa-buckwitz-viererbob-friedrich-georg-fleischhauer.html</guid>
-      <pubDate>Sun, 06 Dec 2026 17:10:00 +0100</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Hertha in Hannover: Wie eine Außenwette von "Wetten, dass..?"</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hannover-96-hertha-bsc-analyse.html</guid>
-      <pubDate>Sun, 06 Dec 2026 10:30:00 +0100</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">Rbb Sport</source>
-      <description><![CDATA[Hannover 96 und Hertha BSC liefern sich einen wilden Schlagabtausch und die Gäste viele Gründe, warum sie trotz des späten Ausgleichs ein echtes Spitzenteam sind.]]></description>
     </item>
   </channel>
 </rss>

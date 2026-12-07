@@ -2,17 +2,62 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — AI News (Tech &amp; AI)</title>
-    <link>/?category=Tech+%26+AI&amp;feed=AI+News</link>
+    <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI4Sci-Bench zeigt Grenzen von KI-Agenten bei echter Laborforschung</title>
+      <link>https://www.all-ai.de/news/beitrage2026/bench-ki-agenten-forschung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/bench-ki-agenten-forschung</guid>
+      <pubDate>Mon, 07 Dec 2026 09:18:27 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Im neuen AI4Sci-Bench von Scale AI scheitern selbst führende KI-Modelle an den meisten echten Laboraufgaben. Nur GPT-6.2 Astra knackt fast jede vierte Aufgabe.]]></description>
+    </item>
+    <item>
+      <title>TimelyAD beschreibt Filme für blinde Zuschauer genau in den Dialogpausen</title>
+      <link>https://www.all-ai.de/news/news26/timelyad-filme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/timelyad-filme</guid>
+      <pubDate>Mon, 07 Dec 2026 09:08:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Das neue KI-Modell TimelyAD beschreibt Filme für blinde Zuschauer passgenau in den Dialogpausen und schätzt vor jedem Wort die verbleibende Zeit.]]></description>
+    </item>
+    <item>
+      <title>Pangram-Chef warnt vor blindem Vertrauen in seinen KI-Detektor</title>
+      <link>https://www.all-ai.de/news/news26/pangram-ki-detektor-probleme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/pangram-ki-detektor-probleme</guid>
+      <pubDate>Mon, 07 Dec 2026 08:51:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Pangram-Chef Max Spero warnt davor, seinen KI-Detektor für unfehlbar zu halten. Besonders bei Texten aus Menschenhand und KI-Hilfe versagen die Prüfer.]]></description>
+    </item>
+    <item>
+      <title>Satya Nadella warnt Firmen vor der Abhängigkeit von einzelnen KI-Modellen</title>
+      <link>https://www.all-ai.de/news/news26top/nadella-ki-modell-abhaengigkeiten</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nadella-ki-modell-abhaengigkeiten</guid>
+      <pubDate>Mon, 07 Dec 2026 08:45:01 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Microsoft-Chef Satya Nadella fordert ein Umdenken bei KI-Kosten. Statt immer größerer KI-Modelle setzen GitHub Copilot Fusion und Unilever auf clevere Kombinationen.]]></description>
+    </item>
+    <item>
+      <title>Anything schaltet seinen KI-App-Builder nach nur einem Jahr ab</title>
+      <link>https://www.all-ai.de/news/news26/anything-ki-builder-ende</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anything-ki-builder-ende</guid>
+      <pubDate>Mon, 07 Dec 2026 08:30:16 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Das Vibe-Coding-Startup Anything schaltet seinen KI-App-Builder und Skydive ab. Alle Fristen für Hosting, Export und Umzug zu Replit im Überblick.]]></description>
+    </item>
     <item>
       <title>KI wird immer halluzinieren, Menschen auch!</title>
       <link>https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</link>
       <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</guid>
-      <pubDate>Sun, 06 Dec 2026 22:05:35 +0100</pubDate>
+      <pubDate>Sun, 06 Dec 2026 21:05:35 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Aktuelle KI-Modelle halluzinieren nur noch selten, während Menschen sich mit voller Überzeugung falsch erinnern. Warum Kontrolle vom Risiko abhängt.]]></description>
@@ -21,7 +66,7 @@
       <title>Sam Altman sieht die Welt vor der Singularität und fordert eine KI-Bremse</title>
       <link>https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</link>
       <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</guid>
-      <pubDate>Sun, 06 Dec 2026 21:03:11 +0100</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:03:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Sam Altman sieht die Welt vor der Singularität und fordert trotzdem eine Intelligenz-Bremse für KI-Modelle. Seine spannendsten Aussagen zu Verschlüsselung und Schwärmen.]]></description>

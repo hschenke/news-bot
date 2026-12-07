@@ -2,26 +2,170 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — Hacker News (Top) (Tech &amp; AI)</title>
-    <link>/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
+    <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News+%28Top%29</link>
     <description>RSS-Feed für die Quelle 'Hacker News (Top)' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news-top.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit</title>
-      <link>https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</link>
-      <guid isPermaLink="false">https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246</guid>
-      <pubDate>Mon, 07 Dec 2026 03:57:18 +0000</pubDate>
+      <title>Converge (YC S23) is hiring a product engineer (NYC)</title>
+      <link>https://www.runconverge.com/careers/product-engineer</link>
+      <guid isPermaLink="false">https://www.runconverge.com/careers/product-engineer</guid>
+      <pubDate>Mon, 07 Dec 2026 17:01:25 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single</title>
-      <link>https://chetaslua.github.io/pelican-ride/</link>
-      <guid isPermaLink="false">https://chetaslua.github.io/pelican-ride/</guid>
-      <pubDate>Mon, 07 Dec 2026 03:41:28 +0000</pubDate>
+      <title>GitHub needs collective moderation primitives</title>
+      <link>https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</link>
+      <guid isPermaLink="false">https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</guid>
+      <pubDate>Mon, 07 Dec 2026 16:54:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Little Snitch 7 is available</title>
+      <link>https://www.obdev.at/products/littlesnitch/index.html</link>
+      <guid isPermaLink="false">https://www.obdev.at/products/littlesnitch/index.html</guid>
+      <pubDate>Mon, 07 Dec 2026 16:35:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies</title>
+      <link>https://arxiv.org/abs/2612.07426</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.07426</guid>
+      <pubDate>Mon, 07 Dec 2026 16:26:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Bento: Take Software Apart</title>
+      <link>https://takeitapart.app/</link>
+      <guid isPermaLink="false">https://takeitapart.app/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:30:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>NamiOS: Declarative, Opinionated and Polished Linux</title>
+      <link>https://namios.dev/namios</link>
+      <guid isPermaLink="false">https://namios.dev/namios</guid>
+      <pubDate>Mon, 07 Dec 2026 15:20:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Lawmakers Probe Data Security at ID Verification Firms</title>
+      <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
+      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:19:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Materia-UI: A Final Fantasy VII UI component library</title>
+      <link>https://www.materia-ui.com/</link>
+      <guid isPermaLink="false">https://www.materia-ui.com/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: Were you notified by DoorDash about its 274M-account data breach?</title>
+      <link>https://news.ycombinator.com/item?id=50795410</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50795410</guid>
+      <pubDate>Mon, 07 Dec 2026 14:06:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The Flattening of Culture Enters the A.I. Era</title>
+      <link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
+      <guid isPermaLink="false">https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</guid>
+      <pubDate>Mon, 07 Dec 2026 13:37:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Tesla and SpaceX end talks over merger</title>
+      <link>https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2</link>
+      <guid isPermaLink="false">https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2</guid>
+      <pubDate>Mon, 07 Dec 2026 12:12:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The smooth 4D Poincaré conjecture is false</title>
+      <link>https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</link>
+      <guid isPermaLink="false">https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:53:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>RCE Exploit in TeamViewer</title>
+      <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
+      <guid isPermaLink="false">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:35:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</title>
+      <link>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</link>
+      <guid isPermaLink="false">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:46:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</title>
+      <link>https://wasmdroid.dev/</link>
+      <guid isPermaLink="false">https://wasmdroid.dev/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:06:27 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Low-Poly Version of Helsinki</title>
+      <link>https://helsinki.catjam.fi/</link>
+      <guid isPermaLink="false">https://helsinki.catjam.fi/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:06:16 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s</title>
+      <link>https://www.doubleai.com/research/gb300-speed-on-b200-hardware</link>
+      <guid isPermaLink="false">https://www.doubleai.com/research/gb300-speed-on-b200-hardware</guid>
+      <pubDate>Mon, 07 Dec 2026 08:28:33 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
+      <link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
+      <guid isPermaLink="false">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
+      <pubDate>Mon, 07 Dec 2026 07:08:03 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -30,7 +174,7 @@
       <title>FreeCAD 26.3 released, moving to three releases a year</title>
       <link>https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</link>
       <guid isPermaLink="false">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</guid>
-      <pubDate>Mon, 07 Dec 2026 03:31:52 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 03:31:52 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -39,97 +183,7 @@
       <title>I spent $715 trying to claim the Pangram bounty using the LessWrong corpus</title>
       <link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
       <guid isPermaLink="false">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
-      <pubDate>Mon, 07 Dec 2026 03:19:31 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Sovereign Agents: The Pathway to Irreversible Loss of Control</title>
-      <link>https://www.cnas.org/publications/reports/sovereign-agents</link>
-      <guid isPermaLink="false">https://www.cnas.org/publications/reports/sovereign-agents</guid>
-      <pubDate>Mon, 07 Dec 2026 03:10:45 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>The Proof in the Code</title>
-      <link>https://www.quantabooks.org/books/the-proof-in-the-code/</link>
-      <guid isPermaLink="false">https://www.quantabooks.org/books/the-proof-in-the-code/</guid>
-      <pubDate>Mon, 07 Dec 2026 02:03:46 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Anonymous Lean proof of resolution of singularities</title>
-      <link>https://www.math.ias.edu/~bhatt/resolutions/index.html</link>
-      <guid isPermaLink="false">https://www.math.ias.edu/~bhatt/resolutions/index.html</guid>
-      <pubDate>Mon, 07 Dec 2026 01:58:58 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>"ARR" Stands for "Fraud"</title>
-      <link>https://maddo.xxx/thoughts/arr-stands-for-fraud.html</link>
-      <guid isPermaLink="false">https://maddo.xxx/thoughts/arr-stands-for-fraud.html</guid>
-      <pubDate>Sun, 06 Dec 2026 23:45:32 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>A Wave of Data Leaks in Japan Comes from a Single Marketing Tool</title>
-      <link>https://unseen-japan.com/karte-data-leak-japan-banks/</link>
-      <guid isPermaLink="false">https://unseen-japan.com/karte-data-leak-japan-banks/</guid>
-      <pubDate>Sun, 06 Dec 2026 22:59:51 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Claude now burns your own tokens preparing bug reports for Anthropic</title>
-      <link>https://twitter.com/game00dev/status/2129709935953076495</link>
-      <guid isPermaLink="false">https://twitter.com/game00dev/status/2129709935953076495</guid>
-      <pubDate>Sun, 06 Dec 2026 22:53:09 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts</title>
-      <link>https://twitter.com/rohanpaul_ai/status/2128994665320079536</link>
-      <guid isPermaLink="false">https://twitter.com/rohanpaul_ai/status/2128994665320079536</guid>
-      <pubDate>Sun, 06 Dec 2026 22:32:45 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: German Enigma Machine Walkthrough</title>
-      <link>https://raemond.com/enigma/</link>
-      <guid isPermaLink="false">https://raemond.com/enigma/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:36:50 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Open source firmware for MediaTek MT7601U USB WiFi cards</title>
-      <link>https://github.com/matu6968/open-mt7601u-fw</link>
-      <guid isPermaLink="false">https://github.com/matu6968/open-mt7601u-fw</guid>
-      <pubDate>Sun, 06 Dec 2026 21:33:36 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2</title>
-      <link>https://ashutoshai.com/showcase/guides/local-family-medical-companion</link>
-      <guid isPermaLink="false">https://ashutoshai.com/showcase/guides/local-family-medical-companion</guid>
-      <pubDate>Sun, 06 Dec 2026 21:26:22 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 03:19:31 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>
@@ -138,106 +192,7 @@
       <title>NSA weighing restrictions on AI-powered cryptography work</title>
       <link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
       <guid isPermaLink="false">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:29:13 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI</title>
-      <link>https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi</link>
-      <guid isPermaLink="false">https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi</guid>
-      <pubDate>Sun, 06 Dec 2026 20:21:36 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Learnings from running an LLM honeypot network</title>
-      <link>https://vectoral.com/blog/llm-honeypot-network</link>
-      <guid isPermaLink="false">https://vectoral.com/blog/llm-honeypot-network</guid>
-      <pubDate>Sun, 06 Dec 2026 20:02:17 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>How fast can you break an elliptic curve?</title>
-      <link>https://ecdlp.live/</link>
-      <guid isPermaLink="false">https://ecdlp.live/</guid>
-      <pubDate>Sun, 06 Dec 2026 17:44:04 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Using Kindle Paperwhite first gen (5th gen) in 2026</title>
-      <link>https://issei.space/blog/kindle-paperwhite-5th-gen-2026/</link>
-      <guid isPermaLink="false">https://issei.space/blog/kindle-paperwhite-5th-gen-2026/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:38:31 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Cracking the cryptogram in a Zürich law firm's window</title>
-      <link>https://www.dogatekin.com/blog/zurich-cryptogram/</link>
-      <guid isPermaLink="false">https://www.dogatekin.com/blog/zurich-cryptogram/</guid>
-      <pubDate>Sun, 06 Dec 2026 16:20:37 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Making open-source models reliable research assistants for mathematicians</title>
-      <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
-      <guid isPermaLink="false">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
-      <pubDate>Sun, 06 Dec 2026 16:04:41 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Mt. Gox still hasn't finished paying creditors, 12 years on</title>
-      <link>https://blog.everstrike.io/mt-gox-repayment-timeline/</link>
-      <guid isPermaLink="false">https://blog.everstrike.io/mt-gox-repayment-timeline/</guid>
-      <pubDate>Sun, 06 Dec 2026 14:28:54 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>LLM UI Smells and How to Avoid Them</title>
-      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>An Antikythera Field Trip</title>
-      <link>https://analogue.press/p/an-antikythera-field-trip</link>
-      <guid isPermaLink="false">https://analogue.press/p/an-antikythera-field-trip</guid>
-      <pubDate>Sun, 06 Dec 2026 12:57:20 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Local models are good enough now</title>
-      <link>https://www.potluria.com/blog/local-models-are-good-enough-now</link>
-      <guid isPermaLink="false">https://www.potluria.com/blog/local-models-are-good-enough-now</guid>
-      <pubDate>Sun, 06 Dec 2026 12:32:50 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Intel confirms Hyper-Threading flaw in several CPUs</title>
-      <link>https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</link>
-      <guid isPermaLink="false">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</guid>
-      <pubDate>Sun, 06 Dec 2026 07:53:47 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 20:29:13 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
       <description><![CDATA[Comments]]></description>

@@ -2,137 +2,101 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — Transfermarkt (Fußball)</title>
-    <link>/?category=Fu%C3%9Fball&amp;feed=Transfermarkt</link>
+    <link>https://holli-news-bot.streamlit.app/?category=Fu%C3%9Fball&amp;feed=Transfermarkt</link>
     <description>RSS-Feed für die Quelle 'Transfermarkt' (Kategorie: Fußball).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/fussball-transfermarkt.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>„Spiel des Jahrhunderts“: Betis schlägt Atlético – Ez Abde erzielt das 11. Tor in der 99. Minute</title>
-      <link>https://www.transfermarkt.de/-spiel-des-jahrhunderts-quot-betis-schlagt-atletico-ez-abde-erzielt-das-11-tor-in-der-99-minute/view/news/491850</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/-spiel-des-jahrhunderts-quot-betis-schlagt-atletico-ez-abde-erzielt-das-11-tor-in-der-99-minute/view/news/491850</guid>
-      <pubDate>Mon, 07 Dec 2026 06:29:10 +0100</pubDate>
+      <title>Regionalliga: Initiative Aufstiegsreform fordert gemeinsame Lösung</title>
+      <link>https://www.transfermarkt.de/initiative-aufstiegsreform-quot-pladiert-fur-kompassmodell-drei-regionalliga-szenarien/view/news/491908</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/initiative-aufstiegsreform-quot-pladiert-fur-kompassmodell-drei-regionalliga-szenarien/view/news/491908</guid>
+      <pubDate>Mon, 07 Dec 2026 17:05:20 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Atlético Madrid und Real Betis Sevilla haben in der spanischen Fußballmeisterschaft ein denkwürdiges Elf-Tore-Spektakel über 99 Minuten geliefert. Das Verfolgerduell endete...]]></description>
+      <description><![CDATA[Die Mitglieder der Initiative „Aufstiegsreform“ haben in einem offenen Brief an die Präsidenten der Regional- und Landesverbände des Deutschen Fußball-Bundes (DFB) noch...]]></description>
     </item>
     <item>
-      <title>Wer hat überzeugt? Jetzt die Top-Elf des 12. Bundesliga-Spieltages wählen</title>
-      <link>https://www.transfermarkt.de/wer-hat-uberzeugt-jetzt-die-top-elf-des-12-bundesliga-spieltages-wahlen/view/news/491835</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/wer-hat-uberzeugt-jetzt-die-top-elf-des-12-bundesliga-spieltages-wahlen/view/news/491835</guid>
-      <pubDate>Sun, 06 Dec 2026 19:30:00 +0100</pubDate>
+      <title>Hertha BSC bindet Torhüter Marius Gersbeck nach Gerücht um Kauã Santos</title>
+      <link>https://www.transfermarkt.de/nach-santos-gerucht-hertha-bindet-gersbeck-sportlich-ein-enorm-wichtiger-faktor-quot-/view/news/491904</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/nach-santos-gerucht-hertha-bindet-gersbeck-sportlich-ein-enorm-wichtiger-faktor-quot-/view/news/491904</guid>
+      <pubDate>Mon, 07 Dec 2026 15:49:49 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Die Bundesliga hat den 12. Spieltag abgeschlossen und damit ist es wieder Zeit für die Wahl der Elf des Spieltages. Wer waren die Besten auf dem Platz? Jetzt kannst du mit der TM-Community...]]></description>
+      <description><![CDATA[Hertha BSC hat den Vertrag von Stammtorwart Marius Gersbeck verlängert. Der 31-Jährige unterschrieb für ein weiteres Jahr bis zum 30. Juni 2028. Ein klares Signal, nachdem tags zuvor...]]></description>
     </item>
     <item>
-      <title>VfB Stuttgart geht be SV Elversberg unter – Doppelpack von Futkeu</title>
-      <link>https://www.transfermarkt.de/vfb-stuttgart-geht-in-elversberg-unter-futkeu-gala-zum-geburtstag/view/news/491834</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/vfb-stuttgart-geht-in-elversberg-unter-futkeu-gala-zum-geburtstag/view/news/491834</guid>
-      <pubDate>Sun, 06 Dec 2026 19:26:10 +0100</pubDate>
+      <title>Wer vom Skandal bei Manchester City wusste: Zahlungen an Mancini und Touré</title>
+      <link>https://www.transfermarkt.de/wer-vom-man-city-skandal-wusste-zahlungen-an-mancini-und-toure-pearce-als-drahtzieher/view/news/491897</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/wer-vom-man-city-skandal-wusste-zahlungen-an-mancini-und-toure-pearce-als-drahtzieher/view/news/491897</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:14 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der VfB Stuttgart hat sich mit teilweise eklatanten Abwehrfehlern eine bittere Niederlage bei der SV Elversberg eingefangen. Mit 2:5 (0:3) gingen die Schwaben im Saarland unter. Am 24. Geburtstag...]]></description>
+      <description><![CDATA[Die englische Premier League hat die Hintergründe zur Entscheidung im Finanzskandal um Manchester City veröffentlicht. In dem 958-seitigen Dokument werden die Gründe für den...]]></description>
     </item>
     <item>
-      <title>UEFA lost Deutschland in zwei Quali-Gruppen – Klopps Weg zur EM 2026</title>
-      <link>https://www.transfermarkt.de/vierer-oder-funfergruppe-das-sind-die-deutschen-gegner-in-der-em-qualifikation/view/news/491837</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/vierer-oder-funfergruppe-das-sind-die-deutschen-gegner-in-der-em-qualifikation/view/news/491837</guid>
-      <pubDate>Sun, 06 Dec 2026 18:49:38 +0100</pubDate>
+      <title>DFB-Team: Klopp winkt Liverpool-Rückkehr – EM-Qualifikation startet in Ferne</title>
+      <link>https://www.transfermarkt.de/klopp-winkt-liverpool-ruckkehr-im-sommer-em-qualifikation-startet-mit-fernreise/view/news/491898</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/klopp-winkt-liverpool-ruckkehr-im-sommer-em-qualifikation-startet-mit-fernreise/view/news/491898</guid>
+      <pubDate>Mon, 07 Dec 2026 14:58:18 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Im International Convention Center in Belfast (Irland) sind am Sonntag die Qualifikationsgruppen für die Europameisterschaft 2028 ausgelost worden. Für die deutsche Nationalmannschaft...]]></description>
+      <description><![CDATA[Jürgen Klopp kann sich schon ein Jahr vor der Europameisterschaft auf ein Miniturnier mit der Nationalmannschaft in seiner alten Fußballheimat England und auf eine mögliche...]]></description>
     </item>
     <item>
-      <title>Bundesliga: BVB zittert sich zum Revierderby-Sieg – Schalke mit Negativrekord</title>
-      <link>https://www.transfermarkt.de/bvb-zittert-sich-zum-revierderby-sieg-und-ist-wieder-erster-schlagerei-vor-anpfiff/view/news/491832</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/bvb-zittert-sich-zum-revierderby-sieg-und-ist-wieder-erster-schlagerei-vor-anpfiff/view/news/491832</guid>
-      <pubDate>Sun, 06 Dec 2026 17:24:26 +0100</pubDate>
+      <title>3. Liga: Waldhof Mannheim trennt sich von Trainer Mota – Auch Zuber &amp; Schober raus?</title>
+      <link>https://www.transfermarkt.de/waldhof-trennt-sich-auch-von-mota-fruhzeitig-sechster-trainerwechsel-in-drei-jahren/view/news/491895</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/waldhof-trennt-sich-auch-von-mota-fruhzeitig-sechster-trainerwechsel-in-drei-jahren/view/news/491895</guid>
+      <pubDate>Mon, 07 Dec 2026 14:17:31 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Borussia Dortmund hat seine Derbyserie gegen den FC Schalke 04 fortgesetzt und die Tabellenführung in der Bundesliga dank Serhou Guirassy verteidigt. Durch den Treffer des Torjägers in...]]></description>
+      <description><![CDATA[Waldhof Mannheim hat sich von Rui Mota getrennt und wechselt somit zum sechsten Mal seit 2024 seinen Trainer frühzeitig. Am Montag verkündete der Drittligist die Freistellung des...]]></description>
     </item>
     <item>
-      <title>SC Paderborn: Laurin Curda fällt mit Fraktur monatelang aus</title>
-      <link>https://www.transfermarkt.de/sc-paderborn-muss-monatelang-auf-curda-verzichten-wird-uns-sehr-fehlen-quot-/view/news/491839</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/sc-paderborn-muss-monatelang-auf-curda-verzichten-wird-uns-sehr-fehlen-quot-/view/news/491839</guid>
-      <pubDate>Sun, 06 Dec 2026 16:33:42 +0100</pubDate>
+      <title>Marktwerte Schottland: Naderi und DFB-Spieler Baur unter größten Gewinnern</title>
+      <link>https://www.transfermarkt.de/marktwerte-schottland-naderi-und-baur-unter-grossten-gewinnern-trio-neu-an-der-spitze/view/news/491879</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/marktwerte-schottland-naderi-und-baur-unter-grossten-gewinnern-trio-neu-an-der-spitze/view/news/491879</guid>
+      <pubDate>Mon, 07 Dec 2026 13:45:45 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der SC Paderborn 07 muss lange auf Vizekapitän Laurin Curda (25) verzichten. Der rechte Außenbahnspieler hat sich am Freitagabend bei der Auswärtspartie in München (0:1) eine...]]></description>
+      <description><![CDATA[Im Marktwert-Update der schottischen Premiership gehören die beiden ehemals in Deutschland aktiven Spieler Ryan Naderi und Mika Baur zu den größten Gewinnern. Die...]]></description>
     </item>
     <item>
-      <title>3. Liga: Fortuna Köln trennt sich von Trainer Matthias Mink</title>
-      <link>https://www.transfermarkt.de/fortuna-koln-trennt-sich-von-mink-menschlich-tut-uns-das-sehr-leid-quot-/view/news/491838</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/fortuna-koln-trennt-sich-von-mink-menschlich-tut-uns-das-sehr-leid-quot-/view/news/491838</guid>
-      <pubDate>Sun, 06 Dec 2026 15:45:04 +0100</pubDate>
+      <title>FC Bayern: Ulreich vor Königsklassen-Comeback – Urbig weiter fraglich</title>
+      <link>https://www.transfermarkt.de/bayerns-ulreich-vor-konigsklassen-comeback-rb-im-abschlusstraining-ohne-esteve-amp-seiwald/view/news/491886</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/bayerns-ulreich-vor-konigsklassen-comeback-rb-im-abschlusstraining-ohne-esteve-amp-seiwald/view/news/491886</guid>
+      <pubDate>Mon, 07 Dec 2026 12:21:15 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der SC Fortuna Köln hat auf das Formtief reagiert und Matthias Mink entlassen. Der 59-Jährige hatte im April 2022 als Sportlicher Leiter beim Südstadtklub angeheuert und zwei Jahre...]]></description>
+      <description><![CDATA[Ersatztorhüter Sven Ulreich (38) steht beim FC Bayern München auch vor einem Einsatz in der Champions League am Dienstag (21 Uhr/Prime Video) gegen den noch sieglosen Tabellenvorletzten...]]></description>
     </item>
     <item>
-      <title>2. Liga: 1. FC Magdeburg zeigt VfL Wolfsburg die Grenzen auf</title>
-      <link>https://www.transfermarkt.de/magdeburg-zeigt-wolfsburg-die-grenzen-auf-st-pauli-dreht-partie-darmstadt-jubelt/view/news/491831</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/magdeburg-zeigt-wolfsburg-die-grenzen-auf-st-pauli-dreht-partie-darmstadt-jubelt/view/news/491831</guid>
-      <pubDate>Sun, 06 Dec 2026 15:33:32 +0100</pubDate>
+      <title>Rangers-Torjäger Naderi verdreifacht Marktwert: „Bestätigung für Teamleistung und meine Arbeit“</title>
+      <link>https://www.transfermarkt.de/rangers-torjager-naderi-verdreifacht-marktwert-bestatigung-fur-teamleistung-und-meine-arbeit-quot-/view/news/491846</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/rangers-torjager-naderi-verdreifacht-marktwert-bestatigung-fur-teamleistung-und-meine-arbeit-quot-/view/news/491846</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:33 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der 1. FC Magdeburg hat das Top-Spiel beim VfL Wolfsburg klar gewonnen und seinen direkten Aufstiegsplatz in der 2. Bundesliga eindrucksvoll verteidigt. Das Überraschungsteam dieser Saison...]]></description>
+      <description><![CDATA[Ryan Naderi hat ein irres Jahr 2026 hinter sich. Der 23 Jahre alte Angreifer wechselte im Februar für die Drittliga-Rekordablöse von Hansa Rostock zu den Glasgow Rangers, debütierte...]]></description>
     </item>
     <item>
-      <title>HSV beobachtet Odenses Angreifer Topi Keskinen – Arps Offensivkollege</title>
-      <link>https://www.transfermarkt.de/hsv-beobachtet-arps-offensivkollege-keskinen-odense-mit-guter-verhandlungsposition/view/news/491833</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/hsv-beobachtet-arps-offensivkollege-keskinen-odense-mit-guter-verhandlungsposition/view/news/491833</guid>
-      <pubDate>Sun, 06 Dec 2026 14:36:07 +0100</pubDate>
+      <title>Elf des 12. Spieltages: Schick und Futkeu ragen heraus – Ulreich macht es wie im März</title>
+      <link>https://www.transfermarkt.de/elf-des-12-spieltages-schick-und-futkeu-ragen-heraus-ulreich-macht-es-wie-im-marz/view/news/491861</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/elf-des-12-spieltages-schick-und-futkeu-ragen-heraus-ulreich-macht-es-wie-im-marz/view/news/491861</guid>
+      <pubDate>Mon, 07 Dec 2026 10:45:04 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Mit zwölf Toren nach zwölf Spieltagen stellt der Hamburger SV eine der schwächsten Offensivabteilungen der Bundesliga. Lediglich der FC Schalke 04 und das am Samstag glücklich...]]></description>
+      <description><![CDATA[Patrik Schick trifft und trifft und trifft und hat sich damit auch überlegen in die Elf des 12. Spieltages geschossen. Der Stürmer von Bayer Leverkusen kam gegen Borussia...]]></description>
     </item>
     <item>
-      <title>Eintracht Frankfurt: Koch muss operiert werden – Hütter räumt Fehler ein</title>
-      <link>https://www.transfermarkt.de/sge-kapitan-koch-muss-unters-messer-hutter-selbstkritisch-bogen-vielleicht-uberspannt-quot-/view/news/491830</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/sge-kapitan-koch-muss-unters-messer-hutter-selbstkritisch-bogen-vielleicht-uberspannt-quot-/view/news/491830</guid>
-      <pubDate>Sun, 06 Dec 2026 13:17:45 +0100</pubDate>
+      <title>VfL Wolfsburg: Trainer Strobl erhält Rückendeckung nach nächster Niederlage</title>
+      <link>https://www.transfermarkt.de/wolfsburgs-schwegler-starkt-strobl-trainer-will-nicht-nur-einen-finger-quot-in-die-wunde-legen/view/news/491866</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/wolfsburgs-schwegler-starkt-strobl-trainer-will-nicht-nur-einen-finger-quot-in-die-wunde-legen/view/news/491866</guid>
+      <pubDate>Mon, 07 Dec 2026 10:04:20 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Eintracht Frankfurt muss in den beiden letzten Bundesliga-Spielen des Jahres auf Kapitän Robin Koch verzichten. Der Innenverteidiger werde sich aufgrund einer Flüssigkeitsansammlung...]]></description>
-    </item>
-    <item>
-      <title>Borussia Mönchengladbach: Blessin wütet, Mohya auf Wirtz’ Spuren, Transfer-Update</title>
-      <link>https://www.transfermarkt.de/gladbachs-blessin-wutet-gegen-var-mohya-auf-wirtz-spuren-schroders-transfer-puzzle/view/news/491829</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/gladbachs-blessin-wutet-gegen-var-mohya-auf-wirtz-spuren-schroders-transfer-puzzle/view/news/491829</guid>
-      <pubDate>Sun, 06 Dec 2026 12:41:54 +0100</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der Frust bei Schlusslicht Borussia Mönchengladbach saß tief nach der späten 1:3-Niederlage bei Bayer Leverkusen. Trainer Alexander Blessin war nach einem nicht gegebenen Foul von...]]></description>
-    </item>
-    <item>
-      <title>Manchester United Trainer Pochettino kommentiert Fanproteste</title>
-      <link>https://www.transfermarkt.de/pochettino-bei-25-jahren-im-amt-werde-ich-naturlich-fur-viele-dinge-verantwortlich-sein-quot-/view/news/491828</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/pochettino-bei-25-jahren-im-amt-werde-ich-naturlich-fur-viele-dinge-verantwortlich-sein-quot-/view/news/491828</guid>
-      <pubDate>Sun, 06 Dec 2026 11:27:30 +0100</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Trainer Mauricio Pochettino hat nach dem Chaos-Tag und seinem ersten Sieg Mühe, die komplexe Lage bei Manchester United nachzuvollziehen, und will sich stattdessen lieber auf die Gegenwart und...]]></description>
-    </item>
-    <item>
-      <title>Hannover 96 - Weinkaufs Karriere-Highlight: „Haue die Dinger nur im Training so rein“</title>
-      <link>https://www.transfermarkt.de/weinkaufs-karriere-highlight-haue-die-dinger-nur-im-training-so-rein-quot-wagners-angst-quot-/view/news/491827</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/weinkaufs-karriere-highlight-haue-die-dinger-nur-im-training-so-rein-quot-wagners-angst-quot-/view/news/491827</guid>
-      <pubDate>Sun, 06 Dec 2026 10:25:03 +0100</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[In der letzten Sekunde der Nachspielzeit traf Hannovers Torwart Leo Weinkauf zum 3:3 (0:2) gegen den Zweitliga-Tabellenführer Hertha BSC. Dieses Tor bezeichnete der 30-Jährige hinterher...]]></description>
-    </item>
-    <item>
-      <title>Maki Kitahara: Jüngster Japan-Profi träumt von Spanien und WM</title>
-      <link>https://www.transfermarkt.de/maki-kitahara-mit-papas-training-zum-jungsten-j1-league-spieler-dieser-typ-ist-unglaublich-quot-/view/news/491338</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/maki-kitahara-mit-papas-training-zum-jungsten-j1-league-spieler-dieser-typ-ist-unglaublich-quot-/view/news/491338</guid>
-      <pubDate>Sun, 06 Dec 2026 09:15:49 +0100</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Maki Kitahara hat einen Platz in den Geschichtsbüchern bereits sicher. Im März 2025 debütierte der damalige Neuntklässler für den FC Tokyo als jüngster Spieler der...]]></description>
+      <description><![CDATA[Beim VfL Wolfsburg hat Trainer Tobias Strobl auch nach der 0:3-Niederlage im Spitzenspiel gegen den 1. FC Magdeburg das Vertrauen der Klubspitze. „Wir führen keine...]]></description>
     </item>
   </channel>
 </rss>

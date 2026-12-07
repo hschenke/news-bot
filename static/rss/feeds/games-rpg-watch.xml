@@ -2,20 +2,74 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>News Bot — RPG-Watch (Games)</title>
-    <link>/?category=Games&amp;feed=RPG-Watch</link>
+    <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:37:28 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Enshrouded - Review @ MG</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60707</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60707</guid>
-      <pubDate>Mon, 07 Dec 2026 07:37:28 GMT</pubDate>
+      <title>Stratagem Lost - Release Date: February 9, 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60714</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60714</guid>
+      <pubDate>Mon, 07 Dec 2026 15:28:00 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Mortismal Gaming reviewed Enshrouded: Enshrouded - Review After 100%]]></description>
+      <description><![CDATA[Stratagem Lost will be released on February 9, 2027: Stratagem Lost | Release Date Trailer Brave perilous turn-based strategy encounters and uncover dark conspiracies in a broken world. Draft your team of unique characters and have them learn skills from each other....]]></description>
+    </item>
+    <item>
+      <title>Mortismal Gaming - 2026 Game Awards</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60713</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60713</guid>
+      <pubDate>Mon, 07 Dec 2026 12:05:12 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Mortismal Gaming presents his personal 2026 Game Awards: My Personal 2026 Game Awards Timestamps 00:00 Intro01:46 Unique02:53 Remake/Remaster04:08 Horror05:32 Indie06:31 DLC07:31 Shooter08:27 Turn Based09:52 Action11:12 Son's Pick12:18 GotY13:...]]></description>
+    </item>
+    <item>
+      <title>Persona 3 Reload - Over 4 Million Copies sold</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60712</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60712</guid>
+      <pubDate>Mon, 07 Dec 2026 06:15:26 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPG Site reports that Persona 3 Reload has sold over 4 million copies.]]></description>
+    </item>
+    <item>
+      <title>VtM - Eternal Whispers - Gameplay Teaser</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60711</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60711</guid>
+      <pubDate>Mon, 07 Dec 2026 06:09:09 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Indie Games Now shared a gameplay teaser for Vampire: The Masquerade - Eternal Whispers: Vampire: The Masquerade - ETERNAL WHISPERS | Official Gameplay Teaser]]></description>
+    </item>
+    <item>
+      <title>RPGFan - RPGs coming this Week</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60710</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60710</guid>
+      <pubDate>Mon, 07 Dec 2026 06:05:33 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPGFan presents some upcoming RPGs.]]></description>
+    </item>
+    <item>
+      <title>RPGamer - News Round-Up</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60709</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60709</guid>
+      <pubDate>Mon, 07 Dec 2026 06:03:25 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPGamer sums up last week's RPG news.]]></description>
+    </item>
+    <item>
+      <title>Dadi Kingdom - Early Access Release</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60708</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60708</guid>
+      <pubDate>Mon, 07 Dec 2026 05:51:37 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The action RPG Dadi Kingdom will be released into Early Access today: Dadi Kingdom - Official Trailer One kingdom. Two rival powers. Your throne. In this action RPG, you hand down justice, manage your treasury and set out on adventures yourself, sword in hand....]]></description>
     </item>
   </channel>
 </rss>
