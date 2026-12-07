@@ -5,35 +5,44 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:31:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:01:08 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
-      <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195735</guid>
-      <pubDate>Sat, 05 Dec 2026 20:22:40 GMT</pubDate>
+      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
+      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195787</guid>
+      <pubDate>Sun, 06 Dec 2026 21:42:49 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.]]></description>
+      <description><![CDATA[Anything is recommending that its app-building customers migrate to rival Replit.]]></description>
     </item>
     <item>
-      <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
-      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195729</guid>
-      <pubDate>Sat, 05 Dec 2026 18:51:03 GMT</pubDate>
+      <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
+      <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195784</guid>
+      <pubDate>Sun, 06 Dec 2026 21:03:40 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[YouTube stopped short of removing or fully demonetizing AI-generated music.]]></description>
+      <description><![CDATA[This was probably inevitable.]]></description>
     </item>
     <item>
-      <title>Jensen Huang does not recall</title>
-      <link>https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195721</guid>
-      <pubDate>Sat, 05 Dec 2026 16:45:11 GMT</pubDate>
+      <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
+      <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195780</guid>
+      <pubDate>Sun, 06 Dec 2026 20:29:22 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.]]></description>
+      <description><![CDATA[The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.]]></description>
+    </item>
+    <item>
+      <title>Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’</title>
+      <link>https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195745</guid>
+      <pubDate>Sun, 06 Dec 2026 16:32:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”]]></description>
     </item>
   </channel>
 </rss>

@@ -5,17 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:31:51 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:01:08 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Opus 5.6 gegen Gemini 4 Krypton im Dezember-Rennen um Platz eins</title>
-      <link>https://www.all-ai.de/news/beitrage2026/opus-5-6-gemini-krypton-dezember</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/opus-5-6-gemini-krypton-dezember</guid>
-      <pubDate>Sat, 05 Dec 2026 18:18:41 GMT</pubDate>
+      <title>KI wird immer halluzinieren, Menschen auch!</title>
+      <link>https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</guid>
+      <pubDate>Sun, 06 Dec 2026 21:05:35 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Neue Leaks zeigen Tests zu Claude Opus 5.6, Gemini 4 Krypton, Cobalt und Nano Banana 3. Welche KI-Modelle jetzt im Dezember starten könnten und was dahintersteckt.]]></description>
+      <description><![CDATA[Aktuelle KI-Modelle halluzinieren nur noch selten, während Menschen sich mit voller Überzeugung falsch erinnern. Warum Kontrolle vom Risiko abhängt.]]></description>
+    </item>
+    <item>
+      <title>Sam Altman sieht die Welt vor der Singularität und fordert eine KI-Bremse</title>
+      <link>https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</guid>
+      <pubDate>Sun, 06 Dec 2026 20:03:11 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Sam Altman sieht die Welt vor der Singularität und fordert trotzdem eine Intelligenz-Bremse für KI-Modelle. Seine spannendsten Aussagen zu Verschlüsselung und Schwärmen.]]></description>
     </item>
   </channel>
 </rss>
