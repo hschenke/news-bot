@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>News Bot — Hacker News (Tech &amp; AI)</title>
+    <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News</link>
+    <description>RSS-Feed für die Quelle 'Hacker News' (Kategorie: Tech &amp; AI).</description>
+    <language>de</language>
+    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
+    <generator>News Bot RSS Engine</generator>
+    <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neural Deformable Optimizer: a learned iterative solver for cloth simulation</title>
+      <link>https://zhoujingyu.com/nedo/</link>
+      <guid isPermaLink="false">https://zhoujingyu.com/nedo/</guid>
+      <pubDate>Tue, 08 Dec 2026 02:03:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows</title>
+      <link>https://postbirdapp.com/</link>
+      <guid isPermaLink="false">https://postbirdapp.com/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:55:52 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
+      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:43:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Finding a zero-day RCE in Zoom's custom video codec</title>
+      <link>https://mrbruh.com/zoom/</link>
+      <guid isPermaLink="false">https://mrbruh.com/zoom/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:32:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Sidewalk Archive: How has ordinary life changed since the earliest films?</title>
+      <link>https://www.sidewalkarchive.com</link>
+      <guid isPermaLink="false">https://www.sidewalkarchive.com</guid>
+      <pubDate>Tue, 08 Dec 2026 00:42:03 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Building a theorem prover in pure TypeScript Types and proving Riemann with it</title>
+      <link>https://github.com/FrickHazard/typescript-riemann-hypothesis</link>
+      <guid isPermaLink="false">https://github.com/FrickHazard/typescript-riemann-hypothesis</guid>
+      <pubDate>Tue, 08 Dec 2026 00:30:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Beyond the Theorem Economy</title>
+      <link>https://davidbessis.substack.com/p/beyond-the-theorem-economy</link>
+      <guid isPermaLink="false">https://davidbessis.substack.com/p/beyond-the-theorem-economy</guid>
+      <pubDate>Mon, 07 Dec 2026 23:56:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The life and times of "Colorless green ideas sleep furiously"</title>
+      <link>https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</link>
+      <guid isPermaLink="false">https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:50:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Let's Make a Theremin</title>
+      <link>https://blog.coredump.cx/p/lets-make-a-theremin</link>
+      <guid isPermaLink="false">https://blog.coredump.cx/p/lets-make-a-theremin</guid>
+      <pubDate>Mon, 07 Dec 2026 23:45:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
+      <link>https://getfrostbyte.dev/?via=hn</link>
+      <guid isPermaLink="false">https://getfrostbyte.dev/?via=hn</guid>
+      <pubDate>Mon, 07 Dec 2026 23:38:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</title>
+      <link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
+      <guid isPermaLink="false">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:20:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
+      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
+      <pubDate>Mon, 07 Dec 2026 21:06:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2: Open-Weight Speech Recognition</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
+      <pubDate>Mon, 07 Dec 2026 19:49:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: I found a dead Microsoft URL on a $3 shirt and registered it</title>
+      <link>https://defyallchallenges.com/</link>
+      <guid isPermaLink="false">https://defyallchallenges.com/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:11:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Thank You HN: Six Years of Mathematics</title>
+      <link>https://news.ycombinator.com/item?id=50798828</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50798828</guid>
+      <pubDate>Mon, 07 Dec 2026 18:46:09 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: Is learning a waste of time?</title>
+      <link>https://news.ycombinator.com/item?id=50797973</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50797973</guid>
+      <pubDate>Mon, 07 Dec 2026 17:37:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>They are vibecoding in the field</title>
+      <link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link>
+      <guid isPermaLink="false">https://fig.blue/posts/they-are-vibecoding-in-the-field/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:00:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>GitHub needs collective moderation primitives</title>
+      <link>https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</link>
+      <guid isPermaLink="false">https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</guid>
+      <pubDate>Mon, 07 Dec 2026 16:54:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Small acts of kindness matter more than you think (2023)</title>
+      <link>https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</link>
+      <guid isPermaLink="false">https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</guid>
+      <pubDate>Mon, 07 Dec 2026 16:44:34 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: Is AI "Skill" Irrelevant?</title>
+      <link>https://news.ycombinator.com/item?id=50796504</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50796504</guid>
+      <pubDate>Mon, 07 Dec 2026 15:39:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Tesla and SpaceX end talks over merger</title>
+      <link>https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2</link>
+      <guid isPermaLink="false">https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2</guid>
+      <pubDate>Mon, 07 Dec 2026 12:12:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Critical Vulnerability Chain in TeamViewer Clients</title>
+      <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
+      <guid isPermaLink="false">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
+      <pubDate>Mon, 07 Dec 2026 11:35:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</title>
+      <link>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</link>
+      <guid isPermaLink="false">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:46:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+  </channel>
+</rss>

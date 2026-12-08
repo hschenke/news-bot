@@ -5,9 +5,27 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta bringt seinen KI-Agenten Muse in die EU</title>
+      <link>https://www.all-ai.de/news/news26/meta-muse-agent-eu-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/meta-muse-agent-eu-start</guid>
+      <pubDate>Mon, 07 Dec 2026 19:52:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Meta startet seinen autonomen KI-Agenten Muse in allen 27 EU-Ländern. Was der Hintergrund-Helfer mit eigener Cloud-VM kann und warum jetzt Google Gemini dran ist.]]></description>
+    </item>
+    <item>
+      <title>SpaceX und Tesla blasen 3,5-Billionen-Fusion ab</title>
+      <link>https://www.all-ai.de/news/news26top/spacex-tesla-fusion-nein</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/spacex-tesla-fusion-nein</guid>
+      <pubDate>Mon, 07 Dec 2026 19:40:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[SpaceX und Tesla beenden ihre Gespräche über eine 3,5-Billionen-Fusion. Der Streit um den Preis ließ den Deal platzen und drückt die Tesla-Aktie tief ins Minus.]]></description>
+    </item>
     <item>
       <title>AI4Sci-Bench zeigt Grenzen von KI-Agenten bei echter Laborforschung</title>
       <link>https://www.all-ai.de/news/beitrage2026/bench-ki-agenten-forschung</link>
@@ -52,24 +70,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Das Vibe-Coding-Startup Anything schaltet seinen KI-App-Builder und Skydive ab. Alle Fristen für Hosting, Export und Umzug zu Replit im Überblick.]]></description>
-    </item>
-    <item>
-      <title>KI wird immer halluzinieren, Menschen auch!</title>
-      <link>https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</guid>
-      <pubDate>Sun, 06 Dec 2026 21:05:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Aktuelle KI-Modelle halluzinieren nur noch selten, während Menschen sich mit voller Überzeugung falsch erinnern. Warum Kontrolle vom Risiko abhängt.]]></description>
-    </item>
-    <item>
-      <title>Sam Altman sieht die Welt vor der Singularität und fordert eine KI-Bremse</title>
-      <link>https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</guid>
-      <pubDate>Sun, 06 Dec 2026 20:03:11 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Sam Altman sieht die Welt vor der Singularität und fordert trotzdem eine Intelligenz-Bremse für KI-Modelle. Seine spannendsten Aussagen zu Verschlüsselung und Schwärmen.]]></description>
     </item>
   </channel>
 </rss>

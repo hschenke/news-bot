@@ -5,16 +5,205 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Converge (YC S23) is hiring a product engineer (NYC)</title>
-      <link>https://www.runconverge.com/careers/product-engineer</link>
-      <guid isPermaLink="false">https://www.runconverge.com/careers/product-engineer</guid>
-      <pubDate>Mon, 07 Dec 2026 17:01:25 GMT</pubDate>
+      <title>Neural Deformable Optimizer: a learned iterative solver for cloth simulation</title>
+      <link>https://zhoujingyu.com/nedo/</link>
+      <guid isPermaLink="false">https://zhoujingyu.com/nedo/</guid>
+      <pubDate>Tue, 08 Dec 2026 02:03:23 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows</title>
+      <link>https://postbirdapp.com/</link>
+      <guid isPermaLink="false">https://postbirdapp.com/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:55:52 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'</title>
+      <link>https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:43:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Finding a zero-day RCE in Zoom's custom video codec</title>
+      <link>https://mrbruh.com/zoom/</link>
+      <guid isPermaLink="false">https://mrbruh.com/zoom/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:32:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Sidewalk Archive: How has ordinary life changed since the earliest films?</title>
+      <link>https://www.sidewalkarchive.com</link>
+      <guid isPermaLink="false">https://www.sidewalkarchive.com</guid>
+      <pubDate>Tue, 08 Dec 2026 00:42:03 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Building a theorem prover in pure TypeScript Types and proving Riemann with it</title>
+      <link>https://github.com/FrickHazard/typescript-riemann-hypothesis</link>
+      <guid isPermaLink="false">https://github.com/FrickHazard/typescript-riemann-hypothesis</guid>
+      <pubDate>Tue, 08 Dec 2026 00:30:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Beyond the Theorem Economy</title>
+      <link>https://davidbessis.substack.com/p/beyond-the-theorem-economy</link>
+      <guid isPermaLink="false">https://davidbessis.substack.com/p/beyond-the-theorem-economy</guid>
+      <pubDate>Mon, 07 Dec 2026 23:56:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The life and times of "Colorless green ideas sleep furiously"</title>
+      <link>https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</link>
+      <guid isPermaLink="false">https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:50:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Let's Make a Theremin</title>
+      <link>https://blog.coredump.cx/p/lets-make-a-theremin</link>
+      <guid isPermaLink="false">https://blog.coredump.cx/p/lets-make-a-theremin</guid>
+      <pubDate>Mon, 07 Dec 2026 23:45:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
+      <link>https://getfrostbyte.dev/?via=hn</link>
+      <guid isPermaLink="false">https://getfrostbyte.dev/?via=hn</guid>
+      <pubDate>Mon, 07 Dec 2026 23:38:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Instinct and DoorDash team up for agent-led deliveries</title>
+      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196240</guid>
+      <pubDate>Mon, 07 Dec 2026 23:21:34 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.]]></description>
+    </item>
+    <item>
+      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
+      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196131</guid>
+      <pubDate>Mon, 07 Dec 2026 21:23:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.]]></description>
+    </item>
+    <item>
+      <title>21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</title>
+      <link>https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</link>
+      <guid isPermaLink="false">https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:20:41 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
+      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
+      <pubDate>Mon, 07 Dec 2026 21:06:26 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Suno wants to redefine what counts as AI-generated music with new label</title>
+      <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196015</guid>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The new label doesn't indicate that there was no or minimal use of AI in the creation process.]]></description>
+    </item>
+    <item>
+      <title>Meta bringt seinen KI-Agenten Muse in die EU</title>
+      <link>https://www.all-ai.de/news/news26/meta-muse-agent-eu-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/meta-muse-agent-eu-start</guid>
+      <pubDate>Mon, 07 Dec 2026 19:52:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Meta startet seinen autonomen KI-Agenten Muse in allen 27 EU-Ländern. Was der Hintergrund-Helfer mit eigener Cloud-VM kann und warum jetzt Google Gemini dran ist.]]></description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2: Open-Weight Speech Recognition</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
+      <pubDate>Mon, 07 Dec 2026 19:49:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>SpaceX und Tesla blasen 3,5-Billionen-Fusion ab</title>
+      <link>https://www.all-ai.de/news/news26top/spacex-tesla-fusion-nein</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/spacex-tesla-fusion-nein</guid>
+      <pubDate>Mon, 07 Dec 2026 19:40:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[SpaceX und Tesla beenden ihre Gespräche über eine 3,5-Billionen-Fusion. Der Streit um den Preis ließ den Deal platzen und drückt die Tesla-Aktie tief ins Minus.]]></description>
+    </item>
+    <item>
+      <title>Show HN: I found a dead Microsoft URL on a $3 shirt and registered it</title>
+      <link>https://defyallchallenges.com/</link>
+      <guid isPermaLink="false">https://defyallchallenges.com/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:11:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Thank You HN: Six Years of Mathematics</title>
+      <link>https://news.ycombinator.com/item?id=50798828</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50798828</guid>
+      <pubDate>Mon, 07 Dec 2026 18:46:09 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: Is learning a waste of time?</title>
+      <link>https://news.ycombinator.com/item?id=50797973</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50797973</guid>
+      <pubDate>Mon, 07 Dec 2026 17:37:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>They are vibecoding in the field</title>
+      <link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link>
+      <guid isPermaLink="false">https://fig.blue/posts/they-are-vibecoding-in-the-field/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:00:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
@@ -23,29 +212,20 @@
       <guid isPermaLink="false">https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</guid>
       <pubDate>Mon, 07 Dec 2026 16:54:26 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Little Snitch 7 is available</title>
-      <link>https://www.obdev.at/products/littlesnitch/index.html</link>
-      <guid isPermaLink="false">https://www.obdev.at/products/littlesnitch/index.html</guid>
-      <pubDate>Mon, 07 Dec 2026 16:35:15 GMT</pubDate>
+      <title>Small acts of kindness matter more than you think (2023)</title>
+      <link>https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</link>
+      <guid isPermaLink="false">https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</guid>
+      <pubDate>Mon, 07 Dec 2026 16:44:34 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies</title>
-      <link>https://arxiv.org/abs/2612.07426</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2612.07426</guid>
-      <pubDate>Mon, 07 Dec 2026 16:26:54 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</title>
+      <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
       <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195793</guid>
       <pubDate>Mon, 07 Dec 2026 15:47:33 GMT</pubDate>
@@ -54,39 +234,12 @@
       <description><![CDATA[OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.]]></description>
     </item>
     <item>
-      <title>Bento: Take Software Apart</title>
-      <link>https://takeitapart.app/</link>
-      <guid isPermaLink="false">https://takeitapart.app/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:30:00 GMT</pubDate>
+      <title>Ask HN: Is AI "Skill" Irrelevant?</title>
+      <link>https://news.ycombinator.com/item?id=50796504</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50796504</guid>
+      <pubDate>Mon, 07 Dec 2026 15:39:06 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>NamiOS: Declarative, Opinionated and Polished Linux</title>
-      <link>https://namios.dev/namios</link>
-      <guid isPermaLink="false">https://namios.dev/namios</guid>
-      <pubDate>Mon, 07 Dec 2026 15:20:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Lawmakers Probe Data Security at ID Verification Firms</title>
-      <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
-      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:19:41 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Materia-UI: A Final Fantasy VII UI component library</title>
-      <link>https://www.materia-ui.com/</link>
-      <guid isPermaLink="false">https://www.materia-ui.com/</guid>
-      <pubDate>Mon, 07 Dec 2026 14:32:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
@@ -99,34 +252,16 @@
       <description><![CDATA[Tesla said it is also dissolving its special committee that was formed to handle the merger.]]></description>
     </item>
     <item>
-      <title>Ask HN: Were you notified by DoorDash about its 274M-account data breach?</title>
-      <link>https://news.ycombinator.com/item?id=50795410</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50795410</guid>
-      <pubDate>Mon, 07 Dec 2026 14:06:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Cohere updates its open-source transcription model, launches a nano version</title>
+      <title>Cohere updates its open source transcription model, launches a nano version</title>
       <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195839</guid>
       <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Cohere's Transcription model has a mode to clean speech, which is suitable for dictation]]></description>
+      <description><![CDATA[Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.]]></description>
     </item>
     <item>
-      <title>The Flattening of Culture Enters the A.I. Era</title>
-      <link>https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</link>
-      <guid isPermaLink="false">https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era</guid>
-      <pubDate>Mon, 07 Dec 2026 13:37:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety</title>
+      <title>QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</title>
       <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195535</guid>
       <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
@@ -140,25 +275,16 @@
       <guid isPermaLink="false">https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2</guid>
       <pubDate>Mon, 07 Dec 2026 12:12:10 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>The smooth 4D Poincaré conjecture is false</title>
-      <link>https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</link>
-      <guid isPermaLink="false">https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:53:21 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>RCE Exploit in TeamViewer</title>
+      <title>Critical Vulnerability Chain in TeamViewer Clients</title>
       <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
       <guid isPermaLink="false">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
       <pubDate>Mon, 07 Dec 2026 11:35:17 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
@@ -167,7 +293,7 @@
       <guid isPermaLink="false">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</guid>
       <pubDate>Mon, 07 Dec 2026 10:46:20 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
@@ -187,24 +313,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Das neue KI-Modell TimelyAD beschreibt Filme für blinde Zuschauer passgenau in den Dialogpausen und schätzt vor jedem Wort die verbleibende Zeit.]]></description>
-    </item>
-    <item>
-      <title>Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</title>
-      <link>https://wasmdroid.dev/</link>
-      <guid isPermaLink="false">https://wasmdroid.dev/</guid>
-      <pubDate>Mon, 07 Dec 2026 09:06:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: Low-Poly Version of Helsinki</title>
-      <link>https://helsinki.catjam.fi/</link>
-      <guid isPermaLink="false">https://helsinki.catjam.fi/</guid>
-      <pubDate>Mon, 07 Dec 2026 09:06:16 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>Pangram-Chef warnt vor blindem Vertrauen in seinen KI-Detektor</title>
@@ -232,105 +340,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Das Vibe-Coding-Startup Anything schaltet seinen KI-App-Builder und Skydive ab. Alle Fristen für Hosting, Export und Umzug zu Replit im Überblick.]]></description>
-    </item>
-    <item>
-      <title>Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s</title>
-      <link>https://www.doubleai.com/research/gb300-speed-on-b200-hardware</link>
-      <guid isPermaLink="false">https://www.doubleai.com/research/gb300-speed-on-b200-hardware</guid>
-      <pubDate>Mon, 07 Dec 2026 08:28:33 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm</title>
-      <link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
-      <guid isPermaLink="false">https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</guid>
-      <pubDate>Mon, 07 Dec 2026 07:08:03 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>FreeCAD 26.3 released, moving to three releases a year</title>
-      <link>https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</link>
-      <guid isPermaLink="false">https://github.com/FreeCAD/FreeCAD/releases/tag/26.3</guid>
-      <pubDate>Mon, 07 Dec 2026 03:31:52 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>I spent $715 trying to claim the Pangram bounty using the LessWrong corpus</title>
-      <link>https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</link>
-      <guid isPermaLink="false">https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the</guid>
-      <pubDate>Mon, 07 Dec 2026 03:19:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Harness Adapters for All, Now!</title>
-      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/harness-adapters-for-all</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
-      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195787</guid>
-      <pubDate>Sun, 06 Dec 2026 21:42:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anything is recommending that its app-building customers migrate to rival Replit.]]></description>
-    </item>
-    <item>
-      <title>KI wird immer halluzinieren, Menschen auch!</title>
-      <link>https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-menschen-halluzination</guid>
-      <pubDate>Sun, 06 Dec 2026 21:05:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Aktuelle KI-Modelle halluzinieren nur noch selten, während Menschen sich mit voller Überzeugung falsch erinnern. Warum Kontrolle vom Risiko abhängt.]]></description>
-    </item>
-    <item>
-      <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
-      <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195784</guid>
-      <pubDate>Sun, 06 Dec 2026 21:03:40 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[This was probably inevitable.]]></description>
-    </item>
-    <item>
-      <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
-      <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195780</guid>
-      <pubDate>Sun, 06 Dec 2026 20:29:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.]]></description>
-    </item>
-    <item>
-      <title>NSA weighing restrictions on AI-powered cryptography work</title>
-      <link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
-      <guid isPermaLink="false">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</guid>
-      <pubDate>Sun, 06 Dec 2026 20:29:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News (Top)</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Sam Altman sieht die Welt vor der Singularität und fordert eine KI-Bremse</title>
-      <link>https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/sam-altman-singularitaet-2029</guid>
-      <pubDate>Sun, 06 Dec 2026 20:03:11 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Sam Altman sieht die Welt vor der Singularität und fordert trotzdem eine Intelligenz-Bremse für KI-Modelle. Seine spannendsten Aussagen zu Verschlüsselung und Schwärmen.]]></description>
     </item>
   </channel>
 </rss>

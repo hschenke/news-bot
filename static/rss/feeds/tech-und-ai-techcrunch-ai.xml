@@ -5,11 +5,38 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 07 Dec 2026 17:15:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</title>
+      <title>Instinct and DoorDash team up for agent-led deliveries</title>
+      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196240</guid>
+      <pubDate>Mon, 07 Dec 2026 23:21:34 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.]]></description>
+    </item>
+    <item>
+      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
+      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196131</guid>
+      <pubDate>Mon, 07 Dec 2026 21:23:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.]]></description>
+    </item>
+    <item>
+      <title>Suno wants to redefine what counts as AI-generated music with new label</title>
+      <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196015</guid>
+      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The new label doesn't indicate that there was no or minimal use of AI in the creation process.]]></description>
+    </item>
+    <item>
+      <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
       <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195793</guid>
       <pubDate>Mon, 07 Dec 2026 15:47:33 GMT</pubDate>
@@ -27,49 +54,22 @@
       <description><![CDATA[Tesla said it is also dissolving its special committee that was formed to handle the merger.]]></description>
     </item>
     <item>
-      <title>Cohere updates its open-source transcription model, launches a nano version</title>
+      <title>Cohere updates its open source transcription model, launches a nano version</title>
       <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195839</guid>
       <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Cohere's Transcription model has a mode to clean speech, which is suitable for dictation]]></description>
+      <description><![CDATA[Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.]]></description>
     </item>
     <item>
-      <title>QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety</title>
+      <title>QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</title>
       <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3195535</guid>
       <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.]]></description>
-    </item>
-    <item>
-      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</title>
-      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195787</guid>
-      <pubDate>Sun, 06 Dec 2026 21:42:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anything is recommending that its app-building customers migrate to rival Replit.]]></description>
-    </item>
-    <item>
-      <title>SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing</title>
-      <link>https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195784</guid>
-      <pubDate>Sun, 06 Dec 2026 21:03:40 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[This was probably inevitable.]]></description>
-    </item>
-    <item>
-      <title>Attorney General Todd Blanche doesn’t think Nvidia committed any crimes</title>
-      <link>https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195780</guid>
-      <pubDate>Sun, 06 Dec 2026 20:29:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.]]></description>
     </item>
   </channel>
 </rss>
