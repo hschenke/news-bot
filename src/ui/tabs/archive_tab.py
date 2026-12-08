@@ -463,9 +463,9 @@ def render_archive_tab(
             )
         with s_col2:
             st.button(
-                "X",
+                "",
+                icon=":material/close:",
                 key="btn_clear_archive_search",
-                use_container_width=False,
                 on_click=on_clear_archive_search,
                 help="Suchbegriff löschen",
             )

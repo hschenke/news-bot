@@ -491,18 +491,16 @@ def apply_custom_styles() -> None:
         min-height: 2.15rem !important;
     }
 
-    /* Compact modern clear-search X button */
+    /* Compact modern clear-search icon button */
     div[class*="st-key-btn_search_clear"] button,
     div[class*="st-key-btn_clear_archive_search"] button {
-        width: 2.35rem !important;
-        min-width: 2.35rem !important;
-        max-width: 2.35rem !important;
-        height: 2.35rem !important;
-        min-height: 2.35rem !important;
+        width: 2.5rem !important;
+        min-width: 2.5rem !important;
+        max-width: 2.5rem !important;
+        height: 2.5rem !important;
+        min-height: 2.5rem !important;
         padding: 0 !important;
         border-radius: 0.5rem !important;
-        font-size: 0 !important;
-        line-height: 0 !important;
         color: var(--nb-muted) !important;
         border: 1px solid var(--nb-border-strong) !important;
         background-color: var(--nb-surface) !important;
@@ -510,14 +508,6 @@ def apply_custom_styles() -> None:
         align-items: center !important;
         justify-content: center !important;
         transition: background-color 160ms var(--nb-ease), color 160ms var(--nb-ease), border-color 160ms var(--nb-ease) !important;
-    }
-    div[class*="st-key-btn_search_clear"] button::after,
-    div[class*="st-key-btn_clear_archive_search"] button::after {
-        content: "✕";
-        font-size: 0.9rem;
-        font-weight: 500;
-        line-height: 1;
-        color: inherit;
     }
     div[class*="st-key-btn_search_clear"] button:hover,
     div[class*="st-key-btn_clear_archive_search"] button:hover {

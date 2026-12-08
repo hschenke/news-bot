@@ -276,7 +276,13 @@ def render_articles_tab(
                 key="input_search_query",
             )
         with col_search_btn:
-            if st.button("X", key="btn_search_clear", use_container_width=False, on_click=on_clear_search, help="Suchbegriff zurücksetzen"):
+            if st.button(
+                "",
+                icon=":material/close:",
+                key="btn_search_clear",
+                on_click=on_clear_search,
+                help="Suchbegriff zurücksetzen",
+            ):
                 st.rerun()
 
     # Status summary
