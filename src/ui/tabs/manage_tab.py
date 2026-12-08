@@ -469,7 +469,7 @@ def render_manage_tab(
                 exc_kw_input = st.text_input("🔴 Ohne Keywords (Komma):", placeholder="z. B. Krypto, Sport", key="inp_new_feed_exc")
 
         offline_dl_input = st.checkbox(
-            "📥 Offline-Download aktivieren (Webseite, Text & Bilder für 3 Monate im Archiv speichern)",
+            "📥 Offline-Download aktivieren",
             value=False,
             key="inp_new_feed_offline",
             help="Wenn aktiviert, werden alle Artikel dieses Feeds automatisch im Hintergrund als Offline-HTML-Abbild (mit Text & Bildern) für 3 Monate in der Datenbank archiviert.",
@@ -608,7 +608,7 @@ def render_manage_tab(
                                 )
 
                         edit_offline_val = st.checkbox(
-                            "📥 Offline-Download für diesen Feed aktivieren (3 Monate Aufbewahrung im Archiv)",
+                            "📥 Offline-Download aktivieren",
                             value=f_offline,
                             key=f"ed_offline_{key_hash}",
                             help="Speichert automatisch im Hintergrund alle Artikel dieses Feeds inklusive Webseite, Text und Bildern für 3 Monate im Tab 'Archiv'.",
@@ -685,7 +685,7 @@ def render_manage_tab(
         st.divider()
 
         filter_ads_val = st.checkbox(
-            "Ad-Filter aktiv (Ad-Artikel komplett herausfiltern)",
+            "Ad-Filter aktiv",
             value=bool(settings.get("filter_ads", True)),
             help="Wenn aktiviert, werden erkannte Ad-Artikel anhand der konfigurierten Ad-Patterns nicht in die Feeds übernommen.",
             key="inp_set_filter_ads",

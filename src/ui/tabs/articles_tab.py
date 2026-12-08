@@ -268,7 +268,7 @@ def render_articles_tab(
             ):
                 st.rerun()
 
-        col_search_inp, col_search_btn = st.columns([5, 1], vertical_alignment="bottom")
+        col_search_inp, col_search_btn = st.columns([12, 1], vertical_alignment="bottom", gap="small")
         with col_search_inp:
             st.text_input(
                 "Suchbegriff:",
@@ -276,7 +276,7 @@ def render_articles_tab(
                 key="input_search_query",
             )
         with col_search_btn:
-            if st.button("X", key="btn_search_clear", use_container_width=True, on_click=on_clear_search, help="Suchbegriff zurücksetzen"):
+            if st.button("X", key="btn_search_clear", use_container_width=False, on_click=on_clear_search, help="Suchbegriff zurücksetzen"):
                 st.rerun()
 
     # Status summary

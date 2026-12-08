@@ -309,7 +309,24 @@ def apply_custom_styles() -> None:
     p, li, [data-testid="stMarkdownContainer"] p {
         font-size: var(--nb-text-body);
         line-height: 1.55;
-        max-width: 65ch;
+    }
+
+    /* Subtle placeholder text in text inputs and textareas */
+    input::placeholder,
+    textarea::placeholder,
+    [data-testid="stTextInput"] input::placeholder,
+    [data-testid="stTextArea"] textarea::placeholder {
+        color: rgba(71, 85, 105, 0.44) !important;
+        font-weight: 400 !important;
+        opacity: 1 !important;
+    }
+    @media (prefers-color-scheme: dark) {
+        input::placeholder,
+        textarea::placeholder,
+        [data-testid="stTextInput"] input::placeholder,
+        [data-testid="stTextArea"] textarea::placeholder {
+            color: rgba(148, 163, 184, 0.42) !important;
+        }
     }
 
     /* Captions: consistent, uniform margins >= 13px */
@@ -472,6 +489,51 @@ def apply_custom_styles() -> None:
     .stButton button {
         padding: 0.35rem 0.75rem !important;
         min-height: 2.15rem !important;
+    }
+
+    /* Compact modern clear-search X button */
+    div[class*="st-key-btn_search_clear"] button,
+    div[class*="st-key-btn_clear_archive_search"] button {
+        width: 2.35rem !important;
+        min-width: 2.35rem !important;
+        max-width: 2.35rem !important;
+        height: 2.35rem !important;
+        min-height: 2.35rem !important;
+        padding: 0 !important;
+        border-radius: 0.5rem !important;
+        font-size: 0 !important;
+        line-height: 0 !important;
+        color: var(--nb-muted) !important;
+        border: 1px solid var(--nb-border-strong) !important;
+        background-color: var(--nb-surface) !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        transition: background-color 160ms var(--nb-ease), color 160ms var(--nb-ease), border-color 160ms var(--nb-ease) !important;
+    }
+    div[class*="st-key-btn_search_clear"] button::after,
+    div[class*="st-key-btn_clear_archive_search"] button::after {
+        content: "✕";
+        font-size: 0.9rem;
+        font-weight: 500;
+        line-height: 1;
+        color: inherit;
+    }
+    div[class*="st-key-btn_search_clear"] button:hover,
+    div[class*="st-key-btn_clear_archive_search"] button:hover {
+        background-color: var(--nb-accent-soft) !important;
+        color: var(--nb-accent) !important;
+        border-color: var(--nb-accent) !important;
+    }
+    [data-testid="stHorizontalBlock"]:has(.st-key-btn_search_clear),
+    [data-testid="stHorizontalBlock"]:has(.st-key-btn_clear_archive_search) {
+        align-items: flex-end !important;
+    }
+    [data-testid="stHorizontalBlock"]:has(.st-key-btn_search_clear) > [data-testid="stColumn"]:has(.st-key-btn_search_clear),
+    [data-testid="stHorizontalBlock"]:has(.st-key-btn_clear_archive_search) > [data-testid="stColumn"]:has(.st-key-btn_clear_archive_search) {
+        flex: 0 0 auto !important;
+        width: auto !important;
+        min-width: 0 !important;
     }
 
     /* Invisible helper iframes */
@@ -832,7 +894,6 @@ def apply_custom_styles() -> None:
         font-size: var(--nb-text-body) !important;
         color: var(--nb-muted) !important;
         margin: 0 auto !important;
-        max-width: 38ch !important;
     }
     [data-testid="stForm"] {
         background-color: var(--nb-surface) !important;
@@ -1434,6 +1495,7 @@ def apply_custom_styles() -> None:
                 ["sb_btn_refresh_feeds", "🔄 Lese RSS-Feeds ein...", "Lade Feeds live und aktualisiere Datenbank..."],
                 ["btn_refresh_rss", "📡 Generiere RSS-Feeds neu...", "Erstelle XML-Dateien für Feedly & Reader..."],
                 ["btn_push_rss_cdn", "🚀 Pushe Feeds zu GitHub & CDN...", "Synchronisiere RSS-Feeds mit GitHub & CDN..."],
+                ["btn_refresh_and_push_rss", "📡 Aktualisiere & publiziere RSS-Feeds...", "Generiere XML-Feeds neu und synchronisiere mit GitHub & CDN..."],
                 ["btn_archive_sync_refresh", "🔄 Aktualisiere Offline-Archiv...", "Synchronisiere Offline-Feeds und lade gespeicherte Artikel..."],
                 ["arch_toggle_off_", "⚙️ Speichere Offline-Feed...", "Aktualisiere Feed-Einstellung in der Datenbank..."],
                 ["btn_restore_sb_", "🔄 Stelle Settings-Backup wieder her...", "Speichere Einstellungen direkt in der Datenbank..."],

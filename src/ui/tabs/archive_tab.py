@@ -454,7 +454,7 @@ def render_archive_tab(
                 on_click=on_reset_archive_filters,
             )
 
-        s_col1, s_col2 = st.columns([5, 1], vertical_alignment="bottom")
+        s_col1, s_col2 = st.columns([12, 1], vertical_alignment="bottom", gap="small")
         with s_col1:
             search_query = st.text_input(
                 "Volltext- & Titelsuche:",
@@ -465,7 +465,7 @@ def render_archive_tab(
             st.button(
                 "X",
                 key="btn_clear_archive_search",
-                use_container_width=True,
+                use_container_width=False,
                 on_click=on_clear_archive_search,
                 help="Suchbegriff löschen",
             )

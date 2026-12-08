@@ -450,13 +450,9 @@ def render_sidebar_auth(is_admin: bool) -> None:
 
     st.sidebar.markdown("---")
     if is_admin:
-        col_adm, col_btn = st.sidebar.columns([3, 2], vertical_alignment="center")
-        with col_adm:
-            st.caption("Admin aktiv")
-        with col_btn:
-            if st.button("Abmelden", key="btn_sidebar_logout", use_container_width=True):
-                logout_admin()
-                st.rerun()
+        if st.sidebar.button("Abmelden", key="btn_sidebar_logout", use_container_width=True):
+            logout_admin()
+            st.rerun()
     else:
         if st.sidebar.button(
             "Admin-Anmeldung",

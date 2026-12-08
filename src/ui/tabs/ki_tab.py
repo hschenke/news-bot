@@ -94,6 +94,10 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
         )
         controls_disabled = not (is_admin and online)
 
+        _policy_help = (
+            "Streamlit UI & täglicher GitHub Actions Worker nutzen automatisch dieselbe Policy. "
+            "Paid-Steuerung und Budgetlimit laufen zentral über das Bot-Dashboard (Tab Verbrauch)."
+        )
         col_llm, col_search = st.columns(2)
         with col_llm:
             selected_llm_tier = st.selectbox(
@@ -102,6 +106,7 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
                 index=llm_idx,
                 format_func=lambda tier: _TIER_LABELS[tier],
                 key="sel_ai_brain_llm_tier",
+                help=_policy_help,
                 disabled=controls_disabled,
             )
         with col_search:
@@ -111,13 +116,9 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
                 index=search_idx,
                 format_func=lambda tier: _TIER_LABELS[tier],
                 key="sel_ai_brain_search_tier",
+                help=_policy_help,
                 disabled=controls_disabled,
             )
-
-        st.caption(
-            "Streamlit UI & täglicher GitHub Actions Worker nutzen automatisch dieselbe Policy. "
-            "Paid-Steuerung und Budgetlimit laufen zentral über das Bot-Dashboard (Tab 💰 Verbrauch)."
-        )
 
         if is_admin and online:
             save_policy_clicked = st.button(
@@ -233,8 +234,6 @@ def render_ki_tab(
     )
 
     with st.expander("🛠️ KI-Prompt-Konfiguration", expanded=False):
-        st.caption("Systemprompt und redaktionelle Richtlinien für das KI-Briefing anpassen.")
-
         ki_main_prompt = st.text_area(
             "Haupt-Prompt (Rolle, Struktur & Format):",
             value=current_main_prompt,
