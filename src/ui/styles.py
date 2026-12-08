@@ -137,16 +137,68 @@ def release_action_overlay() -> None:
 
 
 def apply_custom_styles() -> None:
-    """Applies high-performance custom CSS to the Streamlit app."""
+    """Applies editorial Ink & Cobalt Press CSS tokens, typography, and layout rules."""
     st.markdown("""
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-    /* Main container spacing - balanced clean layout */
+    :root {
+        --nb-bg: #FAFBFC;
+        --nb-surface: #FFFFFF;
+        --nb-surface-subtle: #F1F5F9;
+        --nb-ink: #0B1220;
+        --nb-muted: #475569;
+        --nb-border: #E2E8F0;
+        --nb-border-strong: #CBD5E1;
+        --nb-accent: #1D4ED8;
+        --nb-accent-hover: #1E40AF;
+        --nb-accent-soft: rgba(29, 78, 216, 0.08);
+        --nb-shadow-card: 0 4px 14px rgba(11, 18, 32, 0.06);
+        --nb-font-display: 'Newsreader', Georgia, serif;
+        --nb-font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        --nb-text-heading: 1.25rem;
+        --nb-text-body: 0.9375rem;
+        --nb-text-sm: 0.8125rem;
+        --nb-ease: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --nb-bg: #0B1120;
+            --nb-surface: #111827;
+            --nb-surface-subtle: #1E293B;
+            --nb-ink: #F1F5F9;
+            --nb-muted: #94A3B8;
+            --nb-border: #1E293B;
+            --nb-border-strong: #334155;
+            --nb-accent: #60A5FA;
+            --nb-accent-hover: #93C5FD;
+            --nb-accent-soft: rgba(96, 165, 250, 0.14);
+            --nb-shadow-card: 0 6px 18px rgba(0, 0, 0, 0.32);
+        }
+    }
+
+    /* Base typography & surface consistency (2 font families, tabular-nums) */
+    html, body, .stApp, [data-testid="stAppViewContainer"] {
+        font-family: var(--nb-font-sans) !important;
+        font-variant-numeric: tabular-nums;
+        background-color: var(--nb-bg) !important;
+        color: var(--nb-ink) !important;
+    }
+
+    section[data-testid="stSidebar"] {
+        background-color: var(--nb-surface-subtle) !important;
+        border-right: 1px solid var(--nb-border) !important;
+    }
+
+    /* Main container spacing - balanced editorial layout */
     .block-container {
-        padding-top: 2.25rem !important;
-        padding-bottom: 2rem !important;
-        padding-left: 1.25rem !important;
-        padding-right: 1.25rem !important;
-        max-width: 1250px;
+        padding-top: 2.1rem !important;
+        padding-bottom: 2.5rem !important;
+        padding-left: 1.5rem !important;
+        padding-right: 1.5rem !important;
+        max-width: 1220px;
     }
 
     /* Vertical block flow: uniform harmonious gap */
@@ -164,7 +216,7 @@ def apply_custom_styles() -> None:
         margin-top: 0.65rem !important;
         margin-bottom: 0.65rem !important;
         border: none !important;
-        border-top: 1px solid rgba(100, 116, 139, 0.35) !important;
+        border-top: 1px solid var(--nb-border-strong) !important;
     }
 
     /* Sidebar dividers: crisp, unmistakably visible with balanced breathing room */
@@ -175,7 +227,7 @@ def apply_custom_styles() -> None:
         margin-top: 0.35rem !important;
         margin-bottom: 0.35rem !important;
         border: none !important;
-        border-top: 1.5px solid rgba(100, 116, 139, 0.55) !important;
+        border-top: 1px solid var(--nb-border-strong) !important;
         display: block !important;
         width: 100% !important;
         opacity: 1 !important;
@@ -212,36 +264,65 @@ def apply_custom_styles() -> None:
         margin-top: 0.35rem !important;
     }
 
-    /* Headings & Section Typography: uniform vertical rhythm */
+    /* Headings & Section Typography: 3-step editorial scale + display masthead */
     h1 {
+        font-family: var(--nb-font-display) !important;
+        font-size: clamp(1.75rem, 2.6vw, 2.35rem) !important;
+        font-weight: 700 !important;
+        letter-spacing: -0.025em !important;
+        line-height: 1.12 !important;
+        color: var(--nb-ink) !important;
         margin-top: 0 !important;
-        margin-bottom: 0.15rem !important;
-        line-height: 1.2 !important;
+        margin-bottom: 0.2rem !important;
         padding: 0 !important;
     }
     h2, .stSubheader {
+        font-family: var(--nb-font-display) !important;
+        font-size: var(--nb-text-heading) !important;
+        font-weight: 600 !important;
+        letter-spacing: -0.015em !important;
+        line-height: 1.25 !important;
+        color: var(--nb-ink) !important;
         margin-top: 0.35rem !important;
         margin-bottom: 0.25rem !important;
         padding: 0 !important;
     }
     h3, .stMarkdown h3 {
-        margin-top: 1.0rem !important;
-        margin-bottom: 0.4rem !important;
+        font-family: var(--nb-font-sans) !important;
+        font-size: var(--nb-text-heading) !important;
+        font-weight: 600 !important;
+        letter-spacing: -0.01em !important;
+        color: var(--nb-ink) !important;
+        margin-top: 0.9rem !important;
+        margin-bottom: 0.35rem !important;
         padding: 0 !important;
     }
     h4, h5, h6 {
+        font-family: var(--nb-font-sans) !important;
+        font-size: var(--nb-text-body) !important;
+        font-weight: 600 !important;
+        color: var(--nb-ink) !important;
         margin-top: 0.35rem !important;
         margin-bottom: 0.25rem !important;
         padding: 0 !important;
     }
+    p, li, [data-testid="stMarkdownContainer"] p {
+        font-size: var(--nb-text-body);
+        line-height: 1.55;
+        max-width: 65ch;
+    }
 
-    /* Captions: consistent, uniform margins */
+    /* Captions: consistent, uniform margins >= 13px */
     .stCaption, [data-testid="stCaptionContainer"] {
+        font-size: var(--nb-text-sm) !important;
+        color: var(--nb-muted) !important;
         margin-top: 0.1rem !important;
         margin-bottom: 0.05rem !important;
-        line-height: 1.35 !important;
+        line-height: 1.4 !important;
     }
     .stCaption p, [data-testid="stCaptionContainer"] p {
+        font-size: var(--nb-text-sm) !important;
+        color: var(--nb-muted) !important;
         margin-top: 0 !important;
         margin-bottom: 0 !important;
     }
@@ -261,10 +342,10 @@ def apply_custom_styles() -> None:
         margin-bottom: 0 !important;
     }
     .block-container [data-testid="stElementContainer"]:has(.stTabs) {
-        margin-top: -0.15rem !important;
+        margin-top: -0.05rem !important;
     }
 
-    /* Streamlit tabs & panels: tight, uniform spacing above and below tab bar */
+    /* Streamlit tabs & panels: calm editorial tab bar with clear active underline */
     .stTabs, [data-testid="stTabs"] {
         margin-top: 0 !important;
     }
@@ -272,18 +353,32 @@ def apply_custom_styles() -> None:
     .stTabs [data-baseweb="tab-list"],
     [data-testid="stTabs"] [role="tablist"],
     [data-testid="stTabs"] [data-baseweb="tab-list"] {
-        gap: 0.45rem !important;
+        gap: 0.35rem !important;
         margin-top: 0 !important;
-        margin-bottom: 0.15rem !important;
+        margin-bottom: 0.3rem !important;
         padding-top: 0 !important;
-        padding-bottom: 0 !important;
+        padding-bottom: 0.2rem !important;
+        border-bottom: 1px solid var(--nb-border) !important;
     }
     .stTabs [data-baseweb="tab"],
     [data-testid="stTab"] {
-        font-size: 0.95rem;
-        font-weight: 500;
-        padding: 0.45rem 0.9rem;
-        border-radius: 0.375rem;
+        font-size: var(--nb-text-body) !important;
+        font-weight: 500 !important;
+        color: var(--nb-muted) !important;
+        padding: 0.45rem 0.9rem !important;
+        border-radius: 0.45rem !important;
+        transition: color 180ms var(--nb-ease), background-color 180ms var(--nb-ease) !important;
+    }
+    .stTabs [data-baseweb="tab"]:hover,
+    [data-testid="stTab"]:hover {
+        color: var(--nb-ink) !important;
+        background-color: var(--nb-accent-soft) !important;
+    }
+    .stTabs [data-baseweb="tab"][aria-selected="true"],
+    [data-testid="stTab"][aria-selected="true"] {
+        color: var(--nb-accent) !important;
+        font-weight: 600 !important;
+        background-color: var(--nb-accent-soft) !important;
     }
 
     /* Gap 3: Eliminate Streamlit 24px paddingTop on tab panels below the nav divider */
@@ -327,17 +422,22 @@ def apply_custom_styles() -> None:
         line-height: 1.35 !important;
     }
 
-    /* Expander spacing: uniform comfortable separation */
+    /* Expander spacing: uniform comfortable separation with calm surface tint */
     [data-testid="stExpander"] {
         margin-top: 0.35rem !important;
         margin-bottom: 0.6rem !important;
-        border-radius: 0.5rem !important;
+        border-radius: 0.625rem !important;
+        border: 1px solid var(--nb-border) !important;
+        background-color: var(--nb-surface) !important;
     }
     [data-testid="stExpander"] details summary {
-        padding: 0.45rem 0.85rem !important;
+        padding: 0.55rem 0.9rem !important;
+        background-color: var(--nb-surface-subtle) !important;
+        border-radius: 0.55rem !important;
+        font-size: var(--nb-text-body) !important;
     }
     [data-testid="stExpander"] [data-testid="stExpanderDetails"] {
-        padding: 0.65rem 0.85rem !important;
+        padding: 0.75rem 0.9rem !important;
     }
     [data-testid="stExpanderDetails"] [data-testid="stVerticalBlock"] {
         gap: 0.4rem !important;
@@ -453,8 +553,28 @@ def apply_custom_styles() -> None:
         overflow-wrap: anywhere !important;
         word-break: break-word !important;
         overflow: hidden !important;
-        border-radius: 0.5rem !important;
-        transition: transform 0.1s ease, box-shadow 0.1s ease !important;
+        border-radius: 0.625rem !important;
+        border: 1px solid var(--nb-border) !important;
+        background-color: var(--nb-surface) !important;
+        transition: transform 180ms var(--nb-ease), box-shadow 180ms var(--nb-ease), border-color 180ms var(--nb-ease) !important;
+    }
+    [data-testid="stVerticalBlockBorderWrapper"]:hover {
+        border-color: var(--nb-border-strong) !important;
+        box-shadow: var(--nb-shadow-card) !important;
+        transform: translateY(-1px) !important;
+    }
+    [data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] a {
+        color: var(--nb-ink) !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+        font-size: var(--nb-text-body) !important;
+        line-height: 1.4 !important;
+        transition: color 160ms var(--nb-ease) !important;
+    }
+    [data-testid="stVerticalBlockBorderWrapper"] [data-testid="stMarkdownContainer"] a:hover {
+        color: var(--nb-accent) !important;
+        text-decoration: underline !important;
+        text-underline-offset: 2px !important;
     }
 
     /* Action bar inside article cards (Desktop & Mobile universal fit) */
@@ -613,9 +733,12 @@ def apply_custom_styles() -> None:
         margin-bottom: 0.25rem !important;
     }
     .sidebar-header-title {
-        font-size: 1.35rem !important;
+        font-family: var(--nb-font-display) !important;
+        font-size: 1.45rem !important;
         font-weight: 700 !important;
-        line-height: 1.2 !important;
+        letter-spacing: -0.02em !important;
+        line-height: 1.15 !important;
+        color: var(--nb-ink) !important;
         margin: 0 !important;
         display: inline-flex !important;
         align-items: center !important;
@@ -624,14 +747,14 @@ def apply_custom_styles() -> None:
         display: inline-flex !important;
         align-items: center !important;
         margin-left: 10px !important;
-        font-size: 0.75rem !important;
-        font-weight: 600 !important;
-        padding: 2px 8px !important;
-        border-radius: 6px !important;
-        background: rgba(37, 99, 235, 0.1) !important;
-        border: 1px solid rgba(37, 99, 235, 0.25) !important;
-        color: #2563eb !important;
-        letter-spacing: 0.02em !important;
+        font-size: var(--nb-text-sm) !important;
+        font-weight: 500 !important;
+        padding: 1px 6px !important;
+        border-radius: 4px !important;
+        background: transparent !important;
+        border: 1px solid var(--nb-border-strong) !important;
+        color: var(--nb-muted) !important;
+        letter-spacing: 0.01em !important;
         vertical-align: middle !important;
         white-space: nowrap !important;
     }
@@ -640,7 +763,7 @@ def apply_custom_styles() -> None:
     .custom-nav-container {
         display: flex !important;
         flex-direction: column !important;
-        gap: 0.45rem !important;
+        gap: 0.35rem !important;
         margin-top: 0.35rem !important;
         margin-bottom: 0.65rem !important;
         width: 100% !important;
@@ -651,44 +774,72 @@ def apply_custom_styles() -> None:
     .custom-nav-btn {
         display: inline-flex !important;
         align-items: center !important;
-        justify-content: center !important;
+        justify-content: flex-start !important;
         width: 100% !important;
-        padding-top: 0.4rem !important;
-        padding-bottom: 0.4rem !important;
-        padding-left: 0.65rem !important;
-        padding-right: 0.65rem !important;
-        min-height: 2.25rem !important;
-        line-height: 1.2 !important;
-        font-size: 0.88rem !important;
+        padding-top: 0.45rem !important;
+        padding-bottom: 0.45rem !important;
+        padding-left: 0.85rem !important;
+        padding-right: 0.85rem !important;
+        min-height: 2.3rem !important;
+        line-height: 1.25 !important;
+        font-size: var(--nb-text-body) !important;
         font-weight: 500 !important;
-        border-radius: 0.45rem !important;
-        border: 1px solid rgba(128, 128, 128, 0.22) !important;
+        border-radius: 0.5rem !important;
+        border: 1px solid transparent !important;
         background-color: transparent !important;
-        color: inherit !important;
+        color: var(--nb-ink) !important;
         cursor: pointer !important;
-        transition: all 0.15s ease-in-out !important;
-        text-align: center !important;
+        transition: background-color 180ms var(--nb-ease), border-color 180ms var(--nb-ease), color 180ms var(--nb-ease) !important;
+        text-align: left !important;
         box-sizing: border-box !important;
         user-select: none !important;
     }
     .custom-nav-btn:hover:not(.disabled-nav-btn) {
-        background-color: rgba(37, 99, 235, 0.08) !important;
-        border-color: #2563EB !important;
-        color: #2563EB !important;
+        background-color: var(--nb-accent-soft) !important;
+        border-color: var(--nb-border-strong) !important;
+        color: var(--nb-accent) !important;
     }
     .custom-nav-btn.active-nav-tab {
-        background-color: #2563EB !important;
+        background-color: var(--nb-accent) !important;
         color: #ffffff !important;
         font-weight: 600 !important;
-        border: 1px solid #1d4ed8 !important;
-        box-shadow: 0 1px 3px rgba(37, 99, 235, 0.3) !important;
+        border: 1px solid var(--nb-accent) !important;
+        box-shadow: 0 2px 6px rgba(29, 78, 216, 0.22) !important;
     }
     .custom-nav-btn.disabled-nav-btn {
         opacity: 0.42 !important;
         cursor: not-allowed !important;
-        border: 1px dashed rgba(128, 128, 128, 0.3) !important;
-        color: rgba(128, 128, 128, 0.8) !important;
+        border: 1px dashed var(--nb-border-strong) !important;
+        color: var(--nb-muted) !important;
         background-color: transparent !important;
+    }
+
+    /* Editorial General Login Gate */
+    .nb-login-brand {
+        text-align: center !important;
+        margin-top: 3rem !important;
+        margin-bottom: 1.25rem !important;
+    }
+    .nb-login-brand h1 {
+        font-family: var(--nb-font-display) !important;
+        font-size: clamp(2.1rem, 4vw, 2.75rem) !important;
+        font-weight: 700 !important;
+        letter-spacing: -0.03em !important;
+        margin-bottom: 0.35rem !important;
+        color: var(--nb-ink) !important;
+    }
+    .nb-login-brand p {
+        font-size: var(--nb-text-body) !important;
+        color: var(--nb-muted) !important;
+        margin: 0 auto !important;
+        max-width: 38ch !important;
+    }
+    [data-testid="stForm"] {
+        background-color: var(--nb-surface) !important;
+        border: 1px solid var(--nb-border-strong) !important;
+        border-radius: 0.75rem !important;
+        padding: 1.5rem !important;
+        box-shadow: var(--nb-shadow-card) !important;
     }
 
 
@@ -719,7 +870,7 @@ def apply_custom_styles() -> None:
         padding: 0.25rem 0.45rem !important;
         min-height: 2rem !important;
         border-radius: 8px !important;
-        transition: all 0.15s ease-in-out !important;
+        transition: background-color 160ms var(--nb-ease), color 160ms var(--nb-ease), border-color 160ms var(--nb-ease) !important;
     }
     /* Nicht ausgewählter Button: dezent & Outline */
     [data-testid="stFeedback"] button[data-testid="stFeedbackButton"]:not([data-testid="stFeedbackButtonActive"]):not([aria-checked="true"]) {
@@ -1153,6 +1304,14 @@ def apply_custom_styles() -> None:
         }
         .persistent-dismissible-notice.notice-error .notice-close-btn {
             color: #fca5a5 !important;
+        }
+    }
+    @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
         }
     }
 </style>

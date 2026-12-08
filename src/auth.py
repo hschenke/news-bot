@@ -3,6 +3,7 @@ import sys
 import time
 import hmac
 import hashlib
+import threading
 from typing import Any
 
 AUTH_SALT_READONLY = b"news_bot_readonly_salt_v1"
@@ -10,11 +11,15 @@ AUTH_SALT_ADMIN = b"news_bot_admin_salt_v1"
 AUTH_SALT_LEGACY = b"news_aggregator_bot_secure_salt_v1"
 COOKIE_AUTH_NAME = "news_bot_session"
 COOKIE_ADMIN_NAME = "news_bot_admin_session"
-COOKIE_EXPIRY_DAYS = 365
-ADMIN_EXPIRY_SECONDS = 86400  # 1 Tag (24 Stunden)
+COOKIE_EXPIRY_DAYS = 30
+ADMIN_EXPIRY_SECONDS = COOKIE_EXPIRY_DAYS * 86400  # 30 Tage (2.592.000 Sekunden)
+CLOCK_SKEW_TOLERANCE_SECONDS = 60
+MAX_FAILED_LOGIN_ATTEMPTS = 5
+LOGIN_LOCKOUT_SECONDS = 300
 
 ROLE_ADMIN = "admin"
 ROLE_READONLY = "readonly"
+ROLE_GUEST = "guest"
 
 
 def get_configured_app_password(*_args: Any, **_kwargs: Any) -> str:
@@ -60,9 +65,9 @@ def generate_persistent_auth_token(password: str) -> str:
 
 def generate_admin_auth_token(password: str) -> str:
     """
-    Erstellt ein signiertes, zeitgestempeltes HMAC-Token für Admin-Rechte (gültig für 24 Stunden).
+    Erstellt ein signiertes, zeitgestempeltes HMAC-Token für Admin-Rechte (gültig für 30 Tage).
     Wird nach erfolgreicher Passworteingabe als Cookie & LocalStorage hinterlegt,
-    sodass man sich nur 1x pro Tag als Admin anmelden muss!
+    sodass eine erneute Anmeldung nur alle 30 Tage erforderlich ist.
     """
     if not password:
         return ""
@@ -81,28 +86,25 @@ generate_admin_token = generate_admin_auth_token
 
 def verify_admin_token(token: str, password: str, max_age_seconds: int = ADMIN_EXPIRY_SECONDS) -> bool:
     """
-    Prüft, ob ein Admin-Token gültig und noch nicht älter als 24 Stunden ist.
+    Prüft, ob ein Admin-Token gültig und noch nicht älter als max_age_seconds (Standard: 30 Tage) ist.
     """
     if not token or not password or not str(token).startswith("adm:"):
         return False
-    try:
-        parts = str(token).split(":", 2)
-        if len(parts) != 3:
-            return False
-        _, ts_str, sig = parts
-        ts = int(ts_str)
-        current_time = time.time()
-        # Prüfen ob abgelaufen oder unzulässig in der Zukunft
-        if (current_time - ts) > max_age_seconds or ts > (current_time + 60):
-            return False
-        expected_sig = hmac.new(
-            password.encode("utf-8"),
-            f"admin:{ts_str}:{AUTH_SALT_ADMIN.decode()}".encode("utf-8"),
-            hashlib.sha256
-        ).hexdigest()
-        return hmac.compare_digest(sig, expected_sig)
-    except Exception:
+    parts = str(token).split(":", 2)
+    if len(parts) != 3 or not parts[1].isdigit():
         return False
+    _, ts_str, sig = parts
+    ts = int(ts_str)
+    current_time = time.time()
+    # Prüfen ob abgelaufen oder unzulässig in der Zukunft
+    if (current_time - ts) > max_age_seconds or ts > (current_time + CLOCK_SKEW_TOLERANCE_SECONDS):
+        return False
+    expected_sig = hmac.new(
+        password.encode("utf-8"),
+        f"admin:{ts_str}:{AUTH_SALT_ADMIN.decode()}".encode("utf-8"),
+        hashlib.sha256
+    ).hexdigest()
+    return hmac.compare_digest(sig, expected_sig)
 
 
 def get_auth_role(credential: str, password: str) -> str | None:
@@ -157,5 +159,48 @@ def get_auth_role(credential: str, password: str) -> str | None:
 def verify_auth_token(token: str, password: str, max_age_days: int = COOKIE_EXPIRY_DAYS) -> bool:
     """Verifiziert, ob ein Token gültig ist (entweder Admin oder Readonly)."""
     return get_auth_role(token, password) is not None
+
+
+class LoginRateLimiter:
+    """Thread-sicherer Brute-Force-Schutz für Passwort-Anmeldungen."""
+
+    def __init__(
+        self,
+        max_attempts: int = MAX_FAILED_LOGIN_ATTEMPTS,
+        lockout_seconds: int = LOGIN_LOCKOUT_SECONDS,
+    ) -> None:
+        self._max_attempts = max_attempts
+        self._lockout_seconds = lockout_seconds
+        self._lock = threading.Lock()
+        self._failed_timestamps: dict[str, list[float]] = {}
+
+    def is_locked_out(self, client_key: str = "global") -> tuple[bool, int]:
+        """Prüft, ob eine Anmeldung gesperrt ist und liefert verbleibende Sperrsekunden."""
+        now = time.monotonic()
+        with self._lock:
+            recent = self._prune_expired(client_key, now)
+            if len(recent) < self._max_attempts:
+                return False, 0
+            remaining = int(self._lockout_seconds - (now - recent[0])) + 1
+            return (remaining > 0), max(0, remaining)
+
+    def record_failure(self, client_key: str = "global") -> None:
+        """Zeichnet einen fehlgeschlagenen Anmeldeversuch auf."""
+        now = time.monotonic()
+        with self._lock:
+            recent = self._prune_expired(client_key, now)
+            recent.append(now)
+            self._failed_timestamps[client_key] = recent
+
+    def reset(self, client_key: str = "global") -> None:
+        """Setzt den Fehlversuchszähler nach erfolgreicher Anmeldung zurück."""
+        with self._lock:
+            self._failed_timestamps.pop(client_key, None)
+
+    def _prune_expired(self, client_key: str, now: float) -> list[float]:
+        cutoff = now - self._lockout_seconds
+        entries = [ts for ts in self._failed_timestamps.get(client_key, []) if ts >= cutoff]
+        self._failed_timestamps[client_key] = entries
+        return entries
 
 

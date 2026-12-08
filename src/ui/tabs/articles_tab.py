@@ -391,12 +391,12 @@ def render_articles_tab(
                                     clean_summary = format_summary_html(item.get("summary", ""))
                                     pdate = format_article_date(item)
                                     date_str = (
-                                        f"<div style='font-size:0.8rem; color:#64748b; margin-top:0.2rem; margin-bottom:0.35rem;'>🕒 {pdate}</div>"
+                                        f"<div class='nb-article-date' style='font-size:0.8125rem; color:var(--nb-muted, #475569); font-variant-numeric:tabular-nums; margin-top:0.2rem; margin-bottom:0.4rem;'>{pdate}</div>"
                                         if pdate
                                         else ""
                                     )
                                     summary_str = (
-                                        f"<div style='font-size:0.88rem; line-height:1.45; margin-bottom:0.75rem;'>{clean_summary}</div>"
+                                        f"<div class='nb-article-summary' style='font-size:0.9375rem; line-height:1.55; margin-bottom:0.75rem;'>{clean_summary}</div>"
                                         if clean_summary
                                         else "<div style='margin-bottom:0.5rem;'></div>"
                                     )

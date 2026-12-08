@@ -51,6 +51,7 @@ from src.ui.styles import (
 )
 from src.__version__ import get_app_version
 from src.ui.auth import (
+    enforce_authentication,
     is_admin_user,
     render_sidebar_auth,
     COOKIE_AUTH_NAME,
@@ -94,6 +95,10 @@ apply_custom_styles()
 
 # Session State initialisieren
 init_session_state()
+
+# General Login Gate (30-Tage-Cookie/LocalStorage & signierte E-Mail-Links)
+current_role = enforce_authentication()
+is_admin = current_role == ROLE_ADMIN
 
 COOKIE_TAB_NAME = "news_bot_active_tab"
 
@@ -206,9 +211,6 @@ def get_sources_config() -> dict[str, Any]:
 # Live-Konfiguration direkt aus dem 30s-DB-Cache bereitstellen (keine Entwurfs-Sammlung)
 working_config = get_sources_config()
 st.session_state["working_sources_config"] = working_config
-
-# Berechtigungsstatus ermitteln
-is_admin = is_admin_user()
 
 # URL Query-Parameter
 qp_category = st.query_params.get("category", "").strip()
