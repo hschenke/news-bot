@@ -5,9 +5,72 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:53:48 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity</title>
+      <link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196300</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them]]></description>
+    </item>
+    <item>
+      <title>Nori launches an AI agent to help families manage their everyday lives</title>
+      <link>https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196361</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.]]></description>
+    </item>
+    <item>
+      <title>Nvidia keeps finding out about chip diversion from journalists</title>
+      <link>https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196399</guid>
+      <pubDate>Tue, 08 Dec 2026 15:47:40 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025]]></description>
+    </item>
+    <item>
+      <title>Roblox brings its AI game creation tool Build to the US</title>
+      <link>https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196374</guid>
+      <pubDate>Tue, 08 Dec 2026 15:41:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.]]></description>
+    </item>
+    <item>
+      <title>The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</title>
+      <link>https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196352</guid>
+      <pubDate>Tue, 08 Dec 2026 15:01:22 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.]]></description>
+    </item>
+    <item>
+      <title>Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million</title>
+      <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196135</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.]]></description>
+    </item>
+    <item>
+      <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195971</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.]]></description>
+    </item>
     <item>
       <title>Instinct and DoorDash team up for agent-led deliveries</title>
       <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
@@ -34,42 +97,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[The new label doesn't indicate that there was no or minimal use of AI in the creation process.]]></description>
-    </item>
-    <item>
-      <title>OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations</title>
-      <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195793</guid>
-      <pubDate>Mon, 07 Dec 2026 15:47:33 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.]]></description>
-    </item>
-    <item>
-      <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
-      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195834</guid>
-      <pubDate>Mon, 07 Dec 2026 14:09:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Tesla said it is also dissolving its special committee that was formed to handle the merger.]]></description>
-    </item>
-    <item>
-      <title>Cohere updates its open source transcription model, launches a nano version</title>
-      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195839</guid>
-      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.]]></description>
-    </item>
-    <item>
-      <title>QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</title>
-      <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3195535</guid>
-      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.]]></description>
     </item>
   </channel>
 </rss>

@@ -5,23 +5,140 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News</link>
     <description>RSS-Feed für die Quelle 'Hacker News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:53:48 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Neural Deformable Optimizer: a learned iterative solver for cloth simulation</title>
-      <link>https://zhoujingyu.com/nedo/</link>
-      <guid isPermaLink="false">https://zhoujingyu.com/nedo/</guid>
-      <pubDate>Tue, 08 Dec 2026 02:03:23 GMT</pubDate>
+      <title>The Singularity</title>
+      <link>https://www.math.columbia.edu/~woit/wordpress/?p=16037</link>
+      <guid isPermaLink="false">https://www.math.columbia.edu/~woit/wordpress/?p=16037</guid>
+      <pubDate>Tue, 08 Dec 2026 16:16:49 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows</title>
-      <link>https://postbirdapp.com/</link>
-      <guid isPermaLink="false">https://postbirdapp.com/</guid>
-      <pubDate>Tue, 08 Dec 2026 01:55:52 GMT</pubDate>
+      <title>LibreOffice Breaks Download and Donation Records as Users Flee US-Based Tech</title>
+      <link>https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/</link>
+      <guid isPermaLink="false">https://gadgeteer.co.za/libreoffice-breaks-download-and-donation-records-as-users-flee-us-based-tech-co-founder-says/</guid>
+      <pubDate>Tue, 08 Dec 2026 16:11:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Plasma physics progress towards fusion energy</title>
+      <link>https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</link>
+      <guid isPermaLink="false">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</guid>
+      <pubDate>Tue, 08 Dec 2026 16:04:57 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Anthropic makes first payment in record £1.1B settlement</title>
+      <link>https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</link>
+      <guid isPermaLink="false">https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html</guid>
+      <pubDate>Tue, 08 Dec 2026 15:34:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Australia Post hacked, data of 5M customers accessed</title>
+      <link>https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</link>
+      <guid isPermaLink="false">https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html</guid>
+      <pubDate>Tue, 08 Dec 2026 15:15:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Updates to R2 Pricing in 2027</title>
+      <link>https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/</link>
+      <guid isPermaLink="false">https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/</guid>
+      <pubDate>Tue, 08 Dec 2026 15:11:58 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Donald Knuth, Near the End</title>
+      <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
+      <guid isPermaLink="false">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</guid>
+      <pubDate>Tue, 08 Dec 2026 14:48:53 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>To Catch an Uplift: Measuring the Impact of Ads on Netflix</title>
+      <link>https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d</link>
+      <guid isPermaLink="false">https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d</guid>
+      <pubDate>Tue, 08 Dec 2026 14:45:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: I'm Burned Out</title>
+      <link>https://news.ycombinator.com/item?id=50808749</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50808749</guid>
+      <pubDate>Tue, 08 Dec 2026 14:25:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Security Update Regarding HashiCorp CI Systems</title>
+      <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
+      <guid isPermaLink="false">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</guid>
+      <pubDate>Tue, 08 Dec 2026 12:57:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Gaussian Splat of a Blue Morpho Didius</title>
+      <link>https://superspl.at/scene/5a0f9818</link>
+      <guid isPermaLink="false">https://superspl.at/scene/5a0f9818</guid>
+      <pubDate>Tue, 08 Dec 2026 12:47:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down</title>
+      <link>https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en</link>
+      <guid isPermaLink="false">https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en</guid>
+      <pubDate>Tue, 08 Dec 2026 12:29:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>QuestDB (YC S20) Is Hiring a Core Database Engineer</title>
+      <link>https://questdb.com/careers/core-database-engineer/</link>
+      <guid isPermaLink="false">https://questdb.com/careers/core-database-engineer/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:02:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ten years ago I asked HN for help</title>
+      <link>https://news.ycombinator.com/item?id=50805617</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50805617</guid>
+      <pubDate>Tue, 08 Dec 2026 08:17:34 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Jeveration: A frozen vision-language model –&gt; 512 px image as one decision</title>
+      <link>https://carol-lyh.github.io/Jeveration/</link>
+      <guid isPermaLink="false">https://carol-lyh.github.io/Jeveration/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:54:20 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -45,55 +162,10 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Sidewalk Archive: How has ordinary life changed since the earliest films?</title>
-      <link>https://www.sidewalkarchive.com</link>
-      <guid isPermaLink="false">https://www.sidewalkarchive.com</guid>
-      <pubDate>Tue, 08 Dec 2026 00:42:03 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Building a theorem prover in pure TypeScript Types and proving Riemann with it</title>
-      <link>https://github.com/FrickHazard/typescript-riemann-hypothesis</link>
-      <guid isPermaLink="false">https://github.com/FrickHazard/typescript-riemann-hypothesis</guid>
-      <pubDate>Tue, 08 Dec 2026 00:30:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Beyond the Theorem Economy</title>
-      <link>https://davidbessis.substack.com/p/beyond-the-theorem-economy</link>
-      <guid isPermaLink="false">https://davidbessis.substack.com/p/beyond-the-theorem-economy</guid>
-      <pubDate>Mon, 07 Dec 2026 23:56:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>The life and times of "Colorless green ideas sleep furiously"</title>
-      <link>https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</link>
-      <guid isPermaLink="false">https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</guid>
-      <pubDate>Mon, 07 Dec 2026 23:50:44 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Let's Make a Theremin</title>
-      <link>https://blog.coredump.cx/p/lets-make-a-theremin</link>
-      <guid isPermaLink="false">https://blog.coredump.cx/p/lets-make-a-theremin</guid>
-      <pubDate>Mon, 07 Dec 2026 23:45:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
-      <link>https://getfrostbyte.dev/?via=hn</link>
-      <guid isPermaLink="false">https://getfrostbyte.dev/?via=hn</guid>
-      <pubDate>Mon, 07 Dec 2026 23:38:36 GMT</pubDate>
+      <title>Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures</title>
+      <link>https://twitter.com/__alpoge__/status/2130080183470411888</link>
+      <guid isPermaLink="false">https://twitter.com/__alpoge__/status/2130080183470411888</guid>
+      <pubDate>Mon, 07 Dec 2026 23:34:06 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -112,24 +184,6 @@
       <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
       <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
       <pubDate>Mon, 07 Dec 2026 21:06:26 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Cohere Transcribe 2: Open-Weight Speech Recognition</title>
-      <link>https://cohere.com/blog/transcribe-2</link>
-      <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
-      <pubDate>Mon, 07 Dec 2026 19:49:54 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Show HN: I found a dead Microsoft URL on a $3 shirt and registered it</title>
-      <link>https://defyallchallenges.com/</link>
-      <guid isPermaLink="false">https://defyallchallenges.com/</guid>
-      <pubDate>Mon, 07 Dec 2026 19:11:24 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -157,60 +211,6 @@
       <link>https://fig.blue/posts/they-are-vibecoding-in-the-field/</link>
       <guid isPermaLink="false">https://fig.blue/posts/they-are-vibecoding-in-the-field/</guid>
       <pubDate>Mon, 07 Dec 2026 17:00:54 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>GitHub needs collective moderation primitives</title>
-      <link>https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</link>
-      <guid isPermaLink="false">https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</guid>
-      <pubDate>Mon, 07 Dec 2026 16:54:26 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Small acts of kindness matter more than you think (2023)</title>
-      <link>https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</link>
-      <guid isPermaLink="false">https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap</guid>
-      <pubDate>Mon, 07 Dec 2026 16:44:34 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Ask HN: Is AI "Skill" Irrelevant?</title>
-      <link>https://news.ycombinator.com/item?id=50796504</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50796504</guid>
-      <pubDate>Mon, 07 Dec 2026 15:39:06 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Tesla and SpaceX end talks over merger</title>
-      <link>https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2</link>
-      <guid isPermaLink="false">https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2</guid>
-      <pubDate>Mon, 07 Dec 2026 12:12:10 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Critical Vulnerability Chain in TeamViewer Clients</title>
-      <link>https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</link>
-      <guid isPermaLink="false">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:35:17 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>No Internet, No Problem: LoRa for an Off-Grid Alpine Hut</title>
-      <link>https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</link>
-      <guid isPermaLink="false">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</guid>
-      <pubDate>Mon, 07 Dec 2026 10:46:20 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>

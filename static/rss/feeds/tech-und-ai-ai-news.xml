@@ -5,9 +5,63 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:53:48 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>HappyWan: Alibaba startet neues KI-Videomodell für 45-Sekunden-Clips</title>
+      <link>https://www.all-ai.de/news/news26top/happywan-alibaba-higgsfield</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/happywan-alibaba-higgsfield</guid>
+      <pubDate>Tue, 08 Dec 2026 10:36:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Alibaba bringt mit HappyWan den offiziellen Wan-Nachfolger an den Start: 45-Sekunden-Videos mit Ton, bis zu 70 Referenzen und bereits auf Higgsfield nutzbar.]]></description>
+    </item>
+    <item>
+      <title>Anthropic-Forscher meldet Durchbruch bei abc-Vermutung und weiterer Zahlentheorie</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-forscher-abc-vermutung-neu</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-forscher-abc-vermutung-neu</guid>
+      <pubDate>Tue, 08 Dec 2026 10:06:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Nach seinem Lean-Beweis der Riemannschen Vermutung meldet Anthropic-Forscher Levent Alpöge mit Claude neue Mathe-Durchbrüche. Im Code fehlen die Beweise noch.]]></description>
+    </item>
+    <item>
+      <title>Nvidia-Chefjurist kritisiert Jensen Huang vor dem US-Kongress</title>
+      <link>https://www.all-ai.de/news/news26top/nvidia-chefjurist-kritik-jensen-huang</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-chefjurist-kritik-jensen-huang</guid>
+      <pubDate>Tue, 08 Dec 2026 09:58:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Nvidia-Chefjustiziar Tim Teter belastet CEO Jensen Huang im US-Kongress: Privatgeräte in China, Lücken beim GPU-Tracking und heikle Megaspeed-Details.]]></description>
+    </item>
+    <item>
+      <title>Suno will mit neuem Label definieren, wann Musik als menschlich gilt</title>
+      <link>https://www.all-ai.de/news/news26/suno-ki-mensch</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/suno-ki-mensch</guid>
+      <pubDate>Tue, 08 Dec 2026 09:30:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[YouTube streicht Abo-Gelder, Tidal löscht KI-Songs. Suno kontert mit einem neuen Label für menschliche Beteiligung und privaten Nachweis-Links für Künstler.]]></description>
+    </item>
+    <item>
+      <title>Sans AI macht Webtexte für KI-Scraper unlesbar und sperrt Google gleich mit aus</title>
+      <link>https://www.all-ai.de/news/news26top/sans-ai-webtexte-verbot</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/sans-ai-webtexte-verbot</guid>
+      <pubDate>Tue, 08 Dec 2026 09:16:37 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Die kostenlose Schriftart Sans AI versteckt Texte vor KI-Scrapern. Für Google, KI-Suchen und Screenreader werden Webseiten damit allerdings ebenfalls unlesbar.]]></description>
+    </item>
+    <item>
+      <title>New York Times verklagt Elon Musks KI-Firma SpaceXSI wegen Grok</title>
+      <link>https://www.all-ai.de/news/news26/new-yorks-times-elon-musk-ki</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/new-yorks-times-elon-musk-ki</guid>
+      <pubDate>Tue, 08 Dec 2026 09:11:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Die New York Times verklagt Elon Musks KI-Firma SpaceXSI wegen Grok. Der Verlag fordert Milliarden Dollar Schadensersatz und die Vernichtung der KI-Modelle.]]></description>
+    </item>
     <item>
       <title>Meta bringt seinen KI-Agenten Muse in die EU</title>
       <link>https://www.all-ai.de/news/news26/meta-muse-agent-eu-start</link>
@@ -25,51 +79,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[SpaceX und Tesla beenden ihre Gespräche über eine 3,5-Billionen-Fusion. Der Streit um den Preis ließ den Deal platzen und drückt die Tesla-Aktie tief ins Minus.]]></description>
-    </item>
-    <item>
-      <title>AI4Sci-Bench zeigt Grenzen von KI-Agenten bei echter Laborforschung</title>
-      <link>https://www.all-ai.de/news/beitrage2026/bench-ki-agenten-forschung</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/bench-ki-agenten-forschung</guid>
-      <pubDate>Mon, 07 Dec 2026 09:18:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Im neuen AI4Sci-Bench von Scale AI scheitern selbst führende KI-Modelle an den meisten echten Laboraufgaben. Nur GPT-6.2 Astra knackt fast jede vierte Aufgabe.]]></description>
-    </item>
-    <item>
-      <title>TimelyAD beschreibt Filme für blinde Zuschauer genau in den Dialogpausen</title>
-      <link>https://www.all-ai.de/news/news26/timelyad-filme</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/timelyad-filme</guid>
-      <pubDate>Mon, 07 Dec 2026 09:08:32 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das neue KI-Modell TimelyAD beschreibt Filme für blinde Zuschauer passgenau in den Dialogpausen und schätzt vor jedem Wort die verbleibende Zeit.]]></description>
-    </item>
-    <item>
-      <title>Pangram-Chef warnt vor blindem Vertrauen in seinen KI-Detektor</title>
-      <link>https://www.all-ai.de/news/news26/pangram-ki-detektor-probleme</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/pangram-ki-detektor-probleme</guid>
-      <pubDate>Mon, 07 Dec 2026 08:51:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Pangram-Chef Max Spero warnt davor, seinen KI-Detektor für unfehlbar zu halten. Besonders bei Texten aus Menschenhand und KI-Hilfe versagen die Prüfer.]]></description>
-    </item>
-    <item>
-      <title>Satya Nadella warnt Firmen vor der Abhängigkeit von einzelnen KI-Modellen</title>
-      <link>https://www.all-ai.de/news/news26top/nadella-ki-modell-abhaengigkeiten</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nadella-ki-modell-abhaengigkeiten</guid>
-      <pubDate>Mon, 07 Dec 2026 08:45:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Microsoft-Chef Satya Nadella fordert ein Umdenken bei KI-Kosten. Statt immer größerer KI-Modelle setzen GitHub Copilot Fusion und Unilever auf clevere Kombinationen.]]></description>
-    </item>
-    <item>
-      <title>Anything schaltet seinen KI-App-Builder nach nur einem Jahr ab</title>
-      <link>https://www.all-ai.de/news/news26/anything-ki-builder-ende</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anything-ki-builder-ende</guid>
-      <pubDate>Mon, 07 Dec 2026 08:30:16 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das Vibe-Coding-Startup Anything schaltet seinen KI-App-Builder und Skydive ab. Alle Fristen für Hosting, Export und Umzug zu Replit im Überblick.]]></description>
     </item>
   </channel>
 </rss>

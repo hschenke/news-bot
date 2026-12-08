@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=RBB+Sport</link>
     <description>RSS-Feed für die Quelle 'RBB Sport' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:01:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:53:48 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-rbb-sport.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -16,42 +16,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
       <description><![CDATA[Leuchtraketen, Spielunterbrechungen und brennende Fanartikel: Zwischen Dynamo Dresden und Energie Cottbus ging es in der Vergangenheit immer wieder hoch her. Vor dem Duell am Samstag blicken wir auf fünf der brisantesten Vorfälle zurück.]]></description>
-    </item>
-    <item>
-      <title>Das sind Union Berlins Hoffnungsträger im Abstiegskampf</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-thorup-kemlein-querfeld-uduokhai-ilic-latte-lath.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-thorup-kemlein-querfeld-uduokhai-ilic-latte-lath.html</guid>
-      <pubDate>Mon, 07 Dec 2026 16:40:31 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Union Berlin steckt im Tabellenkeller fest. Einen neuen Trainer haben die Köpenicker bereits gefunden, jetzt suchen sie in den eigenen Reihen nach spielerischen Hofnungsträgern. Eine Handvoll Vorschläge.]]></description>
-    </item>
-    <item>
-      <title>Fußball: Hertha verlängert mit Keeper Gersbeck</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hertha-bsc-marius-gersbeck-verlaengert-vertrag.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-hertha-bsc-marius-gersbeck-verlaengert-vertrag.html</guid>
-      <pubDate>Mon, 07 Dec 2026 16:01:49 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Weniger Mädchen in Sportvereinen: Wie Spielerinnen am Ball bleiben</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/weniger-maedchen-im-vereinssport-vereine-basketball.html</guid>
-      <pubDate>Mon, 07 Dec 2026 14:09:17 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Mädchen hören in der Jugend öfter mit dem Vereinssport auf als Jungs. Das hat viele verschiedene Gründe. Über zwei Klubs, die sich bemühen, Mädchen im Basketball zu halten.]]></description>
-    </item>
-    <item>
-      <title>Joyce Hübner beendet ihre 459 Marathons durch 2.059 Städte</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/marathon-laufen-ultra-running-joyce-huebner-ankunft-olympiastadion-berlin.html</guid>
-      <pubDate>Mon, 07 Dec 2026 10:32:00 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Trotz Rückschlägen und Minusgraden erreicht Ultra-Läuferin Joyce Hübner nach 495 Marathons durch 2.059 deutsche Städte das Berliner Olympiastadion – und freut sich vor allem auf freie Tage ohne festen Plan.]]></description>
     </item>
   </channel>
 </rss>
