@@ -5,17 +5,89 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:53:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:01:16 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity</title>
-      <link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196300</guid>
-      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <title>Elon Musk’s Tesla-SpaceX mega-merger was never going to add up</title>
+      <link>https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196011</guid>
+      <pubDate>Tue, 08 Dec 2026 23:54:44 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them]]></description>
+      <description><![CDATA[A whole list of reasons killed the merger. Even so, these companies will continue to get closer.]]></description>
+    </item>
+    <item>
+      <title>Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers</title>
+      <link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196616</guid>
+      <pubDate>Tue, 08 Dec 2026 23:06:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.]]></description>
+    </item>
+    <item>
+      <title>Concept raises $18M to teach AI agents how to be good coworkers</title>
+      <link>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196604</guid>
+      <pubDate>Tue, 08 Dec 2026 20:32:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”]]></description>
+    </item>
+    <item>
+      <title>Interesting fact: Nvidia took Enron’s place on the S&amp;P 500</title>
+      <link>https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196485</guid>
+      <pubDate>Tue, 08 Dec 2026 20:08:46 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.]]></description>
+    </item>
+    <item>
+      <title>Anthropic bans use of Claude to research vulnerabilities in widely used encryption</title>
+      <link>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196540</guid>
+      <pubDate>Tue, 08 Dec 2026 19:45:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.]]></description>
+    </item>
+    <item>
+      <title>Quiver debuts a newsreader that uses AI to organize articles by topic</title>
+      <link>https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196455</guid>
+      <pubDate>Tue, 08 Dec 2026 18:04:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.]]></description>
+    </item>
+    <item>
+      <title>Canva launches Cora, a new AI assistant, after layoffs and slowing growth</title>
+      <link>https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3195843</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Canva is hoping to attract more users with its Cora assistant after growth slowdown]]></description>
+    </item>
+    <item>
+      <title>US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</title>
+      <link>https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196454</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:38 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.]]></description>
+    </item>
+    <item>
+      <title>Google’s Nano Banana 3 adds layers to take on pro image editing</title>
+      <link>https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196306</guid>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.]]></description>
     </item>
     <item>
       <title>Nori launches an AI agent to help families manage their everyday lives</title>
@@ -27,6 +99,15 @@
       <description><![CDATA[SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.]]></description>
     </item>
     <item>
+      <title>Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity</title>
+      <link>https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3196300</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them]]></description>
+    </item>
+    <item>
       <title>Nvidia keeps finding out about chip diversion from journalists</title>
       <link>https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3196399</guid>
@@ -36,13 +117,13 @@
       <description><![CDATA[Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025]]></description>
     </item>
     <item>
-      <title>Roblox brings its AI game creation tool Build to the US</title>
+      <title>Roblox brings its AI game-creation tool Build to the US</title>
       <link>https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3196374</guid>
       <pubDate>Tue, 08 Dec 2026 15:41:08 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.]]></description>
+      <description><![CDATA[Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.]]></description>
     </item>
     <item>
       <title>The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</title>
@@ -54,7 +135,7 @@
       <description><![CDATA[The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.]]></description>
     </item>
     <item>
-      <title>Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million</title>
+      <title>Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M</title>
       <link>https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3196135</guid>
       <pubDate>Tue, 08 Dec 2026 14:00:00 GMT</pubDate>
@@ -70,33 +151,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.]]></description>
-    </item>
-    <item>
-      <title>Instinct and DoorDash team up for agent-led deliveries</title>
-      <link>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196240</guid>
-      <pubDate>Mon, 07 Dec 2026 23:21:34 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.]]></description>
-    </item>
-    <item>
-      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
-      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196131</guid>
-      <pubDate>Mon, 07 Dec 2026 21:23:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.]]></description>
-    </item>
-    <item>
-      <title>Suno wants to redefine what counts as AI-generated music with new label</title>
-      <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196015</guid>
-      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The new label doesn't indicate that there was no or minimal use of AI in the creation process.]]></description>
     </item>
   </channel>
 </rss>

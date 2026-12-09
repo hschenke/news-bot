@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 16:53:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:01:16 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nano Banana 3 bringt Ebenen, Transparenz und SVG-Export</title>
+      <link>https://www.all-ai.de/news/news26top/nano-banana-3-ebenen-neu-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nano-banana-3-ebenen-neu-release</guid>
+      <pubDate>Tue, 08 Dec 2026 17:25:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google DeepMind startet Nano Banana 3 mit Objekt-Isolation, Ebenen-Zerlegung, HEX-Farben, Transparenz, SVG-Export und 8K-Upscale. Alle Neuerungen im Überblick.]]></description>
+    </item>
     <item>
       <title>HappyWan: Alibaba startet neues KI-Videomodell für 45-Sekunden-Clips</title>
       <link>https://www.all-ai.de/news/news26top/happywan-alibaba-higgsfield</link>
@@ -61,24 +70,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Die New York Times verklagt Elon Musks KI-Firma SpaceXSI wegen Grok. Der Verlag fordert Milliarden Dollar Schadensersatz und die Vernichtung der KI-Modelle.]]></description>
-    </item>
-    <item>
-      <title>Meta bringt seinen KI-Agenten Muse in die EU</title>
-      <link>https://www.all-ai.de/news/news26/meta-muse-agent-eu-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/meta-muse-agent-eu-start</guid>
-      <pubDate>Mon, 07 Dec 2026 19:52:04 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Meta startet seinen autonomen KI-Agenten Muse in allen 27 EU-Ländern. Was der Hintergrund-Helfer mit eigener Cloud-VM kann und warum jetzt Google Gemini dran ist.]]></description>
-    </item>
-    <item>
-      <title>SpaceX und Tesla blasen 3,5-Billionen-Fusion ab</title>
-      <link>https://www.all-ai.de/news/news26top/spacex-tesla-fusion-nein</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/spacex-tesla-fusion-nein</guid>
-      <pubDate>Mon, 07 Dec 2026 19:40:14 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[SpaceX und Tesla beenden ihre Gespräche über eine 3,5-Billionen-Fusion. Der Streit um den Preis ließ den Deal platzen und drückt die Tesla-Aktie tief ins Minus.]]></description>
     </item>
   </channel>
 </rss>
