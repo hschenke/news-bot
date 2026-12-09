@@ -5,14 +5,140 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News</link>
     <description>RSS-Feed für die Quelle 'Hacker News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:01:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:07:35 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Daemonless.io: Over 160 native FreeBSD OCI containers</title>
-      <link>https://daemonless.io/</link>
-      <guid isPermaLink="false">https://daemonless.io/</guid>
-      <pubDate>Wed, 09 Dec 2026 04:05:02 GMT</pubDate>
+      <title>France bill would jail Monero and crypto-mixer users for five years</title>
+      <link>https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</link>
+      <guid isPermaLink="false">https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</guid>
+      <pubDate>Wed, 09 Dec 2026 18:48:27 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Proofs for Free</title>
+      <link>https://elm-lang.org/news/proofs-for-free</link>
+      <guid isPermaLink="false">https://elm-lang.org/news/proofs-for-free</guid>
+      <pubDate>Wed, 09 Dec 2026 18:22:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The internet needs new locks. Don't let NSA pick them</title>
+      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+      <guid isPermaLink="false">https://soghoian.net/blog/internet-needs-new-locks/</guid>
+      <pubDate>Wed, 09 Dec 2026 18:16:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Solitaire shows ads on Windows 11, charges $19.99 a year to remove them</title>
+      <link>https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/</link>
+      <guid isPermaLink="false">https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/</guid>
+      <pubDate>Wed, 09 Dec 2026 17:39:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Anthropic tries to block Claude from being used to crack security systems</title>
+      <link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
+      <guid isPermaLink="false">https://www.bbc.com/news/articles/cmg46px4gee7o</guid>
+      <pubDate>Wed, 09 Dec 2026 17:06:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>HashiCorp has identified unauthorized access to HCP Terraform</title>
+      <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</link>
+      <guid isPermaLink="false">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</guid>
+      <pubDate>Wed, 09 Dec 2026 17:01:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Hargreaves Lansdown cyber attack leak: customers details, NI numbers</title>
+      <link>https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html</link>
+      <guid isPermaLink="false">https://www.thisismoney.co.uk/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html</guid>
+      <pubDate>Wed, 09 Dec 2026 15:31:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Theta – A foundation model trained on neural network weights directly</title>
+      <link>https://weightspacelabs.ai/theta/</link>
+      <guid isPermaLink="false">https://weightspacelabs.ai/theta/</guid>
+      <pubDate>Wed, 09 Dec 2026 14:59:58 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>SwiftCrossUI</title>
+      <link>https://swiftcrossui.dev</link>
+      <guid isPermaLink="false">https://swiftcrossui.dev</guid>
+      <pubDate>Wed, 09 Dec 2026 13:57:57 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Quantum attacks on ECC within the block times of most cryptocurrencies</title>
+      <link>https://arxiv.org/abs/2612.13694</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.13694</guid>
+      <pubDate>Wed, 09 Dec 2026 12:34:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: What are the best resources/examples for writing well?</title>
+      <link>https://news.ycombinator.com/item?id=50820868</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50820868</guid>
+      <pubDate>Wed, 09 Dec 2026 10:29:58 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>We Are All Playable Characters</title>
+      <link>https://asteriskmag.com/issues/16/we-are-all-playable-characters</link>
+      <guid isPermaLink="false">https://asteriskmag.com/issues/16/we-are-all-playable-characters</guid>
+      <pubDate>Wed, 09 Dec 2026 08:25:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The Intel 8087 chip: logarithm algorithms</title>
+      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
+      <guid isPermaLink="false">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
+      <pubDate>Wed, 09 Dec 2026 06:28:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Kodak Revives Microfilm for Long-Term Records Preservation</title>
+      <link>https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</link>
+      <guid isPermaLink="false">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:08:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Building a networking switch ASIC chip</title>
+      <link>https://essenceia.github.io/projects/expresso/</link>
+      <guid isPermaLink="false">https://essenceia.github.io/projects/expresso/</guid>
+      <pubDate>Wed, 09 Dec 2026 03:59:54 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -27,28 +153,19 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>GameStop exits its entire Bitcoin position at below purchase price</title>
-      <link>https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price</link>
-      <guid isPermaLink="false">https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price</guid>
-      <pubDate>Wed, 09 Dec 2026 00:32:14 GMT</pubDate>
+      <title>What are OnlyFans creators really selling?</title>
+      <link>https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling</link>
+      <guid isPermaLink="false">https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling</guid>
+      <pubDate>Tue, 08 Dec 2026 20:38:55 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>After the Lead Detonation in Iowa</title>
-      <link>https://www.science.org/content/blog-post/after-lead-detonation-iowa</link>
-      <guid isPermaLink="false">https://www.science.org/content/blog-post/after-lead-detonation-iowa</guid>
-      <pubDate>Tue, 08 Dec 2026 20:58:32 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Cloudflare CLI (cf) 1.0 is now generally available</title>
-      <link>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</link>
-      <guid isPermaLink="false">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</guid>
-      <pubDate>Tue, 08 Dec 2026 20:39:37 GMT</pubDate>
+      <title>The Unruh effect, without the acceleration</title>
+      <link>https://physics.aps.org/articles/pdf/10.1103/Physics.19.160</link>
+      <guid isPermaLink="false">https://physics.aps.org/articles/pdf/10.1103/Physics.19.160</guid>
+      <pubDate>Tue, 08 Dec 2026 20:36:42 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -67,123 +184,6 @@
       <link>https://www.nianticspatial.com/blog/vega</link>
       <guid isPermaLink="false">https://www.nianticspatial.com/blog/vega</guid>
       <pubDate>Tue, 08 Dec 2026 19:19:10 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>I am curious about the anti-AI motivations</title>
-      <link>https://twitter.com/ID_AA_Carmack/status/2130364067005251907</link>
-      <guid isPermaLink="false">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</guid>
-      <pubDate>Tue, 08 Dec 2026 18:25:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Copilot Fusion</title>
-      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
-      <guid isPermaLink="false">https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:50:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Updates to our Usage Policy and cyber safeguards for cryptanalysis</title>
-      <link>https://claude.com/changelog/cyber-safeguards-cryptanalysis</link>
-      <guid isPermaLink="false">https://claude.com/changelog/cyber-safeguards-cryptanalysis</guid>
-      <pubDate>Tue, 08 Dec 2026 17:19:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Frank Miller has died</title>
-      <link>https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/</link>
-      <guid isPermaLink="false">https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:15:28 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:03:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>State of AI, 2026</title>
-      <link>https://openrouter.ai/state-of-ai/2026</link>
-      <guid isPermaLink="false">https://openrouter.ai/state-of-ai/2026</guid>
-      <pubDate>Tue, 08 Dec 2026 17:00:16 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>The EU is sneaking Chat Control through the backdoor</title>
-      <link>https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</link>
-      <guid isPermaLink="false">https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</guid>
-      <pubDate>Tue, 08 Dec 2026 16:59:41 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Life has seven secrets but I can only remember one at a time</title>
-      <link>https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</link>
-      <guid isPermaLink="false">https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</guid>
-      <pubDate>Tue, 08 Dec 2026 16:36:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Plasma physics progress towards fusion energy</title>
-      <link>https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</link>
-      <guid isPermaLink="false">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</guid>
-      <pubDate>Tue, 08 Dec 2026 16:04:57 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>On Donald Knuth’s lecture “Claude and The Art of Computer Programming”</title>
-      <link>https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</link>
-      <guid isPermaLink="false">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</guid>
-      <pubDate>Tue, 08 Dec 2026 14:48:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Ask HN: I'm burned out</title>
-      <link>https://news.ycombinator.com/item?id=50808749</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50808749</guid>
-      <pubDate>Tue, 08 Dec 2026 14:25:02 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Security Update Regarding HashiCorp CI Systems</title>
-      <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</link>
-      <guid isPermaLink="false">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</guid>
-      <pubDate>Tue, 08 Dec 2026 12:57:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Local LLM development is here?</title>
-      <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</link>
-      <guid isPermaLink="false">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</guid>
-      <pubDate>Tue, 08 Dec 2026 11:43:29 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>

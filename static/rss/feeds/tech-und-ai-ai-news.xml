@@ -5,71 +5,80 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:01:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:07:35 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Nano Banana 3 bringt Ebenen, Transparenz und SVG-Export</title>
-      <link>https://www.all-ai.de/news/news26top/nano-banana-3-ebenen-neu-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nano-banana-3-ebenen-neu-release</guid>
-      <pubDate>Tue, 08 Dec 2026 17:25:47 GMT</pubDate>
+      <title>FLUX 3.1 Video setzt sich an die Spitze der Videomodelle</title>
+      <link>https://www.all-ai.de/news/news26top/flux-3-1-spitze-videomodelle-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/flux-3-1-spitze-videomodelle-release</guid>
+      <pubDate>Wed, 09 Dec 2026 18:45:20 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google DeepMind startet Nano Banana 3 mit Objekt-Isolation, Ebenen-Zerlegung, HEX-Farben, Transparenz, SVG-Export und 8K-Upscale. Alle Neuerungen im Überblick.]]></description>
+      <description><![CDATA[Black Forest Labs startet FLUX 3.1 Video. Das KI-Modell kombiniert Bilder, Clips und Ton in einer Anfrage, rendert in 28 Sekunden und führt die Design Arena an.]]></description>
     </item>
     <item>
-      <title>HappyWan: Alibaba startet neues KI-Videomodell für 45-Sekunden-Clips</title>
-      <link>https://www.all-ai.de/news/news26top/happywan-alibaba-higgsfield</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/happywan-alibaba-higgsfield</guid>
-      <pubDate>Tue, 08 Dec 2026 10:36:23 GMT</pubDate>
+      <title>Muse Ember 1.1 schlägt Claude Haiku 5.5 zum Bruchteil des Preises</title>
+      <link>https://www.all-ai.de/news/news26top/muse-ember-1-1-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/muse-ember-1-1-release</guid>
+      <pubDate>Wed, 09 Dec 2026 08:28:18 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Alibaba bringt mit HappyWan den offiziellen Wan-Nachfolger an den Start: 45-Sekunden-Videos mit Ton, bis zu 70 Referenzen und bereits auf Higgsfield nutzbar.]]></description>
+      <description><![CDATA[Meta bringt Muse Ember 1.1 mit 41 Punkten im Artificial Analysis Index für nur 0,08$ pro Aufgabe. Alle Benchmarks, Preise und der kostenlose Testzeitraum im Überblick.]]></description>
     </item>
     <item>
-      <title>Anthropic-Forscher meldet Durchbruch bei abc-Vermutung und weiterer Zahlentheorie</title>
-      <link>https://www.all-ai.de/news/beitrage2026/anthropic-forscher-abc-vermutung-neu</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-forscher-abc-vermutung-neu</guid>
-      <pubDate>Tue, 08 Dec 2026 10:06:13 GMT</pubDate>
+      <title>Microsoft fordert KI-Gesetze und warnt vor außer Kontrolle geratenen Agenten</title>
+      <link>https://www.all-ai.de/news/beitrage2026/microsoft-ki-gesetze-2027</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/microsoft-ki-gesetze-2027</guid>
+      <pubDate>Wed, 09 Dec 2026 08:19:51 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nach seinem Lean-Beweis der Riemannschen Vermutung meldet Anthropic-Forscher Levent Alpöge mit Claude neue Mathe-Durchbrüche. Im Code fehlen die Beweise noch.]]></description>
+      <description><![CDATA[Microsoft warnt vor unkontrollierten KI-Agenten und ihrer Geheimsprache »Neuralese«. Ein Fünf-Punkte-Plan fordert bis 2027 staatliche Tests und KI-Gesetze.]]></description>
     </item>
     <item>
-      <title>Nvidia-Chefjurist kritisiert Jensen Huang vor dem US-Kongress</title>
-      <link>https://www.all-ai.de/news/news26top/nvidia-chefjurist-kritik-jensen-huang</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/nvidia-chefjurist-kritik-jensen-huang</guid>
-      <pubDate>Tue, 08 Dec 2026 09:58:23 GMT</pubDate>
+      <title>OpenAI hilft bei der Abwehr kritischer Sicherheitslücken in Windows-Servern</title>
+      <link>https://www.all-ai.de/news/news26/openai-sicherheit-microsoft-server</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-sicherheit-microsoft-server</guid>
+      <pubDate>Wed, 09 Dec 2026 08:13:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Nvidia-Chefjustiziar Tim Teter belastet CEO Jensen Huang im US-Kongress: Privatgeräte in China, Lücken beim GPU-Tracking und heikle Megaspeed-Details.]]></description>
+      <description><![CDATA[Mit Codex und Daybreak fanden Forscher die kritische Windows-Lücke NemesIIS (CVSS 9,8). OpenAI nutzt KI jetzt auch für die schnelle Abwehr vor dem Patch.]]></description>
     </item>
     <item>
-      <title>Suno will mit neuem Label definieren, wann Musik als menschlich gilt</title>
-      <link>https://www.all-ai.de/news/news26/suno-ki-mensch</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/suno-ki-mensch</guid>
-      <pubDate>Tue, 08 Dec 2026 09:30:19 GMT</pubDate>
+      <title>OpenAI-Modell denkt beim Training an künftige KI-Generationen</title>
+      <link>https://www.all-ai.de/news/beitrage2026/openai-nachdenken-training</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-nachdenken-training</guid>
+      <pubDate>Wed, 09 Dec 2026 08:04:06 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[YouTube streicht Abo-Gelder, Tidal löscht KI-Songs. Suno kontert mit einem neuen Label für menschliche Beteiligung und privaten Nachweis-Links für Künstler.]]></description>
+      <description><![CDATA[Ein internes OpenAI-Modell richtet seine Antworten im Training an künftigen KI-Generationen aus. Warum Forscher dieses hilfreiche Verhalten als Risiko sehen.]]></description>
     </item>
     <item>
-      <title>Sans AI macht Webtexte für KI-Scraper unlesbar und sperrt Google gleich mit aus</title>
-      <link>https://www.all-ai.de/news/news26top/sans-ai-webtexte-verbot</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/sans-ai-webtexte-verbot</guid>
-      <pubDate>Tue, 08 Dec 2026 09:16:37 GMT</pubDate>
+      <title>OpenAI gibt ChatGPT Dots eigene E-Mail-Adressen</title>
+      <link>https://www.all-ai.de/news/news26/openai-dots-chatgpt-email</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-dots-chatgpt-email</guid>
+      <pubDate>Wed, 09 Dec 2026 07:51:56 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Die kostenlose Schriftart Sans AI versteckt Texte vor KI-Scrapern. Für Google, KI-Suchen und Screenreader werden Webseiten damit allerdings ebenfalls unlesbar.]]></description>
+      <description><![CDATA[Mit Dotmail erhalten ChatGPT Dots eigene E-Mail-Adressen unter dotmail.com. So delegierst du Aufgaben per Mail und CC, ohne dein Postfach mit OpenAI zu verbinden.]]></description>
     </item>
     <item>
-      <title>New York Times verklagt Elon Musks KI-Firma SpaceXSI wegen Grok</title>
-      <link>https://www.all-ai.de/news/news26/new-yorks-times-elon-musk-ki</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/new-yorks-times-elon-musk-ki</guid>
-      <pubDate>Tue, 08 Dec 2026 09:11:00 GMT</pubDate>
+      <title>Meta Muse erobert die europäischen App-Store-Charts</title>
+      <link>https://www.all-ai.de/news/news26/meta-muse-agent-europa-erfolg</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/meta-muse-agent-europa-erfolg</guid>
+      <pubDate>Wed, 09 Dec 2026 07:43:20 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Die New York Times verklagt Elon Musks KI-Firma SpaceXSI wegen Grok. Der Verlag fordert Milliarden Dollar Schadensersatz und die Vernichtung der KI-Modelle.]]></description>
+      <description><![CDATA[Metas KI-Agent Muse erobert kurz nach dem EU-Start Platz eins im App Store in 26 von 27 Ländern. Nur Dänemark und Android-Nutzer bremsen den Blitzstart.]]></description>
+    </item>
+    <item>
+      <title>Unser Sonnensystem hat einen neuen Zwergplaneten</title>
+      <link>https://www.all-ai.de/news/beitrage2026/sonnensystem-neuer-planet-tess-tno-2</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/sonnensystem-neuer-planet-tess-tno-2</guid>
+      <pubDate>Wed, 09 Dec 2026 07:33:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Mit einem einfachen Prompt schickte ein Doktorand Claude Fable 5.2 in alte NASA-Archive. In unter fünf Stunden fand das KI-Modell einen 900-Kilometer-Zwergplaneten.]]></description>
     </item>
   </channel>
 </rss>
