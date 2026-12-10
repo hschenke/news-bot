@@ -5,9 +5,63 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:00:24 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gemini in Chrome can now automatically apply saved AI skills</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197744</guid>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.]]></description>
+    </item>
+    <item>
+      <title>Instinct brings its AI agent to Google Messages with RCS support</title>
+      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197715</guid>
+      <pubDate>Thu, 10 Dec 2026 16:39:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.]]></description>
+    </item>
+    <item>
+      <title>Muse now integrates with Adobe, HubSpot, and more business platforms</title>
+      <link>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197630</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.]]></description>
+    </item>
+    <item>
+      <title>Sunflower’s AI email app is designed to make your inbox a calmer place</title>
+      <link>https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197627</guid>
+      <pubDate>Thu, 10 Dec 2026 15:20:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.]]></description>
+    </item>
+    <item>
+      <title>Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197637</guid>
+      <pubDate>Thu, 10 Dec 2026 14:58:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.]]></description>
+    </item>
+    <item>
+      <title>Palantir alums hit $1.35B valuation betting on what AI coding tools miss</title>
+      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197219</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.]]></description>
+    </item>
     <item>
       <title>Nothing plans to be more than a challenger in AI wearables, says Carl Pei</title>
       <link>https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/</link>
@@ -61,105 +115,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.]]></description>
-    </item>
-    <item>
-      <title>Senator Hawley introduces a data center moratorium bill, the first from a Republican</title>
-      <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197286</guid>
-      <pubDate>Wed, 09 Dec 2026 20:53:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.]]></description>
-    </item>
-    <item>
-      <title>AI’s Jevons paradox may be losing steam</title>
-      <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197301</guid>
-      <pubDate>Wed, 09 Dec 2026 20:04:30 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.]]></description>
-    </item>
-    <item>
-      <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
-      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197251</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anthropic is also releasing a curated page of public artifacts.]]></description>
-    </item>
-    <item>
-      <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
-      <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197217</guid>
-      <pubDate>Wed, 09 Dec 2026 17:50:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.]]></description>
-    </item>
-    <item>
-      <title>ChatGPT is once again Apple’s most downloaded free iPhone app in the US</title>
-      <link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197210</guid>
-      <pubDate>Wed, 09 Dec 2026 17:47:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.]]></description>
-    </item>
-    <item>
-      <title>Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses</title>
-      <link>https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196405</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.]]></description>
-    </item>
-    <item>
-      <title>Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot</title>
-      <link>https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196668</guid>
-      <pubDate>Wed, 09 Dec 2026 16:30:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.]]></description>
-    </item>
-    <item>
-      <title>AgentPhone raises $4.5M to give AI agents their own phone numbers</title>
-      <link>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197099</guid>
-      <pubDate>Wed, 09 Dec 2026 15:25:26 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.]]></description>
-    </item>
-    <item>
-      <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
-      <link>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196813</guid>
-      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Google has launched its own breed of cute little AI helpers.]]></description>
-    </item>
-    <item>
-      <title>This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too</title>
-      <link>https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196396</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.]]></description>
-    </item>
-    <item>
-      <title>Reflection Robotics’ new model aims to one-shot electronics manufacturing</title>
-      <link>https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196547</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]]]></description>
     </item>
   </channel>
 </rss>

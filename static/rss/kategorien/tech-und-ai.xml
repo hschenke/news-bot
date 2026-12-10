@@ -5,41 +5,410 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:00:24 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Show HN: Ultra-wideband pt. 1 – how it works</title>
-      <link>https://awill.co/uwb-pt1</link>
-      <guid isPermaLink="false">https://awill.co/uwb-pt1</guid>
-      <pubDate>Thu, 10 Dec 2026 05:26:16 GMT</pubDate>
+      <title>Bring Back Netbooks Please</title>
+      <link>https://jetgirl.art/bring-back-netbooks-please/</link>
+      <guid isPermaLink="false">https://jetgirl.art/bring-back-netbooks-please/</guid>
+      <pubDate>Thu, 10 Dec 2026 20:48:43 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Visualizing Code Helps a Lot</title>
+      <link>https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</link>
+      <guid isPermaLink="false">https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</guid>
+      <pubDate>Thu, 10 Dec 2026 20:24:57 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>GitLab Pushes a Prompt Injection to Every Instance</title>
+      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
+      <guid isPermaLink="false">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
+      <pubDate>Thu, 10 Dec 2026 20:13:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>MyTcl Is a Tcl/Tk IDE</title>
+      <link>https://wiki.tcl-lang.org/page/MyTcl+2</link>
+      <guid isPermaLink="false">https://wiki.tcl-lang.org/page/MyTcl+2</guid>
+      <pubDate>Thu, 10 Dec 2026 20:06:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>German restaurant serves up the full grandma experience</title>
+      <link>https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9</link>
+      <guid isPermaLink="false">https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9</guid>
+      <pubDate>Thu, 10 Dec 2026 20:05:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Attention (Really) Is All You Need</title>
+      <link>https://nickalexander.org/attention-really-is-all-you-need.html</link>
+      <guid isPermaLink="false">https://nickalexander.org/attention-really-is-all-you-need.html</guid>
+      <pubDate>Thu, 10 Dec 2026 20:01:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>How to Build a Jet Engine from Scratch [video]</title>
+      <link>https://www.youtube.com/watch?v=-ieJwYq4j-o</link>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=-ieJwYq4j-o</guid>
+      <pubDate>Thu, 10 Dec 2026 19:46:01 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Worst. Car Rental. Ever.</title>
+      <link>http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</link>
+      <guid isPermaLink="false">http://blog.rongarret.info/2026/12/worst-car-rental-ever.html</guid>
+      <pubDate>Thu, 10 Dec 2026 19:44:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Art is best seen in person</title>
+      <link>https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/</link>
+      <guid isPermaLink="false">https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/</guid>
+      <pubDate>Thu, 10 Dec 2026 19:40:09 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding</title>
+      <link>https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</link>
+      <guid isPermaLink="false">https://www.zyphra.com/our-work/zaya1.5-8b-diffusion</guid>
+      <pubDate>Thu, 10 Dec 2026 19:39:30 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Grafana introduces open-weight models for Observability</title>
+      <link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link>
+      <guid isPermaLink="false">https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</guid>
+      <pubDate>Thu, 10 Dec 2026 19:37:37 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]</title>
+      <link>https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</link>
+      <guid isPermaLink="false">https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf</guid>
+      <pubDate>Thu, 10 Dec 2026 19:17:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The Open Data Behind Nemotron Models</title>
+      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
+      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>Behind the Curtain: Unsafe AI Houses</title>
+      <link>https://www.axios.com/2026/12/10/ai-nsa-safety-offices</link>
+      <guid isPermaLink="false">https://www.axios.com/2026/12/10/ai-nsa-safety-offices</guid>
+      <pubDate>Thu, 10 Dec 2026 19:12:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO</title>
+      <link>https://maccus.fr/en/deepseek-ipo-250-billion/</link>
+      <guid isPermaLink="false">https://maccus.fr/en/deepseek-ipo-250-billion/</guid>
+      <pubDate>Thu, 10 Dec 2026 19:11:45 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google veröffentlicht Gemini Transcribe 1 und Live 1</title>
+      <link>https://www.all-ai.de/news/news26top/gemini-transcribe-1-live-1-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-transcribe-1-live-1-release</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google veröffentlicht Gemini Transcribe 1 und Live 1 mit besserer Störgeräusch-Erkennung, acht Stunden Audio am Stück und günstigeren API-Preisen.]]></description>
+    </item>
+    <item>
+      <title>Gemini in Chrome can now automatically apply saved AI skills</title>
+      <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197744</guid>
+      <pubDate>Thu, 10 Dec 2026 18:49:39 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.]]></description>
+    </item>
+    <item>
+      <title>Anthropic startet Claude Duet weltweit, naja außer in Deutschland</title>
+      <link>https://www.all-ai.de/news/news26/anthropic-claude-duet-weltweit</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-claude-duet-weltweit</guid>
+      <pubDate>Thu, 10 Dec 2026 18:46:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic beendet die Warteliste für den proaktiven KI-Agenten Claude Duet in über 150 Ländern. Die EU, Großbritannien und die Schweiz müssen weiter warten.]]></description>
+    </item>
+    <item>
+      <title>CSS Wrapped 2026</title>
+      <link>https://developer.chrome.com/blog/css-wrapped-2026</link>
+      <guid isPermaLink="false">https://developer.chrome.com/blog/css-wrapped-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 18:42:38 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Gemini Transcribe 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</guid>
+      <pubDate>Thu, 10 Dec 2026 17:17:34 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Cekura – Benchmarking emotional intelligence in voice AI</title>
+      <link>https://news.ycombinator.com/item?id=50840628</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50840628</guid>
+      <pubDate>Thu, 10 Dec 2026 16:47:56 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Instinct brings its AI agent to Google Messages with RCS support</title>
+      <link>https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197715</guid>
+      <pubDate>Thu, 10 Dec 2026 16:39:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.]]></description>
+    </item>
+    <item>
+      <title>Muse now integrates with Adobe, HubSpot, and more business platforms</title>
+      <link>https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197630</guid>
+      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.]]></description>
+    </item>
+    <item>
+      <title>CIA versorgt US-KI-Unternehmen mit geheimen China-Analysen</title>
+      <link>https://www.all-ai.de/news/news26/cia-ki-unternehmen-china</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/cia-ki-unternehmen-china</guid>
+      <pubDate>Thu, 10 Dec 2026 15:21:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Die CIA gründet eine neue Abteilung und versorgt US-KI-Unternehmen mit geheimen Analysen zu Chinas KI-Fortschritten. Peking reagiert mit scharfem Protest.]]></description>
+    </item>
+    <item>
+      <title>Sunflower’s AI email app is designed to make your inbox a calmer place</title>
+      <link>https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197627</guid>
+      <pubDate>Thu, 10 Dec 2026 15:20:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.]]></description>
+    </item>
+    <item>
+      <title>OpenAIs neuer Strom- und Wasserbericht im Faktencheck</title>
+      <link>https://www.all-ai.de/news/beitrage2026/openai-strom-wasserverbrauch-faktencheck</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-strom-wasserverbrauch-faktencheck</guid>
+      <pubDate>Thu, 10 Dec 2026 15:10:48 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI nennt erstmals eigene Strom- und Wasserzahlen für ChatGPT. Im Durchschnitt liegt der Verbrauch fast 500-mal höher als der Median, und ganze Bereiche fehlen.]]></description>
+    </item>
+    <item>
+      <title>Training the next Olmo with Google Cloud TPUs</title>
+      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
+      <pubDate>Thu, 10 Dec 2026 15:05:52 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</title>
+      <link>https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197637</guid>
+      <pubDate>Thu, 10 Dec 2026 14:58:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.]]></description>
+    </item>
+    <item>
+      <title>Qwen-SVG erzeugt Bilder, Videos und Ton als reinen Code</title>
+      <link>https://www.all-ai.de/news/news26top/qwen-svg-code-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/qwen-svg-code-start</guid>
+      <pubDate>Thu, 10 Dec 2026 14:45:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Alibaba stellt Qwen-SVG vor: Das KI-Modell schreibt Bilder, Animationen, Text und sogar Ton als lesbaren Code in eine einzige ausführbare SVG-Datei.]]></description>
+    </item>
+    <item>
+      <title>Midjourney V9: Was macht eigentlich der ehemals beste KI-Bildgenerator?</title>
+      <link>https://www.all-ai.de/news/news26top/midjourney-v9-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/midjourney-v9-start</guid>
+      <pubDate>Thu, 10 Dec 2026 14:15:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Midjourney wirkt leiser als früher und fehlt in vielen Benchmarks. Warum das KI-Unternehmen seine Kreativ-Nische hält und was V9 mit 4K und Thinking ändert.]]></description>
+    </item>
+    <item>
+      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
+      <guid isPermaLink="false">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:04:16 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>BMW Designworks gestaltet treppensteigenden KI-Rollstuhl mit 39 km/h</title>
+      <link>https://www.all-ai.de/news/news26/bmw-designworks-rollstuhl-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/bmw-designworks-rollstuhl-start</guid>
+      <pubDate>Thu, 10 Dec 2026 13:52:15 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[PixelWerks und BMW Designworks planen den KI-Rollstuhl PixelWerks One mit Treppenfunktion, 80 km Reichweite und 39 km/h. Alle Fakten zu Preis, Technik und Hürden.]]></description>
+    </item>
+    <item>
+      <title>Palantir alums hit $1.35B valuation betting on what AI coding tools miss</title>
+      <link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197219</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.]]></description>
+    </item>
+    <item>
+      <title>Qwen-SVG</title>
+      <link>https://github.com/QwenLM/Qwen-SVG</link>
+      <guid isPermaLink="false">https://github.com/QwenLM/Qwen-SVG</guid>
+      <pubDate>Thu, 10 Dec 2026 12:50:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Programming Vehicles in Games</title>
+      <link>https://wassimulator.com/blog/programming-vehicles-in-games</link>
+      <guid isPermaLink="false">https://wassimulator.com/blog/programming-vehicles-in-games</guid>
+      <pubDate>Thu, 10 Dec 2026 12:48:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>GitHub Sponsors took a $1k fee on a $1k donation</title>
+      <link>https://hyperknot.com/blog/github-sponsors-fee-bug/</link>
+      <guid isPermaLink="false">https://hyperknot.com/blog/github-sponsors-fee-bug/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:11:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Satirischer Anthropic-Abschiedsbrief erreicht über 2,3 Millionen Aufrufe auf X</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-satire-abschiedsbrief</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-satire-abschiedsbrief</guid>
+      <pubDate>Thu, 10 Dec 2026 11:58:30 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ein angeblicher Anthropic-Abschiedsbrief sorgt mit über 1,3 Millionen Aufrufen auf X für Aufsehen. Warum die bissige Parodie trotzdem einen wunden Punkt trifft.]]></description>
+    </item>
+    <item>
+      <title>ElevenLabs startet ElevenAI für Meetings und Diktat</title>
+      <link>https://www.all-ai.de/news/news26/elevenlabs-elevenai-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/elevenlabs-elevenai-start</guid>
+      <pubDate>Thu, 10 Dec 2026 11:35:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[ElevenLabs startet mit ElevenAI eine Mac-App für botfreie Meeting-Notizen, systemweites Diktieren in über 90 Sprachen und direkten MCP-Kontext für Claude und ChatGPT.]]></description>
+    </item>
+    <item>
+      <title>Ideogram 4.6 Dev erscheint als Open Weights für mehrstufige Bearbeitung</title>
+      <link>https://www.all-ai.de/news/news26/ideogram-4-6-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/ideogram-4-6-release</guid>
+      <pubDate>Thu, 10 Dec 2026 11:15:39 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ideogram 4.6 Dev erscheint als offenes 4K-Bildmodell für 24-GB-Grafikkarten. Es versteht JSON-Layouts, bearbeitet Fotos in vielen Schritten und ist teils kommerziell nutzbar.]]></description>
+    </item>
+    <item>
+      <title>Danish nonprofit Facebook alternative passed its two-year user goal in two days</title>
+      <link>https://maccus.fr/en/theta-danish-social-network/</link>
+      <guid isPermaLink="false">https://maccus.fr/en/theta-danish-social-network/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:14:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Cloudflare's forced withdrawal of 1.1.1.1 from Belgium</title>
+      <link>https://blog.cloudflare.com/1111-withdrawal-from-belgium/</link>
+      <guid isPermaLink="false">https://blog.cloudflare.com/1111-withdrawal-from-belgium/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:10:33 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google öffnet KI-Abo für sieben externe Coding-Agenten</title>
+      <link>https://www.all-ai.de/news/news26top/google-gemini-hermes-openclaw-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-gemini-hermes-openclaw-start</guid>
+      <pubDate>Thu, 10 Dec 2026 09:33:16 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google öffnet Google AI Ultra bis 9. Januar 2027 für sieben Coding-Agenten wie OpenCode und OpenClaw. Doch für die Anfragen gelten die Datenregeln kostenloser Dienste.]]></description>
+    </item>
+    <item>
+      <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/qvac/transcribepsy2</guid>
+      <pubDate>Thu, 10 Dec 2026 09:18:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>Black Forest Labs kauft mimic robotics und steigt in die Robotik ein</title>
+      <link>https://www.all-ai.de/news/news26/black-forest-mimic-robotics-kauf</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/black-forest-mimic-robotics-kauf</guid>
+      <pubDate>Thu, 10 Dec 2026 09:12:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Black Forest Labs übernimmt das Zürcher Startup mimic robotics für einen neunstelligen Betrag. Die FLUX-Macher steigen damit direkt in echte Industrierobotik ein.]]></description>
     </item>
     <item>
       <title>Run iOS 27 as an App on Android</title>
       <link>https://github.com/tiann/iDroid</link>
       <guid isPermaLink="false">https://github.com/tiann/iDroid</guid>
       <pubDate>Thu, 10 Dec 2026 04:39:10 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>US draft law that could restrict publication of open weights AI models [pdf]</title>
-      <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
-      <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
-      <pubDate>Thu, 10 Dec 2026 04:24:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Meta's Universal Brain Model: one encoder for five brain devices, 113k hours</title>
-      <link>https://github.com/facebookresearch/universal-brain</link>
-      <guid isPermaLink="false">https://github.com/facebookresearch/universal-brain</guid>
-      <pubDate>Thu, 10 Dec 2026 02:39:35 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -54,24 +423,6 @@
       <description><![CDATA[Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.]]></description>
     </item>
     <item>
-      <title>Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)</title>
-      <link>https://www.fortiguard.com/psirt/FG-IR-26-290</link>
-      <guid isPermaLink="false">https://www.fortiguard.com/psirt/FG-IR-26-290</guid>
-      <pubDate>Thu, 10 Dec 2026 01:10:32 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease</title>
-      <link>https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds</link>
-      <guid isPermaLink="false">https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds</guid>
-      <pubDate>Thu, 10 Dec 2026 01:02:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Nvidia just issued a slew of new warnings about problems with its business</title>
       <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3197455</guid>
@@ -81,22 +432,31 @@
       <description><![CDATA[Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.]]></description>
     </item>
     <item>
-      <title>Oil Wells Hidden in Plain Sight in L.A</title>
-      <link>https://lamag.com/technology/hidden-oil-wells/</link>
-      <guid isPermaLink="false">https://lamag.com/technology/hidden-oil-wells/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:34:37 GMT</pubDate>
+      <title>Phonon TTS now speaks 15 languages</title>
+      <link>https://huggingface.co/blog/phonon-15-languages</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/phonon-15-languages</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation</title>
-      <link>https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</link>
-      <guid isPermaLink="false">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</guid>
-      <pubDate>Thu, 10 Dec 2026 00:10:33 GMT</pubDate>
+      <title>Accelerating Color’s beta development with open models</title>
+      <link>https://huggingface.co/blog/color-speech</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/color-speech</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
+      <link>https://huggingface.co/blog/evaleval-eu-ai-office</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/evaleval-eu-ai-office</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
     </item>
     <item>
       <title>Former product chief at X launches trust infrastructure startup called Foil</title>
@@ -117,15 +477,6 @@
       <description><![CDATA[Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.]]></description>
     </item>
     <item>
-      <title>Anthropic announces Explore, a Claude artifacts app store</title>
-      <link>https://claude.com/resources/articles/explore-artifacts</link>
-      <guid isPermaLink="false">https://claude.com/resources/articles/explore-artifacts</guid>
-      <pubDate>Wed, 09 Dec 2026 21:50:25 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
       <link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3197414</guid>
@@ -135,15 +486,6 @@
       <description><![CDATA[In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.]]></description>
     </item>
     <item>
-      <title>Olo – A whole desktop for Linux, in the spirit of BeOS</title>
-      <link>https://olo-desktop.com/</link>
-      <guid isPermaLink="false">https://olo-desktop.com/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:29:44 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>World Mechanics launches with $30 million to peer inside the AI that powers robots</title>
       <link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3197200</guid>
@@ -151,348 +493,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.]]></description>
-    </item>
-    <item>
-      <title>After Oakland installed classroom air purifiers, kids missed less school</title>
-      <link>https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/</link>
-      <guid isPermaLink="false">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:16:45 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</title>
-      <link>https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</link>
-      <guid isPermaLink="false">https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:12:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>.NET Framework flaw lets unauthenticated attackers run code</title>
-      <link>https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</link>
-      <guid isPermaLink="false">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</guid>
-      <pubDate>Wed, 09 Dec 2026 21:03:04 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Senator Hawley introduces a data center moratorium bill, the first from a Republican</title>
-      <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197286</guid>
-      <pubDate>Wed, 09 Dec 2026 20:53:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.]]></description>
-    </item>
-    <item>
-      <title>Plants That Live Off Fungi</title>
-      <link>https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html</link>
-      <guid isPermaLink="false">https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html</guid>
-      <pubDate>Wed, 09 Dec 2026 20:29:36 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>ChatGPT bricht Gewalt-Chats früher ab und pausiert Accounts für 24 Stunden</title>
-      <link>https://www.all-ai.de/news/news26/chatgpt-gewalt-abbruch-neu</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/chatgpt-gewalt-abbruch-neu</guid>
-      <pubDate>Wed, 09 Dec 2026 20:28:09 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI und Moonshot führen frühere Eingriffe in ChatGPT ein. Bei anhaltendem Gewaltfokus folgen Warnungen, Chat-Abbrüche, 24-Stunden-Sperren und Elternhinweise.]]></description>
-    </item>
-    <item>
-      <title>AI’s Jevons paradox may be losing steam</title>
-      <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197301</guid>
-      <pubDate>Wed, 09 Dec 2026 20:04:30 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.]]></description>
-    </item>
-    <item>
-      <title>LibreOffice downloads and donations surge as Europe grows wary of US tech</title>
-      <link>https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</link>
-      <guid isPermaLink="false">https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</guid>
-      <pubDate>Wed, 09 Dec 2026 19:55:07 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>GPUI Has Its Own Repository</title>
-      <link>https://zed.dev/blog/gpui-own-repository</link>
-      <guid isPermaLink="false">https://zed.dev/blog/gpui-own-repository</guid>
-      <pubDate>Wed, 09 Dec 2026 19:05:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Google verkauft erstmals einen Quantencomputer ans MIT</title>
-      <link>https://www.all-ai.de/news/news26/google-quantencomputer-mit-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-quantencomputer-mit-start</guid>
-      <pubDate>Wed, 09 Dec 2026 19:02:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google verkauft erstmals einen Quantencomputer direkt an eine Universität. Ab 2027 startet die Installation am MIT in Cambridge, 2028 beginnt der Forschungsbetrieb.]]></description>
-    </item>
-    <item>
-      <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
-      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197251</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anthropic is also releasing a curated page of public artifacts.]]></description>
-    </item>
-    <item>
-      <title>FLUX 3.1 Video setzt sich an die Spitze der Videomodelle</title>
-      <link>https://www.all-ai.de/news/news26top/flux-3-1-spitze-videomodelle-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/flux-3-1-spitze-videomodelle-release</guid>
-      <pubDate>Wed, 09 Dec 2026 18:45:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Black Forest Labs startet FLUX 3.1 Video. Das KI-Modell kombiniert Bilder, Clips und Ton in einer Anfrage, rendert in 28 Sekunden und führt die Design Arena an.]]></description>
-    </item>
-    <item>
-      <title>Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say</title>
-      <link>https://twitter.com/i/trending/2130681329087906197</link>
-      <guid isPermaLink="false">https://twitter.com/i/trending/2130681329087906197</guid>
-      <pubDate>Wed, 09 Dec 2026 18:43:50 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
-      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
-      <guid isPermaLink="false">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</guid>
-      <pubDate>Wed, 09 Dec 2026 18:24:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Proofs for Free</title>
-      <link>https://elm-lang.org/news/proofs-for-free</link>
-      <guid isPermaLink="false">https://elm-lang.org/news/proofs-for-free</guid>
-      <pubDate>Wed, 09 Dec 2026 18:22:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>The internet needs new locks. Don't let NSA pick them</title>
-      <link>https://soghoian.net/blog/internet-needs-new-locks/</link>
-      <guid isPermaLink="false">https://soghoian.net/blog/internet-needs-new-locks/</guid>
-      <pubDate>Wed, 09 Dec 2026 18:16:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</title>
-      <link>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197217</guid>
-      <pubDate>Wed, 09 Dec 2026 17:50:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.]]></description>
-    </item>
-    <item>
-      <title>ChatGPT is once again Apple’s most downloaded free iPhone app in the US</title>
-      <link>https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197210</guid>
-      <pubDate>Wed, 09 Dec 2026 17:47:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.]]></description>
-    </item>
-    <item>
-      <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
-      <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
-      <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>HashiCorp has identified unauthorized access to HCP Terraform</title>
-      <link>https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</link>
-      <guid isPermaLink="false">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844</guid>
-      <pubDate>Wed, 09 Dec 2026 17:01:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses</title>
-      <link>https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196405</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.]]></description>
-    </item>
-    <item>
-      <title>Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot</title>
-      <link>https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196668</guid>
-      <pubDate>Wed, 09 Dec 2026 16:30:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.]]></description>
-    </item>
-    <item>
-      <title>AgentPhone raises $4.5M to give AI agents their own phone numbers</title>
-      <link>https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197099</guid>
-      <pubDate>Wed, 09 Dec 2026 15:25:26 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.]]></description>
-    </item>
-    <item>
-      <title>Theta – A foundation model trained on neural network weights directly</title>
-      <link>https://weightspacelabs.ai/theta/</link>
-      <guid isPermaLink="false">https://weightspacelabs.ai/theta/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:59:58 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
-      <link>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196813</guid>
-      <pubDate>Wed, 09 Dec 2026 14:30:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Google has launched its own breed of cute little AI helpers.]]></description>
-    </item>
-    <item>
-      <title>This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too</title>
-      <link>https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196396</guid>
-      <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.]]></description>
-    </item>
-    <item>
-      <title>SwiftCrossUI</title>
-      <link>https://swiftcrossui.dev</link>
-      <guid isPermaLink="false">https://swiftcrossui.dev</guid>
-      <pubDate>Wed, 09 Dec 2026 13:57:57 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Looks like the intelligence explosion will happen in 2027 after all</title>
-      <link>https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion</link>
-      <guid isPermaLink="false">https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion</guid>
-      <pubDate>Wed, 09 Dec 2026 13:08:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Reflection Robotics’ new model aims to one-shot electronics manufacturing</title>
-      <link>https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196547</guid>
-      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]]]></description>
-    </item>
-    <item>
-      <title>Ask HN: What are the best resources/examples for writing well?</title>
-      <link>https://news.ycombinator.com/item?id=50820868</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50820868</guid>
-      <pubDate>Wed, 09 Dec 2026 10:29:58 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Muse Ember 1.1 schlägt Claude Haiku 5.5 zum Bruchteil des Preises</title>
-      <link>https://www.all-ai.de/news/news26top/muse-ember-1-1-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/muse-ember-1-1-release</guid>
-      <pubDate>Wed, 09 Dec 2026 08:28:18 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Meta bringt Muse Ember 1.1 mit 41 Punkten im Artificial Analysis Index für nur 0,08$ pro Aufgabe. Alle Benchmarks, Preise und der kostenlose Testzeitraum im Überblick.]]></description>
-    </item>
-    <item>
-      <title>Microsoft fordert KI-Gesetze und warnt vor außer Kontrolle geratenen Agenten</title>
-      <link>https://www.all-ai.de/news/beitrage2026/microsoft-ki-gesetze-2027</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/microsoft-ki-gesetze-2027</guid>
-      <pubDate>Wed, 09 Dec 2026 08:19:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Microsoft warnt vor unkontrollierten KI-Agenten und ihrer Geheimsprache »Neuralese«. Ein Fünf-Punkte-Plan fordert bis 2027 staatliche Tests und KI-Gesetze.]]></description>
-    </item>
-    <item>
-      <title>OpenAI hilft bei der Abwehr kritischer Sicherheitslücken in Windows-Servern</title>
-      <link>https://www.all-ai.de/news/news26/openai-sicherheit-microsoft-server</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-sicherheit-microsoft-server</guid>
-      <pubDate>Wed, 09 Dec 2026 08:13:11 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mit Codex und Daybreak fanden Forscher die kritische Windows-Lücke NemesIIS (CVSS 9,8). OpenAI nutzt KI jetzt auch für die schnelle Abwehr vor dem Patch.]]></description>
-    </item>
-    <item>
-      <title>OpenAI-Modell denkt beim Training an künftige KI-Generationen</title>
-      <link>https://www.all-ai.de/news/beitrage2026/openai-nachdenken-training</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-nachdenken-training</guid>
-      <pubDate>Wed, 09 Dec 2026 08:04:06 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein internes OpenAI-Modell richtet seine Antworten im Training an künftigen KI-Generationen aus. Warum Forscher dieses hilfreiche Verhalten als Risiko sehen.]]></description>
-    </item>
-    <item>
-      <title>OpenAI gibt ChatGPT Dots eigene E-Mail-Adressen</title>
-      <link>https://www.all-ai.de/news/news26/openai-dots-chatgpt-email</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-dots-chatgpt-email</guid>
-      <pubDate>Wed, 09 Dec 2026 07:51:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mit Dotmail erhalten ChatGPT Dots eigene E-Mail-Adressen unter dotmail.com. So delegierst du Aufgaben per Mail und CC, ohne dein Postfach mit OpenAI zu verbinden.]]></description>
-    </item>
-    <item>
-      <title>Meta Muse erobert die europäischen App-Store-Charts</title>
-      <link>https://www.all-ai.de/news/news26/meta-muse-agent-europa-erfolg</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/meta-muse-agent-europa-erfolg</guid>
-      <pubDate>Wed, 09 Dec 2026 07:43:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Metas KI-Agent Muse erobert kurz nach dem EU-Start Platz eins im App Store in 26 von 27 Ländern. Nur Dänemark und Android-Nutzer bremsen den Blitzstart.]]></description>
-    </item>
-    <item>
-      <title>Unser Sonnensystem hat einen neuen Zwergplaneten</title>
-      <link>https://www.all-ai.de/news/beitrage2026/sonnensystem-neuer-planet-tess-tno-2</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/sonnensystem-neuer-planet-tess-tno-2</guid>
-      <pubDate>Wed, 09 Dec 2026 07:33:36 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mit einem einfachen Prompt schickte ein Doktorand Claude Fable 5.2 in alte NASA-Archive. In unter fünf Stunden fand das KI-Modell einen 900-Kilometer-Zwergplaneten.]]></description>
     </item>
   </channel>
 </rss>
