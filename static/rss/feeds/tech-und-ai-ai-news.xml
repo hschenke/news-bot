@@ -5,9 +5,27 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:07:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ChatGPT bricht Gewalt-Chats früher ab und pausiert Accounts für 24 Stunden</title>
+      <link>https://www.all-ai.de/news/news26/chatgpt-gewalt-abbruch-neu</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/chatgpt-gewalt-abbruch-neu</guid>
+      <pubDate>Wed, 09 Dec 2026 20:28:09 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI und Moonshot führen frühere Eingriffe in ChatGPT ein. Bei anhaltendem Gewaltfokus folgen Warnungen, Chat-Abbrüche, 24-Stunden-Sperren und Elternhinweise.]]></description>
+    </item>
+    <item>
+      <title>Google verkauft erstmals einen Quantencomputer ans MIT</title>
+      <link>https://www.all-ai.de/news/news26/google-quantencomputer-mit-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-quantencomputer-mit-start</guid>
+      <pubDate>Wed, 09 Dec 2026 19:02:39 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google verkauft erstmals einen Quantencomputer direkt an eine Universität. Ab 2027 startet die Installation am MIT in Cambridge, 2028 beginnt der Forschungsbetrieb.]]></description>
+    </item>
     <item>
       <title>FLUX 3.1 Video setzt sich an die Spitze der Videomodelle</title>
       <link>https://www.all-ai.de/news/news26top/flux-3-1-spitze-videomodelle-release</link>

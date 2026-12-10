@@ -5,32 +5,23 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Huggingface</link>
     <description>RSS-Feed für die Quelle 'Huggingface' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:07:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-huggingface.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
+    </item>
     <item>
       <title>Agents That Wake Up: How CUGA Listens, Acts and Reports Back</title>
       <link>https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</link>
       <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up</guid>
       <pubDate>Wed, 09 Dec 2026 17:04:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Can Your Agent's Memory Find the Answer? Introducing recall-eval</title>
-      <link>https://huggingface.co/blog/recall-eval</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/recall-eval</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/allenai/specter3</guid>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>
