@@ -5,32 +5,23 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Huggingface</link>
     <description>RSS-Feed für die Quelle 'Huggingface' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:07:40 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-huggingface.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The Open Data Behind Nemotron Models</title>
-      <link>https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models</guid>
-      <pubDate>Thu, 10 Dec 2026 19:15:09 GMT</pubDate>
+      <title>Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</title>
+      <link>https://huggingface.co/blog/training-swarms-part-2</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/training-swarms-part-2</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>Training the next Olmo with Google Cloud TPUs</title>
-      <link>https://huggingface.co/blog/allenai/google-cloud-neurips</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/allenai/google-cloud-neurips</guid>
-      <pubDate>Thu, 10 Dec 2026 15:05:52 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
-      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/qvac/transcribepsy2</guid>
-      <pubDate>Thu, 10 Dec 2026 09:18:08 GMT</pubDate>
+      <title>Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</title>
+      <link>https://huggingface.co/blog/hf-s3ream</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/hf-s3ream</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>

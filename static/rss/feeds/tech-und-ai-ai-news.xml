@@ -5,9 +5,54 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:07:40 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI veröffentlicht GPT-6.3 Astra mit 24-Stunden-Modus und nativer Video-Analyse</title>
+      <link>https://www.all-ai.de/news/news26top/openai-chatgpt-astra-6-3-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-chatgpt-astra-6-3-release</guid>
+      <pubDate>Fri, 11 Dec 2026 19:27:07 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI bringt GPT-6.3 Astra mit 24-Stunden-Modus, direkter Video-Analyse und dreifachem Limit. Die System Card zeigt jedoch 90% Erfolgsquote bei Chrome-Exploits.]]></description>
+    </item>
+    <item>
+      <title>ElevenLabs startet Voice Changer v2 mit Gesang und neuen Einstellungen</title>
+      <link>https://www.all-ai.de/news/news26top/elevenlabs-voice-changer-2-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/elevenlabs-voice-changer-2-release</guid>
+      <pubDate>Fri, 11 Dec 2026 18:59:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[ElevenLabs bringt Voice Changer v2 in ElevenCreative: Sprache und Gesang lassen sich in über 17.000 KI-Stimmen wandeln, mit neuen Reglern für Akzent, Melodie und Rhythmus.]]></description>
+    </item>
+    <item>
+      <title>ElevenLabs zieht per MCP direkt in ChatGPT und Claude ein</title>
+      <link>https://www.all-ai.de/news/news26/elevenlabs-mcp-chatgpt-claude</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/elevenlabs-mcp-chatgpt-claude</guid>
+      <pubDate>Fri, 11 Dec 2026 18:50:09 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[ElevenLabs bringt seinen gehosteten MCP direkt in ChatGPT, Claude und Cursor. Videos, Stimmen und Agenten entstehen per Chat-Befehl, zum Start gibt es 50% Rabatt.]]></description>
+    </item>
+    <item>
+      <title>ChatGPT schickt 60-Jährigen mitten im Technik-Chat in die Notaufnahme</title>
+      <link>https://www.all-ai.de/news/news26/chatgpt-schlaganfall-notaufnahme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/chatgpt-schlaganfall-notaufnahme</guid>
+      <pubDate>Fri, 11 Dec 2026 09:16:38 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ein 60-Jähriger fragte ChatGPT wegen eines PC-Problems um Rat. Weil seine Nachrichten wirr wurden, riet der Chatbot zum Notruf – im Krankenhaus bestätigte sich ein Minischlaganfall.]]></description>
+    </item>
+    <item>
+      <title>Anthropic: Nächste KI-Modell kommt später wegen Model 7</title>
+      <link>https://www.all-ai.de/news/news26/anthropic-model7</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-model7</guid>
+      <pubDate>Fri, 11 Dec 2026 08:55:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic verschiebt das nächste große KI-Training auf Januar 2027. Das interne Model 7 springt beim Denken weit voraus und erschwert Sicherheitsprüfungen.]]></description>
+    </item>
     <item>
       <title>Anthropic befragt 490.000 Menschen zu ihren KI-Erfahrungen</title>
       <link>https://www.all-ai.de/news/beitrage2026/anthropic-ki-erfahrungen-500-000</link>
@@ -16,114 +61,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Anthropic hat 490.000 Menschen aus 180 Ländern zu KI befragt. 76% berichten von eigenen wirtschaftlichen Vorteilen, sehen bei anderen aber meist Verluste.]]></description>
-    </item>
-    <item>
-      <title>Google veröffentlicht Gemini Transcribe 1 und Live 1</title>
-      <link>https://www.all-ai.de/news/news26top/gemini-transcribe-1-live-1-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-transcribe-1-live-1-release</guid>
-      <pubDate>Thu, 10 Dec 2026 18:59:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google veröffentlicht Gemini Transcribe 1 und Live 1 mit besserer Störgeräusch-Erkennung, acht Stunden Audio am Stück und günstigeren API-Preisen.]]></description>
-    </item>
-    <item>
-      <title>Anthropic startet Claude Duet weltweit, naja außer in Deutschland</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-claude-duet-weltweit</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-claude-duet-weltweit</guid>
-      <pubDate>Thu, 10 Dec 2026 18:46:23 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Anthropic beendet die Warteliste für den proaktiven KI-Agenten Claude Duet in über 150 Ländern. Die EU, Großbritannien und die Schweiz müssen weiter warten.]]></description>
-    </item>
-    <item>
-      <title>CIA versorgt US-KI-Unternehmen mit geheimen China-Analysen</title>
-      <link>https://www.all-ai.de/news/news26/cia-ki-unternehmen-china</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/cia-ki-unternehmen-china</guid>
-      <pubDate>Thu, 10 Dec 2026 15:21:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Die CIA gründet eine neue Abteilung und versorgt US-KI-Unternehmen mit geheimen Analysen zu Chinas KI-Fortschritten. Peking reagiert mit scharfem Protest.]]></description>
-    </item>
-    <item>
-      <title>OpenAIs neuer Strom- und Wasserbericht im Faktencheck</title>
-      <link>https://www.all-ai.de/news/beitrage2026/openai-strom-wasserverbrauch-faktencheck</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-strom-wasserverbrauch-faktencheck</guid>
-      <pubDate>Thu, 10 Dec 2026 15:10:48 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI nennt erstmals eigene Strom- und Wasserzahlen für ChatGPT. Im Durchschnitt liegt der Verbrauch fast 500-mal höher als der Median, und ganze Bereiche fehlen.]]></description>
-    </item>
-    <item>
-      <title>Qwen-SVG erzeugt Bilder, Videos und Ton als reinen Code</title>
-      <link>https://www.all-ai.de/news/news26top/qwen-svg-code-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/qwen-svg-code-start</guid>
-      <pubDate>Thu, 10 Dec 2026 14:45:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Alibaba stellt Qwen-SVG vor: Das KI-Modell schreibt Bilder, Animationen, Text und sogar Ton als lesbaren Code in eine einzige ausführbare SVG-Datei.]]></description>
-    </item>
-    <item>
-      <title>Midjourney V9: Was macht eigentlich der ehemals beste KI-Bildgenerator?</title>
-      <link>https://www.all-ai.de/news/news26top/midjourney-v9-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/midjourney-v9-start</guid>
-      <pubDate>Thu, 10 Dec 2026 14:15:04 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Midjourney wirkt leiser als früher und fehlt in vielen Benchmarks. Warum das KI-Unternehmen seine Kreativ-Nische hält und was V9 mit 4K und Thinking ändert.]]></description>
-    </item>
-    <item>
-      <title>BMW Designworks gestaltet treppensteigenden KI-Rollstuhl mit 39 km/h</title>
-      <link>https://www.all-ai.de/news/news26/bmw-designworks-rollstuhl-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/bmw-designworks-rollstuhl-start</guid>
-      <pubDate>Thu, 10 Dec 2026 13:52:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[PixelWerks und BMW Designworks planen den KI-Rollstuhl PixelWerks One mit Treppenfunktion, 80 km Reichweite und 39 km/h. Alle Fakten zu Preis, Technik und Hürden.]]></description>
-    </item>
-    <item>
-      <title>Satirischer Anthropic-Abschiedsbrief erreicht über 2,3 Millionen Aufrufe auf X</title>
-      <link>https://www.all-ai.de/news/beitrage2026/anthropic-satire-abschiedsbrief</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-satire-abschiedsbrief</guid>
-      <pubDate>Thu, 10 Dec 2026 11:58:30 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein angeblicher Anthropic-Abschiedsbrief sorgt mit über 1,3 Millionen Aufrufen auf X für Aufsehen. Warum die bissige Parodie trotzdem einen wunden Punkt trifft.]]></description>
-    </item>
-    <item>
-      <title>ElevenLabs startet ElevenAI für Meetings und Diktat</title>
-      <link>https://www.all-ai.de/news/news26/elevenlabs-elevenai-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/elevenlabs-elevenai-start</guid>
-      <pubDate>Thu, 10 Dec 2026 11:35:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[ElevenLabs startet mit ElevenAI eine Mac-App für botfreie Meeting-Notizen, systemweites Diktieren in über 90 Sprachen und direkten MCP-Kontext für Claude und ChatGPT.]]></description>
-    </item>
-    <item>
-      <title>Ideogram 4.6 Dev erscheint als Open Weights für mehrstufige Bearbeitung</title>
-      <link>https://www.all-ai.de/news/news26/ideogram-4-6-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/ideogram-4-6-release</guid>
-      <pubDate>Thu, 10 Dec 2026 11:15:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ideogram 4.6 Dev erscheint als offenes 4K-Bildmodell für 24-GB-Grafikkarten. Es versteht JSON-Layouts, bearbeitet Fotos in vielen Schritten und ist teils kommerziell nutzbar.]]></description>
-    </item>
-    <item>
-      <title>Google öffnet KI-Abo für sieben externe Coding-Agenten</title>
-      <link>https://www.all-ai.de/news/news26top/google-gemini-hermes-openclaw-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-gemini-hermes-openclaw-start</guid>
-      <pubDate>Thu, 10 Dec 2026 09:33:16 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google öffnet Google AI Ultra bis 9. Januar 2027 für sieben Coding-Agenten wie OpenCode und OpenClaw. Doch für die Anfragen gelten die Datenregeln kostenloser Dienste.]]></description>
-    </item>
-    <item>
-      <title>Black Forest Labs kauft mimic robotics und steigt in die Robotik ein</title>
-      <link>https://www.all-ai.de/news/news26/black-forest-mimic-robotics-kauf</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/black-forest-mimic-robotics-kauf</guid>
-      <pubDate>Thu, 10 Dec 2026 09:12:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Black Forest Labs übernimmt das Zürcher Startup mimic robotics für einen neunstelligen Betrag. Die FLUX-Macher steigen damit direkt in echte Industrierobotik ein.]]></description>
     </item>
   </channel>
 </rss>

@@ -5,17 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=Polizeimeldungen+Berlin</link>
     <description>RSS-Feed für die Quelle 'Polizeimeldungen Berlin' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:07:40 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-polizeimeldungen-berlin.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Mann bedroht Einsatzkräfte und leistet Widerstand</title>
-      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1749945.php</link>
-      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1749945.php</guid>
-      <pubDate>Thu, 10 Dec 2026 08:11:47 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
-      <description><![CDATA[📍 **Marzahn-Hellersdorf** – In der vergangenen Nacht wurden Einsatzkräfte des Polizeiabschnitts 32 nach Marzahn alarmiert. Nachdem ein 38-jähriger Mann in einer Wohnung randaliert haben soll, bedrohte er gegen 1:30 Uhr bei der anschließenden Anzeigenaufnahme Polizeikräfte und führte Schlagbewegungen in Richtung der Beamten ...]]></description>
-    </item>
+
   </channel>
 </rss>
