@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:02:26 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:02:47 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[AI News] Anthropic befragt 490.000 Menschen zu ihren KI-Erfahrungen</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-ki-erfahrungen-500-000</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-ki-erfahrungen-500-000</guid>
+      <pubDate>Fri, 11 Dec 2026 05:00:09 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Anthropic hat 490.000 Menschen aus 180 Ländern zu KI befragt. 76% berichten von eigenen wirtschaftlichen Vorteilen, sehen bei anderen aber meist Verluste.</p>]]></description>
+    </item>
     <item>
       <title>[AI News] Google veröffentlicht Gemini Transcribe 1 und Live 1</title>
       <link>https://www.all-ai.de/news/news26top/gemini-transcribe-1-live-1-release</link>
@@ -24,7 +33,7 @@
       <pubDate>Thu, 10 Dec 2026 18:46:23 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Anthropic beendet die Warteliste für den proaktiven KI-Agenten Claude Duet in über 150 Ländern; die EU, Großbritannien und die Schweiz müssen weiter warten.</p>]]></description>
+      <description><![CDATA[<p>Anthropic beendet die Warteliste für den proaktiven KI-Agenten Claude Duet in über 150 Ländern. Die EU, Großbritannien und die Schweiz müssen weiter warten.</p>]]></description>
     </item>
     <item>
       <title>[AI News] CIA versorgt US-KI-Unternehmen mit geheimen China-Analysen</title>
@@ -33,7 +42,7 @@
       <pubDate>Thu, 10 Dec 2026 15:21:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Die CIA gründet eine neue Abteilung und versorgt US-KI-Unternehmen mit geheimen Analysen zu Chinas KI-Fortschritten; Peking reagiert mit scharfem Protest.</p>]]></description>
+      <description><![CDATA[<p>Die CIA gründet eine neue Abteilung und versorgt US-KI-Unternehmen mit geheimen Analysen zu Chinas KI-Fortschritten. Peking reagiert mit scharfem Protest.</p>]]></description>
     </item>
     <item>
       <title>[AI News] Black Forest Labs kauft mimic robotics und steigt in die Robotik ein</title>
@@ -42,124 +51,25 @@
       <pubDate>Thu, 10 Dec 2026 09:12:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Black Forest Labs übernimmt das Zürcher Startup mimic robotics für einen neunstelligen Betrag und steigt damit direkt in echte Industrierobotik ein.</p>]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Nvidia just issued a slew of new warnings about problems with its business</title>
-      <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197455</guid>
-      <pubDate>Thu, 10 Dec 2026 00:38:14 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Nvidias offizieller 10-Q-Bericht enthält zahlreiche Warnungen und Eingeständnisse zu Geschäftsproblemen, von Export-Compliance über China-Verkäufe bis hin zu Neocloud-Schwierigkeiten.</p>]]></description>
-    </item>
-    <item>
-      <title>[Witz des Tages] Mann rempelt Frau an der Hotelrezeption an.</title>
-      <link>https://www.hahaha.de/witze/menschen/frauen/469/mann-rempelt-frau-an-der-hotelrezeption-an.html</link>
-      <guid isPermaLink="false">https://www.hahaha.de/witze/menschen/frauen/469/mann-rempelt-frau-an-der-hotelrezeption-an.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fun</category>
-      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
-      <description><![CDATA[<p>Mann rempelt Frau an der Hotelrezeption an. Beide gucken etwas verstört. Mann: "Wenn Ihr Herz so weich ist wie Ihr Busen, werden Sie mir verzeihen." Frau: "Wenn Ihr Ding so hart ist wie Ihr Ellenbogen, bin ich in Zimmer 246."</p>]]></description>
+      <description><![CDATA[<p>Black Forest Labs übernimmt das Zürcher Startup mimic robotics für einen neunstelligen Betrag. Die FLUX-Macher steigen damit direkt in echte Industrierobotik ein.</p>]]></description>
     </item>
     <item>
       <title>[Hertha Alert] Fußball: Hertha empfängt Darmstadt zu letztem Heimspiel des Jahres</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-fussball-hertha-bsc-sv-darmstadt-leitl-heimspiel-nilsson-kolbe-vorbericht.html</link>
       <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13671097830308833841</guid>
       <pubDate>Thu, 10 Dec 2026 17:24:49 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC empfängt am Samstag den SV Darmstadt 98 im Olympiastadion; nach Pokal-Aus in München und 3:3 in Hannover wollen die Berliner wieder in die Siegerspur.</p>]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Hertha-Sorgen: Nilsson fällt aus! Chance für ein Sturm-Talent</title>
-      <link>https://www.bild.de/sport/fussball/hertha-sorgen-nilsson-faellt-aus-chance-fuer-ein-sturm-talent-6b1aa54c72a0119dd88e6d18</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11825820161696323922</guid>
-      <pubDate>Thu, 10 Dec 2026 15:31:28 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Gustav Nilsson fällt gegen Darmstadt 98 aus; Hertha-Trainer Stefan Leitl nominiert Nachwuchsstürmer Niklas Hildebrandt und hofft auf zwei weitere Rückkehrer.</p>]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Darmstadt: Endet ausgerechnet bei der Hertha der Auswärts-Fluch?</title>
-      <link>https://www.bild.de/sport/fussball/darmstadt-endet-ausgerechnet-bei-der-hertha-der-auswaerts-fluch-6b1aaf83cb5b5040a94f4313</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5859256309897047790</guid>
-      <pubDate>Thu, 10 Dec 2026 17:36:59 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Die Lilien warten seit über einem Jahr auf einen Auswärtssieg; nun reisen sie zum ungeschlagenen Tabellenführer Hertha BSC.</p>]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] DFB und Regionalligen einigen sich auf Kompassmodell – Abstimmung am 18. Dezember</title>
-      <link>https://www.transfermarkt.de/dfb-und-regionalligen-einigen-sich-auf-kompassmodell-abstimmung-am-18-dezember/view/news/492160</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/dfb-und-regionalligen-einigen-sich-auf-kompassmodell-abstimmung-am-18-dezember/view/news/492160</guid>
-      <pubDate>Thu, 10 Dec 2026 17:22:23 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Im Dauerstreit über eine Reform der Regionalliga und eine Aufstiegsregelung ist nach DFB-Angaben ein Durchbruch gelungen; die Abstimmung erfolgt am 18. Dezember.</p>]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Marktwerte Bundesliga: Olise schreibt Geschichte – BVB auf Level von 2021</title>
-      <link>https://www.transfermarkt.de/marktwerte-bundesliga-bayerns-olise-schreibt-geschichte-bvb-wieder-auf-niveau-von-2021/view/news/491884</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/marktwerte-bundesliga-bayerns-olise-schreibt-geschichte-bvb-wieder-auf-niveau-von-2021/view/news/491884</guid>
-      <pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Michael Olise knackt als erster Bundesliga-Profi die 200-Millionen-Marktwert-Marke; Borussia Dortmund erreicht wieder das Marktwert-Niveau von 2021.</p>]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] Heroes of Might and Magic III Remake für PC und mehr</title>
-      <link>https://www.ubisoft.com/de-de/games/heroes-of-might-and-magic-iii-remake</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9773723422413449451</guid>
-      <pubDate>Thu, 10 Dec 2026 08:58:03 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Ubisoft veröffentlicht das rundenbasierte Strategiespiel originalgetreu nachgebaut in Full 3D und 4K inklusive der zwei Erweiterungen.</p>]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Salt and Sacrilege - Announced</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60734</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60734</guid>
-      <pubDate>Thu, 10 Dec 2026 09:51:24 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das Action-RPG Salt and Sacrilege wurde angekündigt; ein parry-lastiges 2D-Soulslike, das visuell an die ursprünglichen Titel des Studios anknüpft.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Aktuelles - News - Ravenswatch ist jetzt für Nintendo Switch 2 verfügbar</title>
-      <link>https://www.splashgames.de/php/aktuelles/news/66609/ravenswatch_ist_jetzt_fuer_nintendo_switch_2_verfuegbar</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2831706936200648062</guid>
-      <pubDate>Thu, 10 Dec 2026 10:31:16 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Der Deckbau-Dungeon-Crawler Ravenswatch ist ab sofort für die Nintendo Switch 2 spielbar.</p>]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Demeo - Campaign Editor Beta</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60728</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60728</guid>
-      <pubDate>Thu, 10 Dec 2026 05:57:09 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Steam-Spieler können nun benutzerdefinierte Kampagnen und Level erstellen, um sie mit Freunden zu spielen.</p>]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Echoes of Aincrad - Genesis Maidens DLC launches on December 18</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60729</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60729</guid>
-      <pubDate>Thu, 10 Dec 2026 06:13:18 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Der Genesis Maidens DLC für Echoes of Aincrad erscheint am 18. Dezember mit neuem Content rund um Charakter Mito.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Endlich angekommen: Sessa ist das Symbol des Hertha-Aufschwungs</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-fussball-hertha-bsc-kevin-sessa-leitl-fitness-taktik-leistungstraeger.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-fussball-hertha-bsc-kevin-sessa-leitl-fitness-taktik-leistungstraeger.html</guid>
-      <pubDate>Thu, 10 Dec 2026 05:33:00 +0000</pubDate>
       <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Kevin Sessa ist in seinem dritten Jahr bei Hertha BSC endlich angekommen und beweist, wie wichtig fitter Geist und Körper für die Entfaltung des Talents sind.</p>]]></description>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Nach dem Pokal-Aus in München und dem bitteren 3:3 in Hannover will Hertha BSC zurück in die Siegerspur. Im letzten Heimspiel des Jahres empfangen die Berliner den wankelmütigen SV Darmstadt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Polizeimeldungen Berlin] Mann bedroht Einsatzkräfte und leistet Widerstand</title>
+      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1749945.php</link>
+      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1749945.php</guid>
+      <pubDate>Thu, 10 Dec 2026 08:11:47 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
+      <description><![CDATA[<p>In Marzahn-Hellersdorf bedrohte ein 38-jähriger Mann bei der Anzeigenaufnahme Polizeikräfte und führte Schlagbewegungen in Richtung der Beamten aus.</p>]]></description>
     </item>
     <item>
       <title>[RBB Sport] Sicherheitslage beim Ost-Derby: Das erwartet Energie-Fans in Dresden</title>
@@ -168,16 +78,7 @@
       <pubDate>Thu, 10 Dec 2026 20:25:01 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Das Ost-Derby Dynamo Dresden gegen Energie Cottbus ist als Hochrisikospiel eingestuft; mitreisende Energie-Fans müssen mit umfangreichen Sicherheitsverschärfungen rechnen.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Cottbus in Dresden: Stille im Stadion, Abstiegskampf aufm Rasen</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-dynamo-dresden-stimmung-derby-boykott-fans-wollitz.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-energie-cottbus-dynamo-dresden-stimmung-derby-boykott-fans-wollitz.html</guid>
-      <pubDate>Thu, 10 Dec 2026 18:36:20 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Das ausverkaufte Ost-Derby wird von einem Fanboykott überschattet; fast 3.000 Cottbus-Fans reisen an, doch die Stimmung wird bewusst still bleiben.</p>]]></description>
+      <description><![CDATA[<p>Am Samstagabend ist der FC Energie Cottbus bei Dynamo Dresden zu Gast. Das Ost-Derby ist als Hochrisikospiel eingestuft, damit gehen allerlei Sicherheitsverschärfungen einher.</p>]]></description>
     </item>
     <item>
       <title>[RBB Sport] Offiziell: Kompassmodell für Regionalliga soll kommen</title>
@@ -186,7 +87,115 @@
       <pubDate>Thu, 10 Dec 2026 17:35:28 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Der DFB und die Regionalligen haben sich auf das Kompassmodell geeinigt; die Abstimmung über die Reform findet am 18. Dezember statt.</p>]]></description>
+      <description><![CDATA[<p>Der DFB und die Regionalligen haben sich auf das Kompassmodell geeinigt, die Abstimmung soll am 18. Dezember erfolgen.</p>]]></description>
+    </item>
+    <item>
+      <title>[RBB Sport] Ausgleich fünf Sekunden vor Ende: Füchse verpassen Sieg in Polen</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-champions-league-fuechse-berlin-wisla-plock-spielbericht.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-champions-league-fuechse-berlin-wisla-plock-spielbericht.html</guid>
+      <pubDate>Thu, 10 Dec 2026 21:02:03 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Die Füchse Berlin kassierten in der Champions League fünf Sekunden vor Schluss den Ausgleich zum 30:30 gegen Wisla Plock.</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Hertha BSC: Ex-Berliner Richter – „Als Team hat es nie so richtig Klick gemacht“</title>
+      <link>https://www.morgenpost.de/sport/hertha/article413909775/ex-herthaner-richter-als-team-hat-es-nie-so-richtig-klick-gemacht.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7249689666040047366</guid>
+      <pubDate>Thu, 10 Dec 2026 17:10:14 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Marco Richter kehrt mit Darmstadt am Samstag zu Hertha BSC zurück. Ein Verein, der nicht mehr viel mit dem gemein hat, den Richter verlassen hat.</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Bitter! Stürmer Gustaf Nilsson fällt wieder bei Hertha aus</title>
+      <link>https://www.berliner-kurier.de/article/bitter-stuermer-gustaf-nilsson-faellt-wieder-bei-hertha-aus-10688961</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10726876389839504124</guid>
+      <pubDate>Fri, 11 Dec 2026 04:10:05 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha-Stürmer Gustaf Nilsson versuchte alles, doch die Schmerzen im rechten Knöchel sind zu groß. Der Schwede fällt gegen den SV Darmstadt 98 aus.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] DFB und Regionalligen einigen sich auf Kompassmodell – Abstimmung am 18. Dezember</title>
+      <link>https://www.transfermarkt.de/dfb-und-regionalligen-einigen-sich-auf-kompassmodell-abstimmung-am-18-dezember/view/news/492160</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/dfb-und-regionalligen-einigen-sich-auf-kompassmodell-abstimmung-am-18-dezember/view/news/492160</guid>
+      <pubDate>Thu, 10 Dec 2026 17:22:23 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Im Dauerstreit über eine Reform der Regionalliga und eine Aufstiegsregelung ist nach Angaben des Deutschen Fußball-Bunds ein Durchbruch gelungen.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Marktwerte Bundesliga: Olise schreibt Geschichte – BVB auf Level von 2021</title>
+      <link>https://www.transfermarkt.de/marktwerte-bundesliga-bayerns-olise-schreibt-geschichte-bvb-wieder-auf-niveau-von-2021/view/news/491884</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/marktwerte-bundesliga-bayerns-olise-schreibt-geschichte-bvb-wieder-auf-niveau-von-2021/view/news/491884</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Michael Olise knackt als erster Bundesliga-Profi die 200-Millionen-Marke, während der größte Gewinner von RB Leipzig kommt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] FC Bayern: DFB-Sportgericht weist Einspruch von Joshua Kimmich zurück</title>
+      <link>https://www.transfermarkt.de/sportgericht-weist-einspruch-von-bayerns-kimmich-zuruck-auch-gegen-bremen-gesperrt/view/news/492141</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/sportgericht-weist-einspruch-von-bayerns-kimmich-zuruck-auch-gegen-bremen-gesperrt/view/news/492141</guid>
+      <pubDate>Thu, 10 Dec 2026 14:33:22 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Joshua Kimmich wird dem FC Bayern auch im letzten Bundesliga-Spiel vor der Winterpause gegen Werder Bremen fehlen. Das Sportgericht wies den Einspruch zurück.</p>]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Boomer shooter turned dungeon crawler Dungeons of DUSK sets its bloody sights on an early access release window</title>
+      <link>https://www.rockpapershotgun.com/boomer-shooter-turned-dungeon-crawler-dungeons-of-dusk-sets-its-bloody-sights-on-an-early-access-release-window</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4904326815944764398</guid>
+      <pubDate>Fri, 11 Dec 2026 02:38:59 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Dungeons of DUSK, ein Boomer-Shooter der zum Dungeon Crawler wurde, peilt einen Early-Access-Release im Februar 2027 an.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Salt and Sacrilege - Announced</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60734</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60734</guid>
+      <pubDate>Thu, 10 Dec 2026 09:51:24 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das Action-RPG Salt and Sacrilege wurde angekündigt: ein parry-lastiges 2D-Soulslike, das visuell an die ursprünglichen Titel des Studios anknüpft.</p>]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Heroes of Might and Magic III Remake für PC und mehr</title>
+      <link>https://www.ubisoft.com/de-de/games/heroes-of-might-and-magic-iii-remake</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9773723422413449451</guid>
+      <pubDate>Thu, 10 Dec 2026 08:58:03 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>Ubisoft veröffentlicht das rundenbasierte Strategiespiel mit zwei Erweiterungen originalgetreu nachgebaut in Full 3D und 4K.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] The Bell Tolls - Playtest</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60731</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60731</guid>
+      <pubDate>Thu, 10 Dec 2026 06:23:03 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Ein Playtest für The Bell Tolls ist bis zum 4. Januar für alle offen. Ein rundenbasiertes Party-Roguelike-RPG mit 5e-Tischrollenspiel-Regeln.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Genshin Impact - Character Teasers</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60730</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60730</guid>
+      <pubDate>Thu, 10 Dec 2026 06:17:37 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Genshin Impact Version 7.3 erscheint am 16. Dezember 2026 mit Character Teasern für Anastasya und Danica.</p>]]></description>
+    </item>
+    <item>
+      <title>[Witz des Tages] Ein Trabbi bleibt auf der Autobahn stehen.</title>
+      <link>https://www.hahaha.de/witze/auto/trabbi/13179/ein-trabbi-bleibt-auf-der-autobahn-stehen.html</link>
+      <guid isPermaLink="false">https://www.hahaha.de/witze/auto/trabbi/13179/ein-trabbi-bleibt-auf-der-autobahn-stehen.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Fun</category>
+      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
+      <description><![CDATA[<p>Ein Trabbi bleibt auf der Autobahn stehen. Ein freudlicher Porschefahrer hält an und schleppt ihn ab. Als ein Ferrari an den beiden vorbeizieht, denkt sich der Porschefahrer: "Den hol' ich ein!" Der Trabbifahrer bekommt bei 200 km/h Angst, blinkt und hupt heftig. Bei der nächsten Tankstelle sieht der Tankwart das und sagt zu seinem Kunden: "Haben Sie das gesehen? Vorne ein Ferrari mit 240, dahinter ein Porsche mit 240, dann ein Trabbi, der hupt und blinkt und die lassen ihn nicht vorbei!"</p>]]></description>
     </item>
   </channel>
 </rss>

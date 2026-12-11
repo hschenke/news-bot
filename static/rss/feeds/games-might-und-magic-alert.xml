@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=Might+%26+Magic+Alert</link>
     <description>RSS-Feed für die Quelle 'Might &amp; Magic Alert' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-might-und-magic-alert.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -70,24 +70,6 @@
       <category>Games</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
       <description><![CDATA[... can be clearly and uniquely identified within the relevant competition. If a listed team name has no reasonable connection to any participating ...]]></description>
-    </item>
-    <item>
-      <title>Heroes of Might &amp; Magic V: Tribes of the East - Steam Community</title>
-      <link>https://steamcommunity.com/app/15370/negativereviews/?l=dutch&amp;browsefilter=mostrecent&amp;filterLanguage=german</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8573656485799122075</guid>
-      <pubDate>Thu, 10 Dec 2026 05:26:55 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[While the Game itself is massive fun and I played it very often, when I had the CD, it is unplayable via Steam. Game crashes in the first 3 Missions ...]]></description>
-    </item>
-    <item>
-      <title>PoE 2 1.0 ExileCon-Inhaltsübersicht - PoE 2 Guide - Mobalytics</title>
-      <link>https://mobalytics.gg/de/poe-2/guides/1-0-livestream-exilecon-content-summary</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16845413240121687289</guid>
-      <pubDate>Thu, 10 Dec 2026 01:37:40 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[... Might and Magic. Der Unterschied besteht darin, dass die Kämpfe in „Eroberer von Wraeclast“ in Echtzeit ausgetragen werden. Endgame in „Eroberer ...]]></description>
     </item>
   </channel>
 </rss>

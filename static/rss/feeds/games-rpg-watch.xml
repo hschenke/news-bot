@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -61,15 +61,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[The Echoes of Aincrad - Genesis Maidens DLC launches on December 18: Echoes of Aincrad DLC1 - Genesis Maidens feat. Mito | Reveal Trailer | Sword Art Online]]></description>
-    </item>
-    <item>
-      <title>Demeo - Campaign Editor Beta</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60728</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60728</guid>
-      <pubDate>Thu, 10 Dec 2026 05:57:09 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Steam players can now create custom campaigns and levels to play with friends: Demeo x Dungeons & Dragons: Battlemarked - Campaign Editor Beta]]></description>
     </item>
   </channel>
 </rss>

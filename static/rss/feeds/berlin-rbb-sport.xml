@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=RBB+Sport</link>
     <description>RSS-Feed für die Quelle 'RBB Sport' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-rbb-sport.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ausgleich fünf Sekunden vor Ende: Füchse verpassen Sieg in Polen</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-champions-league-fuechse-berlin-wisla-plock-spielbericht.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-champions-league-fuechse-berlin-wisla-plock-spielbericht.html</guid>
+      <pubDate>Thu, 10 Dec 2026 21:02:03 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[]]></description>
+    </item>
     <item>
       <title>Sicherheitslage beim Ost-Derby: Das erwartet Energie-Fans in Dresden</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/brandenburg-cottbus-fussball-energie-dynamo-dresden-sicherheit-fans-polizei-ultras.html</link>
@@ -16,15 +25,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
       <description><![CDATA[Am Samstagabend ist der FC Energie Cottbus bei Dynamo Dresden zu Gast. Das Ost-Derby ist als Hochrisikospiel eingestuft, damit gehen allerlei Sicherheitsverschärfungen einher. Hier eine Übersicht dazu, was mitreisende Energie-Fans wissen müssen.]]></description>
-    </item>
-    <item>
-      <title>Ausgleich fünf Sekunden vor Ende: Füchse verpassen Sieg in Polen</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-champions-league-fuechse-berlin-wisla-plock-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-champions-league-fuechse-berlin-wisla-plock-spielbericht.html</guid>
-      <pubDate>Thu, 10 Dec 2026 19:57:52 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
     </item>
     <item>
       <title>Cottbus in Dresden: Stille im Stadion, Abstiegskampf aufm Rasen</title>
@@ -79,33 +79,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
       <description><![CDATA[Im Bahnradsport werden in dieser Woche die neuen deutschen Meister im Mehrkampf gesucht. Nach zahlreichen Erfolgen bei den Junioren will es eine Cottbuser Sportschülerin beim Frankfurter Kreisel nun mit den Frauen aufnehmen.]]></description>
-    </item>
-    <item>
-      <title>Endlich angekommen: Sessa ist das Symbol des Hertha-Aufschwungs</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-fussball-hertha-bsc-kevin-sessa-leitl-fitness-taktik-leistungstraeger.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-fussball-hertha-bsc-kevin-sessa-leitl-fitness-taktik-leistungstraeger.html</guid>
-      <pubDate>Thu, 10 Dec 2026 05:33:00 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[In seinem dritten Jahr bei Hertha BSC ist Kevin Sessa endlich angekommen. Der Mittelfeld-Motor der Berliner ist der Beweis dafür, welch große Rolle ein fitter Geist und Körper spielen, um das eigene Talent auch endlich auf den Platz zu bekommen.]]></description>
-    </item>
-    <item>
-      <title>Overtime: Eisbären zittern sich zum ersten Sieg nach zwei Niederlagen</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-eishockey-eisbaeren-iserlohn-del-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-eishockey-eisbaeren-iserlohn-del-spielbericht.html</guid>
-      <pubDate>Wed, 09 Dec 2026 21:36:00 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Gegen Ljubljana: Volleys gewinnen ihren CL-Auftakt</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-volleyball-br-volleys-Ljubljana-champions-league-spielbericht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-sport-volleyball-br-volleys-Ljubljana-champions-league-spielbericht.html</guid>
-      <pubDate>Wed, 09 Dec 2026 21:33:13 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
     </item>
   </channel>
 </rss>

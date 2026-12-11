@@ -5,17 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?category=Fun</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Fun' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/fun.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Mann rempelt Frau an der Hotelrezeption an.</title>
-      <link>https://www.hahaha.de/witze/menschen/frauen/469/mann-rempelt-frau-an-der-hotelrezeption-an.html</link>
-      <guid isPermaLink="false">https://www.hahaha.de/witze/menschen/frauen/469/mann-rempelt-frau-an-der-hotelrezeption-an.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <title>Ein Trabbi bleibt auf der Autobahn stehen.</title>
+      <link>https://www.hahaha.de/witze/auto/trabbi/13179/ein-trabbi-bleibt-auf-der-autobahn-stehen.html</link>
+      <guid isPermaLink="false">https://www.hahaha.de/witze/auto/trabbi/13179/ein-trabbi-bleibt-auf-der-autobahn-stehen.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
-      <description><![CDATA[Mann rempelt Frau an der Hotelrezeption an. Beide gucken etwas verstört. Mann: "Wenn Ihr Herz so weich ist wie Ihr Busen, werden Sie mir verzeihen." Frau: "Wenn Ihr Ding so hart ist wie Ihr Ellenbogen, bin ich in Zimmer 246."]]></description>
+      <description><![CDATA[Ein Trabbi bleibt auf der Autobahn stehen. Ein freudlicher Porschefahrer hält an und schleppt ihn ab. Als ein Ferrari an den beiden vorbeizieht, denkt sich der Porschefahrer: "Den hol' ich ein!" Der Trabbifahrer bekommt bei 200 km/h Angst, blinkt und hupt heftig. Bei der nächsten Tankstelle sieht der Tankwart das und sagt zu seinem Kunden: "Haben Sie das gesehen? Vorne ein Ferrari mit 240, dahinter ein Porsche mit 240, dann ein Trabbi, der hupt und blinkt und die lassen ihn nicht vorbei!"]]></description>
     </item>
   </channel>
 </rss>

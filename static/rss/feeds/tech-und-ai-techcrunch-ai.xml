@@ -5,9 +5,36 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:01:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nvidia’s stock gives back its Huang bump entirely</title>
+      <link>https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197894</guid>
+      <pubDate>Fri, 11 Dec 2026 00:55:42 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.]]></description>
+    </item>
+    <item>
+      <title>Here is Jensen Huang’s plan to stop Nvidia chip diversion</title>
+      <link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197785</guid>
+      <pubDate>Thu, 10 Dec 2026 21:20:03 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The embattled Nvidia CEO testified in Congress for the third time this month.]]></description>
+    </item>
+    <item>
+      <title>Google engineer resigns over ‘reckless pace of AI development’</title>
+      <link>https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197808</guid>
+      <pubDate>Thu, 10 Dec 2026 21:14:59 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."]]></description>
+    </item>
     <item>
       <title>Gemini in Chrome can now automatically apply saved AI skills</title>
       <link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</link>
@@ -61,60 +88,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.]]></description>
-    </item>
-    <item>
-      <title>Nothing plans to be more than a challenger in AI wearables, says Carl Pei</title>
-      <link>https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3196905</guid>
-      <pubDate>Thu, 10 Dec 2026 02:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.]]></description>
-    </item>
-    <item>
-      <title>Nvidia just issued a slew of new warnings about problems with its business</title>
-      <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197455</guid>
-      <pubDate>Thu, 10 Dec 2026 00:38:14 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.]]></description>
-    </item>
-    <item>
-      <title>Former product chief at X launches trust infrastructure startup called Foil</title>
-      <link>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197273</guid>
-      <pubDate>Wed, 09 Dec 2026 22:26:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.]]></description>
-    </item>
-    <item>
-      <title>AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</title>
-      <link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197412</guid>
-      <pubDate>Wed, 09 Dec 2026 22:19:32 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.]]></description>
-    </item>
-    <item>
-      <title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
-      <link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197414</guid>
-      <pubDate>Wed, 09 Dec 2026 21:48:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.]]></description>
-    </item>
-    <item>
-      <title>World Mechanics launches with $30 million to peer inside the AI that powers robots</title>
-      <link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197200</guid>
-      <pubDate>Wed, 09 Dec 2026 21:17:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.]]></description>
     </item>
   </channel>
 </rss>
