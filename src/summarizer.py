@@ -24,6 +24,7 @@ try:
         BrainProviderError,
         BrainTier,
         default_app_policy,
+        normalize_brain_tier,
     )
 except ImportError:  # pragma: no cover - minimal CI environments without bot-dashboard
     ai_brain = None  # type: ignore[assignment]
@@ -41,6 +42,9 @@ except ImportError:  # pragma: no cover - minimal CI environments without bot-da
 
     def default_app_policy(app_name: str = "") -> Any:  # type: ignore[misc]
         return None
+
+    def normalize_brain_tier(value: Any, *, default: Any = None) -> Any:  # type: ignore[misc]
+        return value if value is not None else default
 
 logger = logging.getLogger(__name__)
 
@@ -79,10 +83,14 @@ class BriefingResult:
     @property
     def display_label(self) -> str:
         """Formatiert eine kompakte Modell-/Tier-Anzeige für Logs, Datenbank und UI."""
-        tier_label = self.tier_used.capitalize() if self.tier_used else "Auto"
+        tier_norm = self.tier_used.strip().lower()
+        tier_label = tier_norm.capitalize() if tier_norm else "Auto"
         model_label = self.model_used or "AI-Brain"
-        base = f"{model_label} · AI-Brain ({tier_label})"
         badge = self.budget_badge
+        budget_norm = self.budget_mode.strip().lower()
+        if badge and tier_norm == budget_norm:
+            return f"{model_label} · AI-Brain ({badge})"
+        base = f"{model_label} · AI-Brain ({tier_label})"
         return f"{base} · {badge}" if badge else base
 
 
@@ -125,14 +133,8 @@ def save_ai_brain_policy(
     if ai_brain is None or not ai_brain.is_configured():
         raise BrainAuthError("AI-Brain ist nicht konfiguriert (AI_BRAIN_KEY fehlt).")
 
-    resolved_llm = (
-        llm_tier if isinstance(llm_tier, BrainTier) else BrainTier(str(llm_tier).strip().lower())
-    )
-    resolved_search = (
-        search_tier
-        if isinstance(search_tier, BrainTier)
-        else BrainTier(str(search_tier).strip().lower())
-    )
+    resolved_llm = normalize_brain_tier(llm_tier)
+    resolved_search = normalize_brain_tier(search_tier)
     policy = AppBrainPolicy(
         llm_tier=resolved_llm,
         search_tier=resolved_search,

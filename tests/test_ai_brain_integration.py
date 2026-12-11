@@ -46,7 +46,7 @@ def _make_mock_brain(
     *,
     text: str = "## 🤖 Tech & AI\n- **[Neues Open-Source-LLM veröffentlicht](https://example.com/llm-release)**: Hohe Benchmarks bei geringem Speicherbedarf.",
     model_used: str = "gemini-2.5-flash",
-    tier: BrainTier = BrainTier.STANDARD,
+    tier: BrainTier = BrainTier.FREE,
     budget_mode: str = "free",
     policy: AppBrainPolicy | None = None,
 ) -> MagicMock:
@@ -61,8 +61,8 @@ def _make_mock_brain(
         budget_mode=budget_mode,
     )
     brain.get_app_policy.return_value = policy or AppBrainPolicy(
-        llm_tier=BrainTier.STANDARD,
-        search_tier=BrainTier.FAST,
+        llm_tier=BrainTier.FREE,
+        search_tier=BrainTier.FREE,
         maps_mode="off",
     )
     brain.set_app_policy.side_effect = lambda p: p
@@ -73,7 +73,7 @@ class TestAiBrainSummarizerIntegration(unittest.TestCase):
     """Prüft `summarize_news_with_gemini` im reinen `ai_brain`-Betrieb ohne Fallback."""
 
     def test_summarize_uses_ai_brain_tier_auto_and_returns_model_metadata(self) -> None:
-        mock_brain = _make_mock_brain(model_used="gemini-2.5-flash", tier=BrainTier.STANDARD)
+        mock_brain = _make_mock_brain(model_used="gemini-2.5-flash", tier=BrainTier.FREE)
 
         with (
             patch("src.summarizer.ai_brain.is_configured", return_value=True),
@@ -99,16 +99,16 @@ class TestAiBrainSummarizerIntegration(unittest.TestCase):
         assert meta is not None
         self.assertEqual(meta.backend, "ai_brain")
         self.assertEqual(meta.model_used, "gemini-2.5-flash")
-        self.assertEqual(meta.tier_used, "standard")
+        self.assertEqual(meta.tier_used, "free")
         self.assertEqual(meta.budget_mode, "free")
         self.assertEqual(meta.budget_badge, "🆓 Free")
-        self.assertEqual(meta.display_label, "gemini-2.5-flash · AI-Brain (Standard) · 🆓 Free")
-        self.assertTrue(any("gemini-2.5-flash" in msg and "standard" in msg for msg in log_cm.output))
+        self.assertEqual(meta.display_label, "gemini-2.5-flash · AI-Brain (🆓 Free)")
+        self.assertTrue(any("gemini-2.5-flash" in msg and "free" in msg for msg in log_cm.output))
 
     def test_summarize_return_result_true_returns_briefing_result_dataclass(self) -> None:
         mock_brain = _make_mock_brain(
             model_used="gemini-3.8-flash + gemini-4-hydrogen",
-            tier=BrainTier.DEEP,
+            tier=BrainTier.PAID,
             budget_mode="hybrid",
         )
 
@@ -121,14 +121,32 @@ class TestAiBrainSummarizerIntegration(unittest.TestCase):
         self.assertIsInstance(res, BriefingResult)
         self.assertEqual(res.backend, "ai_brain")
         self.assertEqual(res.model_used, "gemini-3.8-flash + gemini-4-hydrogen")
-        self.assertEqual(res.tier_used, "deep")
+        self.assertEqual(res.tier_used, "paid")
         self.assertEqual(res.budget_mode, "hybrid")
         self.assertEqual(res.budget_badge, "⚡ Hybrid")
         self.assertEqual(
             res.display_label,
-            "gemini-3.8-flash + gemini-4-hydrogen · AI-Brain (Deep) · ⚡ Hybrid",
+            "gemini-3.8-flash + gemini-4-hydrogen · AI-Brain (Paid) · ⚡ Hybrid",
         )
         self.assertIn("Neues Open-Source-LLM veröffentlicht", res.markdown)
+
+    def test_briefing_result_display_label_formats_free_and_paid_compactly(self) -> None:
+        self.assertEqual(
+            BriefingResult(markdown="x", model_used="gemini-2.5-flash", tier_used="free", budget_mode="free").display_label,
+            "gemini-2.5-flash · AI-Brain (🆓 Free)",
+        )
+        self.assertEqual(
+            BriefingResult(markdown="x", model_used="gemini-2.5-pro", tier_used="paid", budget_mode="paid").display_label,
+            "gemini-2.5-pro · AI-Brain (💳 Paid)",
+        )
+        self.assertEqual(
+            BriefingResult(markdown="x", model_used="gemini-2.5-flash", tier_used="paid", budget_mode="free").display_label,
+            "gemini-2.5-flash · AI-Brain (Paid) · 🆓 Free",
+        )
+        self.assertEqual(
+            BriefingResult(markdown="x", model_used="gemini-2.5-flash", tier_used="free", budget_mode="").display_label,
+            "gemini-2.5-flash · AI-Brain (Free)",
+        )
 
     def test_raises_brain_auth_error_when_not_configured(self) -> None:
         with (
@@ -175,14 +193,14 @@ class TestAiBrainPolicyPersistence(unittest.TestCase):
 
         mock_connect.assert_not_called()
         self.assertIsNone(err)
-        self.assertEqual(policy.llm_tier, BrainTier.STANDARD)
-        self.assertEqual(policy.search_tier, BrainTier.FAST)
+        self.assertEqual(policy.llm_tier, BrainTier.FREE)
+        self.assertEqual(policy.search_tier, BrainTier.FREE)
         self.assertEqual(policy.maps_mode, "off")
 
     def test_load_policy_reads_from_brain_when_online(self) -> None:
         stored = AppBrainPolicy(
-            llm_tier=BrainTier.DEEP,
-            search_tier=BrainTier.STANDARD,
+            llm_tier=BrainTier.PAID,
+            search_tier=BrainTier.FREE,
             maps_mode="off",
         )
         mock_brain = _make_mock_brain(policy=stored)
@@ -206,15 +224,17 @@ class TestAiBrainPolicyPersistence(unittest.TestCase):
             policy, err = load_ai_brain_policy()
 
         self.assertEqual(err, "Auth fehlgeschlagen")
-        self.assertEqual(policy.llm_tier, BrainTier.STANDARD)
-        self.assertEqual(policy.search_tier, BrainTier.FAST)
+        self.assertEqual(policy.llm_tier, BrainTier.FREE)
+        self.assertEqual(policy.search_tier, BrainTier.FREE)
         self.assertEqual(policy.maps_mode, "off")
 
-    def test_save_policy_persists_all_tiers_and_maps_mode_off(self) -> None:
-        for llm_t, search_t in (
-            (BrainTier.FAST, BrainTier.FAST),
-            (BrainTier.STANDARD, BrainTier.DEEP),
-            ("deep", "standard"),
+    def test_save_policy_persists_all_tiers_and_normalizes_legacy_strings(self) -> None:
+        for llm_t, search_t, expected_llm, expected_search in (
+            (BrainTier.FREE, BrainTier.FREE, BrainTier.FREE, BrainTier.FREE),
+            (BrainTier.PAID, BrainTier.FREE, BrainTier.PAID, BrainTier.FREE),
+            ("paid", "free", BrainTier.PAID, BrainTier.FREE),
+            ("standard", "fast", BrainTier.PAID, BrainTier.FREE),
+            ("deep", "standard", BrainTier.PAID, BrainTier.PAID),
         ):
             mock_brain = _make_mock_brain()
             with (
@@ -224,8 +244,8 @@ class TestAiBrainPolicyPersistence(unittest.TestCase):
                 saved = save_ai_brain_policy(llm_tier=llm_t, search_tier=search_t)
 
             expected = AppBrainPolicy(
-                llm_tier=BrainTier(str(llm_t)),
-                search_tier=BrainTier(str(search_t)),
+                llm_tier=expected_llm,
+                search_tier=expected_search,
                 maps_mode="off",
             )
             mock_brain.set_app_policy.assert_called_once_with(expected)
@@ -236,7 +256,7 @@ class TestAiBrainPolicyPersistence(unittest.TestCase):
             patch("src.summarizer.ai_brain.is_configured", return_value=True),
             self.assertRaises(ValueError),
         ):
-            save_ai_brain_policy(llm_tier="ultra", search_tier="fast")
+            save_ai_brain_policy(llm_tier="ultra", search_tier="free")
 
 
 class TestKiTabAiBrainOptionsUi(unittest.TestCase):
@@ -273,8 +293,8 @@ class TestKiTabAiBrainOptionsUi(unittest.TestCase):
 
     def test_ki_tab_online_admin_can_load_and_save_policy(self) -> None:
         initial_policy = AppBrainPolicy(
-            llm_tier=BrainTier.STANDARD,
-            search_tier=BrainTier.FAST,
+            llm_tier=BrainTier.FREE,
+            search_tier=BrainTier.FREE,
             maps_mode="off",
         )
         mock_brain = _make_mock_brain(policy=initial_policy)
@@ -303,11 +323,11 @@ class TestKiTabAiBrainOptionsUi(unittest.TestCase):
                 len([c for c in at.checkbox if c.key == "chk_ai_brain_allow_paid"]),
                 0,
             )
-            self.assertEqual(llm_sel.value, BrainTier.STANDARD)
-            self.assertEqual(search_sel.value, BrainTier.FAST)
+            self.assertEqual(llm_sel.value, BrainTier.FREE)
+            self.assertEqual(search_sel.value, BrainTier.FREE)
 
-            llm_sel.set_value(BrainTier.DEEP)
-            search_sel.set_value(BrainTier.STANDARD)
+            llm_sel.set_value(BrainTier.PAID)
+            search_sel.set_value(BrainTier.FREE)
 
             save_btn = next(b for b in at.button if b.key == "btn_save_ai_brain_policy")
             save_btn.click().run()
@@ -315,13 +335,13 @@ class TestKiTabAiBrainOptionsUi(unittest.TestCase):
         self.assertFalse(at.exception, f"Unexpected UI exception on save: {at.exception}")
         mock_brain.set_app_policy.assert_called_once_with(
             AppBrainPolicy(
-                llm_tier=BrainTier.DEEP,
-                search_tier=BrainTier.STANDARD,
+                llm_tier=BrainTier.PAID,
+                search_tier=BrainTier.FREE,
                 maps_mode="off",
             )
         )
-        self.assertIn("Deep", str(at.session_state["ki_notice"]))
-        self.assertIn("Standard", str(at.session_state["ki_notice"]))
+        self.assertIn("Paid", str(at.session_state["ki_notice"]))
+        self.assertIn("Free", str(at.session_state["ki_notice"]))
 
     def test_ki_tab_non_admin_cannot_edit_save_or_generate(self) -> None:
         mock_brain = _make_mock_brain()

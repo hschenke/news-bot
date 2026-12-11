@@ -32,14 +32,12 @@ from src.ui.styles import render_dismissible_notice, set_dismissible_notice
 logger = logging.getLogger(__name__)
 
 _TIER_OPTIONS: tuple[BrainTier, ...] = (
-    BrainTier.FAST,
-    BrainTier.STANDARD,
-    BrainTier.DEEP,
+    BrainTier.FREE,
+    BrainTier.PAID,
 )
 _TIER_LABELS: dict[BrainTier, str] = {
-    BrainTier.FAST: "Fast",
-    BrainTier.STANDARD: "Standard",
-    BrainTier.DEEP: "Deep",
+    BrainTier.FREE: "Free",
+    BrainTier.PAID: "Paid",
 }
 _POLICY_CACHE_TTL_SECONDS: float = 60.0
 
@@ -88,15 +86,17 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
                 f"AI-Brain Policy konnte nicht geladen werden ({load_err}) – zeige News-Bot Defaults."
             )
 
-        llm_idx = _TIER_OPTIONS.index(policy.llm_tier) if policy.llm_tier in _TIER_OPTIONS else 1
+        llm_idx = _TIER_OPTIONS.index(policy.llm_tier) if policy.llm_tier in _TIER_OPTIONS else 0
         search_idx = (
             _TIER_OPTIONS.index(policy.search_tier) if policy.search_tier in _TIER_OPTIONS else 0
         )
         controls_disabled = not (is_admin and online)
 
         _policy_help = (
-            "Streamlit UI & täglicher GitHub Actions Worker nutzen automatisch dieselbe Policy. "
-            "Paid-Steuerung und Budgetlimit laufen zentral über das Bot-Dashboard (Tab Verbrauch)."
+            "Free ($0): Strikt kostenlose Modelle & Tools mit automatischem Failover. "
+            "Paid (Hybrid Free+Paid): Dual-Slot-Hybrid mit Smart-Merge und Free-Fallback. "
+            "Streamlit UI & täglicher GitHub Actions Worker nutzen automatisch dieselbe Policy; "
+            "Budgetlimit läuft zentral über das Bot-Dashboard (Tab Verbrauch)."
         )
         col_llm, col_search = st.columns(2)
         with col_llm:
@@ -216,7 +216,7 @@ def render_ki_tab(
         except Exception as exc:  # noqa: BLE001 - Storage-Ausfall darf UI-Rendering nicht blockieren
             logger.debug("Failed to load latest briefing from storage: %s", exc)
 
-    # Expander 1: AI-Brain Optionen (Fast / Standard / Deep)
+    # Expander 1: AI-Brain Optionen (Free / Paid)
     ai_brain_online = _render_ai_brain_options(is_admin=is_admin)
 
     # Expander 2: Prompt Configuration (for Admin and read-only for others)
