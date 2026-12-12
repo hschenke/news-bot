@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=Dungeon+crawler</link>
     <description>RSS-Feed für die Quelle 'Dungeon crawler' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:07:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:01:20 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-dungeon-crawler.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>I Made My Game the Night Before My Son Was Born. - GameDev.net</title>
+      <link>https://gamedev.net/news/7731-i-made-my-game-the-night-before-my-son-was-born/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10334022932973154310</guid>
+      <pubDate>Sat, 12 Dec 2026 02:40:30 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[A late-night prototype turned into a real hook for an auto-battling, grid-based dungeon crawler with extraction, and Payne Robinson says the ...]]></description>
+    </item>
     <item>
       <title>Rizz Dungeon: Skeleton Key to My Heart [Trailers] - IGN</title>
       <link>https://www.ign.com/games/rizz-dungeon-skeleton-key-to-my-heart/trailers</link>
@@ -25,24 +34,6 @@
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
       <description><![CDATA[Pixel art co-op roguelite dungeon crawler Ancient Dungeon's latest update will be its most ambitious yet, adding a new floor, new monsters, ...]]></description>
-    </item>
-    <item>
-      <title>Dungeons of DUSK arriva in accesso anticipato su PC a febbraio 2027 - Multiplayer.it</title>
-      <link>https://multiplayer.it/notizie/dungeons-of-dusk-arriva-in-accesso-anticipato-su-pc-a-febbraio-2027.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17930258915350079042</guid>
-      <pubDate>Fri, 11 Dec 2026 15:38:40 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[Dungeons of DUSK, GDR a turni in stile dungeon crawler, uscirà in accesso anticipato su Steam a febbraio 2027, con una demo già disponibile.]]></description>
-    </item>
-    <item>
-      <title>PS5/XSX/PC Preview - 'Sea of Remnants' - Worthplaying</title>
-      <link>https://worthplaying.com/article/2026/12/11/previews/151640-ps5xsxpc-preview-sea-of-remnants/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17172304493328588940</guid>
-      <pubDate>Fri, 11 Dec 2026 15:12:26 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[At its core, Sea of Remnants is a roguelike dungeon crawler. You'll ... Most islands are crawling with monsters, and landing shifts gameplay ...]]></description>
     </item>
   </channel>
 </rss>
