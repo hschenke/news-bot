@@ -5,23 +5,194 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News</link>
     <description>RSS-Feed für die Quelle 'Hacker News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:01:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:52:54 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Raymond Roussel's 1914 novel anticipated the age of digital resurrection</title>
-      <link>https://blue-continuum.com/the-invention-of-immortality</link>
-      <guid isPermaLink="false">https://blue-continuum.com/the-invention-of-immortality</guid>
-      <pubDate>Sat, 12 Dec 2026 02:04:11 GMT</pubDate>
+      <title>Is your son giving his computer an allowance?</title>
+      <link>https://dennis.text-incubation.com/</link>
+      <guid isPermaLink="false">https://dennis.text-incubation.com/</guid>
+      <pubDate>Sat, 12 Dec 2026 20:15:32 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Show HN: AI Era: an open timeline of artificial intelligence since 1700</title>
-      <link>https://eraofai.org/</link>
-      <guid isPermaLink="false">https://eraofai.org/</guid>
-      <pubDate>Sat, 12 Dec 2026 01:34:36 GMT</pubDate>
+      <title>Show HN: OiaPeda, a tiny jukebox on your home WiFi</title>
+      <link>https://github.com/victorcarrico/oiapeda</link>
+      <guid isPermaLink="false">https://github.com/victorcarrico/oiapeda</guid>
+      <pubDate>Sat, 12 Dec 2026 19:07:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>The abc conjecture [pdf]</title>
+      <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
+      <guid isPermaLink="false">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</guid>
+      <pubDate>Sat, 12 Dec 2026 18:11:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Hacker News Power Tools</title>
+      <link>https://veeragoni.github.io/hackernews-powertools/</link>
+      <guid isPermaLink="false">https://veeragoni.github.io/hackernews-powertools/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:58:30 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>QEMU is wasting your time</title>
+      <link>https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time</link>
+      <guid isPermaLink="false">https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time</guid>
+      <pubDate>Sat, 12 Dec 2026 17:52:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
+      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/12/5</guid>
+      <pubDate>Sat, 12 Dec 2026 17:42:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Critical security update in Home Assistant 2026.12.2</title>
+      <link>https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</link>
+      <guid isPermaLink="false">https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:04:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>TableTop-Beamer: Atmospheric projection mapping for tabletop board games</title>
+      <link>https://github.com/McFredward/TableTop-Beamer</link>
+      <guid isPermaLink="false">https://github.com/McFredward/TableTop-Beamer</guid>
+      <pubDate>Sat, 12 Dec 2026 17:02:50 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Southern Ocean nears shell-dissolving threshold</title>
+      <link>https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold</link>
+      <guid isPermaLink="false">https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold</guid>
+      <pubDate>Sat, 12 Dec 2026 15:44:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Where we live, and where we don't</title>
+      <link>https://wherewelive.bogachev.fr/</link>
+      <guid isPermaLink="false">https://wherewelive.bogachev.fr/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:10:30 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon</title>
+      <link>https://github.com/dadanobel/ptolemy</link>
+      <guid isPermaLink="false">https://github.com/dadanobel/ptolemy</guid>
+      <pubDate>Sat, 12 Dec 2026 14:46:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: What are your favorite niche books?</title>
+      <link>https://news.ycombinator.com/item?id=50865757</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50865757</guid>
+      <pubDate>Sat, 12 Dec 2026 14:19:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch</title>
+      <link>https://github.com/Azzurriii/egron</link>
+      <guid isPermaLink="false">https://github.com/Azzurriii/egron</guid>
+      <pubDate>Sat, 12 Dec 2026 14:06:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Which UK city leaves you with the most money after rent?</title>
+      <link>https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026</link>
+      <guid isPermaLink="false">https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 12:44:34 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: No Slop UI</title>
+      <link>https://no-slop-ui.dev/</link>
+      <guid isPermaLink="false">https://no-slop-ui.dev/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:34:40 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Building a peer to peer "internet"</title>
+      <link>https://github.com/plainprince/pwb</link>
+      <guid isPermaLink="false">https://github.com/plainprince/pwb</guid>
+      <pubDate>Sat, 12 Dec 2026 10:35:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Apple Store subscription trial sign-ups</title>
+      <link>https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</link>
+      <guid isPermaLink="false">https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups</guid>
+      <pubDate>Sat, 12 Dec 2026 10:14:16 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Show HN: Turning an old iPad into an always-on wall dashboard</title>
+      <link>https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html</link>
+      <guid isPermaLink="false">https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html</guid>
+      <pubDate>Sat, 12 Dec 2026 06:23:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Search smuggling: AI rigs its research to prove its point</title>
+      <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+      <guid isPermaLink="false">https://www.danshapiro.com/blog/2026/12/search-smuggling/</guid>
+      <pubDate>Sat, 12 Dec 2026 06:09:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Notes on the TRACE Act</title>
+      <link>https://neilmacintyre.com/posts/trace-act/</link>
+      <guid isPermaLink="false">https://neilmacintyre.com/posts/trace-act/</guid>
+      <pubDate>Sat, 12 Dec 2026 05:16:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Acorn Computers co-founder Chris Curry dies aged 80</title>
+      <link>https://www.bbc.co.uk/news/articles/cw62p1pevy79o</link>
+      <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw62p1pevy79o</guid>
+      <pubDate>Sat, 12 Dec 2026 01:44:48 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -36,199 +207,19 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>TensorFlow Enters Maintenance Mode</title>
-      <link>https://developers.googleblog.com/whats-new-in-tensorflow-222/</link>
-      <guid isPermaLink="false">https://developers.googleblog.com/whats-new-in-tensorflow-222/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:26:07 GMT</pubDate>
+      <title>Railway Websites: host static sites for free</title>
+      <link>https://blog.railway.com/p/railway-websites</link>
+      <guid isPermaLink="false">https://blog.railway.com/p/railway-websites</guid>
+      <pubDate>Sat, 12 Dec 2026 00:43:59 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Cosmopolitan v5.0</title>
-      <link>https://github.com/jart/cosmopolitan/releases/tag/5.0.0</link>
-      <guid isPermaLink="false">https://github.com/jart/cosmopolitan/releases/tag/5.0.0</guid>
-      <pubDate>Fri, 11 Dec 2026 23:10:41 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>PostHog got attacked and what we're doing about it</title>
-      <link>https://posthog.com/blog/posthog-attack-dec-2026</link>
-      <guid isPermaLink="false">https://posthog.com/blog/posthog-attack-dec-2026</guid>
-      <pubDate>Fri, 11 Dec 2026 22:46:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Detecting unreported random number generation in scientific papers</title>
-      <link>https://moreisdifferent.blog/p/detecting-random-number-generator</link>
-      <guid isPermaLink="false">https://moreisdifferent.blog/p/detecting-random-number-generator</guid>
-      <pubDate>Fri, 11 Dec 2026 21:40:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Portable Markdown – A PDF Alternative</title>
-      <link>https://portablemarkdown.com</link>
-      <guid isPermaLink="false">https://portablemarkdown.com</guid>
-      <pubDate>Fri, 11 Dec 2026 21:32:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>A kind thing more people should do</title>
-      <link>https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/</link>
-      <guid isPermaLink="false">https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:23:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
-      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
-      <pubDate>Fri, 11 Dec 2026 21:12:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
-      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-3-astra/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:57:48 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Jank is being renamed to ClojureNative</title>
-      <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
-      <guid isPermaLink="false">https://jank-lang.org/blog/2026-12-11-clojurenative/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:53:40 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards</title>
-      <link>https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/</link>
-      <guid isPermaLink="false">https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:23:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead</title>
-      <link>https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/</link>
-      <guid isPermaLink="false">https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/</guid>
-      <pubDate>Fri, 11 Dec 2026 18:09:45 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Crush v1.0</title>
-      <link>https://github.com/charmbracelet/crush/releases/tag/v1.0.0</link>
-      <guid isPermaLink="false">https://github.com/charmbracelet/crush/releases/tag/v1.0.0</guid>
-      <pubDate>Fri, 11 Dec 2026 18:05:42 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Lean is cool, but have you heard of Dafny?</title>
-      <link>https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</link>
-      <guid isPermaLink="false">https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</guid>
-      <pubDate>Fri, 11 Dec 2026 17:42:32 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Secret Squares: Why Do Quadratic Forms Rule Physics?</title>
-      <link>https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/</link>
-      <guid isPermaLink="false">https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/</guid>
-      <pubDate>Fri, 11 Dec 2026 17:36:09 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
-      <link>https://arxiv.org/abs/2509.24372</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
-      <pubDate>Fri, 11 Dec 2026 17:12:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Claude suspected I was removing DRM from Kindle books I own and shut itself down</title>
-      <link>https://twitter.com/jcenters/status/2131159012800626885</link>
-      <guid isPermaLink="false">https://twitter.com/jcenters/status/2131159012800626885</guid>
-      <pubDate>Fri, 11 Dec 2026 16:36:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Ask HN: Technical books for learning AI?</title>
-      <link>https://news.ycombinator.com/item?id=50854831</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50854831</guid>
-      <pubDate>Fri, 11 Dec 2026 15:57:15 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Drones that land on live power lines and recharge from the magnetic field</title>
-      <link>https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/</link>
-      <guid isPermaLink="false">https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/</guid>
-      <pubDate>Fri, 11 Dec 2026 15:26:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Radius</title>
-      <link>https://earendil.com/posts/radius/</link>
-      <guid isPermaLink="false">https://earendil.com/posts/radius/</guid>
-      <pubDate>Fri, 11 Dec 2026 14:57:28 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>A Statement from Cryptography Researchers</title>
-      <link>https://cryptography-letter.ai</link>
-      <guid isPermaLink="false">https://cryptography-letter.ai</guid>
-      <pubDate>Fri, 11 Dec 2026 13:13:34 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
-      <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
-      <guid isPermaLink="false">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</guid>
-      <pubDate>Fri, 11 Dec 2026 12:28:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>OpenFace – A permanent archive for open-source AI models</title>
-      <link>https://openface.co/</link>
-      <guid isPermaLink="false">https://openface.co/</guid>
-      <pubDate>Fri, 11 Dec 2026 08:57:01 GMT</pubDate>
+      <title>Ask HN: Why doesn't Anthropic ship a software factory?</title>
+      <link>https://news.ycombinator.com/item?id=50859956</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50859956</guid>
+      <pubDate>Fri, 11 Dec 2026 22:04:24 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>

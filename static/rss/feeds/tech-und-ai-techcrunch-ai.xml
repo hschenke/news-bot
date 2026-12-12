@@ -5,9 +5,36 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:01:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:52:54 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google may have paused its work with data labeling startup Mercor</title>
+      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198274</guid>
+      <pubDate>Sat, 12 Dec 2026 20:50:56 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The news is ostensibly unrelated to accusations about Mercor's business in China.]]></description>
+    </item>
+    <item>
+      <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
+      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198240</guid>
+      <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.]]></description>
+    </item>
+    <item>
+      <title>OpenAI reportedly sees major revenue slowdown</title>
+      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198263</guid>
+      <pubDate>Sat, 12 Dec 2026 17:27:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[OpenAI reportedly missed most of its revenue targets in November.]]></description>
+    </item>
     <item>
       <title>Zoox co-founder’s newest project is a shape-shifting delivery robot</title>
       <link>https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/</link>
@@ -25,42 +52,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?]]></description>
-    </item>
-    <item>
-      <title>SpaceX-inspired heat pump startup raises $320M to cool data centers</title>
-      <link>https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197947</guid>
-      <pubDate>Fri, 11 Dec 2026 16:10:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.]]></description>
-    </item>
-    <item>
-      <title>Sex, drugs, and security clearances: The trouble with nationalizing AI</title>
-      <link>https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197956</guid>
-      <pubDate>Fri, 11 Dec 2026 16:05:06 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.]]></description>
-    </item>
-    <item>
-      <title>Jensen Huang had another bad day in Congress</title>
-      <link>https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197946</guid>
-      <pubDate>Fri, 11 Dec 2026 15:59:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA["I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."]]></description>
-    </item>
-    <item>
-      <title>AI agent Instinct rolls out its own app ahead of WhatsApp removal</title>
-      <link>https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197921</guid>
-      <pubDate>Fri, 11 Dec 2026 07:41:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.]]></description>
     </item>
   </channel>
 </rss>
