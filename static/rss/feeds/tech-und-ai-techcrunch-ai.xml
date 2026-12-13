@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 12 Dec 2026 20:52:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:01:15 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -34,24 +34,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[OpenAI reportedly missed most of its revenue targets in November.]]></description>
-    </item>
-    <item>
-      <title>Zoox co-founder’s newest project is a shape-shifting delivery robot</title>
-      <link>https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198032</guid>
-      <pubDate>Sat, 12 Dec 2026 00:11:21 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.]]></description>
-    </item>
-    <item>
-      <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
-      <link>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198112</guid>
-      <pubDate>Fri, 11 Dec 2026 20:57:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?]]></description>
     </item>
   </channel>
 </rss>
