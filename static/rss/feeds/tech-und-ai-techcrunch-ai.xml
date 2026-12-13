@@ -5,9 +5,36 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude users’ biggest request is AI safety</title>
+      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198302</guid>
+      <pubDate>Sun, 13 Dec 2026 19:33:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.]]></description>
+    </item>
+    <item>
+      <title>There’s more to the AI viking slop that’s circulating the internet</title>
+      <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197984</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[These videos echo Viking-inspired imagery that lingers around far-right political movements.]]></description>
+    </item>
+    <item>
+      <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
+      <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198282</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.]]></description>
+    </item>
     <item>
       <title>Google may have paused its work with data labeling startup Mercor</title>
       <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
@@ -16,24 +43,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[The news is ostensibly unrelated to accusations about Mercor's business in China.]]></description>
-    </item>
-    <item>
-      <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
-      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198240</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.]]></description>
-    </item>
-    <item>
-      <title>OpenAI reportedly sees major revenue slowdown</title>
-      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198263</guid>
-      <pubDate>Sat, 12 Dec 2026 17:27:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[OpenAI reportedly missed most of its revenue targets in November.]]></description>
     </item>
   </channel>
 </rss>

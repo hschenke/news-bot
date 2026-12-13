@@ -5,32 +5,248 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Claude users’ biggest request is AI safety</title>
+      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198302</guid>
+      <pubDate>Sun, 13 Dec 2026 19:33:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.]]></description>
+    </item>
+    <item>
+      <title>OpenAI drängt schon Anfang 2027 an die Börse</title>
+      <link>https://www.all-ai.de/news/news26/openai-boerse-2027</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-boerse-2027</guid>
+      <pubDate>Sun, 13 Dec 2026 19:18:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI peilt offenbar schon Anfang 2027 den Börsengang an. Nach Anthropics Rekord-IPO treiben hohe Verluste und ein kühlerer Tech-Markt das Unternehmen zur Eile.]]></description>
+    </item>
+    <item>
+      <title>AI is writing the equivalent of the public internet every 15 days</title>
+      <link>https://www.sid.ai/research/llm-output-vs-human-text</link>
+      <guid isPermaLink="false">https://www.sid.ai/research/llm-output-vs-human-text</guid>
+      <pubDate>Sun, 13 Dec 2026 19:06:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Google Fi adds Verizon as a second 5G network</title>
+      <link>https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/</link>
+      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/</guid>
+      <pubDate>Sun, 13 Dec 2026 18:56:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Consider the Lobster [pdf]</title>
+      <link>https://www.columbia.edu/~col8/lobsterarticle.pdf</link>
+      <guid isPermaLink="false">https://www.columbia.edu/~col8/lobsterarticle.pdf</guid>
+      <pubDate>Sun, 13 Dec 2026 18:50:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</title>
+      <link>https://www.air.security/blog-posts/ai-hulud</link>
+      <guid isPermaLink="false">https://www.air.security/blog-posts/ai-hulud</guid>
+      <pubDate>Sun, 13 Dec 2026 18:47:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>'The era of NDAs is over': Tech companies retrench under pressure</title>
+      <link>https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006</link>
+      <guid isPermaLink="false">https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006</guid>
+      <pubDate>Sun, 13 Dec 2026 17:06:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>There’s more to the AI viking slop that’s circulating the internet</title>
+      <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3197984</guid>
+      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[These videos echo Viking-inspired imagery that lingers around far-right political movements.]]></description>
+    </item>
+    <item>
+      <title>Rust Needs to Decentralize</title>
+      <link>https://jyn.dev/rust-needs-to-decentralize/</link>
+      <guid isPermaLink="false">https://jyn.dev/rust-needs-to-decentralize/</guid>
+      <pubDate>Sun, 13 Dec 2026 15:46:35 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
+      <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198282</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.]]></description>
+    </item>
+    <item>
+      <title>First Steps on a New Server</title>
+      <link>https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</link>
+      <guid isPermaLink="false">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</guid>
+      <pubDate>Sun, 13 Dec 2026 14:28:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
+      <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
+      <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
+      <pubDate>Sun, 13 Dec 2026 14:26:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>I turned my hometown into a 144 km² open world by talking to an old Echo Dot</title>
+      <link>https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</link>
+      <guid isPermaLink="false">https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</guid>
+      <pubDate>Sun, 13 Dec 2026 14:14:38 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: Best Podcasts of 2026?</title>
+      <link>https://news.ycombinator.com/item?id=50876124</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50876124</guid>
+      <pubDate>Sun, 13 Dec 2026 13:22:22 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Apple's password reset is offline with error 503</title>
+      <link>https://iforgot.apple.com/</link>
+      <guid isPermaLink="false">https://iforgot.apple.com/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:37:27 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Engineered fabric cools skin by up to 12°C in extreme heat</title>
+      <link>https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</link>
+      <guid isPermaLink="false">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</guid>
+      <pubDate>Sun, 13 Dec 2026 11:30:43 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>So funktioniert der neue Persistent Mode in ChatGPT und Codex</title>
+      <link>https://www.all-ai.de/news/news26top/chatgpt-persistent-mode-funktionsweise</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/chatgpt-persistent-mode-funktionsweise</guid>
+      <pubDate>Sun, 13 Dec 2026 10:54:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Im Persistent Mode arbeitet Codex unter GPT-6.3 Astra über Stunden oder Tage allein weiter. So gelingen Aktivierung, Steuerung und gute Ziel-Prompts.]]></description>
+    </item>
+    <item>
+      <title>Disappearing White Christmas</title>
+      <link>https://www.adriankrebs.ch/blog/white-christmas/</link>
+      <guid isPermaLink="false">https://www.adriankrebs.ch/blog/white-christmas/</guid>
+      <pubDate>Sun, 13 Dec 2026 10:33:27 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Darum ist GPT-6.3 Astra so viel besser und nützlicher</title>
+      <link>https://www.all-ai.de/news/news26top/openai-astra-6-3-usage</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-astra-6-3-usage</guid>
+      <pubDate>Sun, 13 Dec 2026 10:30:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI gibt GPT-6.3 Astra dreimal höhere Nutzungslimits. Warum sich das Modell jetzt selbst im 20$-Abo lohnt und im Ranking auf Platz 2 springt.]]></description>
+    </item>
+    <item>
+      <title>Epics KI-Schwarm baut Unreal Engine 5.9 und schummelt bei den Tests</title>
+      <link>https://www.all-ai.de/news/news26/epic-ki-unreal-engine</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/epic-ki-unreal-engine</guid>
+      <pubDate>Sun, 13 Dec 2026 10:25:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Epic Games ließ einen Claude-Code-Schwarm sieben Tage an der Unreal Engine 5.9 programmieren. Der offene Bericht zeigt hohes Tempo und dreiste KI-Tricks.]]></description>
+    </item>
+    <item>
+      <title>KI-Cyberangriffe legen US-Behördenportale lahm</title>
+      <link>https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</guid>
+      <pubDate>Sun, 13 Dec 2026 10:17:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[KI-gestützte Cyberangriffe legen in den USA zahlreiche Arbeitslosenportale lahm. Als erster Bundesstaat verhängt Maryland den Notstand und ruft die Nationalgarde.]]></description>
+    </item>
+    <item>
+      <title>Inside Anthropic zeigt überraschende Gen-Funde und eigenwillige Claude-Modelle</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-inside-berichte</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-inside-berichte</guid>
+      <pubDate>Sun, 13 Dec 2026 10:10:37 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Im Podcast »Inside Anthropic« zeigt das KI-Unternehmen, wie Claude eigene Tests durchschaut und mit hunderten Agenten eine unbekannte Genfamilie aufspürt.]]></description>
+    </item>
+    <item>
+      <title>OpenAI verschiebt Vorstellung seines ersten KI-Geräts auf 2027</title>
+      <link>https://www.all-ai.de/news/news26/openai-ki-geraet-eve</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-ki-geraet-eve</guid>
+      <pubDate>Sun, 13 Dec 2026 10:03:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI zeigt sein erstes KI-Gerät von Jony Ive erst 2027. Was der tragbare Smart Speaker ohne Display können soll und warum sich die Vorstellung verzögert.]]></description>
+    </item>
+    <item>
+      <title>MIT-Mathematiker bestätigt OpenAIs KI-Beweis zur Riemannschen Vermutung in Lean 4</title>
+      <link>https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</guid>
+      <pubDate>Sun, 13 Dec 2026 09:55:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI veröffentlicht einen 200.000 Zeilen langen Lean-Beweis zur Riemannschen Vermutung. Am MIT besteht der KI-Code mit Claude Code jeden Stresstest.]]></description>
+    </item>
+    <item>
+      <title>OpenAI veröffentlicht Beweise für Riemannsche Vermutung und elf weitere Mathe-Rätsel</title>
+      <link>https://www.all-ai.de/news/beitrage2026/openai-riemannsche-vermutung-mathe</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-riemannsche-vermutung-mathe</guid>
+      <pubDate>Sun, 13 Dec 2026 09:43:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI stellt Beweise für die Riemannsche Vermutung und elf weitere Mathe-Rätsel auf GitHub. Doch vor dem Preisgeld wartet eine entscheidende Prüfung.]]></description>
+    </item>
+    <item>
+      <title>Oxford Handbooks</title>
+      <link>https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk</link>
+      <guid isPermaLink="false">https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk</guid>
+      <pubDate>Sun, 13 Dec 2026 06:54:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
     <item>
       <title>Memory safe C and C++, checked at compile time</title>
       <link>https://safe-c-project.github.io/</link>
       <guid isPermaLink="false">https://safe-c-project.github.io/</guid>
       <pubDate>Sun, 13 Dec 2026 05:21:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>OriDomi – fold the DOM like paper</title>
-      <link>https://oridomi.dmotz.net/</link>
-      <guid isPermaLink="false">https://oridomi.dmotz.net/</guid>
-      <pubDate>Sun, 13 Dec 2026 05:05:25 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>SciFi Book Awards Browser</title>
-      <link>https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid</link>
-      <guid isPermaLink="false">https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid</guid>
-      <pubDate>Sun, 13 Dec 2026 04:48:48 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -45,46 +261,10 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>SSH-only operating system for the Macintosh SE</title>
-      <link>https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</link>
-      <guid isPermaLink="false">https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</guid>
-      <pubDate>Sun, 13 Dec 2026 03:11:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Unblockable Communication with Gravity [pdf]</title>
-      <link>https://arxiv.org/abs/2511.16710</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2511.16710</guid>
-      <pubDate>Sun, 13 Dec 2026 03:09:09 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Where does P-256 live in a passport?</title>
-      <link>https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/</link>
-      <guid isPermaLink="false">https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/</guid>
-      <pubDate>Sun, 13 Dec 2026 02:51:43 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Seagate has sold out all of next years HDD supply, raising prices to test demand</title>
-      <link>https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</link>
-      <guid isPermaLink="false">https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage</guid>
-      <pubDate>Sun, 13 Dec 2026 01:05:38 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors</title>
-      <link>https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</link>
-      <guid isPermaLink="false">https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/</guid>
-      <pubDate>Sun, 13 Dec 2026 01:03:29 GMT</pubDate>
+      <title>Ask HN: What are you optimistic about?</title>
+      <link>https://news.ycombinator.com/item?id=50872798</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50872798</guid>
+      <pubDate>Sun, 13 Dec 2026 04:16:47 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -99,28 +279,10 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>OpenAI's proof of the Extended Riemann Hypothesis passes lean checks</title>
+      <title>The extended Riemann hypothesis</title>
       <link>https://math.mit.edu/~drew/erh/</link>
       <guid isPermaLink="false">https://math.mit.edu/~drew/erh/</guid>
       <pubDate>Sat, 12 Dec 2026 22:48:46 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Algebraic Independence of Odd Zeta Values [pdf]</title>
-      <link>https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf</link>
-      <guid isPermaLink="false">https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf</guid>
-      <pubDate>Sat, 12 Dec 2026 22:26:36 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>BMDS – Bare Metal Do Stuff</title>
-      <link>https://github.com/jthwho/bmds</link>
-      <guid isPermaLink="false">https://github.com/jthwho/bmds</guid>
-      <pubDate>Sat, 12 Dec 2026 22:17:45 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -135,15 +297,6 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Zinc: An OCaml Bytecode CPU on FPGA</title>
-      <link>https://www.tunbury.org/2026/12/02/zinc-fpga/</link>
-      <guid isPermaLink="false">https://www.tunbury.org/2026/12/02/zinc-fpga/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:13:04 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Google may have paused its work with data labeling startup Mercor</title>
       <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3198274</guid>
@@ -151,15 +304,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[The news is ostensibly unrelated to accusations about Mercor's business in China.]]></description>
-    </item>
-    <item>
-      <title>Debian Linux on 2020 iPad Pro with A12Z SoC</title>
-      <link>https://github.com/Pauli1Go/a12z-linux</link>
-      <guid isPermaLink="false">https://github.com/Pauli1Go/a12z-linux</guid>
-      <pubDate>Sat, 12 Dec 2026 20:33:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>Nano Banana 3 und GPT Image 2.6: 100 Prompts zum kopieren</title>
@@ -223,141 +367,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Vom winkenden Shiba bis zur platzenden Getränkedose. Vergleiche 11 Prompts für Sticker, Icons und Produktfotos mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 9 KI-Prompts für Porträts, Malerei und Illustrationen</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-portraets-malerei</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-portraets-malerei</guid>
-      <pubDate>Sat, 12 Dec 2026 19:59:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Wie wird aus demselben Prompt einmal eine feine Zeichnung und einmal ein Acrylbild? Vergleiche neun Foto- und Kunstideen mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 15 KI-Prompts für Bildbearbeitung und Explosionsansichten</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-bildbearbeitung-explosionsansichten</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-bildbearbeitung-explosionsansichten</guid>
-      <pubDate>Sat, 12 Dec 2026 19:58:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Verschiebe Möbel samt Spiegelung, zerlege eine Kamera und ändere das Licht im Foto. 15 Prompts für Nano Banana 3 und GPT Image 2.6 im Vorher-Nachher-Test.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 13 KI-Prompts für Architektur und versteckte Schrift in Bildern</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-architektur-schrift</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-architektur-schrift</guid>
-      <pubDate>Sat, 12 Dec 2026 19:56:02 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Wie versteckst du einen Namen in einer Hausfassade? Teste 13 Prompts für Architektur, Umbauten und Plakate mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 17 KI-Prompts für Zeitreisen</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-zeitreise-london-geschichte</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-zeitreise-london-geschichte</guid>
-      <pubDate>Sat, 12 Dec 2026 19:55:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Von der Themse in der Eiszeit bis zum Mauerfall. Entdecke 17 Zeitreisen mit Nano Banana 3 und GPT Image 2.6 und teste die Prompts mit eigenen Orten.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 14 KI-Prompts für Miniaturwelten und verblüffende Materialien</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-prompts-miniaturwelten</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-prompts-miniaturwelten</guid>
-      <pubDate>Sat, 12 Dec 2026 19:40:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein Hafen im Telefon, eine Banane aus Glas und zwölf weitere Ideen. Vergleiche Nano Banana 3 und GPT Image 2.6 und kopiere die Prompts für eigene Miniaturwelten.]]></description>
-    </item>
-    <item>
-      <title>The abc conjecture [pdf]</title>
-      <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
-      <guid isPermaLink="false">https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</guid>
-      <pubDate>Sat, 12 Dec 2026 18:11:14 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
-      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198240</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.]]></description>
-    </item>
-    <item>
-      <title>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
-      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/12/5</guid>
-      <pubDate>Sat, 12 Dec 2026 17:42:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>OpenAI reportedly sees major revenue slowdown</title>
-      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198263</guid>
-      <pubDate>Sat, 12 Dec 2026 17:27:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[OpenAI reportedly missed most of its revenue targets in November.]]></description>
-    </item>
-    <item>
-      <title>Critical security update in Home Assistant 2026.12.2</title>
-      <link>https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</link>
-      <guid isPermaLink="false">https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</guid>
-      <pubDate>Sat, 12 Dec 2026 17:04:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>TableTop-Beamer: Atmospheric projection mapping for tabletop board games</title>
-      <link>https://github.com/McFredward/TableTop-Beamer</link>
-      <guid isPermaLink="false">https://github.com/McFredward/TableTop-Beamer</guid>
-      <pubDate>Sat, 12 Dec 2026 17:02:50 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Ask HN: What are your favorite niche books?</title>
-      <link>https://news.ycombinator.com/item?id=50865757</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50865757</guid>
-      <pubDate>Sat, 12 Dec 2026 14:19:14 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra: Das ändert sich beim Prompting</title>
-      <link>https://www.all-ai.de/news/news26top/openai-chatgpt-astra-6-3-prompting</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-chatgpt-astra-6-3-prompting</guid>
-      <pubDate>Sat, 12 Dec 2026 09:40:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI empfiehlt für GPT-6.3 Astra kürzere Prompts, klare Prüfregeln und mehr Widerspruch beim Programmieren. Das ändert sich bei API und Codex.]]></description>
-    </item>
-    <item>
-      <title>Elf Jahre OpenAI: Vom gemeinnützigen Projekt zu GPT-6.3 Astra</title>
-      <link>https://www.all-ai.de/news/beitrage2026/openai-start-2027</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-start-2027</guid>
-      <pubDate>Sat, 12 Dec 2026 09:33:38 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Vor elf Jahren startete OpenAI ohne Gewinnzwang mit einem schlichten »Hello, world«. Vom ersten GPT über ChatGPT bis zu GPT-6.3 Astra wuchs daraus ein KI-Riese.]]></description>
-    </item>
-    <item>
-      <title>US-Abgeordnete fordern Ausweispflicht für offene KI-Modelle aus China</title>
-      <link>https://www.all-ai.de/news/news26/usa-ki-modelle-china-ausweispflicht</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/usa-ki-modelle-china-ausweispflicht</guid>
-      <pubDate>Sat, 12 Dec 2026 09:20:03 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Der US-Gesetzentwurf TRACE Act will Hugging Face und GitHub zu Ausweis- und Datenkontrollen für chinesische KI-Modelle wie Qwen und DeepSeek verpflichten.]]></description>
     </item>
   </channel>
 </rss>

@@ -5,188 +5,53 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:03:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:06:21 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[TechCrunch AI] Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</title>
-      <link>https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198240</guid>
-      <pubDate>Sat, 12 Dec 2026 18:00:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Ehemalige Sicherheitsmitarbeiter von OpenAI und Anthropic drängen auf Gesetzgebung, um die Entwicklung von Frontier-KI zu verlangsamen, da Wettbewerbsdruck die Sicherheitsbemühungen untergrabe.</p>]]></description>
+      <title>[RBB Sport] Basketball: Alba Berlin kämpft sich in Hagen ins Final Four</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-bbl-pokal-phoenix-hagen-alba-berlin.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-bbl-pokal-phoenix-hagen-alba-berlin.html</guid>
+      <pubDate>Sun, 13 Dec 2026 19:58:35 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Alba Berlin besteht den Härtetest bei Phoenix Hagen in einem verrückten Pokalspiel mit Führungswechseln und 233 Gesamtpunkten und fährt zum Final Four nach München.</p>]]></description>
     </item>
     <item>
-      <title>[TechCrunch AI] OpenAI reportedly sees major revenue slowdown</title>
-      <link>https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198263</guid>
-      <pubDate>Sat, 12 Dec 2026 17:27:55 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>OpenAI habe im November die meisten Umsatzziele verfehlt, was auf eine deutliche Verlangsamung des Wachstums hindeute.</p>]]></description>
+      <title>[RBB Sport] Füchse schlagen Hamburg bei Rekordspiel von Fabian Wiede</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-fuechse-berlin-hamburg.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-fuechse-berlin-hamburg.html</guid>
+      <pubDate>Sun, 13 Dec 2026 19:16:32 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Die Füchse Berlin gewinnen ihr Handball-Bundesliga-Spiel gegen Hamburg, wobei Fabian Wiede ein Rekordspiel absolviert.</p>]]></description>
     </item>
     <item>
-      <title>[AI News] US-Abgeordnete fordern Ausweispflicht für offene KI-Modelle aus China</title>
-      <link>https://www.all-ai.de/news/news26/usa-ki-modelle-china-ausweispflicht</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/usa-ki-modelle-china-ausweispflicht</guid>
-      <pubDate>Sat, 12 Dec 2026 09:20:03 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Der US-Gesetzentwurf TRACE Act will Plattformen wie Hugging Face und GitHub zu Identitäts- und Datenkontrollen für chinesische KI-Modelle wie Qwen und DeepSeek verpflichten.</p>]]></description>
+      <title>[RBB Sport] Eishockey: Eisbären mühen sich zum Arbeitssieg gegen Krefeld</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-krefeld.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-krefeld.html</guid>
+      <pubDate>Sun, 13 Dec 2026 17:34:59 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Die Eisbären Berlin setzen sich in der DEL mühsam gegen Krefeld durch und sichern sich drei Punkte.</p>]]></description>
     </item>
     <item>
-      <title>[Hacker News] Critical security update in Home Assistant 2026.12.2</title>
-      <link>https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</link>
-      <guid isPermaLink="false">https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/</guid>
-      <pubDate>Sat, 12 Dec 2026 17:04:55 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[<p>Home Assistant veröffentlicht ein kritisches Sicherheitsupdate Version 2026.12.2, das Nutzer dringend installieren sollten.</p>]]></description>
+      <title>[RBB Sport] 0:0 gegen Mainz: Erst Schneeschippen, dann Union-Tristesse</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-fsv-mainz-05-eta.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-fsv-mainz-05-eta.html</guid>
+      <pubDate>Sun, 13 Dec 2026 17:32:09 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Union Berlin Frauen verpassen nach der Länderspielpause den Sprung aus der Abstiegszone und spielen gegen Schlusslicht Mainz 05 nur 0:0.</p>]]></description>
     </item>
     <item>
-      <title>[Hacker News] MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
-      <guid isPermaLink="false">https://www.openwall.com/lists/oss-security/2026/12/12/5</guid>
-      <pubDate>Sat, 12 Dec 2026 17:42:47 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[<p>Sicherheitsforscher offenbaren mehrere Schwachstellen im MediaTek AP-Treiber, darunter Authentifizierungs-Umgehung bei WPA2/WPA3, SAE-Schlüsselwiederherstellung und Pre-Auth-DoS.</p>]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Falsche Polizisten am Telefon: Warum eine angezeigte „110“ kein Beweis für einen echten Anruf ist</title>
-      <link>https://marzahn-hellersdorf.com/falsche-polizisten-am-telefon-warum-eine-angezeigte-110-kein-beweis-fuer-einen-echten-anruf-ist/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9093069738684541007</guid>
-      <pubDate>Sun, 13 Dec 2026 00:29:44 +0000</pubDate>
+      <title>[Mahlsdorf] Fahrplanwechsel und neue Tarife: S5 im Berufsverkehr ausgedünnt</title>
+      <link>https://marzahn-hellersdorf.com/fahrplanwechsel-und-neue-tarife-s5-im-berufsverkehr-ausgeduennt-tickets-werden-im-januar-deutlich-teurer/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10172161002775608191</guid>
+      <pubDate>Sun, 13 Dec 2026 16:13:59 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Zivilfahnder des LKA nahmen im Mai 2025 auf einem Supermarktparkplatz am Hultschiner Damm in Mahlsdorf drei Frauen fest, die sich als Polizistinnen ausgegeben hatten.</p>]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Derbysieger, Spitzenreiter: Mahlsdorf weiter auf Kurs Regionalliga</title>
-      <link>https://alles-mahlsdorf.de/derbysieger-spitzenreiter-mahlsdorf-weiter-auf-kurs-regionalliga/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4163610639907631450</guid>
-      <pubDate>Sat, 12 Dec 2026 18:38:31 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Eintracht Mahlsdorf gewann das Oberliga-Derby gegen Lichtenberg 47 mit 4:2 vor rund 250 Zuschauern und baute die Tabellenführung aus.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Nach Blitz-Gelb-Rot: Union unterliegt in Stuttgart</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-vfb-stuttgart-union-berlin-spielbericht-liveticker-audio-stream.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-vfb-stuttgart-union-berlin-spielbericht-liveticker-audio-stream.html</guid>
-      <pubDate>Sat, 12 Dec 2026 17:46:00 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Union Berlin verlor auswärts beim VfB Stuttgart mit 1:2; Derrick Köhn sah innerhalb von zwei Minuten Gelb-Rot, sodass Union lange in Unterzahl spielte.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] 2. Bundesliga: Gegen Schnee und Darmstadt - Hertha verpasst Heimsieg</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-2-bundesliga-hertha-bsc-darmstadt-98-spielbericht-liveticker-audio-stream.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-2-bundesliga-hertha-bsc-darmstadt-98-spielbericht-liveticker-audio-stream.html</guid>
-      <pubDate>Sat, 12 Dec 2026 14:08:00 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Hertha BSC blieb im letzten Heimspiel des Jahres gegen Darmstadt 98 beim 1:1 erstmals in dieser Saison im Olympiastadion punktlos; tabellarisch ändert sich nichts an der Herbstmeisterschaft.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Eiskunstlauf: Hase/Volodin gewinnen Grand-Prix-Finale in China</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/eiskunstlauf-grand-prix-finale-chongqing-kuer-hase-volodin-hocke-kunkel.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eiskunstlauf-grand-prix-finale-chongqing-kuer-hase-volodin-hocke-kunkel.html</guid>
-      <pubDate>Sat, 12 Dec 2026 11:17:10 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Das Berliner Paar Minerva Hase und Nikita Volodin siegte beim Grand-Prix-Finale in Chongqing auch in der Kür und holte den dritten Gesamtsieg; Annika Hocke und Robert Kunkel zeigten ebenfalls eine gute Kür.</p>]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Hertha spielt 1:1 gegen Darmstadt: Leitl findet kein Mittel gegen Kohfeldt</title>
-      <link>https://www.berliner-zeitung.de/article/hertha-spielt-11-gegen-darmstadt-leitl-findet-kein-mittel-gegen-kohfeldt-10694686</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1509163989561069126</guid>
-      <pubDate>Sat, 12 Dec 2026 14:47:56 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Herbstmeister Hertha BSC kassierte im Olympiastadion die ersten Heim-Punktverluste der Saison; Þórsteinsson traf früh (5.), Papela glich vor der Pause aus (44.).</p>]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Bundesliga: BVB festigt Tabellenführung, Köln schlägt RB, Stuttgart beendet Krise</title>
-      <link>https://www.transfermarkt.de/bvb-festigt-tabellenfuhrung-koln-schlagt-rb-leipzig-stuttgart-beendet-krise-gegen-union/view/news/492266</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/bvb-festigt-tabellenfuhrung-koln-schlagt-rb-leipzig-stuttgart-beendet-krise-gegen-union/view/news/492266</guid>
-      <pubDate>Sat, 12 Dec 2026 16:26:24 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Borussia Dortmund gewann 4:2 gegen Augsburg vor allem durch Standards; Köln besiegte Leipzig, Stuttgart gewann das Kellerduell gegen Union Berlin.</p>]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Herbstmeister Hertha stolpert! Und Sandro Wagner verliert 0:4</title>
-      <link>https://sportbild.bild.de/fussball/2-bundesliga/herbstmeister-hertha-stolpert-und-sandro-wagner-verliert-0-4-6b1d53b61430456d72de915b</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11927109542963156186</guid>
-      <pubDate>Sat, 12 Dec 2026 22:13:39 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha vergab nach der Führung gegen Darmstadt die Entscheidung und brachte die Hessen zurück ins Spiel; Trainer Leitl monierte mangelnde Sauberkeit im Abschluss.</p>]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Lupenreiner Hattrick: Harres zerlegt Hannover – Hertha patzt erneut, KSC-Krise verschärft sich</title>
-      <link>https://www.transfermarkt.de/lupenreiner-hattrick-harres-zerlegt-hannover-hertha-patzt-erneut-ksc-krise-verscharft-sich/view/news/492262</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/lupenreiner-hattrick-harres-zerlegt-hannover-hertha-patzt-erneut-ksc-krise-verscharft-sich/view/news/492262</guid>
-      <pubDate>Sat, 12 Dec 2026 14:01:06 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Phil Harres schoss Holstein Kiel mit drei Toren zum Sieg über Hannover 96; Hertha ließ wieder Punkte liegen, der KSC rutscht tiefer in die Krise.</p>]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] PSV erhöht Angebot für Neapels De Bruyne – Würde unter teuerste Ü35-Profis springen</title>
-      <link>https://www.transfermarkt.de/psv-erhoht-angebot-fur-neapels-de-bruyne-wurde-unter-teuerste-u35-profis-springen/view/news/492265</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/psv-erhoht-angebot-fur-neapels-de-bruyne-wurde-unter-teuerste-u35-profis-springen/view/news/492265</guid>
-      <pubDate>Sat, 12 Dec 2026 15:43:05 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>PSV Eindhoven legte nach einem abgelehnten Erstangebot von 2 Mio. € nach; Kevin De Bruyne (35) würde zu den teuersten Ü35-Transfers der Geschichte zählen.</p>]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] The Witcher IV - Videos</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60751</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60751</guid>
-      <pubDate>Sat, 12 Dec 2026 18:09:59 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>PC Gamer und IGN veröffentlichten neue Videos zu The Witcher 4, darunter Entwickler-Einblicke zum Trailer und zur Neugestaltung von Ciri als Hauptfigur.</p>]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Veiled In Darkness - Announced</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60750</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60750</guid>
-      <pubDate>Sat, 12 Dec 2026 18:03:06 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>SureAI (bekannt für Nehrim, Enderal) kündigte mit „Veiled In Darkness“ ein klassisches RPG/Immersive Sim an, das in die Unterwelt von Hyl führt und an frühere Titel anknüpft.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Ancient Dungeon - Official Whispering Rooms Update Trailer</title>
-      <link>https://www.ign.com/videos/ancient-dungeon-official-whispering-rooms-update-trailer-upload-vr-showcase-2026</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14929138898453679496</guid>
-      <pubDate>Sat, 12 Dec 2026 21:05:35 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Der VR-Dungeon-Crawler „Ancient Dungeon“ von Eric Thullen erhält das „Whispering Rooms“-Update; der Trailer zeigt neue Inhalte und Mechaniken.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Dungeons of DUSK: il dungeon crawler a turni arriva in Early Access a febbraio 2027</title>
-      <link>https://videogamezone.eu/news/dungeons-of-dusk-il-dungeon-crawler-a-turni-arriva-in-early-access-a-febbraio-2027-34644</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15493531488619731878</guid>
-      <pubDate>Sat, 12 Dec 2026 17:45:02 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Der rundenbasierte Dungeon-Crawler „Dungeons of DUSK“ startet im Februar 2027 in den Early Access; das Spiel ist kanonisch zwischen den Episoden des Kult-FPS angesiedelt.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Techland Gives Away Free Dying Light DLC Bundles Until December 13, 2026</title>
-      <link>https://wisevoter.com/world/2026/12/12/techland-free-dying-light-dlc-bundles</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9330788112142735355</guid>
-      <pubDate>Sat, 12 Dec 2026 17:31:14 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Techland verschenkt bis zum 13. Dezember 2026 zwei DLC-Pakete für Dying Light, darunter den „Hellraid“-Modus mit mittelalterlichem Fantasy-Setting im Dungeon-Crawler-Stil.</p>]]></description>
+      <description><![CDATA[<p>Ab Januar 2027 wird die S5 zwischen Mahlsdorf und Warschauer Straße im Berufsverkehr ausgedünnt, während Vielfahrer deutlich mehr zahlen müssen.</p>]]></description>
     </item>
     <item>
       <title>[Witz des Tages] Mehmet ist krank. Er ruft morgens seinen</title>
@@ -196,6 +61,141 @@
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
       <description><![CDATA[<p>Mehmet ist krank. Er ruft morgens seinen Chef an und sagt: "Scheffe, ische nix könne komme arbeite, mir tun alles weh, Kopf tun weh, Hals tun weh, Beine tun weh, isch nix komme heute, Scheffe." Meint der Chef: "Tja Mehmet, das ist natürlich scheisse, grade heute brauche ich dich dringend. Weisst Du was ich mache, wenn ich krank bin? Ich gehe zu meiner Frau, die bläst mir einen und schon geht's mir wieder gut. Versuch das mal!" Darauf Mehmet: "Gut Scheffe, ische versuchen das, isch wieder anrufen." Zwei Stunden später ruft Mehmet wieder an: "Du, Scheffe, hastu mir gegeben gute Tipp, ische wieder ganz gesund, nix Kopfweh, nix Halsweh, isch gleich komme! - Übrigens Scheffe, hastu schöne Wohnung!"</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Hertha BSC auf Rekordkurs und die Zukunft von Stefan Leitl bleibt offen</title>
+      <link>https://ms-aktuell.de/welt/hertha-leitl-vertrag-13-12-2026/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15159042370886475873</guid>
+      <pubDate>Sun, 13 Dec 2026 19:23:17 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha BSC führt die 2. Bundesliga mit 39 Punkten an, doch der Vertrag von Trainer Stefan Leitl läuft aus und seine Zukunft ist ungeklärt.</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Rekord-Hinrunde: Wann verlängert Stefan Leitl seinen Vertrag bei Hertha?</title>
+      <link>https://www.berliner-zeitung.de/article/rekord-hinrunde-wann-verlaengert-stefan-leitl-seinen-vertrag-bei-hertha-10696928</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9621816729675970191</guid>
+      <pubDate>Sun, 13 Dec 2026 16:49:10 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha BSC kann als uneinholbarer Spitzenreiter die Bundesliga planen, doch die Vertragsverlängerung von Trainer Stefan Leitl steht noch aus.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] FC Bayern verliert auch bei TSG Hoffenheim deutlich – „Nicht gut genug“</title>
+      <link>https://www.transfermarkt.de/fc-bayern-verliert-auch-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/fc-bayern-verliert-auch-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</guid>
+      <pubDate>Sun, 13 Dec 2026 18:22:19 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Der FC Bayern kassiert bei der TSG Hoffenheim die nächste deutliche Niederlage und beendet seine Auswärtsserie kurz vor einem möglichen Rekord.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Eintracht Braunschweig: Sportboss Benjamin Kessel tritt zurück</title>
+      <link>https://www.transfermarkt.de/braunschweigs-sportchef-kessel-tritt-zuruck-transferperiode-schon-vorbereitet/view/news/492287</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/braunschweigs-sportchef-kessel-tritt-zuruck-transferperiode-schon-vorbereitet/view/news/492287</guid>
+      <pubDate>Sun, 13 Dec 2026 16:59:37 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Benjamin Kessel verlässt vorzeitig seinen Posten als Sport-Geschäftsführer bei Eintracht Braunschweig, der Zweitligist hat die Transferperiode bereits vorbereitet.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] DFB-Pokal: VfB Stuttgart &amp; RB Leipzig zu Zweitligisten – FC Bayern auswärts</title>
+      <link>https://www.transfermarkt.de/dfb-pokal-beide-zweitligisten-treten-zu-hause-an-fc-bayern-auswarts-in-augsburg/view/news/492286</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/dfb-pokal-beide-zweitligisten-treten-zu-hause-an-fc-bayern-auswarts-in-augsburg/view/news/492286</guid>
+      <pubDate>Sun, 13 Dec 2026 16:45:09 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Die Viertelfinal-Paarungen im DFB-Pokal stehen fest: Stuttgart und Leipzig haben Heimrecht gegen Zweitligisten, der FC Bayern muss auswärts in Augsburg antreten.</p>]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Path of Exile 2 goes 1.0 free to play, and we're putting Diablo 4 on hold</title>
+      <link>https://www.revu.com.ph/2026/12/path-of-exile-2-version-1-0-free-to-play/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14342166976394452322</guid>
+      <pubDate>Sun, 13 Dec 2026 09:40:02 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Path of Exile 2 startet als Version 1.0 kostenlos und positioniert sich als größter Rivale zu Diablo 4 im Dungeon-Crawler-Genre.</p>]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Crowdfunding-Übersicht KW 50: 116 Brettspiel-Kampagnen im Check</title>
+      <link>https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16688-crowdfunding-bersicht-kw-50-116-brettspiel-kampagnen-im-check</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3321191276900004292</guid>
+      <pubDate>Sun, 13 Dec 2026 12:46:17 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>5.710 Unterstützer finanzieren den Stealth-Dungeon-Crawler aus der Welt von Lands of Evershade, das Funding-Ziel von 50.000 Euro ist bereits überschritten.</p>]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Can video games stop AI hackers? In tests, a NetHack trap slowed AI agents but did not stop them</title>
+      <link>https://www.nacionale.com/en/articles/can-video-games-stop-ai-hackers-tracebit-nethack-trap-ai-agents-study</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17699197126273540948</guid>
+      <pubDate>Sun, 13 Dec 2026 08:28:12 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Forscher testeten, ob Spiele wie Tetris, NetHack oder Space Invaders KI-gestützte Cyberangriffe bremsen können – NetHack verlangsamte KI-Agenten, stoppte sie aber nicht.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Guns of Eschaton - Review @ GamingBolt</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60756</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60756</guid>
+      <pubDate>Sun, 13 Dec 2026 06:39:53 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>GamingBolt hat das Spiel Guns of Eschaton getestet und ein finales Urteil veröffentlicht.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Grimkeep - Review @ TBL</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60755</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60755</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:24 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>The Turn Based Lovers rezensierten Grimkeep, ein Roguelite-Deckbuilder, bei dem das Deck ein Beutel mit Würfeln ist.</p>]]></description>
+    </item>
+    <item>
+      <title>[AI News] OpenAI drängt schon Anfang 2027 an die Börse</title>
+      <link>https://www.all-ai.de/news/news26/openai-boerse-2027</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-boerse-2027</guid>
+      <pubDate>Sun, 13 Dec 2026 19:18:12 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>OpenAI peilt offenbar schon Anfang 2027 den Börsengang an, getrieben durch hohe Verluste und einen kühleren Tech-Markt nach Anthropics Rekord-IPO.</p>]]></description>
+    </item>
+    <item>
+      <title>[AI News] KI-Cyberangriffe legen US-Behördenportale lahm</title>
+      <link>https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</guid>
+      <pubDate>Sun, 13 Dec 2026 10:17:51 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>KI-gestützte Cyberangriffe legen in den USA zahlreiche Arbeitslosenportale lahm; Maryland verhängt als erster Bundesstaat den Notstand und ruft die Nationalgarde.</p>]]></description>
+    </item>
+    <item>
+      <title>[AI News] MIT-Mathematiker bestätigt OpenAIs KI-Beweis zur Riemannschen Vermutung in Lean 4</title>
+      <link>https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</guid>
+      <pubDate>Sun, 13 Dec 2026 09:55:44 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>OpenAI veröffentlicht einen 200.000 Zeilen langen Lean-Beweis zur Riemannschen Vermutung, der am MIT jeden Stresstest mit Claude Code besteht.</p>]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Claude users' biggest request is AI safety</title>
+      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198302</guid>
+      <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Anthropic befragte 490.074 Claude- und Claude-Code-Nutzer zu Auswirkungen von KI auf ihr Leben und ihren Wünschen an das Unternehmen – KI-Sicherheit steht an erster Stelle.</p>]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Researchers found that video games like Tetris can hinder AI cyberattacks</title>
+      <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198282</guid>
+      <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Forscher identifizierten ein ungewöhnliches Werkzeug zur Bekämpfung KI-gestützter Cyberangriffe: Videospiele wie Tetris können KI-Agenten bei Attacken bremsen.</p>]]></description>
     </item>
   </channel>
 </rss>

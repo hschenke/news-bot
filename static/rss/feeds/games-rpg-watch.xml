@@ -5,35 +5,53 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>The Witcher IV - Videos</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60751</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60751</guid>
-      <pubDate>Sat, 12 Dec 2026 18:09:59 GMT</pubDate>
+      <title>Guns of Eschaton - Review @ GamingBolt</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60756</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60756</guid>
+      <pubDate>Sun, 13 Dec 2026 06:39:53 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[PC Gamer and IGN shared Witcher IV videos: IGN: The Witcher 4 Developers Reveal Secrets Behind Exciting New Trailer PC Gamer: How The Witcher 4 Devs Reimagine Ciri Thanks Couchpotato!]]></description>
+      <description><![CDATA[GamingBolt reviewed Guns of Eschaton: Guns of Eschaton Review - The Final Verdict]]></description>
     </item>
     <item>
-      <title>Veiled In Darkness - Announced</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60750</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60750</guid>
-      <pubDate>Sat, 12 Dec 2026 18:03:06 GMT</pubDate>
+      <title>Grimkeep - Review @ TBL</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60755</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60755</guid>
+      <pubDate>Sun, 13 Dec 2026 06:23:24 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[SureAI wis working on a new title called Veiled In Darkness: Veiled In Darkness Veiled in Darkness is a classic RPG/Immersive Sim experience, based around the fascination of adventure and the mystery of the unexplored. The game reaches down to the past of previous SureAI titles, like Arktwend or Nehrim, and sends you to the underworld of Hyl....]]></description>
+      <description><![CDATA[The Turn Based Lovers reviewed Grimkeep: GrimKeep – Review Welcome to the dark world of GrimKeep. Here, in this nightmarish fairytale, you will be tasked with saving the city from the horrors within. GrimKeep is a roguelite deckbuilder, but your deck is a bag of dice....]]></description>
     </item>
     <item>
-      <title>Judas - Gameplay Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60749</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60749</guid>
-      <pubDate>Sat, 12 Dec 2026 14:38:24 GMT</pubDate>
+      <title>Salt and Sacrilege - Overview @ Fextralife</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60754</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60754</guid>
+      <pubDate>Sun, 13 Dec 2026 06:17:09 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[IGN shared a gameplay trailer for Judas: Judas - Official 'Friend or Foe' Gameplay Trailer | The Game Awards 2026]]></description>
+      <description><![CDATA[Fextralife checked out Salt and Sacrilege: Salt and Sacrilege First Look - Salt and Sanctuary Meets Sekiro]]></description>
+    </item>
+    <item>
+      <title>Silver Palace - Overview @ Fextralife</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60753</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60753</guid>
+      <pubDate>Sun, 13 Dec 2026 05:53:27 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Fextralife checked out the upcoming gacha RPG Silver Palace: Silver Palace - SHOULD You Play It? Is it WORTH It?]]></description>
+    </item>
+    <item>
+      <title>RPG Crawler - CRPG News Roundup</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60752</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60752</guid>
+      <pubDate>Sun, 13 Dec 2026 05:37:41 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Like every week the RPG Crawler sums up the CRPG news: CRPG News Roundup (12-12-2026)]]></description>
     </item>
   </channel>
 </rss>

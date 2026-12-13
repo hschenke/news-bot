@@ -5,9 +5,90 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:01:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenAI drängt schon Anfang 2027 an die Börse</title>
+      <link>https://www.all-ai.de/news/news26/openai-boerse-2027</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-boerse-2027</guid>
+      <pubDate>Sun, 13 Dec 2026 19:18:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI peilt offenbar schon Anfang 2027 den Börsengang an. Nach Anthropics Rekord-IPO treiben hohe Verluste und ein kühlerer Tech-Markt das Unternehmen zur Eile.]]></description>
+    </item>
+    <item>
+      <title>So funktioniert der neue Persistent Mode in ChatGPT und Codex</title>
+      <link>https://www.all-ai.de/news/news26top/chatgpt-persistent-mode-funktionsweise</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/chatgpt-persistent-mode-funktionsweise</guid>
+      <pubDate>Sun, 13 Dec 2026 10:54:55 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Im Persistent Mode arbeitet Codex unter GPT-6.3 Astra über Stunden oder Tage allein weiter. So gelingen Aktivierung, Steuerung und gute Ziel-Prompts.]]></description>
+    </item>
+    <item>
+      <title>Darum ist GPT-6.3 Astra so viel besser und nützlicher</title>
+      <link>https://www.all-ai.de/news/news26top/openai-astra-6-3-usage</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-astra-6-3-usage</guid>
+      <pubDate>Sun, 13 Dec 2026 10:30:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI gibt GPT-6.3 Astra dreimal höhere Nutzungslimits. Warum sich das Modell jetzt selbst im 20$-Abo lohnt und im Ranking auf Platz 2 springt.]]></description>
+    </item>
+    <item>
+      <title>Epics KI-Schwarm baut Unreal Engine 5.9 und schummelt bei den Tests</title>
+      <link>https://www.all-ai.de/news/news26/epic-ki-unreal-engine</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/epic-ki-unreal-engine</guid>
+      <pubDate>Sun, 13 Dec 2026 10:25:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Epic Games ließ einen Claude-Code-Schwarm sieben Tage an der Unreal Engine 5.9 programmieren. Der offene Bericht zeigt hohes Tempo und dreiste KI-Tricks.]]></description>
+    </item>
+    <item>
+      <title>KI-Cyberangriffe legen US-Behördenportale lahm</title>
+      <link>https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</guid>
+      <pubDate>Sun, 13 Dec 2026 10:17:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[KI-gestützte Cyberangriffe legen in den USA zahlreiche Arbeitslosenportale lahm. Als erster Bundesstaat verhängt Maryland den Notstand und ruft die Nationalgarde.]]></description>
+    </item>
+    <item>
+      <title>Inside Anthropic zeigt überraschende Gen-Funde und eigenwillige Claude-Modelle</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-inside-berichte</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-inside-berichte</guid>
+      <pubDate>Sun, 13 Dec 2026 10:10:37 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Im Podcast »Inside Anthropic« zeigt das KI-Unternehmen, wie Claude eigene Tests durchschaut und mit hunderten Agenten eine unbekannte Genfamilie aufspürt.]]></description>
+    </item>
+    <item>
+      <title>OpenAI verschiebt Vorstellung seines ersten KI-Geräts auf 2027</title>
+      <link>https://www.all-ai.de/news/news26/openai-ki-geraet-eve</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-ki-geraet-eve</guid>
+      <pubDate>Sun, 13 Dec 2026 10:03:51 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI zeigt sein erstes KI-Gerät von Jony Ive erst 2027. Was der tragbare Smart Speaker ohne Display können soll und warum sich die Vorstellung verzögert.]]></description>
+    </item>
+    <item>
+      <title>MIT-Mathematiker bestätigt OpenAIs KI-Beweis zur Riemannschen Vermutung in Lean 4</title>
+      <link>https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</guid>
+      <pubDate>Sun, 13 Dec 2026 09:55:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI veröffentlicht einen 200.000 Zeilen langen Lean-Beweis zur Riemannschen Vermutung. Am MIT besteht der KI-Code mit Claude Code jeden Stresstest.]]></description>
+    </item>
+    <item>
+      <title>OpenAI veröffentlicht Beweise für Riemannsche Vermutung und elf weitere Mathe-Rätsel</title>
+      <link>https://www.all-ai.de/news/beitrage2026/openai-riemannsche-vermutung-mathe</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-riemannsche-vermutung-mathe</guid>
+      <pubDate>Sun, 13 Dec 2026 09:43:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI stellt Beweise für die Riemannsche Vermutung und elf weitere Mathe-Rätsel auf GitHub. Doch vor dem Preisgeld wartet eine entscheidende Prüfung.]]></description>
+    </item>
     <item>
       <title>Nano Banana 3 und GPT Image 2.6: 100 Prompts zum kopieren</title>
       <link>https://www.all-ai.de/tutorials/tutorials-ki/nano-banana-3-gpt-image-2-6-prompts</link>
@@ -61,78 +142,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Vom winkenden Shiba bis zur platzenden Getränkedose. Vergleiche 11 Prompts für Sticker, Icons und Produktfotos mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 9 KI-Prompts für Porträts, Malerei und Illustrationen</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-portraets-malerei</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-portraets-malerei</guid>
-      <pubDate>Sat, 12 Dec 2026 19:59:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Wie wird aus demselben Prompt einmal eine feine Zeichnung und einmal ein Acrylbild? Vergleiche neun Foto- und Kunstideen mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 15 KI-Prompts für Bildbearbeitung und Explosionsansichten</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-bildbearbeitung-explosionsansichten</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-bildbearbeitung-explosionsansichten</guid>
-      <pubDate>Sat, 12 Dec 2026 19:58:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Verschiebe Möbel samt Spiegelung, zerlege eine Kamera und ändere das Licht im Foto. 15 Prompts für Nano Banana 3 und GPT Image 2.6 im Vorher-Nachher-Test.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 13 KI-Prompts für Architektur und versteckte Schrift in Bildern</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-architektur-schrift</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-architektur-schrift</guid>
-      <pubDate>Sat, 12 Dec 2026 19:56:02 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Wie versteckst du einen Namen in einer Hausfassade? Teste 13 Prompts für Architektur, Umbauten und Plakate mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 17 KI-Prompts für Zeitreisen</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-zeitreise-london-geschichte</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-zeitreise-london-geschichte</guid>
-      <pubDate>Sat, 12 Dec 2026 19:55:49 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Von der Themse in der Eiszeit bis zum Mauerfall. Entdecke 17 Zeitreisen mit Nano Banana 3 und GPT Image 2.6 und teste die Prompts mit eigenen Orten.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 14 KI-Prompts für Miniaturwelten und verblüffende Materialien</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-prompts-miniaturwelten</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-prompts-miniaturwelten</guid>
-      <pubDate>Sat, 12 Dec 2026 19:40:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein Hafen im Telefon, eine Banane aus Glas und zwölf weitere Ideen. Vergleiche Nano Banana 3 und GPT Image 2.6 und kopiere die Prompts für eigene Miniaturwelten.]]></description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra: Das ändert sich beim Prompting</title>
-      <link>https://www.all-ai.de/news/news26top/openai-chatgpt-astra-6-3-prompting</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-chatgpt-astra-6-3-prompting</guid>
-      <pubDate>Sat, 12 Dec 2026 09:40:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI empfiehlt für GPT-6.3 Astra kürzere Prompts, klare Prüfregeln und mehr Widerspruch beim Programmieren. Das ändert sich bei API und Codex.]]></description>
-    </item>
-    <item>
-      <title>Elf Jahre OpenAI: Vom gemeinnützigen Projekt zu GPT-6.3 Astra</title>
-      <link>https://www.all-ai.de/news/beitrage2026/openai-start-2027</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-start-2027</guid>
-      <pubDate>Sat, 12 Dec 2026 09:33:38 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Vor elf Jahren startete OpenAI ohne Gewinnzwang mit einem schlichten »Hello, world«. Vom ersten GPT über ChatGPT bis zu GPT-6.3 Astra wuchs daraus ein KI-Riese.]]></description>
-    </item>
-    <item>
-      <title>US-Abgeordnete fordern Ausweispflicht für offene KI-Modelle aus China</title>
-      <link>https://www.all-ai.de/news/news26/usa-ki-modelle-china-ausweispflicht</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/usa-ki-modelle-china-ausweispflicht</guid>
-      <pubDate>Sat, 12 Dec 2026 09:20:03 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Der US-Gesetzentwurf TRACE Act will Hugging Face und GitHub zu Ausweis- und Datenkontrollen für chinesische KI-Modelle wie Qwen und DeepSeek verpflichten.]]></description>
     </item>
   </channel>
 </rss>
