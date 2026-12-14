@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:01:07 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -34,24 +34,6 @@
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
       <description><![CDATA[Fextralife checked out Salt and Sacrilege: Salt and Sacrilege First Look - Salt and Sanctuary Meets Sekiro]]></description>
-    </item>
-    <item>
-      <title>Silver Palace - Overview @ Fextralife</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60753</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60753</guid>
-      <pubDate>Sun, 13 Dec 2026 05:53:27 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Fextralife checked out the upcoming gacha RPG Silver Palace: Silver Palace - SHOULD You Play It? Is it WORTH It?]]></description>
-    </item>
-    <item>
-      <title>RPG Crawler - CRPG News Roundup</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60752</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60752</guid>
-      <pubDate>Sun, 13 Dec 2026 05:37:41 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Like every week the RPG Crawler sums up the CRPG news: CRPG News Roundup (12-12-2026)]]></description>
     </item>
   </channel>
 </rss>

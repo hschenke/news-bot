@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:01:07 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
+      <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198310</guid>
+      <pubDate>Sun, 13 Dec 2026 21:51:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.]]></description>
+    </item>
     <item>
       <title>Claude users’ biggest request is AI safety</title>
       <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
@@ -34,15 +43,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.]]></description>
-    </item>
-    <item>
-      <title>Google may have paused its work with data labeling startup Mercor</title>
-      <link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198274</guid>
-      <pubDate>Sat, 12 Dec 2026 20:50:56 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The news is ostensibly unrelated to accusations about Mercor's business in China.]]></description>
     </item>
   </channel>
 </rss>

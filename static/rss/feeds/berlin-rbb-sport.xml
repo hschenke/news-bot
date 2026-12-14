@@ -5,9 +5,27 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=RBB+Sport</link>
     <description>RSS-Feed für die Quelle 'RBB Sport' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:01:07 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-rbb-sport.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>80-Jährige Berlinerin mit Schwimm-Weltrekord: Was sie motiviert</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/schwimmerin-80-jahre-weltrekord-brigitte-merten-hall-of-fame.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/schwimmerin-80-jahre-weltrekord-brigitte-merten-hall-of-fame.html</guid>
+      <pubDate>Mon, 14 Dec 2026 05:20:20 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[Über 40 Weltrekorde, Hall of Fame: Mit 80 Jahren denkt Schwimmerin Brigitte Merten noch lange nicht ans Aufhören. Sie erzählt, was sie antreibt und ihr der Sport bedeutet.]]></description>
+    </item>
+    <item>
+      <title>Fußball: Viktoria siegt gegen Hoffenheim II</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-viktoria-berlin-hoffenheim-ii.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-viktoria-berlin-hoffenheim-ii.html</guid>
+      <pubDate>Sun, 13 Dec 2026 20:23:15 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[]]></description>
+    </item>
     <item>
       <title>Basketball: Alba Berlin kämpft sich in Hagen ins Final Four</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-bbl-pokal-phoenix-hagen-alba-berlin.html</link>
@@ -106,15 +124,6 @@
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
       <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Keine Stimmung, keine Punkte: Cottbus unterliegt in Dresden</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-2-liga-dynamo-dresden-fc-energie-cottbus-spielbericht-liveticker-audio-stream.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-2-liga-dynamo-dresden-fc-energie-cottbus-spielbericht-liveticker-audio-stream.html</guid>
-      <pubDate>Sat, 12 Dec 2026 22:24:03 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Energie Cottbus hat das für den Abstiegskampf wichtige Duell mit Dresden mit 0:3 verloren. Nach einem frühen Doppelschlag hatte Energie schon nach zehn Minuten eine Menge Arbeit vor sich. Die verbesserte zweite Hälfte blieb für Energie ohne Lohn.]]></description>
     </item>
   </channel>
 </rss>

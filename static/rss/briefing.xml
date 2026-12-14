@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:06:21 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:02:32 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[RBB Sport] 80-Jährige Berlinerin mit Schwimm-Weltrekord: Was sie motiviert</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/schwimmerin-80-jahre-weltrekord-brigitte-merten-hall-of-fame.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/schwimmerin-80-jahre-weltrekord-brigitte-merten-hall-of-fame.html</guid>
+      <pubDate>Mon, 14 Dec 2026 05:20:20 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Die 80-jährige Brigitte Merten hält über 40 Weltrekorde im Schwimmen und wurde in die Hall of Fame aufgenommen. Sie erklärt, was sie im Alter noch zu Höchstleistungen antreibt.</p>]]></description>
+    </item>
     <item>
       <title>[RBB Sport] Basketball: Alba Berlin kämpft sich in Hagen ins Final Four</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-bbl-pokal-phoenix-hagen-alba-berlin.html</link>
@@ -15,34 +24,7 @@
       <pubDate>Sun, 13 Dec 2026 19:58:35 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Alba Berlin besteht den Härtetest bei Phoenix Hagen in einem verrückten Pokalspiel mit Führungswechseln und 233 Gesamtpunkten und fährt zum Final Four nach München.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Füchse schlagen Hamburg bei Rekordspiel von Fabian Wiede</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-fuechse-berlin-hamburg.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-fuechse-berlin-hamburg.html</guid>
-      <pubDate>Sun, 13 Dec 2026 19:16:32 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Die Füchse Berlin gewinnen ihr Handball-Bundesliga-Spiel gegen Hamburg, wobei Fabian Wiede ein Rekordspiel absolviert.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Eishockey: Eisbären mühen sich zum Arbeitssieg gegen Krefeld</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-krefeld.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-krefeld.html</guid>
-      <pubDate>Sun, 13 Dec 2026 17:34:59 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Die Eisbären Berlin setzen sich in der DEL mühsam gegen Krefeld durch und sichern sich drei Punkte.</p>]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] 0:0 gegen Mainz: Erst Schneeschippen, dann Union-Tristesse</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-fsv-mainz-05-eta.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-fsv-mainz-05-eta.html</guid>
-      <pubDate>Sun, 13 Dec 2026 17:32:09 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Union Berlin Frauen verpassen nach der Länderspielpause den Sprung aus der Abstiegszone und spielen gegen Schlusslicht Mainz 05 nur 0:0.</p>]]></description>
+      <description><![CDATA[<p>Alba Berlin setzte sich in einem punktereichen Pokalspiel (233 Gesamtpunkte) mit Führungswechseln bei Phoenix Hagen durch und erreichte das Final Four in München.</p>]]></description>
     </item>
     <item>
       <title>[Mahlsdorf] Fahrplanwechsel und neue Tarife: S5 im Berufsverkehr ausgedünnt</title>
@@ -51,88 +33,88 @@
       <pubDate>Sun, 13 Dec 2026 16:13:59 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Ab Januar 2027 wird die S5 zwischen Mahlsdorf und Warschauer Straße im Berufsverkehr ausgedünnt, während Vielfahrer deutlich mehr zahlen müssen.</p>]]></description>
+      <description><![CDATA[<p>Ab Januar 2027 verkehrt die S5 zwischen Mahlsdorf und Warschauer Straße im Berufsverkehr mit Lücken; Einzelfahrten bleiben preisstabil, Vielfahrer-Tickets werden deutlich teurer.</p>]]></description>
     </item>
     <item>
-      <title>[Witz des Tages] Mehmet ist krank. Er ruft morgens seinen</title>
-      <link>https://www.hahaha.de/witze/berufe/allgemein/13000/mehmet-ist-kranker-ruft-morgens-seinen.html</link>
-      <guid isPermaLink="false">https://www.hahaha.de/witze/berufe/allgemein/13000/mehmet-ist-kranker-ruft-morgens-seinen.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Mahlsdorf] Winterdienst im Einsatz: Schneeglätte-Warnung für Berlin am dritten Advent</title>
+      <link>https://marzahn-hellersdorf.com/winterdienst-im-einsatz-schneeglaette-warnung-fuer-berlin-am-dritten-advent/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13274843768460178954</guid>
+      <pubDate>Sun, 13 Dec 2026 14:12:29 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Der Winterdienst war in Mahlsdorf und Marzahn im Einsatz; es galt eine Schneeglätte-Warnung für den dritten Adventssonntag.</p>]]></description>
+    </item>
+    <item>
+      <title>[RBB Sport] Fußball: Viktoria siegt gegen Hoffenheim II</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-viktoria-berlin-hoffenheim-ii.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-viktoria-berlin-hoffenheim-ii.html</guid>
+      <pubDate>Sun, 13 Dec 2026 20:23:15 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Viktoria Berlin gewann ihr Zweitliga-Heimspiel gegen die zweite Mannschaft der TSG Hoffenheim.</p>]]></description>
+    </item>
+    <item>
+      <title>[Witz des Tages] Ein Mann liegt auf der Intensivstation, an</title>
+      <link>https://www.hahaha.de/witze/menschen/fiese/9183/ein-mann-liegt-auf-der-intensivstation-an.html</link>
+      <guid isPermaLink="false">https://www.hahaha.de/witze/menschen/fiese/9183/ein-mann-liegt-auf-der-intensivstation-an.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
-      <description><![CDATA[<p>Mehmet ist krank. Er ruft morgens seinen Chef an und sagt: "Scheffe, ische nix könne komme arbeite, mir tun alles weh, Kopf tun weh, Hals tun weh, Beine tun weh, isch nix komme heute, Scheffe." Meint der Chef: "Tja Mehmet, das ist natürlich scheisse, grade heute brauche ich dich dringend. Weisst Du was ich mache, wenn ich krank bin? Ich gehe zu meiner Frau, die bläst mir einen und schon geht's mir wieder gut. Versuch das mal!" Darauf Mehmet: "Gut Scheffe, ische versuchen das, isch wieder anrufen." Zwei Stunden später ruft Mehmet wieder an: "Du, Scheffe, hastu mir gegeben gute Tipp, ische wieder ganz gesund, nix Kopfweh, nix Halsweh, isch gleich komme! - Übrigens Scheffe, hastu schöne Wohnung!"</p>]]></description>
+      <description><![CDATA[<p>Ein Mann liegt auf der Intensivstation, an hundert Schläuche angeschlossen. Besucht ihn ein Pfarrer. Plötzlich fängt der Mann zu keuchen an. Da er nicht sprechen kann, bittet er in Zeichensprache um einen Stift. Er kritzelt auf einen Zettel einen Satz und stirbt. Der Pfarrer denkt sich: das geht mich nix an, und bringt den Zettel der Frau des Verstorbenen. Die liest und fällt in Ohnmacht. Nimmt der Pfarrer den Zettel und liest: "Du Idiot, geh von meinem Schlauch runter!"</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] Hertha BSC auf Rekordkurs und die Zukunft von Stefan Leitl bleibt offen</title>
-      <link>https://ms-aktuell.de/welt/hertha-leitl-vertrag-13-12-2026/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15159042370886475873</guid>
-      <pubDate>Sun, 13 Dec 2026 19:23:17 +0000</pubDate>
+      <title>[Hertha Alert] Hertha-Fans rätseln: Warum kostet die Rückrunden-Dauerkarte so viel?</title>
+      <link>https://www.berliner-kurier.de/article/hertha-fans-raetseln-warum-kostet-die-rueckrunden-dauerkarte-so-viel-10697500</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4148102096794425701</guid>
+      <pubDate>Mon, 14 Dec 2026 04:09:55 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC führt die 2. Bundesliga mit 39 Punkten an, doch der Vertrag von Trainer Stefan Leitl läuft aus und seine Zukunft ist ungeklärt.</p>]]></description>
+      <description><![CDATA[<p>Hertha BSC bietet bis Dienstag eine Rückrunden-Dauerkarte für zehn Spiele an, deren Preis von vielen Anhängern als zu hoch empfunden wird.</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] Rekord-Hinrunde: Wann verlängert Stefan Leitl seinen Vertrag bei Hertha?</title>
-      <link>https://www.berliner-zeitung.de/article/rekord-hinrunde-wann-verlaengert-stefan-leitl-seinen-vertrag-bei-hertha-10696928</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9621816729675970191</guid>
-      <pubDate>Sun, 13 Dec 2026 16:49:10 +0000</pubDate>
+      <title>[Hertha Alert] 2. Liga: Hertha verpasst den Heimsieg gegen Darmstadt</title>
+      <link>https://www.rbb24.de/sport/av/av24/video-fussball-zweite-bundesliga-hertha-bsc-darmstadt-98-spielbericht-sportschau-highlights.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3349017428253875455</guid>
+      <pubDate>Sun, 13 Dec 2026 23:07:59 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC kann als uneinholbarer Spitzenreiter die Bundesliga planen, doch die Vertragsverlängerung von Trainer Stefan Leitl steht noch aus.</p>]]></description>
+      <description><![CDATA[<p>Hertha BSC dominierte das letzte Heimspiel des Jahres gegen Darmstadt 98, verpasste aber trotz Ballbesitzüberlegenheit klare Torchancen und kam nicht über ein Unentschieden hinaus.</p>]]></description>
     </item>
     <item>
-      <title>[Transfermarkt] FC Bayern verliert auch bei TSG Hoffenheim deutlich – „Nicht gut genug“</title>
-      <link>https://www.transfermarkt.de/fc-bayern-verliert-auch-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/fc-bayern-verliert-auch-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</guid>
+      <title>[Transfermarkt] Norwegen: Bodø/Glimt feiert fünften Meistertitel seit 2020</title>
+      <link>https://www.transfermarkt.de/norwegen-bodo-glimt-feiert-funften-meistertitel-seit-2020-entscheidung-am-letzten-spieltag/view/news/492295</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/norwegen-bodo-glimt-feiert-funften-meistertitel-seit-2020-entscheidung-am-letzten-spieltag/view/news/492295</guid>
+      <pubDate>Mon, 14 Dec 2026 05:38:15 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Der FK Bodø/Glimt sicherte sich am letzten Spieltag der Eliteserie den fünften Meistertitel der Vereinsgeschichte und den fünften seit 2020.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Man United verliert auch gegen Schlusslicht Palace</title>
+      <link>https://www.transfermarkt.de/man-united-verliert-auch-gegen-schlusslicht-palace-arsenal-gegen-rose-raus-aus-krise/view/news/492294</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/man-united-verliert-auch-gegen-schlusslicht-palace-arsenal-gegen-rose-raus-aus-krise/view/news/492294</guid>
+      <pubDate>Mon, 14 Dec 2026 05:25:46 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Manchester United unterlag zu Hause dem Tabellenletzten Crystal Palace mit 1:2; Arsenal beendete durch einen Sieg gegen Rose die eigene Krise.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] FC Bayern verliert auch bei TSG Hoffenheim deutlich</title>
+      <link>https://www.transfermarkt.de/-nicht-gut-genug-quot-bayern-verliert-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/-nicht-gut-genug-quot-bayern-verliert-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</guid>
       <pubDate>Sun, 13 Dec 2026 18:22:19 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Der FC Bayern kassiert bei der TSG Hoffenheim die nächste deutliche Niederlage und beendet seine Auswärtsserie kurz vor einem möglichen Rekord.</p>]]></description>
+      <description><![CDATA[<p>Der FC Bayern München zeigte bei der TSG Hoffenheim einen schwachen Auftritt, verlor deutlich und beendete damit seine Auswärtsserie kurz vor einem möglichen Rekord.</p>]]></description>
     </item>
     <item>
-      <title>[Transfermarkt] Eintracht Braunschweig: Sportboss Benjamin Kessel tritt zurück</title>
-      <link>https://www.transfermarkt.de/braunschweigs-sportchef-kessel-tritt-zuruck-transferperiode-schon-vorbereitet/view/news/492287</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/braunschweigs-sportchef-kessel-tritt-zuruck-transferperiode-schon-vorbereitet/view/news/492287</guid>
-      <pubDate>Sun, 13 Dec 2026 16:59:37 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Benjamin Kessel verlässt vorzeitig seinen Posten als Sport-Geschäftsführer bei Eintracht Braunschweig, der Zweitligist hat die Transferperiode bereits vorbereitet.</p>]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] DFB-Pokal: VfB Stuttgart &amp; RB Leipzig zu Zweitligisten – FC Bayern auswärts</title>
-      <link>https://www.transfermarkt.de/dfb-pokal-beide-zweitligisten-treten-zu-hause-an-fc-bayern-auswarts-in-augsburg/view/news/492286</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/dfb-pokal-beide-zweitligisten-treten-zu-hause-an-fc-bayern-auswarts-in-augsburg/view/news/492286</guid>
-      <pubDate>Sun, 13 Dec 2026 16:45:09 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[<p>Die Viertelfinal-Paarungen im DFB-Pokal stehen fest: Stuttgart und Leipzig haben Heimrecht gegen Zweitligisten, der FC Bayern muss auswärts in Augsburg antreten.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Path of Exile 2 goes 1.0 free to play, and we're putting Diablo 4 on hold</title>
-      <link>https://www.revu.com.ph/2026/12/path-of-exile-2-version-1-0-free-to-play/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14342166976394452322</guid>
-      <pubDate>Sun, 13 Dec 2026 09:40:02 +0000</pubDate>
+      <title>[Dungeon crawler] DUSK: Un Mode Coop, Une Version VR Et Dungeons Of DUSK En Février</title>
+      <link>https://nofrag.com/dusk-un-mode-coop-une-version-vr-et-dungeons-of-dusk-en-fevrier/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16352805639405052332</guid>
+      <pubDate>Mon, 14 Dec 2026 03:21:42 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Path of Exile 2 startet als Version 1.0 kostenlos und positioniert sich als größter Rivale zu Diablo 4 im Dungeon-Crawler-Genre.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Crowdfunding-Übersicht KW 50: 116 Brettspiel-Kampagnen im Check</title>
-      <link>https://www.brettspiel-news.de/index.php/de/nachrichten-uebersicht/crowdfunding/16688-crowdfunding-bersicht-kw-50-116-brettspiel-kampagnen-im-check</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3321191276900004292</guid>
-      <pubDate>Sun, 13 Dec 2026 12:46:17 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>5.710 Unterstützer finanzieren den Stealth-Dungeon-Crawler aus der Welt von Lands of Evershade, das Funding-Ziel von 50.000 Euro ist bereits überschritten.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Can video games stop AI hackers? In tests, a NetHack trap slowed AI agents but did not stop them</title>
-      <link>https://www.nacionale.com/en/articles/can-video-games-stop-ai-hackers-tracebit-nethack-trap-ai-agents-study</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17699197126273540948</guid>
-      <pubDate>Sun, 13 Dec 2026 08:28:12 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Forscher testeten, ob Spiele wie Tetris, NetHack oder Space Invaders KI-gestützte Cyberangriffe bremsen können – NetHack verlangsamte KI-Agenten, stoppte sie aber nicht.</p>]]></description>
+      <description><![CDATA[<p>Die Entwickler von DUSK kündigten einen Koop-Modus, eine VR-Version und den klassischen Dungeon-Crawler "Dungeons of DUSK" für Februar an.</p>]]></description>
     </item>
     <item>
       <title>[RPG-Watch] Guns of Eschaton - Review @ GamingBolt</title>
@@ -141,7 +123,7 @@
       <pubDate>Sun, 13 Dec 2026 06:39:53 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>GamingBolt hat das Spiel Guns of Eschaton getestet und ein finales Urteil veröffentlicht.</p>]]></description>
+      <description><![CDATA[<p>GamingBolt veröffentlichte ein Review zu "Guns of Eschaton" mit abschließendem Urteil.</p>]]></description>
     </item>
     <item>
       <title>[RPG-Watch] Grimkeep - Review @ TBL</title>
@@ -150,7 +132,25 @@
       <pubDate>Sun, 13 Dec 2026 06:23:24 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>The Turn Based Lovers rezensierten Grimkeep, ein Roguelite-Deckbuilder, bei dem das Deck ein Beutel mit Würfeln ist.</p>]]></description>
+      <description><![CDATA[<p>The Turn Based Lovers rezensierten "GrimKeep", ein Roguelite-Deckbuilder, bei dem das Deck ein Beutel mit Würfeln ist.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Salt and Sacrilege - Overview @ Fextralife</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60754</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60754</guid>
+      <pubDate>Sun, 13 Dec 2026 06:17:09 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Fextralife stellte "Salt and Sacrilege" vor, das als Mischung aus "Salt and Sanctuary" und "Sekiro" beschrieben wird.</p>]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] 10 Single-Player RPGs With Virtually Perfect Loot Systems</title>
+      <link>https://www.cbr.com/single-player-rpgs-virtually-perfect-loot-systems/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17150593790776009977</guid>
+      <pubDate>Mon, 14 Dec 2026 01:33:50 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>CBR listet zehn Singleplayer-RPGs mit nahezu perfekten Loot-Systemen, darunter "Rune Factory 4 Special".</p>]]></description>
     </item>
     <item>
       <title>[AI News] OpenAI drängt schon Anfang 2027 an die Börse</title>
@@ -159,7 +159,7 @@
       <pubDate>Sun, 13 Dec 2026 19:18:12 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>OpenAI peilt offenbar schon Anfang 2027 den Börsengang an, getrieben durch hohe Verluste und einen kühleren Tech-Markt nach Anthropics Rekord-IPO.</p>]]></description>
+      <description><![CDATA[<p>OpenAI plant offenbar bereits für Anfang 2027 einen Börsengang, getrieben durch hohe Verluste und einen kühleren Tech-Markt nach Anthropics Rekord-IPO.</p>]]></description>
     </item>
     <item>
       <title>[AI News] KI-Cyberangriffe legen US-Behördenportale lahm</title>
@@ -168,7 +168,7 @@
       <pubDate>Sun, 13 Dec 2026 10:17:51 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>KI-gestützte Cyberangriffe legen in den USA zahlreiche Arbeitslosenportale lahm; Maryland verhängt als erster Bundesstaat den Notstand und ruft die Nationalgarde.</p>]]></description>
+      <description><![CDATA[<p>KI-gestützte Cyberangriffe legten in den USA zahlreiche Arbeitslosenportale lahm; Maryland verhängte als erster Bundesstaat den Notstand und rief die Nationalgarde.</p>]]></description>
     </item>
     <item>
       <title>[AI News] MIT-Mathematiker bestätigt OpenAIs KI-Beweis zur Riemannschen Vermutung in Lean 4</title>
@@ -177,7 +177,7 @@
       <pubDate>Sun, 13 Dec 2026 09:55:44 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>OpenAI veröffentlicht einen 200.000 Zeilen langen Lean-Beweis zur Riemannschen Vermutung, der am MIT jeden Stresstest mit Claude Code besteht.</p>]]></description>
+      <description><![CDATA[<p>OpenAI veröffentlichte einen 200.000 Zeilen langen Lean-Beweis zur Riemannschen Vermutung, der am MIT jeden Stresstest mit Claude Code bestand.</p>]]></description>
     </item>
     <item>
       <title>[TechCrunch AI] Claude users' biggest request is AI safety</title>
@@ -186,7 +186,7 @@
       <pubDate>Sun, 13 Dec 2026 19:33:17 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Anthropic befragte 490.074 Claude- und Claude-Code-Nutzer zu Auswirkungen von KI auf ihr Leben und ihren Wünschen an das Unternehmen – KI-Sicherheit steht an erster Stelle.</p>]]></description>
+      <description><![CDATA[<p>Anthropic befragte 490.074 Claude- und Claude-Code-Nutzer zu Auswirkungen von KI auf ihr Leben und deren Wünsche an das Unternehmen; der größte Wunsch war KI-Sicherheit.</p>]]></description>
     </item>
     <item>
       <title>[TechCrunch AI] Researchers found that video games like Tetris can hinder AI cyberattacks</title>
@@ -195,7 +195,7 @@
       <pubDate>Sun, 13 Dec 2026 15:00:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Forscher identifizierten ein ungewöhnliches Werkzeug zur Bekämpfung KI-gestützter Cyberangriffe: Videospiele wie Tetris können KI-Agenten bei Attacken bremsen.</p>]]></description>
+      <description><![CDATA[<p>Forscher identifizierten Videospiele wie Tetris als ungewöhnliches Werkzeug, das helfen könnte, die wachsende Bedrohung durch KI-gestützte Cyberangriffe zu bekämpfen.</p>]]></description>
     </item>
   </channel>
 </rss>

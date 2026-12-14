@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:04:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:01:07 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -88,60 +88,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[OpenAI stellt Beweise für die Riemannsche Vermutung und elf weitere Mathe-Rätsel auf GitHub. Doch vor dem Preisgeld wartet eine entscheidende Prüfung.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3 und GPT Image 2.6: 100 Prompts zum kopieren</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/nano-banana-3-gpt-image-2-6-prompts</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/nano-banana-3-gpt-image-2-6-prompts</guid>
-      <pubDate>Sat, 12 Dec 2026 20:24:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Wie unterschiedlich setzen Nano Banana 3 und GPT Image 2.6 dieselbe Idee um? Vergleiche 262 KI-Bilder in zehn Tutorials und kopiere alle 131 Prompts.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 13 KI-Prompts für offene Spielwelten, Rennen und Action</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-spielwelten-rennspiele</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-spielwelten-rennspiele</guid>
-      <pubDate>Sat, 12 Dec 2026 20:22:02 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Wie ändert die Kamerahöhe das Gefühl einer Verfolgungsfahrt? Teste 13 Bildideen für Abenteuer und Rennspiele mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 9 KI-Prompts für Pixelart, Low-Poly und Simulationsspiele</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-pixelart-simulationsspiele</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-pixelart-simulationsspiele</guid>
-      <pubDate>Sat, 12 Dec 2026 20:18:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Vom einzelnen Sprite bis zur ganzen Handelsstadt. Vergleiche neun Prompts für Pixelart, Low-Poly und Spielkarten mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 18 KI-Prompts für Filmlooks und Serienbilder zum Kopieren</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-film-serienlook</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-film-serienlook</guid>
-      <pubDate>Sat, 12 Dec 2026 20:14:45 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Wie entstehen Spannung, Komik und Kinolicht in einem einzigen Bild? Entdecke 18 Film- und Serienszenen mit Nano Banana 3 und GPT Image 2.6 im Vergleich.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 12 KI-Prompts für Manga, Storyboards und Zeichentrick</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-manga-zeichentrick</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-manga-zeichentrick</guid>
-      <pubDate>Sat, 12 Dec 2026 20:12:13 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ein Goldfisch als Bus und ein Riese beim Tee. Vergleiche zwölf Ideen für Manga, Storyboards und Cartoon-Szenen mit Nano Banana 3 und GPT Image 2.6.]]></description>
-    </item>
-    <item>
-      <title>Nano Banana 3: 11 KI-Prompts für Sticker, Icons und Produktfotos</title>
-      <link>https://www.all-ai.de/tutorials/tutorials-ki/ki-sticker-produktfotos</link>
-      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/ki-sticker-produktfotos</guid>
-      <pubDate>Sat, 12 Dec 2026 20:11:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Vom winkenden Shiba bis zur platzenden Getränkedose. Vergleiche 11 Prompts für Sticker, Icons und Produktfotos mit Nano Banana 3 und GPT Image 2.6.]]></description>
     </item>
   </channel>
 </rss>
