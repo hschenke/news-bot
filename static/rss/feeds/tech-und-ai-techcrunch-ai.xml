@@ -5,44 +5,53 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:01:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:58:10 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>In 2027, Apple could launch smart glasses and so many iPhones</title>
-      <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198310</guid>
-      <pubDate>Sun, 13 Dec 2026 21:51:05 GMT</pubDate>
+      <title>Perplexity raises at $35 billion valuation with participation from Nvidia</title>
+      <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198430</guid>
+      <pubDate>Mon, 14 Dec 2026 20:41:52 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.]]></description>
+      <description><![CDATA[Perplexity's pivot to enterprise AI is working.]]></description>
     </item>
     <item>
-      <title>Claude users’ biggest request is AI safety</title>
-      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198302</guid>
-      <pubDate>Sun, 13 Dec 2026 19:33:17 GMT</pubDate>
+      <title>OpenAI’s Skydive offers high-speed voice-controlled computer use</title>
+      <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198446</guid>
+      <pubDate>Mon, 14 Dec 2026 19:38:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.]]></description>
+      <description><![CDATA[Skydive allows you to control your computer by speaking to OpenAI's models directly.]]></description>
     </item>
     <item>
-      <title>There’s more to the AI viking slop that’s circulating the internet</title>
-      <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197984</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
+      <title>Apple says Siri Recap and Live Rewind won’t ship with its latest software update</title>
+      <link>https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198439</guid>
+      <pubDate>Mon, 14 Dec 2026 19:32:28 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[These videos echo Viking-inspired imagery that lingers around far-right political movements.]]></description>
+      <description><![CDATA[Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.]]></description>
     </item>
     <item>
-      <title>Researchers found that video games like Tetris can hinder AI cyberattacks</title>
-      <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198282</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
+      <title>Kara raises $8.2M to cool AI chips with lab-grown diamonds</title>
+      <link>https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198218</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.]]></description>
+      <description><![CDATA[Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.]]></description>
+    </item>
+    <item>
+      <title>Google’s new Gemini agent takes on Muse and Instinct</title>
+      <link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198333</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.]]></description>
     </item>
   </channel>
 </rss>

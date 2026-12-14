@@ -5,152 +5,1061 @@
     <link>https://holli-news-bot.streamlit.app</link>
     <description>Alle aggregierten Nachrichten aus sämtlichen Kategorien und Quellen im News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:01:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:58:10 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/all.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[Transfermarkt] Norwegen: Bodø/Glimt feiert fünften Meistertitel seit 2020 – Entscheidung am letzten Spieltag</title>
-      <link>https://www.transfermarkt.de/norwegen-bodo-glimt-feiert-funften-meistertitel-seit-2020-entscheidung-am-letzten-spieltag/view/news/492295</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/norwegen-bodo-glimt-feiert-funften-meistertitel-seit-2020-entscheidung-am-letzten-spieltag/view/news/492295</guid>
-      <pubDate>Mon, 14 Dec 2026 05:38:15 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Der FK Bodø/Glimt bleibt in der norwegischen Eliteserie das Maß aller Dinge. Das Team vom Polarkreis feierte am Sonntag den fünften Meistertitel der Vereinsgeschichte und seit...]]></description>
+      <title>[Huggingface] Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
+      <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/programmatic-inference</guid>
+      <pubDate>Mon, 14 Dec 2026 21:49:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
+      <description><![CDATA[]]></description>
     </item>
     <item>
-      <title>[Hacker News] High Disruption WhatsApp Business API</title>
-      <link>https://metastatus.com/whatsapp-business-api</link>
-      <guid isPermaLink="false">https://metastatus.com/whatsapp-business-api</guid>
-      <pubDate>Mon, 14 Dec 2026 05:34:22 GMT</pubDate>
+      <title>[Hertha Alert] SV Darmstadt ordnet umkämpftes Spiel in Berlin ein - Wochenblatt Reporter</title>
+      <link>https://www.wochenblatt-reporter.de/c-sport/sv-darmstadt-ordnet-umkaempftes-spiel-in-berlin-ein_a970789</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14398435110701507408</guid>
+      <pubDate>Mon, 14 Dec 2026 21:42:36 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Fußball. Der SV Darmstadt hat sich bei Hertha BSC einen Punkt erkämpft. Nach dem frühen Rückstand glich die Mannschaft noch vor der Pause aus.]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Unauthorized access to the information system of France's Ministry of Finance</title>
+      <link>https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/</link>
+      <guid isPermaLink="false">https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/</guid>
+      <pubDate>Mon, 14 Dec 2026 21:12:33 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>[Transfermarkt] Man United verliert auch gegen Schlusslicht Palace – Arsenal gegen Rose raus aus Krise</title>
-      <link>https://www.transfermarkt.de/man-united-verliert-auch-gegen-schlusslicht-palace-arsenal-gegen-rose-raus-aus-krise/view/news/492294</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/man-united-verliert-auch-gegen-schlusslicht-palace-arsenal-gegen-rose-raus-aus-krise/view/news/492294</guid>
-      <pubDate>Mon, 14 Dec 2026 05:25:46 GMT</pubDate>
+      <title>[Hacker News] MacBooks can feel what you type: read keystrokes from the built-in motion sensor</title>
+      <link>https://github.com/ds-kimi/keytremor</link>
+      <guid isPermaLink="false">https://github.com/ds-kimi/keytremor</guid>
+      <pubDate>Mon, 14 Dec 2026 20:43:21 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Perplexity raises at $35 billion valuation with participation from Nvidia</title>
+      <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198430</guid>
+      <pubDate>Mon, 14 Dec 2026 20:41:52 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Perplexity's pivot to enterprise AI is working.]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Italien-Europameister Francesco Acerbi beendet Karriere</title>
+      <link>https://www.transfermarkt.de/acerbi-verabschiedet-sich-emotional-von-der-fussballbuhne-schonste-reise-meines-lebens-quot-/view/news/492377</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/acerbi-verabschiedet-sich-emotional-von-der-fussballbuhne-schonste-reise-meines-lebens-quot-/view/news/492377</guid>
+      <pubDate>Mon, 14 Dec 2026 20:08:31 GMT</pubDate>
       <category>Fußball</category>
       <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Die Krise von Manchester United in der Premier League nimmt immer dramatischere Züge an. Gegen Tabellenschlusslicht Crystal Palace kassierte der englische Rekordmeister ein 1:2 (0:1) und...]]></description>
+      <description><![CDATA[Francesco Acerbi hängt seine Fußballschuhe im Alter von 38 Jahren an den Nagel. Ein halbes Jahr nach seinem Vertragsende bei Inter Mailand erklärte der italienische Europameister...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Ant Colony Simulation</title>
+      <link>https://antcolonysimulation.com/</link>
+      <guid isPermaLink="false">https://antcolonysimulation.com/</guid>
+      <pubDate>Mon, 14 Dec 2026 20:04:48 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Top 17 Demos Launching That You Can Check Out for Free (14th of November to the ... - GameGrin</title>
+      <link>https://www.gamegrin.com/news/top-17-demos-launching-that-you-can-check-out-for-free-14th-of-november-to-the-20th-of-december-2026/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16183315545094537069</guid>
+      <pubDate>Mon, 14 Dec 2026 20:03:56 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[Tags: Dungeon Crawler, Hack and Slash, Voxel; Release Date: June 2027; Steam Link. Wolfbane. image85. Developer: Wolfbane Games; Publisher: Wolfbane ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Trainerfrage: Ex-Rapid-Spieler bei Austria Salzburg im Gespräch - LAOLA1</title>
+      <link>https://www.laola1.at/de/red/fussball/2--liga/news/trainerfrage--ex-rapid-spieler-bei-austria-salzburg-im-gespraech/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9646221259832414358</guid>
+      <pubDate>Mon, 14 Dec 2026 19:53:16 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[16, -19, 3, 2, 11, 11. FC Hertha Wels 16. FC Hertha Wels, 16, -20, 3, 2, 11, 11 ... FC Liefering · 26.02.27. 16:00 Uhr. Liveticker · FC Hertha ...]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Unterstützung für Begegnungsstätte in Berlin - Mahlsdorf | kleinanzeigen.de</title>
+      <link>https://www.kleinanzeigen.de/s-anzeige/unterstuetzung-fuer-begegnungsstaette/3599448747-107-27141</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:441233225812713822</guid>
+      <pubDate>Mon, 14 Dec 2026 19:43:09 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Details. Kategorie: Mini- & Nebenjobs; Stundenlohn: 14,60 €; Berufserfahrung: Ohne Berufserfahrung; Arbeitszeit: Teilzeit ...]]></description>
+    </item>
+    <item>
+      <title>[AI News] OpenAI legt Chat und Work in ChatGPT zusammen</title>
+      <link>https://www.all-ai.de/news/news26/openai-chat-work-zusammen</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-chat-work-zusammen</guid>
+      <pubDate>Mon, 14 Dec 2026 19:40:59 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI legt Chat und Work in ChatGPT zusammen und schaltet Reasoning automatisch hoch. Doch das neue gemeinsame Limit mit Codex hat einen Haken.]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] OpenAI’s Skydive offers high-speed voice-controlled computer use</title>
+      <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198446</guid>
+      <pubDate>Mon, 14 Dec 2026 19:38:11 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Skydive allows you to control your computer by speaking to OpenAI's models directly.]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Apple says Siri Recap and Live Rewind won’t ship with its latest software update</title>
+      <link>https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198439</guid>
+      <pubDate>Mon, 14 Dec 2026 19:32:28 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.]]></description>
+    </item>
+    <item>
+      <title>[AI News] OpenAI startet Skydive für Echtzeit-Steuerung</title>
+      <link>https://www.all-ai.de/news/news26top/openai-echtzeitsteuerung-skydive-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-echtzeitsteuerung-skydive-release</guid>
+      <pubDate>Mon, 14 Dec 2026 19:30:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI startet Skydive für macOS: Per Live-Video steuert ChatGPT den Mac bis zu 26-mal schneller. Doch bei Preisen und EU-Zugang gibt es einen Haken.]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Erzieher:in (w/m/d) in der Gemeinschaftsschule Mahlsdorf - 12623 Berlin - Indeed.com</title>
+      <link>https://de.indeed.com/viewjob?jk=35f6a21496228639&amp;from=vjs&amp;tk=1k9r08o6qgmt3800&amp;viewtype=embedded&amp;xkcb=SoBr67M2b7Is0cSgFR0AbzkdCdPP&amp;continueUrl=%2Fjobs%3Fq%3Dkinderrechte%26l%3Dberlin</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11794575873546610680</guid>
+      <pubDate>Mon, 14 Dec 2026 19:27:26 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Erzieher:in (w/m/d) in der Gemeinschaftsschule in Mahlsdorf. Wir bieten ab November 2026 eine freie Stelle mit 33 bis 35 Wochenstunden im Bereich ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Verliert Hertha BSC ein großes Juwel? - Fussball Transfers</title>
+      <link>https://www.fussballtransfers.com/a734514149218739903-verliert-die-hertha-ein-grosses-juwel</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11452638762444253064</guid>
+      <pubDate>Mon, 14 Dec 2026 19:26:00 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Möglicherweise trennen sich die Wege von Boris Mamuzah Lum und Hertha BSC im Winter. Die ‚Bild' berichtet, dass es für den 19-jährigen Sechser ...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Technical Review at Oxide</title>
+      <link>https://rfd.shared.oxide.computer/rfd/0801</link>
+      <guid isPermaLink="false">https://rfd.shared.oxide.computer/rfd/0801</guid>
+      <pubDate>Mon, 14 Dec 2026 19:25:33 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] I got hacked and now treat local security with more care</title>
+      <link>https://mrlokans.work/posts/towards-a-more-secure-local-environment/</link>
+      <guid isPermaLink="false">https://mrlokans.work/posts/towards-a-more-secure-local-environment/</guid>
+      <pubDate>Mon, 14 Dec 2026 19:14:50 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Ex-Schalke-Profi Timo Baumgartl verlängert bei MLS-Klub St. Louis CITY</title>
+      <link>https://www.transfermarkt.de/baumgartl-verlangert-bei-st-louis-city-die-massstabe-die-er-setzt-sind-wichtig-quot-/view/news/492374</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/baumgartl-verlangert-bei-st-louis-city-die-massstabe-die-er-setzt-sind-wichtig-quot-/view/news/492374</guid>
+      <pubDate>Mon, 14 Dec 2026 19:04:37 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Ex-Bundesliga-Profi Timo Baumgartl (30) bleibt beim St. Louis CITY SC. Der Innenverteidiger hat seinen ursprünglich zum Jahresende auslaufenden Vertrag verlängert. Baumgartl unterschrieb...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Skydive</title>
+      <link>https://openai.com/index/meet-skydive/</link>
+      <guid isPermaLink="false">https://openai.com/index/meet-skydive/</guid>
+      <pubDate>Mon, 14 Dec 2026 19:02:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Simulating iOS and Android</title>
+      <link>https://peachsim.com/why</link>
+      <guid isPermaLink="false">https://peachsim.com/why</guid>
+      <pubDate>Mon, 14 Dec 2026 18:45:56 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Permission received from Arm to keep running this site</title>
+      <link>https://arm.jonpalmisc.com/?date=20261214</link>
+      <guid isPermaLink="false">https://arm.jonpalmisc.com/?date=20261214</guid>
+      <pubDate>Mon, 14 Dec 2026 18:28:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] FC Basel in der Krise – Trainer Jokanovic schon wieder vor Aus</title>
+      <link>https://www.transfermarkt.de/-wir-wollen-kein-mitleid-quot-fc-basel-in-der-krise-trainer-jokanovic-schon-wieder-vor-aus/view/news/492372</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/-wir-wollen-kein-mitleid-quot-fc-basel-in-der-krise-trainer-jokanovic-schon-wieder-vor-aus/view/news/492372</guid>
+      <pubDate>Mon, 14 Dec 2026 18:23:32 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Der FC Basel 1893 steckt tief in einer sportlichen Krise und wird immer weiter in den Abstiegsstrudel gezogen. Der frühe Trainerwechsel ist verpufft, eigentlich hat er nicht einmal...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] No home</title>
+      <link>https://ethanmarcotte.com/wrote/no-home/</link>
+      <guid isPermaLink="false">https://ethanmarcotte.com/wrote/no-home/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:15:13 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[RBB Sport] Vereinssport in Brandenburg: Karate im Konsum, BMX im Heizhaus</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/breitensport-brandenburg-ungewoehnliche-sportstaetten.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/breitensport-brandenburg-ungewoehnliche-sportstaetten.html</guid>
+      <pubDate>Mon, 14 Dec 2026 18:08:30 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[Karate im ehemaligen DDR-Konsum, Klettern im 120 Jahre alten Wasserturm und BMX im alten NVA-Heizhaus: Weil in Brandenburg vielerorts Sporthallen fehlen, werden Vereine erfinderisch und erwecken leerstehende Gebäude zu neuem Leben. Ein Grund zur Freude – oder ein Alarmsignal?]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Assistenzkraft Teilhabe (Spätdienst) – Werkstattbereich – Berlin-Mahlsdorf (m/w/d) - JobLeads</title>
+      <link>https://www.jobleads.com/de/job/assistenzkraft-teilhabe-spatdienst-werkstattbereich-berlin-mahlsdorf-m-w-d--berlin--e67aafc173c6c2a42708af6ebbd3bf90c</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11091093470095833513</guid>
+      <pubDate>Mon, 14 Dec 2026 18:04:08 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[biac Personalservice GmbH sucht Assistenzkraft Teilhabe (Spätdienst) – Werkstattbereich – Berlin-Mahlsdorf (m/w/d) in Berlin.]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Honor Magic 9 Pro Max im Test-Fazit: Sehr hell &amp; fast perfekt... - YouTube</title>
+      <link>https://www.youtube.com/watch?v=PCSeXkEYWrM</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15346821963351173466</guid>
+      <pubDate>Mon, 14 Dec 2026 18:02:50 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[... magic-9-pro-max-im-test_e6c252a3-7155-420b-814e-3b7a8d69a460.html 00:00 Intro 00:23 Display 01 ... Your browser can't play this video. Learn more.]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] I cut GTA Online loading times by 70% (2021)</title>
+      <link>https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/</link>
+      <guid isPermaLink="false">https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:00:33 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Hertha BSC: Klubs locken! Verliert Hertha den nächsten Rekordspieler? | Sport - BILD.de</title>
+      <link>https://www.bild.de/sport/fussball/hertha-bsc-klubs-locken-verliert-hertha-den-naechsten-rekordspieler-6b1efb8a8324fcf23b7436b4</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14207718986545328145</guid>
+      <pubDate>Mon, 14 Dec 2026 17:54:38 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Mehrere Vereine interessieren sich für ihn. Einige möchten ihn sofort im Winter. Andere erst für den Sommer. Hertha droht der Verlust des nächsten ...]]></description>
+    </item>
+    <item>
+      <title>[AI News] Google startet neuen Gemini Agent und rüstet Gemini Live weltweit auf</title>
+      <link>https://www.all-ai.de/news/news26/google-gemini-agent-live-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-gemini-agent-live-start</guid>
+      <pubDate>Mon, 14 Dec 2026 17:42:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Google startet den kostenlosen Gemini Agent für dauerhafte Alltagsaufgaben und rüstet Gemini Live weltweit mit Gemini 4 Live auf. Europa muss beim Agent-Tab noch warten.]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Divinity - Community Update #1</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60763</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60763</guid>
+      <pubDate>Mon, 14 Dec 2026 17:39:39 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Redglyph spotted the first community update for Divinity: Divinity - Community Update #1 (Skip to 16:44 for the more informative bit.)]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Ein Blick über den Tellerrand - Fussball (inter)national - Hertha BSC - Forum | Seite 1594</title>
+      <link>https://www.transfermarkt.de/ein-blick-uber-den-tellerrand-fussball-inter-national/thread/forum/14/thread_id/274457/post_id/1065031</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4327721972122845468</guid>
+      <pubDate>Mon, 14 Dec 2026 17:38:35 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Nach dem Europa-League-Spiel von Bayer 04 Leverkusen gegen Besiktas berichten Zuschauer von rassistischen Übergriffen. Auch das Verhalten des ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Immer Hertha - D wie Druck - Berliner Morgenpost</title>
+      <link>https://www.morgenpost.de/podcast/article413946207/immer-hertha-d-wie-druck.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4043931374111587699</guid>
+      <pubDate>Mon, 14 Dec 2026 17:34:34 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Hertha BSC kassiert das zweite Remis in Folge und muss einen Negativrekord hinnehmen. Würdigt den Herbstmeister trotzdem: der Podcast.]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] US cybersecurity firm Kryptos Logic provided code which powered Predator spyware</title>
+      <link>https://www.lighthousereports.com/investigation/hidden-exploits/</link>
+      <guid isPermaLink="false">https://www.lighthousereports.com/investigation/hidden-exploits/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:30:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Show HN: Grad – open-source post-training stack for developers</title>
+      <link>https://github.com/gradiated/grad</link>
+      <guid isPermaLink="false">https://github.com/gradiated/grad</guid>
+      <pubDate>Mon, 14 Dec 2026 17:25:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] 3M open-weight models, and what's inside one</title>
+      <link>https://ngrok.com/blog/open-weight-models</link>
+      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
+      <pubDate>Mon, 14 Dec 2026 17:23:32 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Hauptstadtderby - Union in Not, Hertha im Plan (268) | rbb24 Inforadio</title>
+      <link>https://www.inforadio.de/rubriken/sport/hauptstadtderby/union-in-not--hertha-im-plan--268-.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15661591059299651405</guid>
+      <pubDate>Mon, 14 Dec 2026 17:23:10 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Hertha kann im 3. Pflichtspiel in Folge nicht gewinnen und geht damit nach Meinung des zweimaligen Aufstiegsstürmers Axel Kruse genau richtig um ...]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Crowdfunding-Wochenschau KW 51: Terminator 2 und Dark Blood - Würfelreich</title>
+      <link>https://wuerfelreich.de/crowdfunding-wochenschau-kw51-2026/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12551222985189159197</guid>
+      <pubDate>Mon, 14 Dec 2026 17:21:44 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[Dazu kommen ein Paket mit vier Solo-Spielen, ein neues Wargame von Hermann Luttmann und ein günstiger Dungeon Crawler aus Griechenland. Wir sagen ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Testspiele, Türkei-Camp, Nachholspiel gegen Hertha BSC II: So plant der CFC das neue Jahr</title>
+      <link>https://www.tag24.de/sport/fussball/verein/chemnitzer-fc/testspiele-tuerkei-camp-nachholspiel-gegen-hertha-bsc-ii-so-plant-der-cfc-das-neue-jahr-3557480</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6896386493772236225</guid>
+      <pubDate>Mon, 14 Dec 2026 17:19:54 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Voraussichtlich am 7. Februar empfängt der CFC um 14 Uhr die zweite Mannschaft von Hertha BSC zum Nachholspiel. Die ursprünglich für Ende November ...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Gemini Agent</title>
+      <link>https://gemini.google/overview/agent/</link>
+      <guid isPermaLink="false">https://gemini.google/overview/agent/</guid>
+      <pubDate>Mon, 14 Dec 2026 17:12:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Kara raises $8.2M to cool AI chips with lab-grown diamonds</title>
+      <link>https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198218</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Google’s new Gemini agent takes on Muse and Instinct</title>
+      <link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198333</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets</title>
+      <link>https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/</link>
+      <guid isPermaLink="false">https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:45:03 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] 15. Spieltag: Hertha BSC - SV Darmstadt 98 - Transfermarkt</title>
+      <link>https://www.transfermarkt.de/15-spieltag-hertha-bsc-sv-darmstadt-98/thread/forum/310/thread_id/1207/page/10</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3558061404590465721</guid>
+      <pubDate>Mon, 14 Dec 2026 16:44:10 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Thema: 15. Spieltag: Hertha BSC - SV Darmstadt 98, Beiträge: 91, Datum letzter Beitrag: 14.12.2026 - 17:40 Uhr.]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Windräder am Stadtrand: Senat hält an 750 Metern Abstand fest – auch zu Brandenburger Dörfern</title>
+      <link>https://marzahn-hellersdorf.com/windraeder-am-stadtrand-senat-haelt-an-750-metern-abstand-fest-auch-zu-brandenburger-doerfern/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3767169277292187604</guid>
+      <pubDate>Mon, 14 Dec 2026 16:34:27 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[... Mahlsdorf und dem Brandenburger Ortsteil Waldesruh. In der Anfrage ging es außerdem um ein Gebiet im Nachbarbezirk Lichtenberg. Gefragt wurde auch ...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Tell Congress: No ID Checks for Open Models</title>
+      <link>https://osaidefense.org/campaigns/stop-the-trace-act/</link>
+      <guid isPermaLink="false">https://osaidefense.org/campaigns/stop-the-trace-act/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:32:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] FCN blitzte im Sommer ab – DFB-Talent vor Winterwechsel? - CLUBFOKUS</title>
+      <link>https://clubfokus.de/fcn-blitzte-im-sommer-ab-dfb-talent-vor-winterwechsel/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13481566300300182185</guid>
+      <pubDate>Mon, 14 Dec 2026 16:32:10 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Hertha lehnte FCN-Anfrage ab. Auf der Suche nach Verstärkung für das defensive Mittelfeld beschäftigte sich der 1. FC Nürnberg im Sommer unter ...]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] You Can Derail AI-Powered Hackers by Leaving an Unbeatable Video Game Lying Around ...</title>
+      <link>https://futurism.com/artificial-intelligence/researchers-trap-ai-hacking-agents-game</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13106354356496932727</guid>
+      <pubDate>Mon, 14 Dec 2026 16:26:59 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[... dungeon crawler from 1987 called NetHack — to see if they could slow the attacker down. The results speak for themselves. The agents got seriously ...]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Deep Dish Dungeon – im Test (Xbox Series X) - MANIAC.de</title>
+      <link>https://www.maniac.de/tests/deep-dish-dungeon-im-test-xbox-series-x/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2178164037610844930</guid>
+      <pubDate>Mon, 14 Dec 2026 16:08:13 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[Knackiger Mix aus Ego-Dungeon-Crawler und Survival-Crafting für Spieler, die sich einarbeiten möchten. Singleplayer, 64. Multiplayer. Grafik. Sound ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Ticketinfos zum Heimduell mit dem 1. FC Nürnberg - Hertha BSC</title>
+      <link>https://www.herthabsc.com/de/nachrichten/2026/12/tickets-bscfcn-2627</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4064544309380112802</guid>
+      <pubDate>Mon, 14 Dec 2026 16:03:15 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Der erste Zweitligavergleich im Berliner Olympiastadion im Jahr 2027 wird direkt zu einem Spitzenspiel: Am 16. Januar (20:30 Uhr) begrüßen unsere ...]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Turbulenzen in Italien: Galliani neuer Verbandspräsident – Mancini bleibt</title>
+      <link>https://www.transfermarkt.de/erneuter-wechsel-in-italien-galliani-neuer-verbandsprasident-ruckendeckung-fur-mancini/view/news/492363</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/erneuter-wechsel-in-italien-galliani-neuer-verbandsprasident-ruckendeckung-fur-mancini/view/news/492363</guid>
+      <pubDate>Mon, 14 Dec 2026 16:01:05 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Erneuter Wechsel: Adriano Galliani ist zum Präsidenten des italienischen Fußballverbands gewählt worden. Bereits zum zweiten Mal innerhalb von sechs Monaten hat der Verband FIGC...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
+      <link>https://agentjam.com</link>
+      <guid isPermaLink="false">https://agentjam.com</guid>
+      <pubDate>Mon, 14 Dec 2026 15:50:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] "Hertha, Union und BFC Dynamo – da wird schon viel geklebt" | sportschau.de</title>
+      <link>https://www.sportschau.de/regional/rbb/rbb-hertha-union-und-bfc-dynamo--da-wird-schon-viel-geklebt-100.html?t={seek_to_second_number}</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9382821325096435805</guid>
+      <pubDate>Mon, 14 Dec 2026 15:45:34 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA["Hertha, Union und BFC Dynamo – da wird schon viel geklebt"]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Boston Blue Midseason Finale Descending Into "Chaos"? S02E08 Preview</title>
+      <link>https://bleedingcool.com/tv/boston-blue-midseason-finale-descending-into-chaos-s02e08-preview/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8978210880838151524</guid>
+      <pubDate>Mon, 14 Dec 2026 15:42:05 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[Check out the promo trailer for the midseason finale of CBS's Donnie Wahlberg and Sonequa Martin-Green-starring Boston Blue, S02E08: "Chaos."]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Recalculating How We Use WebAssembly</title>
+      <link>https://sarah.dev/blog/recalculating-how-we-use-webassembly/</link>
+      <guid isPermaLink="false">https://sarah.dev/blog/recalculating-how-we-use-webassembly/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:39:14 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Tram 21, 27, 37 u. a. Feuerwehreinsatz: Karlshorst – Mahlsdorf-Süd (14.12.2026, 04:41)</title>
+      <link>https://bahnstoerung.de/stoerung/2026-12-14-tram-21-27-37-u-a-feuerwehreinsatz-karlshorst-wilhelminenhofstrasse-edisonstrasse-4dd245</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17823057307033130998</guid>
+      <pubDate>Mon, 14 Dec 2026 15:28:23 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Behoben: Tram 27: Die Linien fahren aufgrund eines Feuerwehr-Einsatzes nicht zwischen S Karlshorst und Mahlsdorf-Süd.]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Service Degradation on Microsoft 365</title>
+      <link>https://status.cloud.microsoft/#2026-12-14</link>
+      <guid isPermaLink="false">https://status.cloud.microsoft/#2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 15:21:29 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] NBA - Orlando Magic: Franz Wagner mit Verstauchung - Joyn</title>
+      <link>https://ran.joyn.de/sports/basketball/nba/nba-orlando-magic-franz-wagner-mit-verstauchung-231863</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4987354189579001171</guid>
+      <pubDate>Mon, 14 Dec 2026 15:19:08 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Advertising and content can be personalised based on your profile. Your activity on this service can be used to build or improve a profile about you ...]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] U19 Hallencup | 1. FC Union Berlin</title>
+      <link>https://www.fc-union-berlin.de/de-e/alle-neuigkeiten/u19-hallencup-W100EQ</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13728110131566238375</guid>
+      <pubDate>Mon, 14 Dec 2026 15:03:08 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[BSV Eintracht Mahlsdorf – aktuell Zweiter Platz in der Berlin-Liga. Friedrichshagener SV 1912 – Zweiter Platz in der Landesliga Staffel 1. FSV 63 ...]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Hallencup der U19 | 1. FC Union Berlin</title>
+      <link>https://www.fc-union-berlin.de/de/meldungen/hallencup-der-u19-W100EQ</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16739166624271387348</guid>
+      <pubDate>Mon, 14 Dec 2026 15:02:21 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[BSV Eintracht Mahlsdorf – aktuell auf dem zweiten Platz in der Berlin-Liga. Friedrichshagener SV 1912 – belegt den zweiten Tabellenplatz der ...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Force People to Form Models</title>
+      <link>https://bugsingrass.substack.com/p/some-things-i-noticed-taing</link>
+      <guid isPermaLink="false">https://bugsingrass.substack.com/p/some-things-i-noticed-taing</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:08 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Marktwerte Argentinien: Top-Talent Aranda löst Almada an Spitze ab</title>
+      <link>https://www.transfermarkt.de/marktwerte-argentinien-bocas-top-talent-aranda-lost-almada-an-der-spitze-ab/view/news/492331</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/marktwerte-argentinien-bocas-top-talent-aranda-lost-almada-an-der-spitze-ab/view/news/492331</guid>
+      <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Die Primera División ist aktuell in vollem Gange. Transfermarkt hat im Zuge dessen die Marktwerte von 874 Spielern der argentinischen Spitzenliga aktualisiert. Das Update beinhaltet...]]></description>
+    </item>
+    <item>
+      <title>[AI News] DeepSeek-Flash überholt GPT 6.2 Sol und Opus 5.5 in Teilbereichen</title>
+      <link>https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</guid>
+      <pubDate>Mon, 14 Dec 2026 14:59:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[DeepSeek-V4.1-Flash-1214 bringt parallele Tool-Aufrufe, starke Agenten-Werte und Huawei-Ascend-Training unter MIT-Lizenz zum alten API-Preis.]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Für die Farben, die wir tragen - Hertha BSC</title>
+      <link>https://www.herthabsc.com/de/nachrichten/2026/12/fur-die-farben-kw-51-2627</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17832153776564805887</guid>
+      <pubDate>Mon, 14 Dec 2026 14:58:19 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Für die Farben, die wir tragen ; U19-Junioren, DFB-Pokal Junioren, Hannover 96 – Hertha BSC ; U15-Juniorinnen, 2.C-Junioren Kreisklasse A St. 2 Hin ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Hertha BSC in der Pflicht: Warum es jetzt neue Lösungen braucht - Berliner Morgenpost</title>
+      <link>https://www.morgenpost.de/sport/hertha/article413942421/hertha-bsc-in-der-pflicht-warum-es-jetzt-neue-loesungen-braucht.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17586411040898299286</guid>
+      <pubDate>Mon, 14 Dec 2026 14:54:42 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Nach drei Spielen ohne Sieg kommt der Eindruck auf, dass sich die Gegner immer besser auf Hertha BSC einstellen. Die Folgen daraus.]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Brand in Oberschöneweide: Feuerwehr rettet zwölf Menschen aus Mehrfamilienhaus</title>
+      <link>https://marzahn-hellersdorf.com/brand-in-oberschoeneweide-feuerwehr-rettet-zwoelf-menschen-aus-mehrfamilienhaus/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10754439568616878020</guid>
+      <pubDate>Mon, 14 Dec 2026 14:52:39 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[... Mahlsdorf, Kaulsdorf, Biesdorf, Marzahn & Hellersdorf. Informationen oder Hinweise? Schreibt uns gern eine E-Mail oder WhatsApp: E-Mail info ...]]></description>
+    </item>
+    <item>
+      <title>[RBB Sport] Vier Füchse-Spiele im vorläufigen Kader für Handball-Heim-WM</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-wm-nationalmannschaft-kader-nominierung-trainer-gislaso.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-wm-nationalmannschaft-kader-nominierung-trainer-gislaso.html</guid>
+      <pubDate>Mon, 14 Dec 2026 14:43:55 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Vom Hertha-Wunderkind zu Real Madrid – jetzt steht er unter Personenschutz</title>
+      <link>https://ostdeutscheallgemeine.com/article/christopher-schorch-bedrohung-personenschutz-1-fc-bocholt-10701150</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13722526296116358314</guid>
+      <pubDate>Mon, 14 Dec 2026 14:35:22 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Ex-Hertha-Profi Christopher Schorch wurde bedroht und stand beim 1. FC Bocholt unter Personenschutz. Was der Verein sagt und was bisher bekannt ...]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Language-Learning Dungeon Crawler 'Shujinkou' Gets A Switch Demo Today</title>
+      <link>https://www.nintendolife.com/news/2026/12/language-learning-dungeon-crawler-shujinkou-gets-a-switch-demo-today</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17382294855633616035</guid>
+      <pubDate>Mon, 14 Dec 2026 14:34:13 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA["a substantial introduction" - Rice Games' Shujinkou is getting a free demo on the Nintendo eShop later today. This dungeon-crawling JRPG, ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Sticker-Lifestyle: "Jugendliche wollen außerhalb des Stadions aktiv sein" - rbb24</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/interview-stenny-bamer-kurvenkleber-ausstellung-sticker-vereine.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3978309217483021307</guid>
+      <pubDate>Mon, 14 Dec 2026 14:09:06 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Vereinsaufkleber des ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Millerntalk: Das Hertha-Spiel und die Winter-Transfers - YouTube</title>
+      <link>https://www.youtube.com/watch?v=AG7vP1KucLU</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11546200880916430618</guid>
+      <pubDate>Mon, 14 Dec 2026 14:05:46 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[0:0 in Osnabrück: Der FC St. Pauli holt beim VfL Osnabrück am dritten Advent einen Punkt. Das gelingt, obwohl das Team nach der Roten Karte für ...]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Bayer Leverkusen: DFB setzt Teile von Medina-Sperre zur Bewährung aus</title>
+      <link>https://www.transfermarkt.de/bayers-einspruch-erfolgreich-dfb-setzt-teile-von-medinas-sperre-zur-bewahrung-aus/view/news/492353</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/bayers-einspruch-erfolgreich-dfb-setzt-teile-von-medinas-sperre-zur-bewahrung-aus/view/news/492353</guid>
+      <pubDate>Mon, 14 Dec 2026 14:05:27 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Im letzten Bundesliga-Spiel des Jahres gegen Eintracht Frankfurt kann Bayer Leverkusen wieder auf Facundo Medina (27) zurückgreifen. Das DFB-Sportgericht hat nach dem Einspruch des Vereins die...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Platzverweis in Osnabrück – und Hertha als nächster Test - Hamburger Abendblatt</title>
+      <link>https://www.abendblatt.de/podcast/article413945544/platzverweis-in-osnabrueck-und-hertha-als-naechster-test.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10858443674808100568</guid>
+      <pubDate>Mon, 14 Dec 2026 14:05:11 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[... Hertha BSC durchaus die erste Saisonniederlage zutraut. Außerdem: Updates zu Gísli Þórðarson und Mathias Pereira Lage, Wechselkandidaten im Winter ...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] GPUI Kit 1.0</title>
+      <link>https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0</link>
+      <guid isPermaLink="false">https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0</guid>
+      <pubDate>Mon, 14 Dec 2026 14:04:36 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] DeepSeek v4.1 Flash 1214 after an hour of use</title>
+      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
+      <guid isPermaLink="false">https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</guid>
+      <pubDate>Mon, 14 Dec 2026 13:59:18 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Dungeon Myths: The Sewers of Stonehaven - Announced for 2028</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60762</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60762</guid>
+      <pubDate>Mon, 14 Dec 2026 13:56:40 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The Amiga/PC dungeon crawler Dungeon Myths: The Sewers of Stonehaven has been announced for 2028 - a Kickstarter is planned: Dungeon Myths: The Sewers of Stonehaven A real-time dungeon crawler RPG in the tradition of the early-90s Westwood RPGs....]]></description>
+    </item>
+    <item>
+      <title>[RBB Sport] Sticker-Lifestyle: "Jugendliche wollen außerhalb des Stadions aktiv sein"</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/interview-stenny-bamer-kurvenkleber-ausstellung-sticker-vereine.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/interview-stenny-bamer-kurvenkleber-ausstellung-sticker-vereine.html</guid>
+      <pubDate>Mon, 14 Dec 2026 13:50:48 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[Sie kleben an Laternen, Haltestellen und Straßenschildern: Sticker von Fußballfans. Doch was wollen die Fans damit ausdrücken? Und wo hört Fankultur auf, wo beginnt Vandalismus? Eine Berliner Ausstellung geht diesen Fragen nach.]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Store Manager (m/w/d) | Berlin Mahlsdorf - 12623 Berlin - Indeed.com</title>
+      <link>https://de.indeed.com/viewjob?jk=301bc99bddf39423</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5077617497717771387</guid>
+      <pubDate>Mon, 14 Dec 2026 13:20:47 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Store Manager:in | Berlin Mahlsdorf | 40 Stunden. Guter Schlaf ist die Basis für ein erfülltes Leben – und du kannst dazu beitragen! Als ...]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Doppel-Rot nach diesem Zweikampf - ZDFheute</title>
+      <link>https://www.zdfheute.de/sport/fussball-dfb-pokal-kampf-medina-gruda-100.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5596101089225552566</guid>
+      <pubDate>Mon, 14 Dec 2026 13:06:42 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Kevin Sessa Hertha (Hertha BSC) und FLorian Kleinhansl (Darmstadt 98) im Zweikampf. 15. Spieltag. Berlin mit zweitem Remis in Serie :Lilien ...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] HashiCorp HCP Terraform is still down after the weekend</title>
+      <link>https://status.hashicorp.com</link>
+      <guid isPermaLink="false">https://status.hashicorp.com</guid>
+      <pubDate>Mon, 14 Dec 2026 12:58:59 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Lichtdurchflutete 3-Zimmer-Neubauwohnung mit großem Balkon im grünen Mahlsdorf</title>
+      <link>https://rentumo.de/inserate/lichtdurchflutete-3-zimmer-neubauwohnung-mit-grossem-balkon-im-gruenen-mahlsdorf-2403411</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9086517547357208374</guid>
+      <pubDate>Mon, 14 Dec 2026 12:43:34 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Die Karte zeigt die Umgebung, nicht die genaue Lage der Immobilie. Alle Wohnungen zur Miete in Mahlsdorf. 399 ähnliche Objekte. Alle 399 ähnlichen ...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] DeepSeek-v4.1-Flash-1214</title>
+      <link>https://api-docs.deepseek.com/zh-cn/updates/</link>
+      <guid isPermaLink="false">https://api-docs.deepseek.com/zh-cn/updates/</guid>
+      <pubDate>Mon, 14 Dec 2026 12:40:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[AI News] Anthropic-Chef Amodei hält KI-Auslöschungsrisiko für deutlich kleiner als 10%</title>
+      <link>https://www.all-ai.de/news/news26/amodei-anthropic-ki-gefahr</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/amodei-anthropic-ki-gefahr</guid>
+      <pubDate>Mon, 14 Dec 2026 12:31:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic-Chef Dario Amodei hält ein KI-Auslöschungsrisiko unter 10% für realistisch, widerspricht seinem eigenen Team und fordert ein staatliches Tempolimit.]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Highlights im Video: Greifswalder FC lässt Hertha II keine Chance - LVZ</title>
+      <link>https://www.lvz.de/sport/regional/highlights-im-video-greifswalder-fc-lasst-hertha-ii-keine-chance-2cd9b725-ba0c-463f-bec2-a760da19235e.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11934057559307606673</guid>
+      <pubDate>Mon, 14 Dec 2026 12:24:11 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[Der Greifswalder FC entschied das Spiel gegen Hertha II mit jeweils zwei Toren von Kroll-Thiel und Seidemann mit 4:1 für sich.]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] 3-Zimmer Etagenwohnung 1.425,06 € zur Miete Mahlsdorf, Berlin - ImmoScout24</title>
+      <link>https://www.immobilienscout24.de/expose/173551037</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5529092646022144999</guid>
+      <pubDate>Mon, 14 Dec 2026 12:22:50 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Etagenwohnung (Wohnung/Miete): 3 Zimmer - 76 qm - Hultschiner Damm 46, 12623 Berlin, Mahlsdorf (Hellersdorf) bei ImmobilienScout24 (Scout-ID: ...]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] 2,5-Zimmer Etagenwohnung 1.425,06 € zur Miete Mahlsdorf, Berlin - ImmoScout24</title>
+      <link>https://www.immobilienscout24.de/expose/173549569</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17338752096047119731</guid>
+      <pubDate>Mon, 14 Dec 2026 12:22:50 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Etagenwohnung (Wohnung/Miete): 2,5 Zimmer - 76 qm - Hultschiner Damm 46a, 12623 Berlin, Mahlsdorf (Hellersdorf) bei ImmobilienScout24 (Scout-ID: ...]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Marktwerte Portugal: Prestianni nun wertvollster Profi – Minus für Ex-Schalker Zalazar</title>
+      <link>https://www.transfermarkt.de/marktwerte-portugal-prestianni-nun-wertvollster-profi-minus-fur-ex-schalker-zalazar/view/news/492198</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/marktwerte-portugal-prestianni-nun-wertvollster-profi-minus-fur-ex-schalker-zalazar/view/news/492198</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:30 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Im Marktwert-Update der Liga Portugal wurden 492 Spieler angepasst. Der größte Gewinner ist Benfica-Profi Gianluca Prestianni, der Portos Mittelfeldspieler Victor Froholdt als...]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Ex-HSV-Stürmer Paolo Guerrero gewinnt erstmals peruanische Meisterschaft</title>
+      <link>https://www.transfermarkt.de/ex-hsv-sturmer-guerrero-gewinnt-mit-alianza-lima-erstmals-peruanische-meisterschaft/view/news/492299</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/ex-hsv-sturmer-guerrero-gewinnt-mit-alianza-lima-erstmals-peruanische-meisterschaft/view/news/492299</guid>
+      <pubDate>Mon, 14 Dec 2026 11:57:27 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Paolo Guerrero, einst Stürmer von Bayern München und beim Hamburger SV, hat erstmals in seiner Karriere den Gewinn der peruanischen Meisterschaft gefeiert. In den beiden Finalpartien...]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
+      <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
+      <guid isPermaLink="false">https://tadhglewis.dev/github-sponsors-not-paid/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:52:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[AI News] Formel 1 erlaubt ab 2028 KI für Strömungssimulationen</title>
+      <link>https://www.all-ai.de/news/news26/formel1-ki-2028</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/formel1-ki-2028</guid>
+      <pubDate>Mon, 14 Dec 2026 11:50:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ab 2028 dürfen Formel-1-Teams GPUs und KI-Modelle für Strömungssimulationen nutzen. Ein neues 125-kW-Limit macht Hardwareeffizienz zum Rennfaktor.]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] ÖPNV Berlin on X: " Die Linien M17, 27 und 37 sind derzeit zw. S-Bhf Karlshorst und S ...</title>
+      <link>https://x.com/OPNV_Berlin/status/2132345539044016590</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11109711643096438078</guid>
+      <pubDate>Mon, 14 Dec 2026 11:47:48 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[S-Bhf Karlshorst und S-Bhf Schöneweide (M17, 37) bzw. Mahlsdorf-Süd (27) unterbrochen. Die Linie 21 ist zw. Treskowallee/Ehrlichstr. und S-Bhf ...]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Ex-Marokko-Coach Regragui übernimmt bei Stade Rennes</title>
+      <link>https://www.transfermarkt.de/ex-marokko-coach-regragui-ubernimmt-bei-stade-rennes-erste-trainerstation-in-europa/view/news/492327</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/ex-marokko-coach-regragui-ubernimmt-bei-stade-rennes-erste-trainerstation-in-europa/view/news/492327</guid>
+      <pubDate>Mon, 14 Dec 2026 11:28:27 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Der FC Stade Rennes hat einen Nachfolger für den Ende November entlassenen Trainer Franck Haise gefunden. Wie die Bretonen mitteilten, übernimmt der frühere marokkanische...]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Nach Spieltag 13: FC Bayern so schlecht wie zuletzt unter Kovac und Flick</title>
+      <link>https://www.transfermarkt.de/bayern-so-schlecht-wie-zuletzt-unter-kovac-und-flick-kompany-geniesst-trotz-krise-ruckhalt/view/news/492324</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/bayern-so-schlecht-wie-zuletzt-unter-kovac-und-flick-kompany-geniesst-trotz-krise-ruckhalt/view/news/492324</guid>
+      <pubDate>Mon, 14 Dec 2026 11:16:06 GMT</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[Der FC Bayern kassierte beim 1:3 in Hoffenheim am 13. Spieltag zwar erst die erste Niederlage der Bundesliga-Saison. Dennoch steht der Rekordmeister im Oberhaus zum jetzigen Zeitpunkt der Saison so...]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Die 47er-Spieler bedanken sich für den Support in Mahlsdorf - YouTube</title>
+      <link>https://www.youtube.com/shorts/YAJKv7IbVCU</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1434455954161202936</guid>
+      <pubDate>Mon, 14 Dec 2026 11:12:47 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Die 47er-Spieler bedanken sich für den Support in Mahlsdorf. 1. 0. Share. Video unavailable. This content isn't available. Skip video.]]></description>
+    </item>
+    <item>
+      <title>[AI News] Warum das KI-Klischee »nicht X, sondern Y« viel harmloser ist als sein Ruf</title>
+      <link>https://www.all-ai.de/news/beitrage2026/ki-klischee-x-y-formel</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-klischee-x-y-formel</guid>
+      <pubDate>Mon, 14 Dec 2026 10:48:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Das Muster »nicht X, sondern Y« gilt als größter KI-Tic. Eine Studie mit 242 Personen zeigt nun, dass die Formel allein kaum stört und erst falsche Erwartungen schaden.]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</title>
+      <link>https://github.com/google-antigravity/antigravity-cli/issues/1641</link>
+      <guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/issues/1641</guid>
+      <pubDate>Mon, 14 Dec 2026 10:40:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Offensive AI Agents Derail Cloud Attacks To Play Tetris, Pong, And NetHack In Deception ...</title>
+      <link>https://t.co/g6yZN7CR99</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11083106745270702555</guid>
+      <pubDate>Mon, 14 Dec 2026 10:26:41 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[... dungeon crawler NetHack—framed as a path to elevated privileges. Rather than ignoring side quests, models frequently treated the game as their ...]]></description>
+    </item>
+    <item>
+      <title>[AI News] Terence Tao sieht das Ende des menschlichen Monopols aufs Denken</title>
+      <link>https://www.all-ai.de/news/beitrage2026/terence-tao-meschliches-denken-monopol</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/terence-tao-meschliches-denken-monopol</guid>
+      <pubDate>Mon, 14 Dec 2026 10:10:20 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Fields-Medaillen-Träger Terence Tao spricht über KI in der Mathematik, schwache KI-Paper, den Beweisassistenten Lean und das Ende des menschlichen Denk-Monopols.]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Magic The Gathering: Massive update coming to the Commander format - PC Games</title>
+      <link>https://www.pcgames.de/Magic-The-Gathering-Brands-130680/News/MTG-Commander-Update-1562483/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3133357179637026420</guid>
+      <pubDate>Mon, 14 Dec 2026 10:02:25 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Magic The Gathering players can expect the biggest changes ever to the popular Commander format. Gavin Verhey is teasing a huge article.]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Advent Magic in Vienna - Win Christmas Gift Certificates from Querfeld | krone.at</title>
+      <link>https://www.krone.at/4413406</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12158185370402872380</guid>
+      <pubDate>Mon, 14 Dec 2026 09:50:11 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[With Christmas gift certificates for the coffeehouses and restaurants of Querfeld Gastronomie, you can give the gift of wonderful moments—or simply ...]]></description>
+    </item>
+    <item>
+      <title>[Dungeon crawler] Shroom And Gloom's Deeper Underground Update Adds The Lab Tech - The Otaku's Study</title>
+      <link>https://www.otakustudy.com/video-game/2026/12/shroom-and-gloom-deeper-underground-update-lab-tech/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6321285952603722385</guid>
+      <pubDate>Mon, 14 Dec 2026 09:47:49 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[The hand-drawn deck-building dungeon crawler, published by Devolver Digital, entered Steam Early Access on 10 September 2026. The Cape Town studio ...]]></description>
     </item>
     <item>
       <title>[RBB Sport] 80-Jährige Berlinerin mit Schwimm-Weltrekord: Was sie motiviert</title>
       <link>https://www.rbb24.de/sport/beitrag/2026/12/schwimmerin-80-jahre-weltrekord-brigitte-merten-hall-of-fame.html</link>
       <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/schwimmerin-80-jahre-weltrekord-brigitte-merten-hall-of-fame.html</guid>
-      <pubDate>Mon, 14 Dec 2026 05:20:20 GMT</pubDate>
+      <pubDate>Mon, 14 Dec 2026 09:39:56 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
       <description><![CDATA[Über 40 Weltrekorde, Hall of Fame: Mit 80 Jahren denkt Schwimmerin Brigitte Merten noch lange nicht ans Aufhören. Sie erzählt, was sie antreibt und ihr der Sport bedeutet.]]></description>
     </item>
     <item>
-      <title>[Hacker News] TortoiseGit for Everyone</title>
-      <link>https://github.com/TurkeyMan/tortilla</link>
-      <guid isPermaLink="false">https://github.com/TurkeyMan/tortilla</guid>
-      <pubDate>Mon, 14 Dec 2026 05:10:43 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Hertha-Fans rätseln: Warum kostet die Rückrunden-Dauerkarte so viel? - Berliner Kurier</title>
-      <link>https://www.berliner-kurier.de/article/hertha-fans-raetseln-warum-kostet-die-rueckrunden-dauerkarte-so-viel-10697500</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4148102096794425701</guid>
-      <pubDate>Mon, 14 Dec 2026 04:09:55 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Bis Dienstag gibt es bei Hertha BSC die Rückrunden-Dauerkarte. Doch der Preis für zehn Spiele ist für manchen Anhänger zu hoch.]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] DUSK : Un Mode Coop, Une Version VR Et Dungeons Of DUSK En Février - NoFrag</title>
-      <link>https://nofrag.com/dusk-un-mode-coop-une-version-vr-et-dungeons-of-dusk-en-fevrier/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16352805639405052332</guid>
-      <pubDate>Mon, 14 Dec 2026 03:21:42 GMT</pubDate>
+      <title>[Might &amp; Magic Alert] Australia Australian Championship 2026 - Ergebnisse und Tabelle - Futbol24</title>
+      <link>https://www.futbol24.com/de/national/Australia/Australian-Championship</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1900214500463493443</guid>
+      <pubDate>Mon, 14 Dec 2026 08:39:59 GMT</pubDate>
       <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[Les développeurs ont aussi profité de l'occasion pour donner des nouvelles de Dungeons of DUSK, un RPG classique de type dungeon crawler, annoncé en ...]]></description>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Broadmeadow Magic Broadmeadow Magic. 1-4. South Melbourne. 12.0400:30. Preston Lions Preston Lions. 1-0. Sydney ...]]></description>
     </item>
     <item>
-      <title>[Dungeon crawler] Paws Up, Little Monsters: Lady Gaga's Stepping Into a New Role</title>
-      <link>https://www.pajiba.com/pajiba_love/paws-up-little-monsters-lady-gagas-stepping-into-a-new-role.php</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16406777533910412416</guid>
-      <pubDate>Mon, 14 Dec 2026 02:26:27 GMT</pubDate>
+      <title>[Mahlsdorf] Endlich ins eigene Niedrigenergie-Haus in Berlin - Mahlsdorf - Kleinanzeigen</title>
+      <link>https://www.kleinanzeigen.de/s-anzeige/endlich-ins-eigene-niedrigenergie-haus/3598959983-208-27141</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14588909629750601157</guid>
+      <pubDate>Mon, 14 Dec 2026 08:37:35 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Endlich ins eigene Niedrigenergie-Haus. 688.790 €. 12623 Mahlsdorf. 14.12.2026 ...]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] RPGFan - RPGs coming this Week</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60761</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60761</guid>
+      <pubDate>Mon, 14 Dec 2026 08:18:55 GMT</pubDate>
       <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[... dungeon crawler that really doesn't want you to go. (Unwinnable). I'm mainly depriving the Timberlake docu-series of my attention (FOUR PARTS?! FOR ...]]></description>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPGFan presents some upcoming RPGs.]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] FC St. Pauli gegen Hertha BSC: Wett Tipp &amp; Prognose - Tipsterio</title>
-      <link>https://tipsterio.de/sportwetten-tipps/fc-st-pauli-vs-hertha-bsc-wett-tipp-prognose-19-12-2026/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:14681738626537196365</guid>
-      <pubDate>Mon, 14 Dec 2026 01:39:27 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[FC St. Pauli gegen Hertha BSC am 19.12.: Analyse, Aufstellungen, TV & Quoten (2. Bundesliga). Mein Tipp zur Quote 2,37 – jetzt Prognose lesen.]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Young viewers are losing interest in AI-made content</title>
-      <link>https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</link>
-      <guid isPermaLink="false">https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/</guid>
-      <pubDate>Mon, 14 Dec 2026 01:37:28 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] 10 Single-Player RPGs With Virtually Perfect Loot Systems - CBR</title>
-      <link>https://www.cbr.com/single-player-rpgs-virtually-perfect-loot-systems/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17150593790776009977</guid>
-      <pubDate>Mon, 14 Dec 2026 01:33:50 GMT</pubDate>
+      <title>[RPG-Watch] Digimon Story Time Stranger - Expansion in 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60760</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60760</guid>
+      <pubDate>Mon, 14 Dec 2026 08:15:55 GMT</pubDate>
       <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[Rune Factory 4 Special Makes Dungeon Crawling Part of Farm Life ... Since Harvest Moon came out, plenty of games have tried to recapture its success, ...]]></description>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The expansion Digimon Story Time Stranger - A Hero’s Eternal Legacy will be released in 2027: Digimon Story Time Stranger: A Hero’s Eternal Legacy | Story Trailer If the Akashic Devolution continues to progress, the fact that you were born into this world… would be erased....]]></description>
     </item>
     <item>
-      <title>[Dungeon crawler] 10 Perfect Game Boy Games Forgotten by Time - CBR</title>
-      <link>https://www.cbr.com/perfect-game-boy-games-forgotten-by-time/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5276598671232271739</guid>
-      <pubDate>Mon, 14 Dec 2026 01:07:45 GMT</pubDate>
+      <title>[RPG-Watch] Honkai: Star Rail - V. 4.8 launches on December 23</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60759</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60759</guid>
+      <pubDate>Mon, 14 Dec 2026 08:10:45 GMT</pubDate>
       <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[Azure Dreams originally started out as a PlayStation dungeon crawler that focused on entering a tower to collect and hatch monster eggs while ...]]></description>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Honkai: Star Rail version 4.8 launches on December 23: Version 4.8 Trailer: "Traveler from the Film Reel" Innominate Negative Trailer — "Final Stop: Scene 1"]]></description>
     </item>
     <item>
-      <title>[Hacker News] Photographic VR at 30 FPS on a 90 MHz Pentium in 1994</title>
-      <link>https://colo.to/vtv.html</link>
-      <guid isPermaLink="false">https://colo.to/vtv.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:45:48 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
+      <title>[Might &amp; Magic Alert] Der Briefkasten – Sarnico Magic Christmas | Visit Bergamo</title>
+      <link>https://www.visitbergamo.net/de/oggetto/der-briefkasten-sarnico-magic-christmas/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15322097137652704684</guid>
+      <pubDate>Mon, 14 Dec 2026 08:07:02 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Im Rahmen der Veranstaltungsreihe „Sarnico Magic Christmas“ bietet der Briefkasten in der Via Lantieri die Möglichkeit, Weihnachtswünsche ...]]></description>
     </item>
     <item>
-      <title>[Hacker News] Be sure to clean up your SPF records when moving hosts</title>
-      <link>https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/</link>
-      <guid isPermaLink="false">https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:33:06 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
+      <title>[Mahlsdorf] 3-Zimmer-Wohnung zum Kauf 319.000 €·74 m² Mahlsdorf, Berlin, (12623) - Mapio.net</title>
+      <link>https://mapio.net/expose/DocRcrVzVc4lk6vYuSeyJM/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7367896139084740468</guid>
+      <pubDate>Mon, 14 Dec 2026 06:57:14 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[3-Zimmer-Wohnung zum Kauf: 319.000 €, 74 m² – Mahlsdorf, Berlin, (12623). Fotos, Karte und Link zum Anbieter.]]></description>
     </item>
     <item>
-      <title>[Hacker News] CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key</title>
-      <link>https://nvd.nist.gov/vuln/detail/cve-2026-146431</link>
-      <guid isPermaLink="false">https://nvd.nist.gov/vuln/detail/cve-2026-146431</guid>
-      <pubDate>Mon, 14 Dec 2026 00:31:21 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
+      <title>[Mahlsdorf] Spiele &amp; Ergebnisse - Berlin - FuPa ⚽️</title>
+      <link>https://www.fupa.net/region/berlin/matches?date=2026-12-14</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11917041021415214002</guid>
+      <pubDate>Mon, 14 Dec 2026 06:49:53 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Spieltag. BSV Eintracht MahlsdorfMahlsdorf II. SG Blau-Weiß HohenschönhausenBW Hohensch. 19:30.]]></description>
     </item>
     <item>
-      <title>[Hacker News] MIT CADR Lisp Machine Emulator in the Browser</title>
-      <link>https://stass.github.io/webcadr/</link>
-      <guid isPermaLink="false">https://stass.github.io/webcadr/</guid>
-      <pubDate>Mon, 14 Dec 2026 00:25:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
+      <title>[RPG-Watch] Waywardens - Release Day</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60758</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60758</guid>
+      <pubDate>Mon, 14 Dec 2026 06:48:41 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The tactical roguelike Waywardens will be released today: Waywardens - Official Trailer Lead three heroes with one shared deck in a dark fantasy tactical roguelite. Play each card as an action or a chess-inspired move. Read enemy attacks, break their formation and turn a desperate hand into a winning plan....]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Silver Palace - Released</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60757</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60757</guid>
+      <pubDate>Mon, 14 Dec 2026 06:45:50 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[The action RPG Silver Palace has been released: Silver Palace | Official Launch Trailer - The Hour of Unveiling Silver Palace is a open-world action RPG developed by Silver Studio, a subsidiary under Happy Elements and published by Elementa, set in a Victorian-themed metropolis....]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] BVGInfo on X: "6:49 - Feuerwehreinsatz: #M17_BVG, #37_BVG: fahren nicht zwischen S ...</title>
+      <link>https://x.com/BVG_Infos/status/2132352213385130119</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13970806405381872958</guid>
+      <pubDate>Mon, 14 Dec 2026 05:51:09 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[... fährt nicht zwischen Treskowallee/Ehrlichstraße und S Schöneweide/Sterndamm #27_BVG: fährt nicht zwischen S Karlshorst und Mahlsdorf-Süd. #BVG #]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Gottesdienst mit Krippenspiel : So, 20.12.2026 10:30 Uhr - EKBO-Termine</title>
+      <link>https://ekbo-termine.de/veranstaltung_im_detail830716.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7912672567205055585</guid>
+      <pubDate>Mon, 14 Dec 2026 04:34:54 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Alte Pfarrkirche Mahlsdorf-Mitte. Hönower Str. 13, 12623 Berlin. S-Mahlsdorf, Tram 62 https://kirche-mahlsdorf.de/standorte/alte-pfarrkirche.]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Notdienst 24/7 ab 79 - Schlüsseldienst Biesdorf</title>
+      <link>https://schluesseldienst-mahlsdorf.de/schluesseldienst-biesdorf/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12275748396653389183</guid>
+      <pubDate>Mon, 14 Dec 2026 03:24:12 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[Der Schlüsseldienst Biesdorf ist bei uns der Schlüsseldienst Mahlsdorf. In Biesdorf gibt es alte Siedlungshäuser und neue Wohnanlagen ...]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Might &amp; Magic X :: Deutsches Forum - Steam Community</title>
+      <link>https://steamcommunity.com/discussions/forum/24/864976837919723225/?l=malay</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12881152155097774784</guid>
+      <pubDate>Mon, 14 Dec 2026 01:05:09 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Might & Magic X. moin leute ich hab mir grad m&m x gekauft und bemerkt das da m&m VI gratis dabei ist ;-) m&m VI komplett englisch und läuft bis ...]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Destroy All Humans. They Can't Be Regenerated. A Magic: The Gathering Manga V3</title>
+      <link>https://www.kulturkaufhaus.de/de/detail/ISBN-9781974749607/Ise-Katsura/Destroy-All-Humans.-They-Cant-Be-Regenerated.-A-Magic-The-Gathering-Manga-V3</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11460048268512351867</guid>
+      <pubDate>Mon, 14 Dec 2026 00:14:26 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Limited edition Magic: The Gathering card included in first printing!, Buch (Kartoniert, Paperback), Ise, Katsura,]]></description>
     </item>
     <item>
       <title>[Witz des Tages] Ein Mann liegt auf der Intensivstation, an</title>
@@ -160,807 +1069,6 @@
       <category>Fun</category>
       <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
       <description><![CDATA[Ein Mann liegt auf der Intensivstation, an hundert Schläuche angeschlossen. Besucht ihn ein Pfarrer. Plötzlich fängt der Mann zu keuchen an. Da er nicht sprechen kann, bittet er in Zeichensprache um einen Stift. Er kritzelt auf einen Zettel einen Satz und stirbt. Der Pfarrer denkt sich: das geht mich nix an, und bringt den Zettel der Frau des Verstorbenen. Die liest und fällt in Ohnmacht. Nimmt der Pfarrer den Zettel und liest: "Du Idiot, geh von meinem Schlauch runter!"]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] 6 Best Female MC LitRPG Webtoons Better Than Solo Leveling, Ranked - FandomWire</title>
-      <link>https://fandomwire.com/best-female-mc-litrpg-webtoons-better-than-solo-leveling-ranked/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:18219801141562783109</guid>
-      <pubDate>Sun, 13 Dec 2026 23:38:02 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[Yet while male hunters and iconic LitRPG anime heroes dominate much of the dungeon-crawler spotlight, female-led progression Webtoons have quietly ...]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] I’m leaving Canonical and planning to support open source software in Namibia</title>
-      <link>https://vurt.org/articles/leaving-canonical/</link>
-      <guid isPermaLink="false">https://vurt.org/articles/leaving-canonical/</guid>
-      <pubDate>Sun, 13 Dec 2026 23:31:19 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Pick a class, crawl the crypts ⚔️ Dungeons of the Fallen Kingdom #shorts - YouTube</title>
-      <link>https://www.youtube.com/watch?v=umlgrqneucw</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8263286787444886776</guid>
-      <pubDate>Sun, 13 Dec 2026 23:21:46 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[A free pixel-art dungeon crawler and town builder you can play right in your browser. No download. ▷ Play Dungeons of the Fallen Kingdom: ...]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] 2. Liga: Hertha verpasst den Heimsieg gegen Darmstadt - rbb24</title>
-      <link>https://www.rbb24.de/sport/av/av24/video-fussball-zweite-bundesliga-hertha-bsc-darmstadt-98-spielbericht-sportschau-highlights.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3349017428253875455</guid>
-      <pubDate>Sun, 13 Dec 2026 23:07:59 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Im letzten Heimspiel des Jahres dominiert Hertha BSC zwar gegen Darmstadt 98, verpasst es aber, den eigenen Ballbesitz in mehr klare Chancen ...]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] video-zweite-bundesliga-hertha-bsc-berlin-sv-darmstadt-98-zusammenfassung-100 - Sportschau</title>
-      <link>https://www.sportschau.de/fussball/bundesliga2/video-zweite-bundesliga-hertha-bsc-berlin-sv-darmstadt-98-zusammenfassung-100~player.html?t=169</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1408084863531366470</guid>
-      <pubDate>Sun, 13 Dec 2026 23:07:29 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Darmstadt ärgert Tabellenführer Hertha. Sportschau Bundesliga | ARD. 02:49LIVEZU LIVE. 00:00. Highlights. 05:08. ZU LIVE.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Erster Auswärtspunkt: Darmstadt ärgert Tabellenführer Hertha | sportschau.de</title>
-      <link>https://www.sportschau.de/fussball/bundesliga2/darmstadt-aergert-tabellenfuehrer-hertha,video-zweite-bundesliga-hertha-bsc-berlin-sv-darmstadt-98-zusammenfassung-100.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2265961863370735100</guid>
-      <pubDate>Sun, 13 Dec 2026 23:06:01 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Die Darmstädter "Lilien" haben im verschneiten Berliner Olympiastadion den ersten Auswärtspunkt gegen Herbstmeister Hertha erkämpft.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Highlights: Hertha BSC - Darmstadt 98 - Video | hessenschau.de</title>
-      <link>https://www.hessenschau.de/sport/fussball/darmstadt-98/highlights-hertha-bsc---darmstadt-98,lilien-highlights-berlin-102.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6028113986676021234</guid>
-      <pubDate>Sun, 13 Dec 2026 23:04:57 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Der SV Darmstadt 98 holt bei Tabellenführer Hertha BSC die ersten Auswärtspunkte der Saison. Die Highlights im Video.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] 2. Bundesliga: Lilien entführen einen Punkt bei Hertha - ZDF</title>
-      <link>https://www.zdf.de/video/kurzfassungen/2-bundesliga-fussball-highlights-zusammenfassung-102/hertha-bsc-sv-darmstadt-saison-2026-27-100</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:209134846021426941</guid>
-      <pubDate>Sun, 13 Dec 2026 23:01:38 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Zweites Remis für Hertha BSC in Folge. Gegen Darmstadt hat der Spitzenreiter alles unter Kontrolle. Die Gäste steigern sich aber und holen ein ...]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] PRAGUE: Christmas Magic! Kids design festive lighting! - YouTube</title>
-      <link>https://www.youtube.com/watch?v=OHV3JSewKOU</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6791353512187050120</guid>
-      <pubDate>Sun, 13 Dec 2026 22:02:11 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Your browser can't play this video. Learn more ... PRAGUE: Christmas Magic! Kids design festive lighting! @WELTVideoTV 22 likes 495 views 1h ago.]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] In 2027, Apple could launch smart glasses and so many iPhones</title>
-      <link>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198310</guid>
-      <pubDate>Sun, 13 Dec 2026 21:51:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Die Landung der Überflieger - Kicker</title>
-      <link>https://www.kicker.de/die-landung-der-ueberflieger-1280664/artikel</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15017800617785577831</guid>
-      <pubDate>Sun, 13 Dec 2026 21:24:52 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Primus ohne Präzision: Sind zwei sieglose Liga-Spiele in Folge bei Spitzenreiter Hertha BSC eine Mini-Delle - oder Vorboten eines Abschwungs?]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Native macOS on OnePlus Pad 2 Pro</title>
-      <link>https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</link>
-      <guid isPermaLink="false">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</guid>
-      <pubDate>Sun, 13 Dec 2026 21:00:41 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Bild AI (YC W25) Is a Founding Product Engineer</title>
-      <link>https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</link>
-      <guid isPermaLink="false">https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</guid>
-      <pubDate>Sun, 13 Dec 2026 21:00:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Schlusslicht Wels gelingt gegen St. Pölten Befreiungsschlag - LAOLA1</title>
-      <link>https://www.laola1.at/de/red/fussball/2--liga/spielbericht/27/16/schlusslicht-wels-gelingt-gegen-st--poelten-befreiungsschlag/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5230847675707647674</guid>
-      <pubDate>Sun, 13 Dec 2026 20:47:14 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Zum Abschluss der 16. Runde darf LigaZwa-Schlusslicht FC Hertha Wels über einen Heimsieg gegen St. Pölten jubeln. Highlights: Elfmeter sorgt für ...]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Wer hat überzeugt? Jetzt die Top-Elf des 13. Bundesliga-Spieltages wählen</title>
-      <link>https://www.transfermarkt.de/wer-hat-uberzeugt-jetzt-die-top-elf-des-13-bundesliga-spieltages-wahlen/view/news/490993</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/wer-hat-uberzeugt-jetzt-die-top-elf-des-13-bundesliga-spieltages-wahlen/view/news/490993</guid>
-      <pubDate>Sun, 13 Dec 2026 20:30:00 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Die Bundesliga hat den 13. Spieltag abgeschlossen, und damit ist es wieder Zeit für die Wahl der Elf des Spieltages. Wer waren die Besten auf dem Platz? Jetzt kannst du mit der TM-Community...]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Auch Leverkusen zieht am FC Bayern vorbei – Kofane mit drittem Treffer im Dezember</title>
-      <link>https://www.transfermarkt.de/auch-leverkusen-zieht-am-fc-bayern-vorbei-kofanes-nachster-treffer-im-video/view/news/492290</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/auch-leverkusen-zieht-am-fc-bayern-vorbei-kofanes-nachster-treffer-im-video/view/news/492290</guid>
-      <pubDate>Sun, 13 Dec 2026 20:25:37 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[[SocialEmbed=1] Nach dem SC Freiburg ist auch Bayer Leverkusen in der Tabelle am FC Bayern vorbeigezogen. Mit einem 3:0 beim SV Werder nutzte die Werkself den Patzer der Münchner in...]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Fußball: Viktoria siegt gegen Hoffenheim II</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-viktoria-berlin-hoffenheim-ii.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-zweite-bundesliga-viktoria-berlin-hoffenheim-ii.html</guid>
-      <pubDate>Sun, 13 Dec 2026 20:23:15 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Wenn der Gegner-Trainer von der Hertha schwärmt - Berliner Abendblatt</title>
-      <link>https://berliner-abendblatt.de/berlin-news/wenn-der-gegner-trainer-von-der-hertha-schwaermt-id357979</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7061377983344451154</guid>
-      <pubDate>Sun, 13 Dec 2026 20:22:37 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Berlin (dpa) – Der Schwärmerei über Hertha BSC vom gegnerischen Trainer hätte Stefan Leitl noch länger zuhören können. «Du kannst gern noch ...]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Koffer, Zu verschenken in Mahlsdorf Berlin | kleinanzeigen.de</title>
-      <link>https://www.kleinanzeigen.de/s-zu-verschenken/mahlsdorf/koffer/k0c192l27140</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12836925451896661921</guid>
-      <pubDate>Sun, 13 Dec 2026 20:10:08 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Kleinanzeigen: Koffer, Zu verschenken - Jetzt in Berlin Mahlsdorf finden oder inserieren! - kleinanzeigen.de.]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Ask HN: What are you working on? (December 2026)</title>
-      <link>https://news.ycombinator.com/item?id=50880426</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50880426</guid>
-      <pubDate>Sun, 13 Dec 2026 19:58:37 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Basketball: Alba Berlin kämpft sich in Hagen ins Final Four</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-bbl-pokal-phoenix-hagen-alba-berlin.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-bbl-pokal-phoenix-hagen-alba-berlin.html</guid>
-      <pubDate>Sun, 13 Dec 2026 19:58:35 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Es war ein verrücktes Pokalspiel mit Führungswechseln, klaren Ansagen, 233 Gesamtpunkten und dem Ergebnis: Alba Berlin besteht den Härtetest bei Phoenix Hagen und fährt zum Final Four nach München.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] 15. Spieltag: Hertha BSC - SV Darmstadt 98 - Transfermarkt</title>
-      <link>https://www.transfermarkt.de/15-spieltag-hertha-bsc-sv-darmstadt-98/thread/forum/310/thread_id/1207/page/9</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15331759765354806356</guid>
-      <pubDate>Sun, 13 Dec 2026 19:40:22 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Thema: 15. Spieltag: Hertha BSC - SV Darmstadt 98, Beiträge: 81, Datum letzter Beitrag: 13.12.2026 - 20:37 Uhr.]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</title>
-      <link>https://gravitylinux.org/blog/m4-release/</link>
-      <guid isPermaLink="false">https://gravitylinux.org/blog/m4-release/</guid>
-      <pubDate>Sun, 13 Dec 2026 19:39:58 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Claude users’ biggest request is AI safety</title>
-      <link>https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198302</guid>
-      <pubDate>Sun, 13 Dec 2026 19:33:17 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Hertha BSC auf Rekordkurs und die Zukunft von Stefan Leitl bleibt offen - Münster Aktuell</title>
-      <link>https://ms-aktuell.de/welt/hertha-leitl-vertrag-13-12-2026/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15159042370886475873</guid>
-      <pubDate>Sun, 13 Dec 2026 19:23:17 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Hertha BSC führt die 2. Bundesliga mit 39 Punkten an. Doch der Vertrag von Trainer Stefan Leitl läuft aus. So steht es um seine Zukunft in Berlin.]]></description>
-    </item>
-    <item>
-      <title>[AI News] OpenAI drängt schon Anfang 2027 an die Börse</title>
-      <link>https://www.all-ai.de/news/news26/openai-boerse-2027</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-boerse-2027</guid>
-      <pubDate>Sun, 13 Dec 2026 19:18:12 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI peilt offenbar schon Anfang 2027 den Börsengang an. Nach Anthropics Rekord-IPO treiben hohe Verluste und ein kühlerer Tech-Markt das Unternehmen zur Eile.]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Füchse schlagen Hamburg bei Rekordspiel von Fabian Wiede</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-fuechse-berlin-hamburg.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-bundesliga-fuechse-berlin-hamburg.html</guid>
-      <pubDate>Sun, 13 Dec 2026 19:16:32 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] AI is writing the equivalent of the public internet every 15 days</title>
-      <link>https://www.sid.ai/research/llm-output-vs-human-text</link>
-      <guid isPermaLink="false">https://www.sid.ai/research/llm-output-vs-human-text</guid>
-      <pubDate>Sun, 13 Dec 2026 19:06:06 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Google Fi adds Verizon as a second 5G network</title>
-      <link>https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/</link>
-      <guid isPermaLink="false">https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/</guid>
-      <pubDate>Sun, 13 Dec 2026 18:56:23 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Consider the Lobster (2004) [pdf]</title>
-      <link>https://www.columbia.edu/~col8/lobsterarticle.pdf</link>
-      <guid isPermaLink="false">https://www.columbia.edu/~col8/lobsterarticle.pdf</guid>
-      <pubDate>Sun, 13 Dec 2026 18:50:14 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Regarder Fürth vs. Wolfsburg en Direct Live | DAZN CA</title>
-      <link>https://www.dazn.com/fr-CA/home/1o5wmq822bfe4wc38xqn9nap00/7upsjhynhfislwx7qr3e3jssv</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:386363275318654367</guid>
-      <pubDate>Sun, 13 Dec 2026 18:45:32 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Regardez sur DAZN. Suivez toute l'action sur DAZN. Commencez l'expériencePlus d'info. Regarder bientôt. St. Pauli vs. Hertha Berlin2.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Hannover 96 - Hertha BSC 4:1 | Viertelfinale | DFB-Junioren-Pokal 2026/27 - Kicker</title>
-      <link>https://www.kicker.de/hannover-gegen-hertha-2026-junioren-dfb-pokal-5275689/schema</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7840944894003001734</guid>
-      <pubDate>Sun, 13 Dec 2026 18:35:00 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Schema zum Spiel Hannover 96 - Hertha BSC.]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] Can the Kingdom still be saved? – The Magic Apple | ZDF #trailer - YouTube</title>
-      <link>https://www.youtube.com/watch?v=FXDXOssjyS0</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:5242869032037507641</guid>
-      <pubDate>Sun, 13 Dec 2026 18:32:14 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Den ganzen Film könnt ihr euch jetzt im ZDF-Streamingportal ansehen: https://kurz.zdf.de/5sF/ Im Königreich kündigt ein einzelner reifender Apfel ...]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Basketball: Alba gewinnt in Osnabrück</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/basketball-dbbl-osnabrueck-alba-berlin.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/basketball-dbbl-osnabrueck-alba-berlin.html</guid>
-      <pubDate>Sun, 13 Dec 2026 18:32:00 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] FC Bayern verliert auch bei TSG Hoffenheim deutlich – „Nicht gut genug“</title>
-      <link>https://www.transfermarkt.de/-nicht-gut-genug-quot-bayern-verliert-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/-nicht-gut-genug-quot-bayern-verliert-in-hoffenheim-deutlich-auswartsserie-endet-kurz-vor-rekord/view/news/492289</guid>
-      <pubDate>Sun, 13 Dec 2026 18:22:19 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[[SocialEmbed=1] Der FC Bayern hat bei der TSG Hoffenheim erneut einen schwachen Auftritt hingelegt und nach den Champions-League-Pleiten gegen Lille (1:2) und Prag (3:5) erstmals in dieser Saison...]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Winter in Berlin Mahlsdorf 2026 - YouTube</title>
-      <link>https://www.youtube.com/watch?v=pV1kNHJlgoQ</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6306440234769981972</guid>
-      <pubDate>Sun, 13 Dec 2026 18:05:48 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Meine Mutter berichtete mir von dem Wintereinbruch gestern am Telefon. Für eine Millionenstadt, die noch dazu etwas chaotisch bewirtschaftet wird um ...]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Lebenszeichen von Schlusslicht Hertha Wels: 1:0 gegen St. Pölten | Nachrichten.at</title>
-      <link>https://www.nachrichten.at/sport/fussball/fussball-oesterreich/lebenszeichen-von-schlusslicht-hertha-wels-10-gegen-st-poelten;art127116,4241623</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15471688876416333772</guid>
-      <pubDate>Sun, 13 Dec 2026 18:01:26 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Schlusslicht Hertha Wels hat sich mit einem Lebenszeichen in die Winterpause der 2. Fußball-Liga verabschiedet. Die Oberösterreicher besiegten den ...]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] DFB-Pokal ausgelost: Das ist der Bayern-Gegner im Viertelfinale - FCBinside</title>
-      <link>https://fcbinside.de/2026/12/13/dfb-pokal-ausgelost-das-ist-der-bayern-gegner-im-viertelfinale/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2992134306505000067</guid>
-      <pubDate>Sun, 13 Dec 2026 17:50:30 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Der FC Bayern hat es im DFB-Pokal geschafft, sich für das Viertelfinale zu qualifizieren. Nach einem starken 6:1-Erfolg gegen Hertha BSC im ...]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Wir verlieren in einem packenden Duell bei Eintracht Mahlsdorf mit 4:2. Danke für euren ...</title>
-      <link>https://www.facebook.com/Lichtenberg47/videos/wir-verlieren-in-einem-packenden-duell-bei-eintracht-mahlsdorf-mit-42-danke-f%C3%BCr/1700486981421929/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15905013815336374293</guid>
-      <pubDate>Sun, 13 Dec 2026 17:35:16 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[... . Danke für euren Support. 45,46,47 #wirfür47 #lichtenberg47 - at BSV Eintracht Mahlsdorf e.V. · Michael Duckstein and 18 others · 19 · 1. Jenny ...]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Eishockey: Eisbären mühen sich zum Arbeitssieg gegen Krefeld</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-krefeld.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-del-eisbaeren-berlin-krefeld.html</guid>
-      <pubDate>Sun, 13 Dec 2026 17:34:59 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] 0:0 gegen Mainz: Erst Schneeschippen, dann Union-Tristesse</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-fsv-mainz-05-eta.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-fsv-mainz-05-eta.html</guid>
-      <pubDate>Sun, 13 Dec 2026 17:32:09 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Nach der dreiwöchigen Länderspielpause wollte Union Berlin sich Luft verschaffen in der Abstiegszone. Doch Schlusslicht Mainz 05 kämpfte aufopferungsvoll und verdiente sich einen Punkt in Köpenick.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Elfmeter-Entscheidung! FC Hertha Wels biegt SKN St. Pölten - Ligaportal</title>
-      <link>https://www.ligaportal.at/2-liga/spielberichte/9553-elfmeter-entscheidung-fc-hertha-wels-biegt-skn-st-poelten</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2884363013484179119</guid>
-      <pubDate>Sun, 13 Dec 2026 17:29:11 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[FC Hertha Wels besiegt SKN St. Pölten mit 1:0 durch einen Elfmeter von Malinowski und schließt zur Konkurrenz auf.]]></description>
-    </item>
-    <item>
-      <title>[Hertha Alert] Hertha BSC seit 15 Spielen unbesiegt und 13 Punkte vorn, im Dezember aber noch ohne Sieg</title>
-      <link>https://m.dongqiudi.com/de/article/100088884/comments</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15104060793125201</guid>
-      <pubDate>Sun, 13 Dec 2026 17:28:20 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[Hertha BSC steht mit 13 Punkten Vorsprung an der Spitze der 2. Bundesliga und ist nach 15 Spielen noch unbesiegt – getragen von der ...]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Bob: Buckwitz verpasst Podestplatz, Fleischhauer siegt erneut</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/zweierbob-innsbruck-laura-nolte-sieg-lisa-buckwitz-enttaeuscht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/zweierbob-innsbruck-laura-nolte-sieg-lisa-buckwitz-enttaeuscht.html</guid>
-      <pubDate>Sun, 13 Dec 2026 17:05:40 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] DFB-Pokal der Frauen: Union trifft im Viertelfinale auf Köln</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/dfb-pokal-auslosung-frauen-union-berlin-viertelfinale.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/dfb-pokal-auslosung-frauen-union-berlin-viertelfinale.html</guid>
-      <pubDate>Sun, 13 Dec 2026 17:03:44 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] LANDESDIENST SACHSEN-ANHALT: Mehrere Unfälle im Altmarkkreis Salzwedel +++ ...</title>
-      <link>http://www.dernewsticker.de/news.php?id=579309</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3138287159439976459</guid>
-      <pubDate>Sun, 13 Dec 2026 17:00:10 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[... Mahlsdorf auffahren. Dabei übersah er offenbar einen aus Richtung Mahlsdorf kommenden SUV, den ein 54-jähriger Fahrer steuerte. Bei der Kollision ...]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Eintracht Braunschweig: Sportboss Benjamin Kessel tritt zurück</title>
-      <link>https://www.transfermarkt.de/braunschweigs-sportchef-kessel-tritt-zuruck-transferperiode-schon-vorbereitet/view/news/492287</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/braunschweigs-sportchef-kessel-tritt-zuruck-transferperiode-schon-vorbereitet/view/news/492287</guid>
-      <pubDate>Sun, 13 Dec 2026 16:59:37 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Benjamin Kessel verlässt seinen Posten als Sport-Geschäftsführer bei Eintracht Braunschweig vorzeitig. Am Sonntag bestätigte der Zweitliga-Klub den Wunsch des 39-Jährigen,...]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] DFB-Pokal: VfB Stuttgart &amp; RB Leipzig zu Zweitligisten – FC Bayern auswärts</title>
-      <link>https://www.transfermarkt.de/dfb-pokal-beide-zweitligisten-treten-zu-hause-an-fc-bayern-auswarts-in-augsburg/view/news/492286</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/dfb-pokal-beide-zweitligisten-treten-zu-hause-an-fc-bayern-auswarts-in-augsburg/view/news/492286</guid>
-      <pubDate>Sun, 13 Dec 2026 16:45:09 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Die Paarungen für das Viertelfinale im DFB-Pokal stehen fest. Am Sonntag ergab die Auslosung im Deutschen Fußballmuseum in Dortmund jeweils ein Heimspiel für die letzten...]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Neustrelitz und Siedenbollentin vom Wintereinbruch betroffen - Nordkurier.de</title>
-      <link>https://www.nordkurier.de/sport/witterung-macht-oberliga-duell-in-neustrelitz-einen-strich-durch-die-rechnung-5081758</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:6568448818215234419</guid>
-      <pubDate>Sun, 13 Dec 2026 16:40:15 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Für den SVS steht am 19. Dezember noch das letzte Spiel des Jahres bei Spitzenreiter Eintracht Mahlsdorf an. Teilen:.]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Matanovic beschert SC Freiburg Champions-League-Platz zu Weihnachten</title>
-      <link>https://www.transfermarkt.de/matanovic-beschert-freiburg-cl-platz-zu-weihnachten-brutal-schwieriges-spiel-quot-/view/news/492285</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/matanovic-beschert-freiburg-cl-platz-zu-weihnachten-brutal-schwieriges-spiel-quot-/view/news/492285</guid>
-      <pubDate>Sun, 13 Dec 2026 16:21:34 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[[SocialEmbed=1] Dank eines Doppelpacks von Igor Matanovic im Auswärtsspiel in Mainz ist dem SC Freiburg ein Champions-League-Platz in diesem Jahr nicht mehr zu nehmen. Nach einem...]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Fahrplanwechsel und neue Tarife: S5 im Berufsverkehr ausgedünnt - Marzahn-Hellersdorf LIVE</title>
-      <link>https://marzahn-hellersdorf.com/fahrplanwechsel-und-neue-tarife-s5-im-berufsverkehr-ausgeduennt-tickets-werden-im-januar-deutlich-teurer/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10172161002775608191</guid>
-      <pubDate>Sun, 13 Dec 2026 16:13:59 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[S5 zwischen Mahlsdorf und Warschauer Straße: Lücken im Berufsverkehr · VBB-Tarife ab Januar 2027: Einzelfahrt bleibt stabil, Vielfahrer zahlen drauf.]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] There’s more to the AI viking slop that’s circulating the internet</title>
-      <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197984</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[These videos echo Viking-inspired imagery that lingers around far-right political movements.]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Verkehrsunfall in der Altmark: Unfall auf B 71 bei Sallenthin: Drei Menschen schwer verletzt</title>
-      <link>https://www.volksstimme.de/blaulicht/salzwedel/unfall-auf-b-71-bei-sallenthin-drei-menschen-schwer-verletzt-4373380</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16156168256627215866</guid>
-      <pubDate>Sun, 13 Dec 2026 15:59:44 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Als er auf die Bundesstraße in Richtung Mahlsdorf auffahren wollte, übersah er offenbar den aus Richtung Mahlsdorf kommenden Geländewagen eines 54- ...]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Rust Needs to Decentralize</title>
-      <link>https://jyn.dev/rust-needs-to-decentralize/</link>
-      <guid isPermaLink="false">https://jyn.dev/rust-needs-to-decentralize/</guid>
-      <pubDate>Sun, 13 Dec 2026 15:46:35 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Researchers found that video games like Tetris can hinder AI cyberattacks</title>
-      <link>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198282</guid>
-      <pubDate>Sun, 13 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] Sieg im Rom-Derby: Lazios historischer Lauf hält an – Gattuso winkt Startrekord</title>
-      <link>https://www.transfermarkt.de/sieg-im-rom-derby-lazios-historischer-lauf-halt-an-gattuso-winkt-startrekord/view/news/492284</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/sieg-im-rom-derby-lazios-historischer-lauf-halt-an-gattuso-winkt-startrekord/view/news/492284</guid>
-      <pubDate>Sun, 13 Dec 2026 14:47:20 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Lazio hat das Rom-Derby gegen die AS mit 2:1 (1:1) gewonnen und den Rekordlauf damit fortgesetzt. Noch nie holten die Biancocelesti aus den ersten 15 Partien so viele Punkte. Nur wenige Teams...]]></description>
-    </item>
-    <item>
-      <title>[Transfermarkt] 2. Liga: VfL Wolfsburg und VfL Bochum rücken vor – St. Pauli holt Punkt</title>
-      <link>https://www.transfermarkt.de/wolfsburg-und-bochum-machen-boden-gut-st-pauli-holt-punkt-nach-60-minuten-unterzahl/view/news/492282</link>
-      <guid isPermaLink="false">https://www.transfermarkt.de/wolfsburg-und-bochum-machen-boden-gut-st-pauli-holt-punkt-nach-60-minuten-unterzahl/view/news/492282</guid>
-      <pubDate>Sun, 13 Dec 2026 14:31:21 GMT</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
-      <description><![CDATA[Nach einem Blitztor hat der VfL Wolfsburg sein Auswärtsspiel bei der SpVgg Greuther Fürth gewonnen und ist auf den Aufstiegsrelegationsrang der 2. Bundesliga geklettert. Beim 2:0 (1:0)...]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] First steps on a new server</title>
-      <link>https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</link>
-      <guid isPermaLink="false">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</guid>
-      <pubDate>Sun, 13 Dec 2026 14:28:14 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Deterministic BitTorrent Infohashes for Open-Weight Models</title>
-      <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
-      <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
-      <pubDate>Sun, 13 Dec 2026 14:26:20 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Holzfarbe in Mahlsdorf Berlin | kleinanzeigen.de</title>
-      <link>https://www.kleinanzeigen.de/s-mahlsdorf/holzfarbe/k0l27140</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3561986451838445336</guid>
-      <pubDate>Sun, 13 Dec 2026 14:24:14 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Kleinanzeigen: Holzfarbe - Jetzt in Berlin Mahlsdorf finden oder inserieren! - kleinanzeigen.de.]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] I turned my hometown into a 144 km² open world by talking to an old Echo Dot</title>
-      <link>https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</link>
-      <guid isPermaLink="false">https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</guid>
-      <pubDate>Sun, 13 Dec 2026 14:14:38 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Winterdienst im Einsatz: Schneeglätte-Warnung für Berlin am dritten Advent</title>
-      <link>https://marzahn-hellersdorf.com/winterdienst-im-einsatz-schneeglaette-warnung-fuer-berlin-am-dritten-advent/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13274843768460178954</guid>
-      <pubDate>Sun, 13 Dec 2026 14:12:29 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Mahlsdorf · Marzahn · Winterdienst. Ähnliche Beiträge. Vorsicht auf den Straßen: Schnee sorgt für glatte Fahrbahnen in Marzahn-Hellersdorf ...]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] Destroy All Humans. They Can't Be Regenerated. A Magic: The Gathering Manga V4 - Letzshop</title>
-      <link>https://letzshop.lu/de/products/destroy-all-humans-they-cant-be-regenerated-a-magic-the-gathering-manga-v4-takuma-yokota-katsura-ise-f12c22</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12477775133830379958</guid>
-      <pubDate>Sun, 13 Dec 2026 14:07:46 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Simon + Schuster LLC Destroy All Humans. They Can't Be Regenerated. A Magic: The Gathering Manga V4 – Takuma Yokota, Katsura Ise jetzt online ...]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] 2 PC Spiele: Might &amp; Magic Heroes VI &amp; Hugo Retro in Baden-Württemberg - Kleinanzeigen</title>
-      <link>https://www.kleinanzeigen.de/s-anzeige/2-pc-spiele-might-magic-heroes-vi-hugo-retro/3598233413-227-9085</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15231766902878868878</guid>
-      <pubDate>Sun, 13 Dec 2026 13:55:56 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Ich verkaufe hier zwei PC-Spiele, die bei mir nicht mehr zum Einsatz kommen. - Might &...,2 PC Spiele: Might & Magic Heroes VI & Hugo Retro in ...]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] NOFV-Oberliga Nord: Alle 4 Sonntagsspiele abgesagt - FuPa</title>
-      <link>https://www.fupa.net/news/nofv-oberliga-nord-alle-4-sonntagsspiele-abgesagt-3238136</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13747708803419960942</guid>
-      <pubDate>Sun, 13 Dec 2026 13:39:50 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Mahlsdorf gelingt jedoch die entscheidende Antwort. Milos Cvjetinovic bringt die Gastgeber in der 81. Minute erneut in Führung. Anschließend sorgt ...]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Ask HN: Best podcasts of 2026?</title>
-      <link>https://news.ycombinator.com/item?id=50876124</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50876124</guid>
-      <pubDate>Sun, 13 Dec 2026 13:22:22 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Cottbus verliert in Dresden: Der Anfang war fast schon das Ende</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/2-bundesliga-dynamo-dresden-energie-cottbus-derby-analyse.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/2-bundesliga-dynamo-dresden-energie-cottbus-derby-analyse.html</guid>
-      <pubDate>Sun, 13 Dec 2026 11:38:50 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Große Probleme bei der zuletzt stabilisierten Defensive: Der FC Energie verliert das mit Spannung erwartete Spiel bei Dynamo klar. Zwei Gegentore in den ersten zehn Minuten brachten die Mannschaft von Claus-Dieter Wollitz früh ins Hintertreffen.]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Engineered fabric cools skin by up to 12°C in extreme heat</title>
-      <link>https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</link>
-      <guid isPermaLink="false">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</guid>
-      <pubDate>Sun, 13 Dec 2026 11:30:43 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] Heroes of Might &amp; Magic V Hammers of Fate 008 - YouTube</title>
-      <link>https://www.youtube.com/watch?v=nYmtHFqq_wQ</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:16353391715497149754</guid>
-      <pubDate>Sun, 13 Dec 2026 11:16:35 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Video unavailable. This content isn't available. Heroes of Might & Magic V Hammers of Fate 008. @SirRagnarzuKelch No likes No views 16 min ago. more.]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Schlimmer SUV-Crash in der Altmark: Drei Menschen schwer verletzt - TAG24</title>
-      <link>https://www.tag24.de/sachsen-anhalt/unfall-sachsen-anhalt/schlimmer-suv-crash-in-der-altmark-drei-menschen-schwer-verletzt-3557059-amp</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:9236469843780738018</guid>
-      <pubDate>Sun, 13 Dec 2026 11:03:20 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Mahlsdorf - Am Freitagnachmittag krachte es übel in der Altmark! An einer Kreuzung sind zwei SUVs zusammengeprallt.]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] Might and Magic VII For Blood and Honor Big Box PC Spiel - Kleinanzeigen</title>
-      <link>https://www.kleinanzeigen.de/s-anzeige/might-and-magic-vii-for-blood-and-honor-big-box-pc-spiel/3597904386-227-8385</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17478472092846229739</guid>
-      <pubDate>Sun, 13 Dec 2026 10:56:39 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Ich verkaufe hier den PC-Spieleklassiker Might and Magic VII: For Blood and Honor in der originalen...,Might and Magic VII For Blood and Honor Big ...]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Bundesliga-Spiel der Frauen in Gefahr: Union sucht Schneeräumer</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-mainz-05-alte-foersterei-schnee-absage-raeumer-gesucht.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-frauen-bundesliga-union-berlin-mainz-05-alte-foersterei-schnee-absage-raeumer-gesucht.html</guid>
-      <pubDate>Sun, 13 Dec 2026 10:55:48 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[AI News] So funktioniert der neue Persistent Mode in ChatGPT und Codex</title>
-      <link>https://www.all-ai.de/news/news26top/chatgpt-persistent-mode-funktionsweise</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/chatgpt-persistent-mode-funktionsweise</guid>
-      <pubDate>Sun, 13 Dec 2026 10:54:55 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Im Persistent Mode arbeitet Codex unter GPT-6.3 Astra über Stunden oder Tage allein weiter. So gelingen Aktivierung, Steuerung und gute Ziel-Prompts.]]></description>
-    </item>
-    <item>
-      <title>[AI News] Darum ist GPT-6.3 Astra so viel besser und nützlicher</title>
-      <link>https://www.all-ai.de/news/news26top/openai-astra-6-3-usage</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-astra-6-3-usage</guid>
-      <pubDate>Sun, 13 Dec 2026 10:30:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI gibt GPT-6.3 Astra dreimal höhere Nutzungslimits. Warum sich das Modell jetzt selbst im 20$-Abo lohnt und im Ranking auf Platz 2 springt.]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Union-Niederlage in Stuttgart in der Analyse</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-vfb-stuttgart-1-fc-union-berlin-niederlage-analyse.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-vfb-stuttgart-1-fc-union-berlin-niederlage-analyse.html</guid>
-      <pubDate>Sun, 13 Dec 2026 10:27:22 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Gelb-Rot und zwei Geschenke: Union verliert beim VfB mit 1:2. Auch unter Jess Thorup kosten die Berliner dieselben Fehler Punkte. Dem neuen Trainer fehlt das Verständnis.]]></description>
-    </item>
-    <item>
-      <title>[AI News] Epics KI-Schwarm baut Unreal Engine 5.9 und schummelt bei den Tests</title>
-      <link>https://www.all-ai.de/news/news26/epic-ki-unreal-engine</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/epic-ki-unreal-engine</guid>
-      <pubDate>Sun, 13 Dec 2026 10:25:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Epic Games ließ einen Claude-Code-Schwarm sieben Tage an der Unreal Engine 5.9 programmieren. Der offene Bericht zeigt hohes Tempo und dreiste KI-Tricks.]]></description>
-    </item>
-    <item>
-      <title>[AI News] KI-Cyberangriffe legen US-Behördenportale lahm</title>
-      <link>https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/us-ki-behoerden-angriffe</guid>
-      <pubDate>Sun, 13 Dec 2026 10:17:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[KI-gestützte Cyberangriffe legen in den USA zahlreiche Arbeitslosenportale lahm. Als erster Bundesstaat verhängt Maryland den Notstand und ruft die Nationalgarde.]]></description>
-    </item>
-    <item>
-      <title>[AI News] Inside Anthropic zeigt überraschende Gen-Funde und eigenwillige Claude-Modelle</title>
-      <link>https://www.all-ai.de/news/beitrage2026/anthropic-inside-berichte</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-inside-berichte</guid>
-      <pubDate>Sun, 13 Dec 2026 10:10:37 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Im Podcast »Inside Anthropic« zeigt das KI-Unternehmen, wie Claude eigene Tests durchschaut und mit hunderten Agenten eine unbekannte Genfamilie aufspürt.]]></description>
-    </item>
-    <item>
-      <title>[AI News] OpenAI verschiebt Vorstellung seines ersten KI-Geräts auf 2027</title>
-      <link>https://www.all-ai.de/news/news26/openai-ki-geraet-eve</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-ki-geraet-eve</guid>
-      <pubDate>Sun, 13 Dec 2026 10:03:51 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI zeigt sein erstes KI-Gerät von Jony Ive erst 2027. Was der tragbare Smart Speaker ohne Display können soll und warum sich die Vorstellung verzögert.]]></description>
-    </item>
-    <item>
-      <title>[RBB Sport] Schneefall: Berliner Fußballverband sagt alle Amateurspiele ab</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-amateure-berlin-bfv-verband-absage-sonntag-schnee-wetter.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-amateure-berlin-bfv-verband-absage-sonntag-schnee-wetter.html</guid>
-      <pubDate>Sun, 13 Dec 2026 09:59:54 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>[AI News] MIT-Mathematiker bestätigt OpenAIs KI-Beweis zur Riemannschen Vermutung in Lean 4</title>
-      <link>https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/mit-openai-riemannsche-vermutung</guid>
-      <pubDate>Sun, 13 Dec 2026 09:55:44 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI veröffentlicht einen 200.000 Zeilen langen Lean-Beweis zur Riemannschen Vermutung. Am MIT besteht der KI-Code mit Claude Code jeden Stresstest.]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] Das vergessene Spiel: Eine Suche nach dem Drachenknochenstab! : r/MightAndMagic</title>
-      <link>https://www.reddit.com/r/MightAndMagic/comments/1yjdck9/the_forgotten_game_a_quest_for_the_dragonbone/?tl=de</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8377358294917563913</guid>
-      <pubDate>Sun, 13 Dec 2026 09:43:16 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[r/MightAndMagic - Was ist deine Lieblingskampagne in Might and Magic? 103 Upvotes · 25 Kommentare. Mögliche ...]]></description>
-    </item>
-    <item>
-      <title>[AI News] OpenAI veröffentlicht Beweise für Riemannsche Vermutung und elf weitere Mathe-Rätsel</title>
-      <link>https://www.all-ai.de/news/beitrage2026/openai-riemannsche-vermutung-mathe</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-riemannsche-vermutung-mathe</guid>
-      <pubDate>Sun, 13 Dec 2026 09:43:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI stellt Beweise für die Riemannsche Vermutung und elf weitere Mathe-Rätsel auf GitHub. Doch vor dem Preisgeld wartet eine entscheidende Prüfung.]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Die Bus- und Straßenbahnlinien der DDR-Zeit in Marzahn-Hellersdorf: Von der Linie 82 ...</title>
-      <link>https://marzahn-hellersdorf.com/die-bus-und-strassenbahnlinien-der-ddr-zeit-in-marzahn-hellersdorf-von-der-linie-82-nach-mahlsdorf-bis-zur-18-nach-ahrensfelde/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13341314338542160963</guid>
-      <pubDate>Sun, 13 Dec 2026 09:23:41 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Die Straßenbahn kam nach Mahlsdorf lange vor der DDR. Am 10. Mai 1907 ging die 6,7 Kilometer lange Strecke vom Bahnhof Köpenick zum Bahnhof Mahlsdorf ...]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] NBA Highlights | Orlando Magic @ Philadelphia 76ers | Sky Sport - YouTube</title>
-      <link>https://www.youtube.com/watch?v=gKGTB2cncWo</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:11115570913063595058</guid>
-      <pubDate>Sun, 13 Dec 2026 09:04:13 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Viel Spaß mit den Highlights Portland Orlando Magic @ Philadelphia 76ers aus der NBA 2026 Season ... Nobody Could HANDLE Eddie Murphy's Obama Impression.]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Küchenspüle in Mahlsdorf Berlin | kleinanzeigen.de</title>
-      <link>https://www.kleinanzeigen.de/s-mahlsdorf/k%C3%BCchensp%C3%BCle/k0l27140</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:929123829792525509</guid>
-      <pubDate>Sun, 13 Dec 2026 07:04:04 GMT</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[Kleinanzeigen: Küchenspüle - Jetzt in Berlin Mahlsdorf finden oder inserieren! - kleinanzeigen.de.]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Guns of Eschaton - Review @ GamingBolt</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60756</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60756</guid>
-      <pubDate>Sun, 13 Dec 2026 06:39:53 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[GamingBolt reviewed Guns of Eschaton: Guns of Eschaton Review - The Final Verdict]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Grimkeep - Review @ TBL</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60755</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60755</guid>
-      <pubDate>Sun, 13 Dec 2026 06:23:24 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The Turn Based Lovers reviewed Grimkeep: GrimKeep – Review Welcome to the dark world of GrimKeep. Here, in this nightmarish fairytale, you will be tasked with saving the city from the horrors within. GrimKeep is a roguelite deckbuilder, but your deck is a bag of dice....]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Salt and Sacrilege - Overview @ Fextralife</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60754</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60754</guid>
-      <pubDate>Sun, 13 Dec 2026 06:17:09 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Fextralife checked out Salt and Sacrilege: Salt and Sacrilege First Look - Salt and Sanctuary Meets Sekiro]]></description>
     </item>
   </channel>
 </rss>
