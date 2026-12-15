@@ -5,9 +5,81 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:58:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:03:19 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Programmable Flow Protection: Filtering custom UDP traffic with verified C</title>
+      <link>https://blog.cloudflare.com/programmable-flow-protection-ga/</link>
+      <guid isPermaLink="false">https://blog.cloudflare.com/programmable-flow-protection-ga/</guid>
+      <pubDate>Tue, 15 Dec 2026 04:34:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Kill Your Darlings: Your Network Edge Needs to Go</title>
+      <link>https://taggart-tech.com/edge/</link>
+      <guid isPermaLink="false">https://taggart-tech.com/edge/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:44:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Haiku Activity and Contract Report, November 2026</title>
+      <link>https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</link>
+      <guid isPermaLink="false">https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026</guid>
+      <pubDate>Tue, 15 Dec 2026 01:41:33 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Brazil's Nubank will provide an MCP server for AI agents</title>
+      <link>https://nu-mcp.nubank.com.br/?lang=en</link>
+      <guid isPermaLink="false">https://nu-mcp.nubank.com.br/?lang=en</guid>
+      <pubDate>Tue, 15 Dec 2026 01:24:02 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out</title>
+      <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198614</guid>
+      <pubDate>Tue, 15 Dec 2026 00:46:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.]]></description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
+      <pubDate>Tue, 15 Dec 2026 00:41:50 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Verification of the Alpöge–Anonymous–Claude Lean Proofs</title>
+      <link>https://math.mit.edu/~drew/alpoge-anon-claude/index.html</link>
+      <guid isPermaLink="false">https://math.mit.edu/~drew/alpoge-anon-claude/index.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:05:28 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>360-JEPA: Latent Prediction Is All You Need (2026)</title>
+      <link>https://deepcybo-physai.github.io/360-JEPA/</link>
+      <guid isPermaLink="false">https://deepcybo-physai.github.io/360-JEPA/</guid>
+      <pubDate>Mon, 14 Dec 2026 22:02:43 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
     <item>
       <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
       <link>https://huggingface.co/blog/ibm-research/programmatic-inference</link>
@@ -36,22 +108,13 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Perplexity raises at $35 billion valuation with participation from Nvidia</title>
+      <title>Perplexity raises at $35B valuation with participation from Nvidia</title>
       <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3198430</guid>
       <pubDate>Mon, 14 Dec 2026 20:41:52 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[Perplexity's pivot to enterprise AI is working.]]></description>
-    </item>
-    <item>
-      <title>Ant Colony Simulation</title>
-      <link>https://antcolonysimulation.com/</link>
-      <guid isPermaLink="false">https://antcolonysimulation.com/</guid>
-      <pubDate>Mon, 14 Dec 2026 20:04:48 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>OpenAI legt Chat und Work in ChatGPT zusammen</title>
@@ -135,6 +198,15 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
+      <title>Wait till AI turns its attention to papers in the humanities and social sciences</title>
+      <link>https://twitter.com/paulg/status/2132515722815316160</link>
+      <guid isPermaLink="false">https://twitter.com/paulg/status/2132515722815316160</guid>
+      <pubDate>Mon, 14 Dec 2026 18:25:33 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
       <title>No home</title>
       <link>https://ethanmarcotte.com/wrote/no-home/</link>
       <guid isPermaLink="false">https://ethanmarcotte.com/wrote/no-home/</guid>
@@ -180,15 +252,6 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>3M open-weight models, and what's inside one</title>
-      <link>https://ngrok.com/blog/open-weight-models</link>
-      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
-      <pubDate>Mon, 14 Dec 2026 17:23:32 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Gemini Agent</title>
       <link>https://gemini.google/overview/agent/</link>
       <guid isPermaLink="false">https://gemini.google/overview/agent/</guid>
@@ -216,37 +279,28 @@
       <description><![CDATA[Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.]]></description>
     </item>
     <item>
-      <title>Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets</title>
-      <link>https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/</link>
-      <guid isPermaLink="false">https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:45:03 GMT</pubDate>
+      <title>NIH director says "Havana syndrome" research was manipulated, unethical</title>
+      <link>https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/</link>
+      <guid isPermaLink="false">https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:41:25 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Tell Congress: No ID Checks for Open Models</title>
-      <link>https://osaidefense.org/campaigns/stop-the-trace-act/</link>
-      <guid isPermaLink="false">https://osaidefense.org/campaigns/stop-the-trace-act/</guid>
-      <pubDate>Mon, 14 Dec 2026 16:32:17 GMT</pubDate>
+      <title>LLM Memory Calculator</title>
+      <link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:01:18 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</title>
-      <link>https://agentjam.com</link>
-      <guid isPermaLink="false">https://agentjam.com</guid>
+      <link>https://news.ycombinator.com/item?id=50891739</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50891739</guid>
       <pubDate>Mon, 14 Dec 2026 15:50:47 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Recalculating How We Use WebAssembly</title>
-      <link>https://sarah.dev/blog/recalculating-how-we-use-webassembly/</link>
-      <guid isPermaLink="false">https://sarah.dev/blog/recalculating-how-we-use-webassembly/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:39:14 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -261,15 +315,6 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Force People to Form Models</title>
-      <link>https://bugsingrass.substack.com/p/some-things-i-noticed-taing</link>
-      <guid isPermaLink="false">https://bugsingrass.substack.com/p/some-things-i-noticed-taing</guid>
-      <pubDate>Mon, 14 Dec 2026 15:00:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>DeepSeek-Flash überholt GPT 6.2 Sol und Opus 5.5 in Teilbereichen</title>
       <link>https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</link>
       <guid isPermaLink="false">https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</guid>
@@ -277,24 +322,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[DeepSeek-V4.1-Flash-1214 bringt parallele Tool-Aufrufe, starke Agenten-Werte und Huawei-Ascend-Training unter MIT-Lizenz zum alten API-Preis.]]></description>
-    </item>
-    <item>
-      <title>GPUI Kit 1.0</title>
-      <link>https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0</link>
-      <guid isPermaLink="false">https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0</guid>
-      <pubDate>Mon, 14 Dec 2026 14:04:36 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>DeepSeek v4.1 Flash 1214 after an hour of use</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-      <guid isPermaLink="false">https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</guid>
-      <pubDate>Mon, 14 Dec 2026 13:59:18 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>HashiCorp HCP Terraform is still down after the weekend</title>
@@ -324,15 +351,6 @@
       <description><![CDATA[Anthropic-Chef Dario Amodei hält ein KI-Auslöschungsrisiko unter 10% für realistisch, widerspricht seinem eigenen Team und fordert ein staatliches Tempolimit.]]></description>
     </item>
     <item>
-      <title>GitHub Sponsors is still not paying thousands of dollars to open source devs</title>
-      <link>https://tadhglewis.dev/github-sponsors-not-paid/</link>
-      <guid isPermaLink="false">https://tadhglewis.dev/github-sponsors-not-paid/</guid>
-      <pubDate>Mon, 14 Dec 2026 11:52:31 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>Formel 1 erlaubt ab 2028 KI für Strömungssimulationen</title>
       <link>https://www.all-ai.de/news/news26/formel1-ki-2028</link>
       <guid isPermaLink="false">https://www.all-ai.de/news/news26/formel1-ki-2028</guid>
@@ -349,15 +367,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
       <description><![CDATA[Das Muster »nicht X, sondern Y« gilt als größter KI-Tic. Eine Studie mit 242 Personen zeigt nun, dass die Formel allein kaum stört und erst falsche Erwartungen schaden.]]></description>
-    </item>
-    <item>
-      <title>Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</title>
-      <link>https://github.com/google-antigravity/antigravity-cli/issues/1641</link>
-      <guid isPermaLink="false">https://github.com/google-antigravity/antigravity-cli/issues/1641</guid>
-      <pubDate>Mon, 14 Dec 2026 10:40:24 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>Terence Tao sieht das Ende des menschlichen Monopols aufs Denken</title>

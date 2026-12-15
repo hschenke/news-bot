@@ -5,11 +5,20 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:58:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:03:19 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Perplexity raises at $35 billion valuation with participation from Nvidia</title>
+      <title>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out</title>
+      <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198614</guid>
+      <pubDate>Tue, 15 Dec 2026 00:46:47 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.]]></description>
+    </item>
+    <item>
+      <title>Perplexity raises at $35B valuation with participation from Nvidia</title>
       <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3198430</guid>
       <pubDate>Mon, 14 Dec 2026 20:41:52 GMT</pubDate>

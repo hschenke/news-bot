@@ -5,17 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Fun</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Fun' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:58:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:03:19 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/fun.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Ein Mann liegt auf der Intensivstation, an</title>
-      <link>https://www.hahaha.de/witze/menschen/fiese/9183/ein-mann-liegt-auf-der-intensivstation-an.html</link>
-      <guid isPermaLink="false">https://www.hahaha.de/witze/menschen/fiese/9183/ein-mann-liegt-auf-der-intensivstation-an.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Fun</category>
-      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
-      <description><![CDATA[Ein Mann liegt auf der Intensivstation, an hundert Schläuche angeschlossen. Besucht ihn ein Pfarrer. Plötzlich fängt der Mann zu keuchen an. Da er nicht sprechen kann, bittet er in Zeichensprache um einen Stift. Er kritzelt auf einen Zettel einen Satz und stirbt. Der Pfarrer denkt sich: das geht mich nix an, und bringt den Zettel der Frau des Verstorbenen. Die liest und fällt in Ohnmacht. Nimmt der Pfarrer den Zettel und liest: "Du Idiot, geh von meinem Schlauch runter!"]]></description>
-    </item>
+
   </channel>
 </rss>

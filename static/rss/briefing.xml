@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:59:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:05:10 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -15,16 +15,7 @@
       <pubDate>Mon, 14 Dec 2026 16:34:27 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Der Berliner Senat behält den Mindestabstand von 750 Metern für Windräder zu Wohnbebauung bei, was auch Auswirkungen auf Planungen im Grenzgebiet zu Brandenburg hat.</p>]]></description>
-    </item>
-    <item>
-      <title>[Mahlsdorf] Tram 21, 27, 37 u. a. Feuerwehreinsatz: Karlshorst – Mahlsdorf-Süd (14.12.2026, 04:41)</title>
-      <link>https://bahnstoerung.de/stoerung/2026-12-14-tram-21-27-37-u-a-feuerwehreinsatz-karlshorst-wilhelminenhofstrasse-edisonstrasse-4dd245</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17823057307033130998</guid>
-      <pubDate>Mon, 14 Dec 2026 15:28:23 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Aufgrund eines Feuerwehreinsatzes waren die Tram-Linien 21, 27 und 37 zwischen S Karlshorst und Mahlsdorf-Süd am frühen Morgen unterbrochen.</p>]]></description>
+      <description><![CDATA[<p>Der Berliner Senat behält den Mindestabstand von 750 Metern für Windräder zu Wohnbebauung bei, was auch für brandenburgische Ortsteile wie Waldesruh bei Mahlsdorf gilt.</p>]]></description>
     </item>
     <item>
       <title>[Mahlsdorf] Brand in Oberschöneweide: Feuerwehr rettet zwölf Menschen aus Mehrfamilienhaus</title>
@@ -33,16 +24,25 @@
       <pubDate>Mon, 14 Dec 2026 14:52:39 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Die Berliner Feuerwehr rettete zwölf Personen aus einem brennenden Mehrfamilienhaus in Oberschöneweide.</p>]]></description>
+      <description><![CDATA[<p>Bei einem Wohnungsbrand in Oberschöneweide rettete die Feuerwehr zwölf Personen aus dem Gebäude, mehrere wurden verletzt in Krankenhäuser gebracht.</p>]]></description>
     </item>
     <item>
-      <title>[RBB Sport] Vier Füchse-Spiele im vorläufigen Kader für Handball-Heim-WM</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-wm-nationalmannschaft-kader-nominierung-trainer-gislaso.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-wm-nationalmannschaft-kader-nominierung-trainer-gislaso.html</guid>
-      <pubDate>Mon, 14 Dec 2026 14:43:55 +0000</pubDate>
+      <title>[RBB Sport] Vereinssport in Brandenburg: Karate im Konsum, BMX im Heizhaus</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/breitensport-brandenburg-ungewoehnliche-sportstaetten.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/breitensport-brandenburg-ungewoehnliche-sportstaetten.html</guid>
+      <pubDate>Mon, 14 Dec 2026 18:08:30 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Bundestrainer Alfred Gislason nominierte vier Spieler der Füchse Berlin in den vorläufigen Kader für die Handball-Weltmeisterschaft 2027 in Deutschland.</p>]]></description>
+      <description><![CDATA[<p>Wegen Hallenmangels nutzen Brandenburger Sportvereine kreative Alternativen: Karate in einem Ex-Konsum, Klettern im Wasserturm und BMX in einem ehemaligen NVA-Heizhaus.</p>]]></description>
+    </item>
+    <item>
+      <title>[Mahlsdorf] Tram 21, 27, 37 u. a. Feuerwehreinsatz: Karlshorst – Mahlsdorf-Süd (14.12.2026, 04:41)</title>
+      <link>https://bahnstoerung.de/stoerung/2026-12-14-tram-21-27-37-u-a-feuerwehreinsatz-karlshorst-wilhelminenhofstrasse-edisonstrasse-4dd245</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17823057307033130998</guid>
+      <pubDate>Mon, 14 Dec 2026 15:28:23 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Aufgrund eines Feuerwehreinsatzes waren die Tram-Linien 21, 27 und 37 zwischen S Karlshorst und Mahlsdorf-Süd sowie S Schöneweide zeitweise unterbrochen.</p>]]></description>
     </item>
     <item>
       <title>[RBB Sport] 80-Jährige Berlinerin mit Schwimm-Weltrekord: Was sie motiviert</title>
@@ -51,16 +51,7 @@
       <pubDate>Mon, 14 Dec 2026 09:39:56 +0000</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Schwimmerin Brigitte Merten (80) hält über 40 Weltrekorde und wurde in die Hall of Fame aufgenommen; sie trainiert weiterhin regelmäßig.</p>]]></description>
-    </item>
-    <item>
-      <title>[Witz des Tages] Ein Mann liegt auf der Intensivstation, an</title>
-      <link>https://www.hahaha.de/witze/menschen/fiese/9183/ein-mann-liegt-auf-der-intensivstation-an.html</link>
-      <guid isPermaLink="false">https://www.hahaha.de/witze/menschen/fiese/9183/ein-mann-liegt-auf-der-intensivstation-an.html</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fun</category>
-      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
-      <description><![CDATA[<p>Ein Mann liegt auf der Intensivstation, an hundert Schläuche angeschlossen. Besucht ihn ein Pfarrer. Plötzlich fängt der Mann zu keuchen an. Da er nicht sprechen kann, bittet er in Zeichensprache um einen Stift. Er kritzelt auf einen Zettel einen Satz und stirbt. Der Pfarrer denkt sich: das geht mich nix an, und bringt den Zettel der Frau des Verstorbenen. Die liest und fällt in Ohnmacht. Nimmt der Pfarrer den Zettel und liest: "Du Idiot, geh von meinem Schlauch runter!"</p>]]></description>
+      <description><![CDATA[<p>Schwimmerin Brigitte Merten hält mit 80 Jahren über 40 Weltrekorde, wurde in die Hall of Fame aufgenommen und trainiert weiterhin täglich für neue Bestleistungen.</p>]]></description>
     </item>
     <item>
       <title>[Hertha Alert] SV Darmstadt ordnet umkämpftes Spiel in Berlin ein</title>
@@ -69,7 +60,7 @@
       <pubDate>Mon, 14 Dec 2026 21:42:36 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC und SV Darmstadt 98 trennten sich 1:1; Darmstadt glich nach frühem Rückstand noch vor der Pause aus.</p>]]></description>
+      <description><![CDATA[<p>Der SV Darmstadt 98 erkämpfte sich bei Hertha BSC ein 1:1-Unentschieden, glich nach frühem Rückstand noch vor der Pause aus und nahm einen Punkt mit.</p>]]></description>
     </item>
     <item>
       <title>[Hertha Alert] Verliert Hertha BSC ein großes Juwel?</title>
@@ -78,7 +69,7 @@
       <pubDate>Mon, 14 Dec 2026 19:26:00 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Laut „Bild“ könnte das 19-jährige Mittelfeldtalent Boris Mamuzah Lum Hertha BSC im Winter verlassen; mehrere Vereine zeigen Interesse.</p>]]></description>
+      <description><![CDATA[<p>Laut „Bild“ droht Hertha BSC der Abgang des 19-jährigen Sechsers Boris Mamuzah Lum bereits im Winter, mehrere Vereine zeigen Interesse.</p>]]></description>
     </item>
     <item>
       <title>[Hertha Alert] Hertha BSC: Klubs locken! Verliert Hertha den nächsten Rekordspieler?</title>
@@ -87,7 +78,16 @@
       <pubDate>Mon, 14 Dec 2026 17:54:38 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Mehrere Vereine buhlen um einen Hertha-Rekordspieler; einige wollen ihn sofort im Winter, andere erst zum Sommer.</p>]]></description>
+      <description><![CDATA[<p>Mehrere Klubs buhlen um einen Hertha-Leistungsträger, einige wollen ihn sofort im Winter, andere erst zum Sommer – Hertha droht der nächste prominente Abgang.</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Hertha BSC in der Pflicht: Warum es jetzt neue Lösungen braucht</title>
+      <link>https://www.morgenpost.de/sport/hertha/article413942421/hertha-bsc-in-der-pflicht-warum-es-jetzt-neue-loesungen-braucht.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17586411040898299286</guid>
+      <pubDate>Mon, 14 Dec 2026 14:54:42 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Nach drei Spielen ohne Sieg stellen sich Gegner besser auf Hertha ein; die Morgenpost analysiert taktische Defizite und fordert neue Impulse vom Trainerteam.</p>]]></description>
     </item>
     <item>
       <title>[Hertha Alert] Ticketinfos zum Heimduell mit dem 1. FC Nürnberg</title>
@@ -96,16 +96,16 @@
       <pubDate>Mon, 14 Dec 2026 16:03:15 +0000</pubDate>
       <category>Fußball</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC empfängt am 16. Januar 2027 (20:30 Uhr) den 1. FC Nürnberg im Olympiastadion; Ticketverkauf läuft.</p>]]></description>
+      <description><![CDATA[<p>Für das Spitzenspiel am 16. Januar 2027 (20:30 Uhr) im Olympiastadion gegen den 1. FC Nürnberg startet der Vorverkauf – es ist das erste Zweitliga-Heimspiel des Jahres.</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] Hauptstadtderby - Union in Not, Hertha im Plan (268)</title>
-      <link>https://www.inforadio.de/rubriken/sport/hauptstadtderby/union-in-not--hertha-im-plan--268-.html</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15661591059299651405</guid>
-      <pubDate>Mon, 14 Dec 2026 17:23:10 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Ex-Aufstiegsstürmer Axel Kruse bewertet Herthas drei sieglose Spiele als richtige Reaktion; Union Berlin steckt in der Krise.</p>]]></description>
+      <title>[Dungeon crawler] Sunken Realms' Deep Company Update Adds Four-Player Co-Op On December 15</title>
+      <link>https://gamedaily.com/games/sunken-realms-deep-company-update-four-player-co-op</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7806082124518182701</guid>
+      <pubDate>Mon, 14 Dec 2026 23:39:21 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[<p>Das ARPG „Sunken Realms“ erhält am 15. Dezember ein großes Update, das Koop-Modus für bis zu vier Spieler hinzufügt – nach sechs Jahren Solo-Entwicklung.</p>]]></description>
     </item>
     <item>
       <title>[Dungeon crawler] Deep Dish Dungeon – im Test (Xbox Series X)</title>
@@ -114,16 +114,7 @@
       <pubDate>Mon, 14 Dec 2026 16:08:13 +0000</pubDate>
       <category>Games</category>
       <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Knackiger Mix aus Ego-Dungeon-Crawler und Survival-Crafting für Spieler, die sich einarbeiten möchten.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Language-Learning Dungeon Crawler 'Shujinkou' Gets A Switch Demo Today</title>
-      <link>https://www.nintendolife.com/news/2026/12/language-learning-dungeon-crawler-shujinkou-gets-a-switch-demo-today</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17382294855633616035</guid>
-      <pubDate>Mon, 14 Dec 2026 14:34:13 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Das JRPG Shujinkou, das Japanisch-Lernen mit Dungeon-Crawling verbindet, erhält heute eine kostenlose Demo im Nintendo eShop.</p>]]></description>
+      <description><![CDATA[<p>Der Ego-Dungeon-Crawler mit Survival-Crafting-Elementen fordert Einarbeitungszeit, belohnt aber mit knackigem Gameplay und atmosphärischer Präsentation.</p>]]></description>
     </item>
     <item>
       <title>[RPG-Watch] Honkai: Star Rail - V. 4.8 launches on December 23</title>
@@ -132,7 +123,7 @@
       <pubDate>Mon, 14 Dec 2026 08:10:45 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Version 4.8 „Traveler from the Film Reel“ startet am 23. Dezember mit neuen Charakteren und Inhalten.</p>]]></description>
+      <description><![CDATA[<p>Version 4.8 „Traveler from the Film Reel“ startet am 23. Dezember mit neuem Trailer und Inhalten wie dem „Final Stop: Scene 1“-Event.</p>]]></description>
     </item>
     <item>
       <title>[RPG-Watch] Waywardens - Release Day</title>
@@ -141,7 +132,7 @@
       <pubDate>Mon, 14 Dec 2026 06:48:41 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das taktische Roguelike Waywardens erscheint heute; man führt drei Helden mit einem gemeinsamen Deck in rundenbasierten Kämpfen.</p>]]></description>
+      <description><![CDATA[<p>Das taktische Roguelike „Waywardens“ ist erschienen: Man führt drei Helden mit einem gemeinsamen Deck, nutzt Karten als Aktionen oder schachartige Züge und bricht Feindformationen.</p>]]></description>
     </item>
     <item>
       <title>[RPG-Watch] Silver Palace - Released</title>
@@ -150,43 +141,43 @@
       <pubDate>Mon, 14 Dec 2026 06:45:50 +0000</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das Open-World-Action-RPG Silver Palace im viktorianischen Setting ist ab sofort spielbar.</p>]]></description>
+      <description><![CDATA[<p>Das Open-World-Action-RPG „Silver Palace“ von Silver Studio (Happy Elements) ist veröffentlicht – viktorianische Metropole, offene Welt, Launch-Trailer verfügbar.</p>]]></description>
     </item>
     <item>
-      <title>[TechCrunch AI] Perplexity raises at $35 billion valuation with participation from Nvidia</title>
+      <title>[TechCrunch AI] Oracle thumbs its nose at AI bears, says it's 'fully funded' through 2030 for its AI build out</title>
+      <link>https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198614</guid>
+      <pubDate>Tue, 15 Dec 2026 00:46:47 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Oracle-Chef Larry Ellison betont, der KI-Ausbau sei bis 2030 vollständig finanziert; die verbleibenden Leistungsverpflichtungen zeigen jedoch eine Lücke zwischen Capex und Umsatz.</p>]]></description>
+    </item>
+    <item>
+      <title>[TechCrunch AI] Perplexity raises at $35B valuation with participation from Nvidia</title>
       <link>https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3198430</guid>
       <pubDate>Mon, 14 Dec 2026 20:41:52 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Perplexity sammelt Kapital bei 35 Mrd. $ Bewertung ein; Nvidia beteiligt sich an der Finanzierungsrunde.</p>]]></description>
+      <description><![CDATA[<p>Perplexity sammelt frisches Kapital bei 35 Milliarden Dollar Bewertung ein; Nvidia beteiligt sich – der Pivot zu Enterprise-KI zahlt sich aus.</p>]]></description>
     </item>
     <item>
-      <title>[TechCrunch AI] OpenAI's Skydive offers high-speed voice-controlled computer use</title>
-      <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198446</guid>
-      <pubDate>Mon, 14 Dec 2026 19:38:11 +0000</pubDate>
+      <title>[AI News] Google startet neuen Gemini Agent und rüstet Gemini Live weltweit auf</title>
+      <link>https://www.all-ai.de/news/news26/google-gemini-agent-live-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-gemini-agent-live-start</guid>
+      <pubDate>Mon, 14 Dec 2026 17:42:32 +0000</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>OpenAI veröffentlicht Skydive für macOS, das Sprachsteuerung des Computers per Live-Video bis zu 26-mal schneller ermöglicht.</p>]]></description>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>Google rollt den kostenlosen Gemini Agent für dauerhafte Alltagsaufgaben aus und aktualisiert Gemini Live global auf Gemini 4 Live; Europa wartet noch auf den Agent-Tab.</p>]]></description>
     </item>
     <item>
-      <title>[TechCrunch AI] Apple says Siri Recap and Live Rewind won't ship with its latest software update</title>
-      <link>https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198439</guid>
-      <pubDate>Mon, 14 Dec 2026 19:32:28 +0000</pubDate>
+      <title>[AI News] DeepSeek-Flash überholt GPT 6.2 Sol und Opus 5.5 in Teilbereichen</title>
+      <link>https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</guid>
+      <pubDate>Mon, 14 Dec 2026 14:59:31 +0000</pubDate>
       <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Apple verschiebt die Audio-Intelligence-Features Siri Recap und Live Rewind; neue Siri-KI-Tools rollen dennoch aus.</p>]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Google's new Gemini agent takes on Muse and Instinct</title>
-      <link>https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198333</guid>
-      <pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Google startet den kostenlosen Gemini Agent für dauerhafte Alltagsaufgaben in USA, Kanada, Australien und Südkorea; Europa muss warten.</p>]]></description>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>DeepSeek-V4.1-Flash-1214 bringt parallele Tool-Aufrufe, starke Agenten-Benchmarks und Huawei-Ascend-Training unter MIT-Lizenz zum bisherigen API-Preis.</p>]]></description>
     </item>
     <item>
       <title>[AI News] Anthropic-Chef Amodei hält KI-Auslöschungsrisiko für deutlich kleiner als 10%</title>
@@ -195,7 +186,7 @@
       <pubDate>Mon, 14 Dec 2026 12:31:00 +0000</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[<p>Dario Amodei schätzt das existenzielle KI-Risiko auf unter 10 %, widerspricht damit Teilen seines Teams und fordert staatliche Regulierung.</p>]]></description>
+      <description><![CDATA[<p>Dario Amodei schätzt das existenzielle KI-Risiko auf unter 10 %, widerspricht damit Teilen seines eigenen Teams und fordert ein staatliches „Tempolimit“ für KI-Entwicklung.</p>]]></description>
     </item>
   </channel>
 </rss>
