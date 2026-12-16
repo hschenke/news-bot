@@ -5,9 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?category=Fun&amp;feed=Witz+des+Tages</link>
     <description>RSS-Feed für die Quelle 'Witz des Tages' (Kategorie: Fun).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:03:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:25:05 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/fun-witz-des-tages.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Ein Gynäkologe hat eine Geliebte, die auch</title>
+      <link>https://www.hahaha.de/witze/berufe/aerzte/10805/ein-gynaekologe-hat-eine-geliebte-die-auch.html</link>
+      <guid isPermaLink="false">https://www.hahaha.de/witze/berufe/aerzte/10805/ein-gynaekologe-hat-eine-geliebte-die-auch.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Fun</category>
+      <source url="https://www.hahaha.de/witze/witzdestages.xml">Witz des Tages</source>
+      <description><![CDATA[Ein Gynäkologe hat eine Geliebte, die auch seine Patientin ist. Er nimmt sie als letzte Patientin dran, und nachher serviert er Tee, und sie sitzen gemütlich und zivil an einem Tischchen. Auf einmal spitzt er die Ohren und flüstert hastig: "Meine Frau kommt - zieh dich aus!"]]></description>
+    </item>
   </channel>
 </rss>

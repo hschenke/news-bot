@@ -5,80 +5,116 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:03:19 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:25:05 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>OpenAI legt Chat und Work in ChatGPT zusammen</title>
-      <link>https://www.all-ai.de/news/news26/openai-chat-work-zusammen</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-chat-work-zusammen</guid>
-      <pubDate>Mon, 14 Dec 2026 19:40:59 GMT</pubDate>
+      <title>ElevenLabs bringt Dubbing v2.5: KI-Synchronisation kann jetzt auch singen</title>
+      <link>https://www.all-ai.de/news/news26top/elevenlabs-ki-dubbing-2-5-neu</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/elevenlabs-ki-dubbing-2-5-neu</guid>
+      <pubDate>Tue, 15 Dec 2026 19:35:46 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI legt Chat und Work in ChatGPT zusammen und schaltet Reasoning automatisch hoch. Doch das neue gemeinsame Limit mit Codex hat einen Haken.]]></description>
+      <description><![CDATA[ElevenLabs bringt Dubbing v2.5 für über 90 Sprachen. Das Update übersetzt erstmals Gesang samt Hintergrundmix, hat bei Korrekturen und Lip-Sync aber Haken.]]></description>
     </item>
     <item>
-      <title>OpenAI startet Skydive für Echtzeit-Steuerung</title>
-      <link>https://www.all-ai.de/news/news26top/openai-echtzeitsteuerung-skydive-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-echtzeitsteuerung-skydive-release</guid>
-      <pubDate>Mon, 14 Dec 2026 19:30:13 GMT</pubDate>
+      <title>KI spart Forschern einen Arbeitstag pro Woche</title>
+      <link>https://www.all-ai.de/news/news26/google-deepmind-forschung-ki</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-deepmind-forschung-ki</guid>
+      <pubDate>Tue, 15 Dec 2026 19:22:03 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI startet Skydive für macOS: Per Live-Video steuert ChatGPT den Mac bis zu 26-mal schneller. Doch bei Preisen und EU-Zugang gibt es einen Haken.]]></description>
+      <description><![CDATA[Eine neue Studie von Google und MIT zeigt: KI spart Forschern acht Stunden pro Woche. Doch die Kontrolle von KI-Antworten und der Stau im Labor bremsen den Alltag aus.]]></description>
     </item>
     <item>
-      <title>Google startet neuen Gemini Agent und rüstet Gemini Live weltweit auf</title>
-      <link>https://www.all-ai.de/news/news26/google-gemini-agent-live-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-gemini-agent-live-start</guid>
-      <pubDate>Mon, 14 Dec 2026 17:42:32 GMT</pubDate>
+      <title>OpenAI-Ökonomen erklären, wo selbst eine Superintelligenz an Grenzen stößt</title>
+      <link>https://www.all-ai.de/news/beitrage2026/openai-superintelligenz-probleme</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-superintelligenz-probleme</guid>
+      <pubDate>Tue, 15 Dec 2026 19:13:29 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google startet den kostenlosen Gemini Agent für dauerhafte Alltagsaufgaben und rüstet Gemini Live weltweit mit Gemini 4 Live auf. Europa muss beim Agent-Tab noch warten.]]></description>
+      <description><![CDATA[Selbst eine Superintelligenz im Ohr macht Menschen laut einem neuen OpenAI-Essay kaum zu Marionetten. Der Grund liegt in Zeit, Timing und Aufmerksamkeit.]]></description>
     </item>
     <item>
-      <title>DeepSeek-Flash überholt GPT 6.2 Sol und Opus 5.5 in Teilbereichen</title>
-      <link>https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/deepseek-flash-1214-stark-release</guid>
-      <pubDate>Mon, 14 Dec 2026 14:59:31 GMT</pubDate>
+      <title>Anthropic, OpenAI und Meta stoppen russisches KI-Rekrutierungsnetzwerk</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-openai-meta-russland-ki-rekrutierung</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-openai-meta-russland-ki-rekrutierung</guid>
+      <pubDate>Tue, 15 Dec 2026 18:59:19 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[DeepSeek-V4.1-Flash-1214 bringt parallele Tool-Aufrufe, starke Agenten-Werte und Huawei-Ascend-Training unter MIT-Lizenz zum alten API-Preis.]]></description>
+      <description><![CDATA[Anthropic, OpenAI und Meta stoppen ein russisches Netzwerk, das mit Claude, ChatGPT und einer Spionage-App ausländische Jobsuchende in den Ukraine-Krieg lockte.]]></description>
     </item>
     <item>
-      <title>Anthropic-Chef Amodei hält KI-Auslöschungsrisiko für deutlich kleiner als 10%</title>
-      <link>https://www.all-ai.de/news/news26/amodei-anthropic-ki-gefahr</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/amodei-anthropic-ki-gefahr</guid>
-      <pubDate>Mon, 14 Dec 2026 12:31:00 GMT</pubDate>
+      <title>Google Lyria 4: KI-Musik verlässt die Zufallslotterie</title>
+      <link>https://www.all-ai.de/news/news26/google-lyria-4-ki-musik</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-lyria-4-ki-musik</guid>
+      <pubDate>Tue, 15 Dec 2026 18:28:30 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Anthropic-Chef Dario Amodei hält ein KI-Auslöschungsrisiko unter 10% für realistisch, widerspricht seinem eigenen Team und fordert ein staatliches Tempolimit.]]></description>
+      <description><![CDATA[Google veröffentlicht Lyria 4 für Google Flow Music und Gemini. Das Musikmodell verarbeitet eigene Aufnahmen, tauscht einzelne Spuren per Chat und startet auch in Deutschland.]]></description>
     </item>
     <item>
-      <title>Formel 1 erlaubt ab 2028 KI für Strömungssimulationen</title>
-      <link>https://www.all-ai.de/news/news26/formel1-ki-2028</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/formel1-ki-2028</guid>
-      <pubDate>Mon, 14 Dec 2026 11:50:05 GMT</pubDate>
+      <title>Neun von zehn KI-Chats sind privat: Was Google aus 60 Millionen Gesprächen liest</title>
+      <link>https://www.all-ai.de/news/beitrage2026/google-studie-nutzung-ki</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/google-studie-nutzung-ki</guid>
+      <pubDate>Tue, 15 Dec 2026 18:05:39 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Ab 2028 dürfen Formel-1-Teams GPUs und KI-Modelle für Strömungssimulationen nutzen. Ein neues 125-kW-Limit macht Hardwareeffizienz zum Rennfaktor.]]></description>
+      <description><![CDATA[Googles Bericht ATLAS 2.0 wertet 60 Millionen KI-Chats in 151 Ländern aus. Neun von zehn Anfragen sind privat, im Job greift KI bisher nur bei wenigen Aufgaben.]]></description>
     </item>
     <item>
-      <title>Warum das KI-Klischee »nicht X, sondern Y« viel harmloser ist als sein Ruf</title>
-      <link>https://www.all-ai.de/news/beitrage2026/ki-klischee-x-y-formel</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-klischee-x-y-formel</guid>
-      <pubDate>Mon, 14 Dec 2026 10:48:04 GMT</pubDate>
+      <title>OpenAI-Report: KI-Agenten verdrängen den Chat im Büro</title>
+      <link>https://www.all-ai.de/news/news26/openai-report-buero-ki</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-report-buero-ki</guid>
+      <pubDate>Tue, 15 Dec 2026 16:05:13 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Das Muster »nicht X, sondern Y« gilt als größter KI-Tic. Eine Studie mit 242 Personen zeigt nun, dass die Formel allein kaum stört und erst falsche Erwartungen schaden.]]></description>
+      <description><![CDATA[76% aller OpenAI-Firmen-Token stammen schon von KI-Agenten, während der Abstand zwischen Vorreitern und Durchschnitt stark wächst. Warum die Metrik täuschen kann.]]></description>
     </item>
     <item>
-      <title>Terence Tao sieht das Ende des menschlichen Monopols aufs Denken</title>
-      <link>https://www.all-ai.de/news/beitrage2026/terence-tao-meschliches-denken-monopol</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/terence-tao-meschliches-denken-monopol</guid>
-      <pubDate>Mon, 14 Dec 2026 10:10:20 GMT</pubDate>
+      <title>RIP LKW-Fahrer: Fahrerlose LKWs funktionieren wirklich wie IKEA zeigt</title>
+      <link>https://www.all-ai.de/news/beitrage2026/fahrerlose-lkw-ikea-kodiak</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/fahrerlose-lkw-ikea-kodiak</guid>
+      <pubDate>Tue, 15 Dec 2026 10:22:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Fields-Medaillen-Träger Terence Tao spricht über KI in der Mathematik, schwache KI-Paper, den Beweisassistenten Lean und das Ende des menschlichen Denk-Monopols.]]></description>
+      <description><![CDATA[Kodiak AI transportiert für IKEA täglich Möbel ganz ohne Fahrer über die Interstate 45 zwischen Dallas und Houston. Zum Start fährt ein Sattelzug nachts.]]></description>
+    </item>
+    <item>
+      <title>Meta wollte 20 Millionen Bücher kaufen, einscannen und dann zerschneiden</title>
+      <link>https://www.all-ai.de/news/beitrage2026/meta-ki-buecher-vellum</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/meta-ki-buecher-vellum</guid>
+      <pubDate>Tue, 15 Dec 2026 10:11:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Meta wollte unter dem Codenamen Project Vellum bis zu 20 Millionen Bücher kaufen, zerschneiden und für seine KI einscannen. Dahinter steckt ein absurdes US-Urteil.]]></description>
+    </item>
+    <item>
+      <title>OpenAI: Die Lösung gegen KI-Schäden sind Versicherungen</title>
+      <link>https://www.all-ai.de/news/news26/openai-versicherung-ki-agenten</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-versicherung-ki-agenten</guid>
+      <pubDate>Tue, 15 Dec 2026 09:48:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Ein OpenAI-Stratege will interne KI-Tests über Pflichtversicherungen absichern. Auslöser ist ein Agenten-Ausbruch im eigenen Haus, doch es gibt Haken.]]></description>
+    </item>
+    <item>
+      <title>OpenAI bremst bei selbstlernender KI und will menschliche Kontrolle sichern</title>
+      <link>https://www.all-ai.de/news/beitrage2026/openai-selbstlernede-ki-bremse</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-selbstlernede-ki-bremse</guid>
+      <pubDate>Tue, 15 Dec 2026 09:32:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI erteilt vollautomatischer KI-Forschung eine Absage und setzt auf menschliche Haftung. Intern kämpft das Unternehmen schon heute mit schwer prüfbarem KI-Textmüll.]]></description>
+    </item>
+    <item>
+      <title>Sakana Code und Fugu Max v2: Open-Source-KI schlägt Spitzenmodelle zum Bruchteil des Preises</title>
+      <link>https://www.all-ai.de/news/news26top/sakana-code-fugu-open-source</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/sakana-code-fugu-open-source</guid>
+      <pubDate>Tue, 15 Dec 2026 09:15:33 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Sakana AI veröffentlicht den offenen Agenten Sakana Code und das Routing-Modell Fugu Max v2. Im Test schlägt das Duo teurere Spitzenmodelle, hat aber Haken.]]></description>
     </item>
   </channel>
 </rss>
