@@ -1,10 +1,9 @@
 name: Daily News Digest
 
 on:
-  schedule:
-    # Täglich um 05:25 UTC (ca. 07:25 MESZ bzw. 06:25 MEZ)
-    # Wichtig: '25' statt '30'/'00' verhindert, dass GitHub den Run wegen Serverüberlastung verwirft!
-    - cron: '25 5 * * *'
+  # Kein GitHub-Cron mehr: Der Digest wird täglich um 07:00 Uhr (Europe/Berlin)
+  # per workflow_dispatch von außen ausgelöst. Der frühere Cron (05:25 UTC)
+  # lief oft viele Stunden zu spät und erzeugte einen zweiten Digest pro Tag.
   workflow_dispatch: # Ermöglicht manuelles Auslösen mit einem Klick auf GitHub!
 
 # Verhindert parallele Läufe mit update_rss.yaml und damit Merge-Konflikte in static/rss/
