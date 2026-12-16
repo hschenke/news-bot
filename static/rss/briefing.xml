@@ -5,53 +5,143 @@
     <link>https://holli-news-bot.streamlit.app/?tab=ki</link>
     <description>Die von der Gemini KI kuratierten Top-Nachrichten aus allen Kategorien.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:26:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:04:55 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/briefing.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[RBB Sport] Eisbären Berlin ziehen erstmals in CHL-Halbfinale ein</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-champions-hockey-league-pardubice-eisbaeren-berlin.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-champions-hockey-league-pardubice-eisbaeren-berlin.html</guid>
-      <pubDate>Tue, 15 Dec 2026 21:29:47 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Die Eisbären Berlin erreichen nach einem Sieg gegen Pardubice erstmals das Halbfinale der Champions Hockey League.</p>]]></description>
+      <title>[TechCrunch AI] Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
+      <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199338</guid>
+      <pubDate>Tue, 15 Dec 2026 23:48:41 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Der Versicherungskonzern Allstate bestätigt, dass ein massiver Technologieausfall durch KI-gesteuerte Cyberangriffe verursacht wurde, erwartet aber keine wesentlichen finanziellen Auswirkungen.</p>]]></description>
     </item>
     <item>
-      <title>[RBB Sport] BR Volleys ziehen gegen Lüneburg ins Pokalfinale ein</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/volleyball-dvv-pokal-halbfinale-lueneburg-br-volleys.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/volleyball-dvv-pokal-halbfinale-lueneburg-br-volleys.html</guid>
-      <pubDate>Tue, 15 Dec 2026 20:57:48 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Die Berlin Recycling Volleys besiegen den SVG Lüneburg im DVV-Pokal-Halbfinale und stehen im Finale.</p>]]></description>
+      <title>[TechCrunch AI] Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation</title>
+      <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199281</guid>
+      <pubDate>Tue, 15 Dec 2026 23:35:00 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Das 2024 gegründete Unternehmen Goodfire, eines von wenigen von OpenAI beauftragten Sicherheitsprüfern, sammelt 200 Millionen Dollar bei einer Bewertung von 2,1 Milliarden Dollar ein.</p>]]></description>
     </item>
     <item>
-      <title>[RBB Sport] Füchse Berlin zwischen Kindheitsträumen und Titelsorgen</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-fuechse-berlin-champions-league-dhb-pokal-viertelfinale.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-fuechse-berlin-champions-league-dhb-pokal-viertelfinale.html</guid>
-      <pubDate>Tue, 15 Dec 2026 16:34:11 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Die Füchse Berlin starten im DHB-Pokal die Mission Titelverteidigung; vier Spieler wurden für die Heim-WM im Januar nominiert.</p>]]></description>
+      <title>[TechCrunch AI] Nvidia reportedly pauses AI chip shipments to China</title>
+      <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198785</guid>
+      <pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Nvidia stoppt Lieferungen mehrerer KI-Chips nach China, obwohl dies unter aktuellen US-Exportkontrollgesetzen technisch erlaubt wäre.</p>]]></description>
     </item>
     <item>
-      <title>[RBB Sport] Füchse Berlin verlängern vorzeitig mit Trainer Krickau</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-fuechse-berlin-nicolej-krickau-verlaengerung-2031.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-fuechse-berlin-nicolej-krickau-verlaengerung-2031.html</guid>
-      <pubDate>Tue, 15 Dec 2026 11:02:08 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[<p>Trainer Nicolej Krickau bleibt bis 2031 bei den Füchsen Berlin.</p>]]></description>
+      <title>[TechCrunch AI] UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct</title>
+      <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198726</guid>
+      <pubDate>Tue, 15 Dec 2026 12:41:58 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[<p>Die britische Wettbewerbsbehörde CMA verpflichtet Meta, rivalisierende KI-Agenten auf WhatsApp zuzulassen, während die Untersuchung andauert.</p>]]></description>
     </item>
     <item>
-      <title>[Mahlsdorf] Unfall legt Tram 62 zwischen Ledebourstraße und Mahlsdorf-Süd lahm</title>
-      <link>https://marzahn-hellersdorf.com/unfall-legt-tram-62-zwischen-ledebourstrasse-und-mahlsdorf-sued-lahm/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4538637635934410825</guid>
-      <pubDate>Tue, 15 Dec 2026 16:30:09 +0000</pubDate>
-      <category>Berlin</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
-      <description><![CDATA[<p>Ein Unfall unterbricht den Tram-Verkehr der Linie 62 Richtung Mahlsdorf-Süd; Fahrgäste müssen mehr Zeit einplanen.</p>]]></description>
+      <title>[AI News] ElevenLabs bringt Dubbing v2.5: KI-Synchronisation kann jetzt auch singen</title>
+      <link>https://www.all-ai.de/news/news26top/elevenlabs-ki-dubbing-2-5-neu</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/elevenlabs-ki-dubbing-2-5-neu</guid>
+      <pubDate>Tue, 15 Dec 2026 19:35:46 +0000</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[<p>ElevenLabs veröffentlicht Dubbing v2.5 für über 90 Sprachen, das erstmals auch Gesang samt Hintergrundmix übersetzt, allerdings noch Schwächen bei Korrekturen und Lip-Sync aufweist.</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Marton Dardai bei Hertha: Die Geduld von Papa Pal</title>
+      <link>https://www.berliner-kurier.de/article/hertha-bsc-marton-dardai-pal-dardai-geduld-bank-10704112</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:8795442357682420003</guid>
+      <pubDate>Wed, 16 Dec 2026 05:11:32 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Marton Dardai kämpft bei Hertha BSC mit Schambeinproblemen und nur 113 Einsatzminuten, während sein Vater Pal Dardai zweimal als Trainer zurückkehrte und nun Geduld von seinem Sohn fordert.</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Hertha hält neun Punkte Abstand, Dresden gewinnt das Ostderby und Kiel überrollt Hannover</title>
+      <link>https://www.diebewertung.de/hertha-haelt-neun-punkte-abstand-dresden-gewinnt-das-ostderby-und-kiel-ueberrollt-hannover/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:527392582784819703</guid>
+      <pubDate>Wed, 16 Dec 2026 04:06:08 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha BSC und Darmstadt 98 trennen sich 1:1, beide Tore fallen vor der Pause; Hertha behält neun Punkte Vorsprung an der Tabellenspitze der 2. Bundesliga.</p>]]></description>
+    </item>
+    <item>
+      <title>[Hertha Alert] Schon 43: Herthas Gegentor-Problem wird zum Druckverstärker</title>
+      <link>https://www.goslarsche.de/Nachrichten/Schon-43-Herthas-Gegentor-Problem-wird-zum-Druckverstaerker-500970.html</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2719863446761051891</guid>
+      <pubDate>Tue, 15 Dec 2026 22:00:45 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
+      <description><![CDATA[<p>Hertha BSC wartet seit fünf Pflichtspielen auf einen Sieg, kassierte bereits 43 Gegentore und Trainer Tayfun Korkut sieht trotz guter erster Halbzeiten Handlungsbedarf in der Defensive.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] Messi sorgt für Novum: Zum dritten Mal in Folge MVP der MLS</title>
+      <link>https://www.transfermarkt.de/messi-sorgt-fur-novum-zum-dritten-mal-in-folge-mvp-der-mls-klar-vor-mukhtar-gewahlt/view/news/492462</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/messi-sorgt-fur-novum-zum-dritten-mal-in-folge-mvp-der-mls-klar-vor-mukhtar-gewahlt/view/news/492462</guid>
+      <pubDate>Tue, 15 Dec 2026 19:20:58 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>Lionel Messi wird zum dritten Mal nacheinander zum wertvollsten Spieler der MLS gewählt und setzt sich mit 79,11 Prozent der Stimmen deutlich gegen Hany Mukhtar durch.</p>]]></description>
+    </item>
+    <item>
+      <title>[Transfermarkt] UEFA, Fifpro, Europas Ligen &amp; Klubs einig: Wochenlange Pause für Profis</title>
+      <link>https://www.transfermarkt.de/uefa-fifpro-europas-ligen-amp-klubs-einig-uber-resolution-wochenlange-pause-fur-profis/view/news/492460</link>
+      <guid isPermaLink="false">https://www.transfermarkt.de/uefa-fifpro-europas-ligen-amp-klubs-einig-uber-resolution-wochenlange-pause-fur-profis/view/news/492460</guid>
+      <pubDate>Tue, 15 Dec 2026 18:16:00 +0000</pubDate>
+      <category>Fußball</category>
+      <source url="https://www.transfermarkt.de/rss/news">Transfermarkt</source>
+      <description><![CDATA[<p>UEFA, Spielergewerkschaft Fifpro, europäische Ligen und Klubs einigen sich auf eine Resolution zum Schutz der Spielergesundheit, die wochenlange Pausen für Profis vorsieht.</p>]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Roger Collum übernimmt Ubisofts Creative House 4 für Rayman, Beyond Good &amp; Evil und Prince of Persia</title>
+      <link>https://playfront.de/roger-collum-uebernimmt-ubisofts-creative-house-4-fuer-rayman-beyond-good-evil-und-prince-of-persia/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:12734547845172441114</guid>
+      <pubDate>Tue, 15 Dec 2026 19:00:58 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>Der Total-War-Veteran Roger Collum wird Leiter von Ubisofts Creative House 4, das die Marken Might & Magic, Prince of Persia und Rayman umfasst.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Tainted Grail: A King Foretold - Announced</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60769</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60769</guid>
+      <pubDate>Tue, 15 Dec 2026 17:55:25 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das Open-World-RPG Tainted Grail: A King Foretold wurde angekündigt als eigenständiges Dark-Fantasy-RPG, das außerhalb der Zeit spielt und in das Reich der Wyrdness führt.</p>]]></description>
+    </item>
+    <item>
+      <title>[RPG-Watch] Three Kingdoms Heroic Tales - Release Date: February 16, 2027</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60768</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60768</guid>
+      <pubDate>Tue, 15 Dec 2026 12:32:47 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[<p>Das Strategie-RPG Three Kingdoms Heroic Tales erscheint am 16. Februar 2027, eine Demo ist bereits verfügbar mit über 450 spielbaren Offizieren.</p>]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Ubisoft ernennt Branchenveteran Roger Collum zum Leiter von Creative House 4</title>
+      <link>https://newsroom.ubisoft-press.com/ubisoft-ernennt-branchenveteran-roger-collum-zum-leiter-von-creative-house-4-und-seines-portfolios-ikonischer-spielemarken</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15213796710584615529</guid>
+      <pubDate>Tue, 15 Dec 2026 16:54:25 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>Ubisoft bestätigt offiziell die Ernennung von Roger Collum als General Manager von Creative House 4, verantwortlich für kreative und geschäftliche Strategie der Marken Might & Magic, Prince of Persia und Rayman.</p>]]></description>
+    </item>
+    <item>
+      <title>[Might &amp; Magic Alert] Heroes of Might and Magic III: The Board Game – Big Box Vol. 3</title>
+      <link>https://www.ludoya.com/de/games/heroes-of-might-and-magic-iii-the-board-game-big-box-vol-3</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2914081519830122100</guid>
+      <pubDate>Tue, 15 Dec 2026 17:56:36 +0000</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[<p>Die dritte Big Box des Brettspiels Heroes of Might and Magic III führt die Insel Voru und neue Fraktionen in die Welt von Erathia ein.</p>]]></description>
     </item>
     <item>
       <title>[Witz des Tages] Ein Gynäkologe hat eine Geliebte, die auch</title>
@@ -63,139 +153,49 @@
       <description><![CDATA[<p>Ein Gynäkologe hat eine Geliebte, die auch seine Patientin ist. Er nimmt sie als letzte Patientin dran, und nachher serviert er Tee, und sie sitzen gemütlich und zivil an einem Tischchen. Auf einmal spitzt er die Ohren und flüstert hastig: "Meine Frau kommt - zieh dich aus!"</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] Hertha BSC: Im Nieselregen! Hertha-Bosse schauen im Endspurt genau hin</title>
-      <link>https://www.bild.de/sport/fussball/hertha-bsc-im-nieselregen-hertha-bosse-schauen-im-endspurt-genau-hin-6b213c6821942aee3d5352b3</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:3816416082257015179</guid>
-      <pubDate>Tue, 15 Dec 2026 15:11:46 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC führt die 2. Bundesliga an, zeigt aber im Dezember Schwächen; die Bosse beobachten die Entwicklung kritisch.</p>]]></description>
+      <title>[RBB Sport] Georg Fleischhauer ist Brandenburgs "Sportler des Jahres" 2026</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/brandenburg-sportler-des-jahres-georg-fleischhauer.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/brandenburg-sportler-des-jahres-georg-fleischhauer.html</guid>
+      <pubDate>Wed, 16 Dec 2026 05:09:20 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Der Hürdenläufer Georg Fleischhauer wird zum Sportler des Jahres 2026 in Brandenburg gewählt.</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] Zweite Fußball-Bundesliga - Hertha weiter ohne Angreifer Nilsson</title>
-      <link>https://www.sueddeutsche.de/sport/zweite-fussball-bundesliga-hertha-weiter-ohne-angreifer-nilsson-dpa.urn-newsml-dpa-com-20090101-261215-930-152113</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:7467990079866416960</guid>
-      <pubDate>Tue, 15 Dec 2026 14:59:37 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Hertha BSC muss im letzten Spiel des Jahres weiterhin auf Stürmer Nilsson verzichten.</p>]]></description>
+      <title>[RBB Sport] Eisbären Berlin ziehen erstmals in CHL-Halbfinale ein</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-champions-hockey-league-pardubice-eisbaeren-berlin.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-champions-hockey-league-pardubice-eisbaeren-berlin.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:29:47 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Die Eisbären Berlin erreichen erstmals das Halbfinale der Champions Hockey League nach einem Sieg gegen Pardubice.</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] Hertha BSC kann sich nur selbst schlagen</title>
-      <link>https://www.bundesliga.com/de/2bundesliga/news/hertha-bsc-tabellenerster-herbstmeister-aufstieg-kandidat-stefan-leitl-40428</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:10806257313005279853</guid>
-      <pubDate>Tue, 15 Dec 2026 13:31:43 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Mit 12 Siegen und 3 Unentschieden geht Hertha BSC als Tabellenführer in die Winterpause.</p>]]></description>
+      <title>[RBB Sport] BR Volleys ziehen gegen Lüneburg ins Pokalfinale ein</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/volleyball-dvv-pokal-halbfinale-lueneburg-br-volleys.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/volleyball-dvv-pokal-halbfinale-lueneburg-br-volleys.html</guid>
+      <pubDate>Tue, 15 Dec 2026 20:57:48 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Die Berlin Recycling Volleys besiegen die SVG Lüneburg im DVV-Pokalhalbfinale und stehen im Finale.</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] DFB sperrt ihn: St. Pauli muss auf diesen Stammspieler verzichten</title>
-      <link>https://www.fussballdaten.de/news/dfb-sperrt-ihn-st-pauli-muss-diesen-stammspieler-verzichten/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2273007194872984581</guid>
-      <pubDate>Tue, 15 Dec 2026 13:30:54 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>St. Pauli-Stammspieler Pyrka wird gesperrt und fehlt gegen Hertha BSC und Braunschweig.</p>]]></description>
+      <title>[RBB Sport] Füchse Berlin verlängern vorzeitig mit Trainer Krickau</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/handball-fuechse-berlin-nicolej-krickau-verlaengerung-2031.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/handball-fuechse-berlin-nicolej-krickau-verlaengerung-2031.html</guid>
+      <pubDate>Tue, 15 Dec 2026 11:02:08 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[<p>Handball-Bundesligist Füchse Berlin verlängert den Vertrag mit Cheftrainer Nicolej Krickau vorzeitig bis 2031.</p>]]></description>
     </item>
     <item>
-      <title>[Hertha Alert] FC St. Pauli - Hertha BSC Wett Tipp &amp; Quoten 19.12.2026</title>
-      <link>https://www.sport.de/sportwetten/tipps/fc-st-pauli-vs-hertha-bsc-wett-tipp-19-12-2026/</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:13740411990121280567</guid>
-      <pubDate>Tue, 15 Dec 2026 22:44:09 +0000</pubDate>
-      <category>Fußball</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/1980631152170714655">Hertha Alert</source>
-      <description><![CDATA[<p>Vorschau und Quoten zum Zweitliga-Spiel FC St. Pauli gegen Hertha BSC am 19. Dezember 2026.</p>]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Tainted Grail: A King Foretold - Announced</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60769</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60769</guid>
-      <pubDate>Tue, 15 Dec 2026 17:55:25 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das Open-World-RPG "Tainted Grail: A King Foretold" wurde angekündigt; ein eigenständiges Dark-Fantasy-Abenteuer außerhalb der Zeit.</p>]]></description>
-    </item>
-    <item>
-      <title>[Might &amp; Magic Alert] Ubisoft ernennt Roger Collum zum Leiter von Creative House 4</title>
-      <link>https://newsroom.ubisoft-press.com/ubisoft-ernennt-branchenveteran-roger-collum-zum-leiter-von-creative-house-4-und-seines-portfolios-ikonischer-spielemarken</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:15213796710584615529</guid>
-      <pubDate>Tue, 15 Dec 2026 16:54:25 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[<p>Ubisoft ernennt Branchenveteran Roger Collum zum General Manager von Creative House 4, verantwortlich für Marken wie Might & Magic, Prince of Persia und Rayman.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Sunken Realms Gets Co-Op With the Deep Company Update</title>
-      <link>https://www.gamespress.com/en-GB/Sunken-Realms-Goes-Co-Op-With-the-Deep-Company-Update</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4091922680295364741</guid>
-      <pubDate>Tue, 15 Dec 2026 14:25:40 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Nach sechs Jahren Entwicklung erhält der ARPG-Dungeon-Crawler "Sunken Realms" ein Co-Op-Update.</p>]]></description>
-    </item>
-    <item>
-      <title>[RPG-Watch] Three Kingdoms Heroic Tales - Release Date: February 16, 2027</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60768</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60768</guid>
-      <pubDate>Tue, 15 Dec 2026 12:32:47 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[<p>Das Strategiespiel "Three Kingdoms Heroic Tales" erscheint am 16. Februar 2027; eine Demo ist bereits verfügbar.</p>]]></description>
-    </item>
-    <item>
-      <title>[Dungeon crawler] Valve's Excellent Half-Life 2: Raising the Bar Book Is Finally Getting a Reprint in 2027</title>
-      <link>https://www.timeextension.com/news/2026/12/valves-excellent-half-life-2-raising-the-bar-book-is-finally-getting-a-reprint-in-2027</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17368000845722294430</guid>
-      <pubDate>Tue, 15 Dec 2026 17:05:36 +0000</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
-      <description><![CDATA[<p>Das Buch "Half-Life 2: Raising the Bar" wird 2027 neu aufgelegt.</p>]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
-      <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199338</guid>
-      <pubDate>Tue, 15 Dec 2026 23:48:41 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Versicherer Allstate bestätigt, dass ein massiver Technologieausfall durch KI-gesteuerte Cyberangriffe verursacht wurde; keine wesentlichen finanziellen Auswirkungen erwartet.</p>]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation</title>
-      <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199281</guid>
-      <pubDate>Tue, 15 Dec 2026 23:35:00 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Das KI-Sicherheits-Startup Goodfire, eines von OpenAIs Auditoren, sammelt 200 Mio. USD bei 2,1 Mrd. USD Bewertung ein.</p>]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Nvidia is latest to challenge Jev with its first open weight decision model</title>
-      <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199070</guid>
-      <pubDate>Tue, 15 Dec 2026 21:34:10 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Nvidia veröffentlicht sein erstes Open-Weight-Entscheidungsmodell als Herausforderung an bestehende Ansätze.</p>]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] Nvidia reportedly pauses AI chip shipments to China</title>
-      <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198785</guid>
-      <pubDate>Tue, 15 Dec 2026 15:11:14 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Nvidia stoppt Lieferungen mehrerer KI-Chips nach China, obwohl dies unter aktuellen US-Exportkontrollen erlaubt wäre.</p>]]></description>
-    </item>
-    <item>
-      <title>[TechCrunch AI] UK's CMA orders WhatsApp to allow other AI agents after it blocked Instinct</title>
-      <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198726</guid>
-      <pubDate>Tue, 15 Dec 2026 12:41:58 +0000</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[<p>Die britische Wettbewerbsbehörde CMA ordnet an, dass Meta rivalisierende KI-Agenten auf WhatsApp zulassen muss, während die Untersuchung läuft.</p>]]></description>
+      <title>[Mahlsdorf] Unfall legt Tram 62 zwischen Ledebourstraße und Mahlsdorf-Süd lahm</title>
+      <link>https://marzahn-hellersdorf.com/unfall-legt-tram-62-zwischen-ledebourstrasse-und-mahlsdorf-sued-lahm/</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:4538637635934410825</guid>
+      <pubDate>Tue, 15 Dec 2026 16:30:09 +0000</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/5122145494998449956">Mahlsdorf</source>
+      <description><![CDATA[<p>Ein Unfall unterbricht den Betrieb der Tram-Linie 62 zwischen Ledebourstraße und Mahlsdorf-Süd, Fahrgäste müssen mehr Zeit einplanen und sich über Ersatzverkehr informieren.</p>]]></description>
     </item>
   </channel>
 </rss>

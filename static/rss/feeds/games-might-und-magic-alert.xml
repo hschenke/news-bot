@@ -5,7 +5,7 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=Might+%26+Magic+Alert</link>
     <description>RSS-Feed für die Quelle 'Might &amp; Magic Alert' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:25:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:03:29 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-might-und-magic-alert.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -25,6 +25,15 @@
       <category>Games</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
       <description><![CDATA[unbekannt - Heroes of might and Magic 4 - Preis vom 15.10.2022 05:08:... - Topic. Home. Shorts. Library. unbekannt - Heroes of might and Magic 4 ...]]></description>
+    </item>
+    <item>
+      <title>Heroes of Might and Magic III: The Board Game – Big Box Vol. 3 - Ludoya</title>
+      <link>https://www.ludoya.com/de/games/heroes-of-might-and-magic-iii-the-board-game-big-box-vol-3</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:2914081519830122100</guid>
+      <pubDate>Tue, 15 Dec 2026 17:56:36 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
+      <description><![CDATA[Heroes of Might and Magic III: The Board Game – Big Box Vol. 3. Erkundet die Insel Voru und führt neue Fraktionen durch die Welt von Erathia. Diese ...]]></description>
     </item>
     <item>
       <title>Ubisoft ernennt Roger Collum zum Leiter von Creative House 4 | EGW.News</title>
@@ -106,15 +115,6 @@
       <category>Games</category>
       <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
       <description><![CDATA[Trotzdem trifft der Ausfall des Weltmeisters Orlando Magic schwer. Als Franz Wagner das MRT hinter sich gebracht hatte, machten ihm die Ärzte ein ...]]></description>
-    </item>
-    <item>
-      <title>Werder's magic gone? Bremen's December slump and the aftermath | eingeDEICHt 113</title>
-      <link>https://www.youtube.com/watch?v=fW2YTS4fFnU</link>
-      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17073792366791542989</guid>
-      <pubDate>Tue, 15 Dec 2026 06:01:53 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://www.google.de/alerts/feeds/04536167566068725751/6987430504538823876">Might &amp; Magic Alert</source>
-      <description><![CDATA[Comments · Werder after the 0-3 loss: There was nothing we could do! · Werder winless in three matches, coach Thioune looks ahead: "We're not finished ...]]></description>
     </item>
   </channel>
 </rss>

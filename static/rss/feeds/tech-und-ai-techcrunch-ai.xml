@@ -5,9 +5,18 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:25:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:03:29 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
+      <link>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198325</guid>
+      <pubDate>Wed, 16 Dec 2026 03:42:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Muse app will be available only on iOS in India at launch]]></description>
+    </item>
     <item>
       <title>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
       <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
@@ -42,7 +51,7 @@
       <pubDate>Tue, 15 Dec 2026 20:49:47 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.]]></description>
+      <description><![CDATA[The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.]]></description>
     </item>
     <item>
       <title>Will a cuter robot get physical AI into homes faster?</title>

@@ -5,20 +5,74 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI</link>
     <description>Aggregierte Nachrichten für die Kategorie 'Tech &amp; AI' aus dem News Bot.</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:25:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:03:29 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/kategorien/tech-und-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out</title>
-      <link>https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</link>
-      <guid isPermaLink="false">https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</guid>
-      <pubDate>Wed, 16 Dec 2026 01:02:34 GMT</pubDate>
+      <title>I Don't Want to Brag but I Solved Cell Phones in the Classroom</title>
+      <link>https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved</link>
+      <guid isPermaLink="false">https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved</guid>
+      <pubDate>Wed, 16 Dec 2026 04:54:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Protect Open Models. Protect Free Speech. Protect American Innovation</title>
+      <title>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</title>
+      <link>https://sparkyniner.github.io/undertone/</link>
+      <guid isPermaLink="false">https://sparkyniner.github.io/undertone/</guid>
+      <pubDate>Wed, 16 Dec 2026 04:43:43 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>MacKenzie Scott donates $1B to Feeding America</title>
+      <link>https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756</link>
+      <guid isPermaLink="false">https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756</guid>
+      <pubDate>Wed, 16 Dec 2026 03:48:44 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Elliptic Curve Discrete Logarithms in L[1/2] Time</title>
+      <link>https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026</link>
+      <guid isPermaLink="false">https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026</guid>
+      <pubDate>Wed, 16 Dec 2026 03:48:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
+      <link>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3198325</guid>
+      <pubDate>Wed, 16 Dec 2026 03:42:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Muse app will be available only on iOS in India at launch]]></description>
+    </item>
+    <item>
+      <title>AI attack tools are making margin calls on tech debt</title>
+      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
+      <pubDate>Wed, 16 Dec 2026 03:26:39 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Way faster lossless compression with LLMs</title>
+      <link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
+      <guid isPermaLink="false">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
+      <pubDate>Wed, 16 Dec 2026 01:42:12 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>We call upon Congress to protect open source and open-weight A.I.</title>
       <link>https://openintelligence.foundation/protect-open-models/</link>
       <guid isPermaLink="false">https://openintelligence.foundation/protect-open-models/</guid>
       <pubDate>Wed, 16 Dec 2026 00:36:57 GMT</pubDate>
@@ -99,37 +153,19 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Ask HN: Is Hacker News getting slower?</title>
-      <link>https://news.ycombinator.com/item?id=50910683</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50910683</guid>
-      <pubDate>Tue, 15 Dec 2026 21:02:43 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
       <title>A new kind of cyberattack is targeting coding agents</title>
       <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</link>
       <guid isPermaLink="false">https://techcrunch.com/?p=3199191</guid>
       <pubDate>Tue, 15 Dec 2026 20:49:47 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.]]></description>
+      <description><![CDATA[The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.]]></description>
     </item>
     <item>
       <title>Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</title>
       <link>https://www.health100.com/phr_privacy_policy</link>
       <guid isPermaLink="false">https://www.health100.com/phr_privacy_policy</guid>
       <pubDate>Tue, 15 Dec 2026 20:48:44 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Cornell-born detector that sees atoms now on the market</title>
-      <link>https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market</link>
-      <guid isPermaLink="false">https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market</guid>
-      <pubDate>Tue, 15 Dec 2026 20:34:56 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -142,15 +178,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.]]></description>
-    </item>
-    <item>
-      <title>Pwned Rewind</title>
-      <link>https://rewind.haveibeenpwned.com/</link>
-      <guid isPermaLink="false">https://rewind.haveibeenpwned.com/</guid>
-      <pubDate>Tue, 15 Dec 2026 19:52:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>AI agents are running into a busywork problem</title>
@@ -315,6 +342,15 @@
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
+      <title>Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)</title>
+      <link>https://github.com/cleett/amda</link>
+      <guid isPermaLink="false">https://github.com/cleett/amda</guid>
+      <pubDate>Tue, 15 Dec 2026 15:21:50 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
       <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
       <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
       <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
@@ -337,15 +373,6 @@
       <link>https://news.ycombinator.com/item?id=50905886</link>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50905886</guid>
       <pubDate>Tue, 15 Dec 2026 15:10:39 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>This Weight Does Not Spark Joy</title>
-      <link>https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/</link>
-      <guid isPermaLink="false">https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/</guid>
-      <pubDate>Tue, 15 Dec 2026 14:54:02 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
@@ -394,15 +421,6 @@
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
       <description><![CDATA[Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.]]></description>
-    </item>
-    <item>
-      <title>Principles of Loop Engineering</title>
-      <link>https://jonathannen.com/principles-of-loop-engineering/</link>
-      <guid isPermaLink="false">https://jonathannen.com/principles-of-loop-engineering/</guid>
-      <pubDate>Tue, 15 Dec 2026 11:35:41 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
     </item>
     <item>
       <title>RIP LKW-Fahrer: Fahrerlose LKWs funktionieren wirklich wie IKEA zeigt</title>
