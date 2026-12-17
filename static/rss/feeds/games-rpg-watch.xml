@@ -5,62 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:03:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:02:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Tainted Grail: A King Foretold - Announced</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60769</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60769</guid>
-      <pubDate>Tue, 15 Dec 2026 17:55:25 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The open-world RPG Tainted Grail: A King Foretold has been announced: Tainted Grail: A King Foretold - Official Reveal Trailer The final Tainted Grail adventure: a standalone dark fantasy RPG, a tale told outside of time. Venture into the heart of the Wyrdness, a realm of immortals fascinated by mortal life....]]></description>
-    </item>
-    <item>
-      <title>Three Kingdoms Heroic Tales - Release Date: February 16, 2027</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60768</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60768</guid>
-      <pubDate>Tue, 15 Dec 2026 12:32:47 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The strategy RPG Three Kingdoms Heroic Tales will be released on February 16, 2027. A demo is already available: Three Kingdoms Heroic Tales | Official Trailer | Play as 450+ Officers | Spring 2027 Choose your protagonist from over 450 officers and freely assemble your party in this Three Kingdoms RPG × conquest strategy game....]]></description>
-    </item>
-    <item>
-      <title>Elements Destiny - Review @ LoG</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60767</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60767</guid>
-      <pubDate>Tue, 15 Dec 2026 12:06:19 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The Lords of Gaming reviewed the indie RPG Elements Destiny: Elements Destiny Review: An Indie RPG Worth Your Attention What is Elements Destiny?Elements Destiny is an indie turn-based RPG by developer ShrooMoon UG and published by Deck13It blends story, elemental combat, puzzles, and progression systems drawn from traditional RPGs....]]></description>
-    </item>
-    <item>
-      <title>Sword &amp; Fairy: The Twin Blades - Overview</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60766</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60766</guid>
-      <pubDate>Tue, 15 Dec 2026 11:53:51 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[IGN checked out the Sword & Fairy universe: Sword & Fairy: The Twin Blades ⁠– The Huge RPG Series You’ve Never Heard Of For over three decades, the Sword & Fairy series has been a juggernaut video game and media franchise, spawning multiple spinoffs, TV adaptations, sequels and novels....]]></description>
-    </item>
-    <item>
-      <title>Fate/EXTRA Record - Battle System Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60765</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60765</guid>
-      <pubDate>Tue, 15 Dec 2026 09:14:28 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Learn more about the battle system of Fate/EXTRA Record: Fate/EXTRA Record | Battle System Trailer: How to Use Your Servant (Saber)]]></description>
-    </item>
-    <item>
-      <title>Onimusha: Way of the Sword - Free DLC</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60764</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60764</guid>
-      <pubDate>Tue, 15 Dec 2026 09:10:25 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[RPG Site reports that Capcom has released a free DLC for Onimusha: Way of the Sword to celebrate crossing 2 million sold copies.]]></description>
-    </item>
+
   </channel>
 </rss>

@@ -5,230 +5,230 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News</link>
     <description>RSS-Feed für die Quelle 'Hacker News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:03:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:02:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>I Don't Want to Brag but I Solved Cell Phones in the Classroom</title>
-      <link>https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved</link>
-      <guid isPermaLink="false">https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved</guid>
-      <pubDate>Wed, 16 Dec 2026 04:54:00 GMT</pubDate>
+      <title>Condemn Alpöge and Anthropic's anti-scientific behavior</title>
+      <link>https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</link>
+      <guid isPermaLink="false">https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/</guid>
+      <pubDate>Thu, 17 Dec 2026 04:20:49 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound</title>
-      <link>https://sparkyniner.github.io/undertone/</link>
-      <guid isPermaLink="false">https://sparkyniner.github.io/undertone/</guid>
-      <pubDate>Wed, 16 Dec 2026 04:43:43 GMT</pubDate>
+      <title>A woman buried in France 23k years ago carried Siberian DNA</title>
+      <link>https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</link>
+      <guid isPermaLink="false">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</guid>
+      <pubDate>Thu, 17 Dec 2026 01:49:38 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>MacKenzie Scott donates $1B to Feeding America</title>
-      <link>https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756</link>
-      <guid isPermaLink="false">https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756</guid>
-      <pubDate>Wed, 16 Dec 2026 03:48:44 GMT</pubDate>
+      <title>PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'</title>
+      <link>https://www.pgbouncer.org/changelog.html#pgbouncer-126x</link>
+      <guid isPermaLink="false">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</guid>
+      <pubDate>Thu, 17 Dec 2026 01:12:08 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Elliptic Curve Discrete Logarithms in L[1/2] Time</title>
-      <link>https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026</link>
-      <guid isPermaLink="false">https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026</guid>
-      <pubDate>Wed, 16 Dec 2026 03:48:24 GMT</pubDate>
+      <title>Linux privilege escalation on every kernel from v4.20</title>
+      <link>https://seclists.org/oss-sec/2026/q4/1214</link>
+      <guid isPermaLink="false">https://seclists.org/oss-sec/2026/q4/1214</guid>
+      <pubDate>Thu, 17 Dec 2026 00:04:32 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>AI attack tools are making margin calls on tech debt</title>
-      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:26:39 GMT</pubDate>
+      <title>CU scientists discover first new land mammal from the US in 8 decades</title>
+      <link>https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</link>
+      <guid isPermaLink="false">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades</guid>
+      <pubDate>Wed, 16 Dec 2026 23:45:36 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Way faster lossless compression with LLMs</title>
-      <link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
-      <guid isPermaLink="false">https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</guid>
-      <pubDate>Wed, 16 Dec 2026 01:42:12 GMT</pubDate>
+      <title>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</title>
+      <link>https://news.ycombinator.com/item?id=50927980</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927980</guid>
+      <pubDate>Wed, 16 Dec 2026 23:44:46 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>We call upon Congress to protect open source and open-weight A.I.</title>
-      <link>https://openintelligence.foundation/protect-open-models/</link>
-      <guid isPermaLink="false">https://openintelligence.foundation/protect-open-models/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:36:57 GMT</pubDate>
+      <title>I don't want your goddamn Claude output</title>
+      <link>https://news.ycombinator.com/item?id=50927814</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50927814</guid>
+      <pubDate>Wed, 16 Dec 2026 23:28:40 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
-      <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
-      <guid isPermaLink="false">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
-      <pubDate>Wed, 16 Dec 2026 00:26:59 GMT</pubDate>
+      <title>Show HN: I'm 80 and built a wisdom playground with AI</title>
+      <link>https://wisdomtable.ai/</link>
+      <guid isPermaLink="false">https://wisdomtable.ai/</guid>
+      <pubDate>Wed, 16 Dec 2026 23:02:25 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Hospital closures cut patient mortality by shifting patients to better hospitals</title>
-      <link>https://www.aeaweb.org/articles?id=10.1257/aer.20231366</link>
-      <guid isPermaLink="false">https://www.aeaweb.org/articles?id=10.1257/aer.20231366</guid>
-      <pubDate>Wed, 16 Dec 2026 00:03:43 GMT</pubDate>
+      <title>Windscribe Is Leaving Canada</title>
+      <link>https://windscribe.com/blog/windscribe-is-leaving-canada/</link>
+      <guid isPermaLink="false">https://windscribe.com/blog/windscribe-is-leaving-canada/</guid>
+      <pubDate>Wed, 16 Dec 2026 22:05:48 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Gemini Decision 2</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</guid>
-      <pubDate>Tue, 15 Dec 2026 22:07:20 GMT</pubDate>
+      <title>Muse Ember 1.1</title>
+      <link>https://dev.meta.ai/models/muse-ember</link>
+      <guid isPermaLink="false">https://dev.meta.ai/models/muse-ember</guid>
+      <pubDate>Wed, 16 Dec 2026 20:31:53 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>AI was cheap until we couldn't work without it</title>
-      <link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link>
-      <guid isPermaLink="false">https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</guid>
-      <pubDate>Tue, 15 Dec 2026 21:57:34 GMT</pubDate>
+      <title>Gemini Live 1 and Gemini Live Duplex 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</guid>
+      <pubDate>Wed, 16 Dec 2026 20:07:25 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Statement on Blacklight Findings</title>
-      <link>https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/</link>
-      <guid isPermaLink="false">https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/</guid>
-      <pubDate>Tue, 15 Dec 2026 21:21:36 GMT</pubDate>
+      <title>Own Your Phone</title>
+      <link>https://www.ownyourphone.org/</link>
+      <guid isPermaLink="false">https://www.ownyourphone.org/</guid>
+      <pubDate>Wed, 16 Dec 2026 19:58:25 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Privacy and Security Notice: Health100 Personal Health Records Privacy Policy</title>
-      <link>https://www.health100.com/phr_privacy_policy</link>
-      <guid isPermaLink="false">https://www.health100.com/phr_privacy_policy</guid>
-      <pubDate>Tue, 15 Dec 2026 20:48:44 GMT</pubDate>
+      <title>Upcoming Critical PHP Security Release</title>
+      <link>https://www.php.net/archive/2026.php</link>
+      <guid isPermaLink="false">https://www.php.net/archive/2026.php</guid>
+      <pubDate>Wed, 16 Dec 2026 19:56:01 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>OpenPilot 1.0</title>
-      <link>https://blog.comma.ai/openpilot1.0/</link>
-      <guid isPermaLink="false">https://blog.comma.ai/openpilot1.0/</guid>
-      <pubDate>Tue, 15 Dec 2026 19:14:36 GMT</pubDate>
+      <title>Xorg-Server 26.1.0</title>
+      <link>https://lists.x.org/archives/xorg-announce/2026-December/003775.html</link>
+      <guid isPermaLink="false">https://lists.x.org/archives/xorg-announce/2026-December/003775.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:55:58 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Lyria 4: Evolving music generation into co-production</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</guid>
-      <pubDate>Tue, 15 Dec 2026 18:36:08 GMT</pubDate>
+      <title>Tapping Don't Allow did not stop an app from accessing camera in iOS</title>
+      <link>https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</link>
+      <guid isPermaLink="false">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</guid>
+      <pubDate>Wed, 16 Dec 2026 19:19:40 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Ask HN: Are you using your co-workers vibecoded tools?</title>
-      <link>https://news.ycombinator.com/item?id=50908326</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50908326</guid>
-      <pubDate>Tue, 15 Dec 2026 18:02:09 GMT</pubDate>
+      <title>Further theorems beyond the 41 dropped by Alpöge–Anon–Claude</title>
+      <link>https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html</link>
+      <guid isPermaLink="false">https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html</guid>
+      <pubDate>Wed, 16 Dec 2026 19:15:05 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Fibmalloc, the new fastest general-purpose memory allocator</title>
-      <link>https://github.com/rfgplk/fibmalloc</link>
-      <guid isPermaLink="false">https://github.com/rfgplk/fibmalloc</guid>
-      <pubDate>Tue, 15 Dec 2026 17:26:23 GMT</pubDate>
+      <title>The end of Anna's Archive</title>
+      <link>https://annas-archive.gl/</link>
+      <guid isPermaLink="false">https://annas-archive.gl/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:58:40 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Sprites 2</title>
-      <link>https://docs.fly.io/sprites/sprites-2/overview</link>
-      <guid isPermaLink="false">https://docs.fly.io/sprites/sprites-2/overview</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:53 GMT</pubDate>
+      <title>Redis confirms breach: 8.4 MB of backups from 26 customer databases taken</title>
+      <link>https://redis.io/blog/security-incident-redis-development-systems-122026/</link>
+      <guid isPermaLink="false">https://redis.io/blog/security-incident-redis-development-systems-122026/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:45:47 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</title>
-      <link>https://jo3-l.dev/posts/chonky-sdk/</link>
-      <guid isPermaLink="false">https://jo3-l.dev/posts/chonky-sdk/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:19:24 GMT</pubDate>
+      <title>SDR32 – A Modern RTL-SDR Alternative</title>
+      <link>https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative</link>
+      <guid isPermaLink="false">https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative</guid>
+      <pubDate>Wed, 16 Dec 2026 17:54:12 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Researcher releases iOS zero-day after no response from Apple</title>
-      <link>https://github.com/lostfnm/hotd0g</link>
-      <guid isPermaLink="false">https://github.com/lostfnm/hotd0g</guid>
-      <pubDate>Tue, 15 Dec 2026 16:03:32 GMT</pubDate>
+      <title>AI undermines decades of research on effective problem solving</title>
+      <link>https://www.fast.ai/posts/2026-12-09-problem-finding/</link>
+      <guid isPermaLink="false">https://www.fast.ai/posts/2026-12-09-problem-finding/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:23:17 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>ZRuby: A Ruby Implementation in Zig</title>
-      <link>https://github.com/tenderlove/zruby</link>
-      <guid isPermaLink="false">https://github.com/tenderlove/zruby</guid>
-      <pubDate>Tue, 15 Dec 2026 15:31:05 GMT</pubDate>
+      <title>Allstate has been attacked almost continuously by AI tools</title>
+      <link>https://www.allstate.com/serviceupdate</link>
+      <guid isPermaLink="false">https://www.allstate.com/serviceupdate</guid>
+      <pubDate>Wed, 16 Dec 2026 16:22:03 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)</title>
-      <link>https://github.com/cleett/amda</link>
-      <guid isPermaLink="false">https://github.com/cleett/amda</guid>
-      <pubDate>Tue, 15 Dec 2026 15:21:50 GMT</pubDate>
+      <title>Gemini Titanium</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:03:28 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Show HN: Dedalus Machines – Putting the E back in EC2</title>
-      <link>https://news.ycombinator.com/item?id=50905886</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50905886</guid>
-      <pubDate>Tue, 15 Dec 2026 15:10:39 GMT</pubDate>
+      <title>What's using all my System Data on iOS?</title>
+      <link>https://sebastian.io/blog/tracking-ios-storage-system-data</link>
+      <guid isPermaLink="false">https://sebastian.io/blog/tracking-ios-storage-system-data</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:10 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Go Contributions in the LLM Era</title>
-      <link>https://go.dev/blog/llm-era</link>
-      <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
-      <pubDate>Tue, 15 Dec 2026 14:53:47 GMT</pubDate>
+      <title>Opensky – Open-source alternative to OpenAI Skydive</title>
+      <link>https://github.com/saadkamal/opensky</link>
+      <guid isPermaLink="false">https://github.com/saadkamal/opensky</guid>
+      <pubDate>Wed, 16 Dec 2026 15:19:06 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Why scientists can't recreate the sound of Stradivarius violins</title>
-      <link>https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html</link>
-      <guid isPermaLink="false">https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html</guid>
-      <pubDate>Tue, 15 Dec 2026 06:54:54 GMT</pubDate>
+      <title>Micron and Apple expand partnership with American-made memory</title>
+      <link>https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/</link>
+      <guid isPermaLink="false">https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/</guid>
+      <pubDate>Wed, 16 Dec 2026 14:29:14 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>

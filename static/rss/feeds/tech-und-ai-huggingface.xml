@@ -5,32 +5,14 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Huggingface</link>
     <description>RSS-Feed für die Quelle 'Huggingface' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:03:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:02:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-huggingface.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs</title>
-      <link>https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model</guid>
-      <pubDate>Tue, 15 Dec 2026 18:00:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:47:52 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
-      <description><![CDATA[]]></description>
-    </item>
-    <item>
-      <title>Building Robust and Domain-Adapted Tabular Foundation Models</title>
-      <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/ibm-research/rad-tfm</guid>
-      <pubDate>Tue, 15 Dec 2026 15:13:08 GMT</pubDate>
+      <title>Hugging Face Memo Series</title>
+      <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
+      <pubDate>Wed, 16 Dec 2026 12:20:44 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://huggingface.co/blog/feed.xml">Huggingface</source>
       <description><![CDATA[]]></description>

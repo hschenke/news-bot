@@ -5,116 +5,125 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:03:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:02:27 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
-      <link>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198325</guid>
-      <pubDate>Wed, 16 Dec 2026 03:42:00 GMT</pubDate>
+      <title>How Higgsfield built a fast-growing business around AI video</title>
+      <link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199837</guid>
+      <pubDate>Thu, 17 Dec 2026 04:53:24 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Muse app will be available only on iOS in India at launch]]></description>
+      <description><![CDATA[Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.]]></description>
     </item>
     <item>
-      <title>Allstate finally admits massive tech outage was caused by AI-driven cyberattacks</title>
-      <link>https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199338</guid>
-      <pubDate>Tue, 15 Dec 2026 23:48:41 GMT</pubDate>
+      <title>Meta’s Muse can now make images and videos, so brace for holiday AI slop</title>
+      <link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3200114</guid>
+      <pubDate>Thu, 17 Dec 2026 01:09:22 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.]]></description>
+      <description><![CDATA[Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.]]></description>
     </item>
     <item>
-      <title>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</title>
-      <link>https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199281</guid>
-      <pubDate>Tue, 15 Dec 2026 23:35:00 GMT</pubDate>
+      <title>Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</title>
+      <link>https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3200117</guid>
+      <pubDate>Thu, 17 Dec 2026 00:21:58 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.]]></description>
+      <description><![CDATA[Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.]]></description>
     </item>
     <item>
-      <title>Nvidia is latest to challenge Jev with its first open weight decision model</title>
-      <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199070</guid>
-      <pubDate>Tue, 15 Dec 2026 21:34:10 GMT</pubDate>
+      <title>Google launches Titanium, its first dedicated frontier cyber model</title>
+      <link>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199841</guid>
+      <pubDate>Wed, 16 Dec 2026 22:01:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.]]></description>
+      <description><![CDATA[Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.]]></description>
     </item>
     <item>
-      <title>A new kind of cyberattack is targeting coding agents</title>
-      <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199191</guid>
-      <pubDate>Tue, 15 Dec 2026 20:49:47 GMT</pubDate>
+      <title>State AGs say they don’t need new laws to rein in frontier AI</title>
+      <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199892</guid>
+      <pubDate>Wed, 16 Dec 2026 20:48:54 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.]]></description>
+      <description><![CDATA[Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.]]></description>
     </item>
     <item>
-      <title>Will a cuter robot get physical AI into homes faster?</title>
-      <link>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197985</guid>
-      <pubDate>Tue, 15 Dec 2026 20:28:45 GMT</pubDate>
+      <title>The unfolding Jensen Huang scandal: a timeline</title>
+      <link>https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3186475</guid>
+      <pubDate>Wed, 16 Dec 2026 20:40:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.]]></description>
+      <description><![CDATA[Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.]]></description>
     </item>
     <item>
-      <title>AI agents are running into a busywork problem</title>
-      <link>https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3199101</guid>
-      <pubDate>Tue, 15 Dec 2026 19:48:51 GMT</pubDate>
+      <title>Muse arrives on Meta AI glasses in the US</title>
+      <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199861</guid>
+      <pubDate>Wed, 16 Dec 2026 20:38:07 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.]]></description>
+      <description><![CDATA[The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.]]></description>
     </item>
     <item>
-      <title>Nvidia reportedly pauses AI chip shipments to China</title>
-      <link>https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198785</guid>
-      <pubDate>Tue, 15 Dec 2026 15:11:14 GMT</pubDate>
+      <title>Cyera, a cybersecurity startup focused on agent safety, raises $1B</title>
+      <link>https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199744</guid>
+      <pubDate>Wed, 16 Dec 2026 19:13:34 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.]]></description>
+      <description><![CDATA[Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.]]></description>
     </item>
     <item>
-      <title>Freebuff raises $15M as it bets ads can pay for free AI tools</title>
-      <link>https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198486</guid>
-      <pubDate>Tue, 15 Dec 2026 14:00:00 GMT</pubDate>
+      <title>Cognition acquires Zellic, its second cyber acquisition in as many months</title>
+      <link>https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199710</guid>
+      <pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.]]></description>
+      <description><![CDATA[The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.]]></description>
     </item>
     <item>
-      <title>UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct</title>
-      <link>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198726</guid>
-      <pubDate>Tue, 15 Dec 2026 12:41:58 GMT</pubDate>
+      <title>Google will let schools switch off AI in Search after $1B FTC settlement</title>
+      <link>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199719</guid>
+      <pubDate>Wed, 16 Dec 2026 17:39:53 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.]]></description>
+      <description><![CDATA[Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.]]></description>
     </item>
     <item>
-      <title>Claude now lets you create widgets on iOS and Android</title>
-      <link>https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198723</guid>
-      <pubDate>Tue, 15 Dec 2026 12:24:20 GMT</pubDate>
+      <title>Ramp’s valuation nearly doubles in 6 months with $3B raise</title>
+      <link>https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199606</guid>
+      <pubDate>Wed, 16 Dec 2026 15:54:58 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The company says users can simply describe the widget to Claude, and it'll put one together for you.]]></description>
+      <description><![CDATA[Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.]]></description>
     </item>
     <item>
-      <title>Neuralwatt says it can double inference capacity without new power plants — here’s how</title>
-      <link>https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3198487</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
+      <link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199490</guid>
+      <pubDate>Wed, 16 Dec 2026 15:34:04 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.]]></description>
+      <description><![CDATA[Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.]]></description>
+    </item>
+    <item>
+      <title>Adobe will let Photoshop and Lightroom users turn off generative AI</title>
+      <link>https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3199471</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.]]></description>
     </item>
   </channel>
 </rss>
