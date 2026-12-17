@@ -5,13 +5,11 @@ Modular entry point for dashboard, 24h news stream, AI briefings, offline archiv
 
 from __future__ import annotations
 
-import sys
-import os
-import time
-import copy
 import logging
+import sys
+import time
+from datetime import datetime
 from pathlib import Path
-from datetime import datetime, timedelta
 from typing import Any
 
 import streamlit as st
@@ -30,18 +28,26 @@ logging.basicConfig(
 )
 logger = logging.getLogger("news_bot.webapp")
 
-from src.models import Article
-from src.aggregator import (
-    load_sources,
-    save_pool_state,
-    clean_html_text,
-    format_summary_html,
-    get_article_timestamp,
-    filter_news_data_by_age,
-    DEFAULT_MAX_ARTICLE_AGE_HOURS,
-    DEFAULT_MAX_ARTICLE_AGE_WEEKS,
-)
+from src.__version__ import get_app_version
+from src.aggregator import load_sources
 from src.storage import get_storage
+from src.ui.auth import (
+    ROLE_ADMIN,
+    enforce_authentication,
+    render_sidebar_auth,
+)
+from src.ui.state import (
+    TAB_ARCHIVE,
+    TAB_ARTICLES,
+    TAB_FEEDLY,
+    TAB_KI,
+    TAB_LABELS,
+    TAB_MANAGE,
+    VALID_TAB_IDS,
+    format_local_dt,
+    get_news_data,
+    init_session_state,
+)
 from src.ui.styles import (
     apply_custom_styles,
     embed_client_script,
@@ -49,38 +55,11 @@ from src.ui.styles import (
     render_dismissible_notice,
     set_dismissible_notice,
 )
-from src.__version__ import get_app_version
-from src.ui.auth import (
-    enforce_authentication,
-    is_admin_user,
-    render_sidebar_auth,
-    COOKIE_AUTH_NAME,
-    COOKIE_ADMIN_NAME,
-    ROLE_ADMIN,
-    ROLE_GUEST,
-)
-from src.ui.state import (
-    init_session_state,
-    get_news_data,
-    format_local_dt,
-    TAB_ARTICLES,
-    TAB_KI,
-    TAB_MANAGE,
-    TAB_ARCHIVE,
-    TAB_FEEDLY,
-    TAB_LABELS,
-    VALID_TAB_IDS,
-)
-from src.ui.tabs.articles_tab import (
-    render_articles_tab,
-    on_article_feedback_change,
-    on_article_read_and_archive,
-    on_clear_search,
-)
-from src.ui.tabs.ki_tab import render_ki_tab
-from src.ui.tabs.feedly_tab import render_feedly_tab
-from src.ui.tabs.manage_tab import render_manage_tab
 from src.ui.tabs.archive_tab import render_archive_tab
+from src.ui.tabs.articles_tab import render_articles_tab
+from src.ui.tabs.feedly_tab import render_feedly_tab
+from src.ui.tabs.ki_tab import render_ai_brain_version_status, render_ki_tab
+from src.ui.tabs.manage_tab import render_manage_tab
 
 # Page Configuration
 st.set_page_config(
@@ -204,7 +183,8 @@ def get_sources_config() -> dict[str, Any]:
     """Liest die aktuelle Konfiguration direkt aus dem schnellen Datenbank-Cache."""
     try:
         return load_sources()
-    except Exception:
+    except Exception as exc:  # noqa: BLE001 - Fallback auf leere Konfiguration bei DB-Fehler
+        logger.debug("Konfiguration konnte nicht geladen werden: %s", exc)
         return {}
 
 
@@ -266,6 +246,7 @@ st.sidebar.markdown(
     unsafe_allow_html=True,
 )
 st.sidebar.caption("24h Newsfeed")
+render_ai_brain_version_status(st.sidebar, show_warning=True)
 st.sidebar.markdown("---")
 
 # Navigation in Sidebar (Archiv vor Feedly)
@@ -413,11 +394,11 @@ def get_effective_last_update_ts(pool_data: dict[str, list[dict[str, Any]]]) -> 
         latest_briefing = storage.get_latest_briefing()
         if latest_briefing and latest_briefing.get("created_at"):
             b_iso = str(latest_briefing["created_at"])
-            b_dt = datetime.fromisoformat(b_iso.replace("Z", "+00:00"))
+            b_dt = datetime.fromisoformat(b_iso)
             b_ts = b_dt.timestamp()
             if best_ts is None or b_ts > best_ts:
                 best_ts = b_ts
-    except Exception as exc:
+    except Exception as exc:  # noqa: BLE001 - Storage-Metadaten sind optional
         logger.debug("Fehler beim Ermitteln des Speicher-Timestamps: %s", exc)
 
     pool = pool_data or st.session_state.get("cached_news_data", {})
@@ -461,8 +442,8 @@ if is_admin:
             st.session_state["_cached_effective_update_ts"] = now_ts
             try:
                 get_storage().set_metadata("last_feed_refresh_time", str(now_ts))
-            except Exception:
-                pass
+            except Exception as exc:  # noqa: BLE001 - Metadata-Cache darf Feed-Refresh nicht blockieren
+                logger.debug("Speicher-Timestamp konnte nicht aktualisiert werden: %s", exc)
         set_dismissible_notice("sidebar_refresh_notice", "Feeds erfolgreich aktualisiert!", icon="✅")
         st.rerun()
 

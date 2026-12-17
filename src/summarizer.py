@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import inspect
 import logging
 import os
 import re
@@ -57,6 +58,11 @@ DEFAULT_SYSTEM_INSTRUCTION: str = (
     "und mit exakt unveränderten Original-URLs."
 )
 
+AI_BRAIN_CALLER: str = "News-Bot"
+AI_BRAIN_APP_ID: str = "news-bot"
+AI_BRAIN_APP_ICON: str = "📰"
+AI_BRAIN_BRIEFING_TASK_ID: str = "briefing"
+
 
 _BUDGET_MODE_BADGES: dict[str, str] = {
     "free": "🆓 Free",
@@ -94,12 +100,76 @@ class BriefingResult:
         return f"{base} · {badge}" if badge else base
 
 
+@dataclass(frozen=True)
+class AiBrainVersionDisplay:
+    """Formatted AI-Brain version status for sidebar and KI tab display."""
+
+    caption: str
+    warning: str | None = None
+    installed_version: str = ""
+    latest_version: str = ""
+    status: str = "Unknown"
+    is_up_to_date: bool = True
+
+
 _last_briefing_result: BriefingResult | None = None
+_profile_registered: bool = False
 
 
 def get_last_briefing_result() -> BriefingResult | None:
     """Liefert das zuletzt erzeugte BriefingResult inkl. genutztem Modell und Tier."""
     return _last_briefing_result
+
+
+def reset_ai_brain_profile_cache() -> None:
+    """Resets the process-wide app profile registration cache (primarily for tests)."""
+    global _profile_registered
+    _profile_registered = False
+
+
+def _supports_kwarg(func: Any, param_name: str) -> bool:
+    """Returns True if callable accepts `param_name` as a keyword argument."""
+    try:
+        sig = inspect.signature(func)
+    except (TypeError, ValueError):
+        return False
+    if param_name in sig.parameters:
+        return True
+    return any(p.kind == inspect.Parameter.VAR_KEYWORD for p in sig.parameters.values())
+
+
+def _supports_positional_arg(func: Any) -> bool:
+    """Returns True if callable accepts at least one positional argument."""
+    try:
+        sig = inspect.signature(func)
+    except (TypeError, ValueError):
+        return False
+    return any(
+        p.kind
+        in (
+            inspect.Parameter.POSITIONAL_ONLY,
+            inspect.Parameter.POSITIONAL_OR_KEYWORD,
+            inspect.Parameter.VAR_POSITIONAL,
+        )
+        for p in sig.parameters.values()
+    )
+
+
+def _connect_ai_brain() -> Any:
+    """Connects to `ai_brain` with explicit `caller='News-Bot'` when supported."""
+    if _supports_kwarg(ai_brain.connect, "caller"):
+        return ai_brain.connect(caller=AI_BRAIN_CALLER)
+    return ai_brain.connect()
+
+
+def _get_installed_ai_brain_version() -> str:
+    """Returns the installed `ai_brain` version string if available."""
+    if ai_brain is None:
+        return ""
+    get_installed = getattr(ai_brain, "get_installed_version", None)
+    if callable(get_installed):
+        return str(get_installed() or "").strip()
+    return str(getattr(ai_brain, "__version__", "") or "").strip()
 
 
 def is_ai_brain_configured() -> bool:
@@ -109,13 +179,124 @@ def is_ai_brain_configured() -> bool:
     return bool(ai_brain.is_configured())
 
 
+def build_news_bot_app_profile() -> Any | None:
+    """Builds the declarative `AppProfileSpec` for News-Bot with the `briefing` task."""
+    if ai_brain is None:
+        return None
+    app_profile_cls = getattr(ai_brain, "AppProfileSpec", None)
+    build_preset_fn = getattr(ai_brain, "build_task_preset", None)
+    if app_profile_cls is None or build_preset_fn is None:
+        return None
+
+    from src.__version__ import get_app_version
+
+    briefing_task = build_preset_fn(
+        "text_quality",
+        task_id=AI_BRAIN_BRIEFING_TASK_ID,
+        label="Daily News Briefing",
+        paid_execution_mode="single",
+    )
+    return app_profile_cls(
+        app_id=AI_BRAIN_APP_ID,
+        display_name=AI_BRAIN_CALLER,
+        icon=AI_BRAIN_APP_ICON,
+        description="Daily curated news briefings",
+        app_version=get_app_version(),
+        tasks=[briefing_task],
+    )
+
+
+def ensure_app_profile_registered(brain: Any | None = None, *, force: bool = False) -> bool:
+    """Idempotently registers the `news-bot` app profile once per process."""
+    if not force and _profile_registered:
+        return True
+    if ai_brain is None or not is_ai_brain_configured():
+        return False
+    profile = build_news_bot_app_profile()
+    if profile is None:
+        return False
+
+    def _register(active_brain: Any) -> bool:
+        global _profile_registered
+        register_fn = getattr(active_brain, "register_app_profile", None)
+        if not callable(register_fn) or not _supports_positional_arg(register_fn):
+            return False
+        register_fn(profile)
+        _profile_registered = True
+        logger.info("AI-Brain app profile '%s' registered (%s).", AI_BRAIN_APP_ID, profile.app_version)
+        return True
+
+    try:
+        if brain is not None:
+            return _register(brain)
+        with _connect_ai_brain() as active_brain:
+            return _register(active_brain)
+    except (BrainError, TypeError, ValueError) as exc:
+        logger.warning("AI-Brain app profile registration skipped: %s", exc)
+        return False
+
+
+def load_ai_brain_version_status() -> AiBrainVersionDisplay | None:
+    """Loads and formats the live AI-Brain version status with safe legacy fallbacks."""
+    if ai_brain is None:
+        return None
+    installed = _get_installed_ai_brain_version()
+    if not is_ai_brain_configured():
+        caption = f"AI-Brain `v{installed}` · Offline" if installed else "AI-Brain · Offline"
+        return AiBrainVersionDisplay(
+            caption=caption,
+            installed_version=installed,
+            status="Offline",
+            is_up_to_date=True,
+        )
+    try:
+        with _connect_ai_brain() as brain:
+            ensure_app_profile_registered(brain)
+            get_status_fn = getattr(brain, "get_version_status", None)
+            if not callable(get_status_fn):
+                return AiBrainVersionDisplay(
+                    caption=f"AI-Brain `v{installed}`" if installed else "AI-Brain",
+                    installed_version=installed,
+                    status="Legacy",
+                    is_up_to_date=True,
+                )
+            status_obj = get_status_fn()
+    except (BrainError, TypeError, ValueError) as exc:
+        logger.warning("AI-Brain version status could not be loaded: %s", exc)
+        return AiBrainVersionDisplay(
+            caption=f"AI-Brain `v{installed}`" if installed else "AI-Brain",
+            installed_version=installed,
+            status="Error",
+            is_up_to_date=True,
+        )
+
+    resolved_installed = str(getattr(status_obj, "installed_version", installed) or installed)
+    format_fn = getattr(ai_brain, "format_version_caption", None)
+    caption = (
+        format_fn(status_obj)
+        if callable(format_fn)
+        else (f"AI-Brain `v{resolved_installed}`" if resolved_installed else "AI-Brain")
+    )
+    warn_fn = getattr(ai_brain, "build_stale_version_warning", None)
+    warning = warn_fn(status_obj) if callable(warn_fn) else None
+    return AiBrainVersionDisplay(
+        caption=caption,
+        warning=warning,
+        installed_version=resolved_installed,
+        latest_version=str(getattr(status_obj, "latest_version", "") or ""),
+        status=str(getattr(status_obj, "status", "Unknown") or "Unknown"),
+        is_up_to_date=bool(getattr(status_obj, "is_up_to_date", True)),
+    )
+
+
 def load_ai_brain_policy() -> tuple[AppBrainPolicy, str | None]:
     """Lädt die gespeicherte `AppBrainPolicy` für News-Bot oder liefert News-Bot Defaults."""
     default_policy = default_app_policy("news-bot")
     if not is_ai_brain_configured():
         return default_policy, None
     try:
-        with ai_brain.connect() as brain:
+        with _connect_ai_brain() as brain:
+            ensure_app_profile_registered(brain)
             return brain.get_app_policy(), None
     except BrainError as exc:
         logger.warning(
@@ -140,7 +321,8 @@ def save_ai_brain_policy(
         search_tier=resolved_search,
         maps_mode="off",
     )
-    with ai_brain.connect() as brain:
+    with _connect_ai_brain() as brain:
+        ensure_app_profile_registered(brain)
         saved = brain.set_app_policy(policy)
 
     logger.info(
@@ -513,12 +695,15 @@ def _generate_via_ai_brain(
         raise BrainAuthError("AI-Brain ist nicht konfiguriert (AI_BRAIN_KEY fehlt).")
 
     try:
-        with ai_brain.connect() as brain:
-            result = brain.generate_text(
-                prompt,
-                tier="auto",
-                system_instruction=system_instruction,
-            )
+        with _connect_ai_brain() as brain:
+            ensure_app_profile_registered(brain)
+            gen_kwargs: dict[str, Any] = {
+                "tier": "auto",
+                "system_instruction": system_instruction,
+            }
+            if _supports_kwarg(brain.generate_text, "task"):
+                gen_kwargs["task"] = AI_BRAIN_BRIEFING_TASK_ID
+            result = brain.generate_text(prompt, **gen_kwargs)
     except BrainError:
         logger.exception("AI-Brain Briefing-Aufruf fehlgeschlagen.")
         raise

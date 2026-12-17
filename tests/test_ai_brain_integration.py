@@ -8,25 +8,39 @@ from __future__ import annotations
 import logging
 import unittest
 from pathlib import Path
+from typing import Self
 from unittest.mock import MagicMock, patch
 
 from ai_brain import (
     AppBrainPolicy,
+    AppProfileSpec,
     BrainAuthError,
     BrainGenerationResult,
     BrainProviderError,
     BrainTier,
+    BrainVersionStatus,
+    ExecutionMode,
+    ModelPreference,
+    ScrapeMode,
 )
 from streamlit.testing.v1 import AppTest
 
+from src.__version__ import get_app_version
 from src.summarizer import (
+    AI_BRAIN_CALLER,
     DEFAULT_SYSTEM_INSTRUCTION,
+    AiBrainVersionDisplay,
     BriefingResult,
+    build_news_bot_app_profile,
+    ensure_app_profile_registered,
     get_last_briefing_result,
     load_ai_brain_policy,
+    load_ai_brain_version_status,
+    reset_ai_brain_profile_cache,
     save_ai_brain_policy,
     summarize_news_with_gemini,
 )
+from src.ui.tabs.ki_tab import get_cached_ai_brain_version_status
 
 SAMPLE_NEWS: dict[str, list[dict[str, object]]] = {
     "Tech & AI": [
@@ -49,6 +63,7 @@ def _make_mock_brain(
     tier: BrainTier = BrainTier.FREE,
     budget_mode: str = "free",
     policy: AppBrainPolicy | None = None,
+    version_status: BrainVersionStatus | None = None,
 ) -> MagicMock:
     """Erstellt ein Context-Manager-Mock für `ai_brain.connect()`."""
     brain = MagicMock()
@@ -66,11 +81,60 @@ def _make_mock_brain(
         maps_mode="off",
     )
     brain.set_app_policy.side_effect = lambda p: p
+    brain.register_app_profile.side_effect = lambda profile: profile
+    brain.get_version_status.return_value = version_status or BrainVersionStatus(
+        installed_version="0.45.0",
+        latest_version="0.45.0",
+        is_up_to_date=True,
+        status="Up to date",
+        summary="AI-Brain v0.45.0 (Up to date)",
+    )
     return brain
+
+
+class _LegacyBrain:
+    """Simulates an older `ai_brain < 0.45.0` client without task/profile/version APIs."""
+
+    def __init__(self, text: str) -> None:
+        self._text = text
+        self.generate_calls: list[dict[str, object]] = []
+
+    def __enter__(self) -> Self:
+        return self
+
+    def __exit__(self, *_args: object) -> None:
+        return None
+
+    def generate_text(
+        self,
+        prompt: str,
+        *,
+        tier: str = "free",
+        system_instruction: str = "",
+    ) -> BrainGenerationResult:
+        self.generate_calls.append(
+            {
+                "prompt": prompt,
+                "tier": tier,
+                "system_instruction": system_instruction,
+            }
+        )
+        return BrainGenerationResult(
+            text=self._text,
+            tier=BrainTier.FREE,
+            model_used="gemini-2.5-flash",
+            budget_mode="free",
+        )
 
 
 class TestAiBrainSummarizerIntegration(unittest.TestCase):
     """Prüft `summarize_news_with_gemini` im reinen `ai_brain`-Betrieb ohne Fallback."""
+
+    def setUp(self) -> None:
+        reset_ai_brain_profile_cache()
+
+    def tearDown(self) -> None:
+        reset_ai_brain_profile_cache()
 
     def test_summarize_uses_ai_brain_tier_auto_and_returns_model_metadata(self) -> None:
         mock_brain = _make_mock_brain(model_used="gemini-2.5-flash", tier=BrainTier.FREE)
@@ -82,11 +146,16 @@ class TestAiBrainSummarizerIntegration(unittest.TestCase):
         ):
             summary_md = summarize_news_with_gemini(SAMPLE_NEWS)
 
-        mock_connect.assert_called_once_with()
+        mock_connect.assert_called_once_with(caller=AI_BRAIN_CALLER)
+        mock_brain.register_app_profile.assert_called_once()
+        registered_profile = mock_brain.register_app_profile.call_args.args[0]
+        self.assertIsInstance(registered_profile, AppProfileSpec)
+        self.assertEqual(registered_profile.app_id, "news-bot")
         mock_brain.generate_text.assert_called_once()
         args, kwargs = mock_brain.generate_text.call_args
         self.assertIn("Neues Open-Source-LLM veröffentlicht", args[0])
         self.assertEqual(kwargs["tier"], "auto")
+        self.assertEqual(kwargs["task"], "briefing")
         self.assertEqual(kwargs["system_instruction"], DEFAULT_SYSTEM_INSTRUCTION)
         self.assertNotIn("allow_paid", kwargs)
 
@@ -180,9 +249,92 @@ class TestAiBrainSummarizerIntegration(unittest.TestCase):
         ):
             summarize_news_with_gemini(SAMPLE_NEWS, return_result=True)
 
+    def test_build_news_bot_app_profile_matches_briefing_spec(self) -> None:
+        profile = build_news_bot_app_profile()
+        self.assertIsNotNone(profile)
+        assert profile is not None
+        self.assertEqual(profile.app_id, "news-bot")
+        self.assertEqual(profile.display_name, "News-Bot")
+        self.assertEqual(profile.icon, "📰")
+        self.assertEqual(profile.app_version, get_app_version())
+        self.assertEqual(len(profile.tasks), 1)
+        task = profile.get_task("briefing")
+        self.assertIsNotNone(task)
+        assert task is not None
+        self.assertEqual(task.label, "Daily News Briefing")
+        self.assertEqual(task.model_preference, ModelPreference.QUALITY)
+        self.assertEqual(task.paid_execution_mode, ExecutionMode.SINGLE)
+        self.assertFalse(task.search.enabled)
+        self.assertEqual(task.search.scrape_mode, ScrapeMode.OFF)
+
+    def test_ensure_app_profile_registered_is_idempotent_per_process(self) -> None:
+        mock_brain = _make_mock_brain()
+        with patch("src.summarizer.ai_brain.is_configured", return_value=True):
+            self.assertTrue(ensure_app_profile_registered(mock_brain))
+            self.assertTrue(ensure_app_profile_registered(mock_brain))
+            self.assertEqual(mock_brain.register_app_profile.call_count, 1)
+
+            reset_ai_brain_profile_cache()
+            self.assertTrue(ensure_app_profile_registered(mock_brain))
+            self.assertEqual(mock_brain.register_app_profile.call_count, 2)
+
+            self.assertTrue(ensure_app_profile_registered(mock_brain, force=True))
+            self.assertEqual(mock_brain.register_app_profile.call_count, 3)
+
+    def test_profile_registration_error_does_not_abort_briefing(self) -> None:
+        mock_brain = _make_mock_brain()
+        mock_brain.register_app_profile.side_effect = BrainProviderError("profile error")
+
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", return_value=mock_brain),
+            self.assertLogs("src.summarizer", level=logging.WARNING) as log_cm,
+        ):
+            res = summarize_news_with_gemini(SAMPLE_NEWS, return_result=True)
+
+        self.assertIn("Neues Open-Source-LLM veröffentlicht", res.markdown)
+        self.assertTrue(any("registration skipped" in msg for msg in log_cm.output))
+
+    def test_backward_compat_with_legacy_ai_brain_without_task_or_profile(self) -> None:
+        legacy_brain = _LegacyBrain(
+            "## 🤖 Tech & AI\n- **[Neues Open-Source-LLM veröffentlicht](https://example.com/llm-release)**: Legacy Ok."
+        )
+
+        def _legacy_connect() -> _LegacyBrain:
+            return legacy_brain
+
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", _legacy_connect),
+        ):
+            res = summarize_news_with_gemini(SAMPLE_NEWS, return_result=True)
+
+        self.assertIn("Legacy Ok", res.markdown)
+        self.assertEqual(len(legacy_brain.generate_calls), 1)
+        self.assertEqual(legacy_brain.generate_calls[0]["tier"], "auto")
+
+    def test_backward_compat_when_profile_helpers_missing(self) -> None:
+        mock_brain = _make_mock_brain()
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch.object(
+                __import__("src.summarizer", fromlist=["ai_brain"]).ai_brain,
+                "AppProfileSpec",
+                None,
+            ),
+        ):
+            self.assertIsNone(build_news_bot_app_profile())
+            self.assertFalse(ensure_app_profile_registered(mock_brain))
+
 
 class TestAiBrainPolicyPersistence(unittest.TestCase):
     """Prüft Laden, Validieren und Speichern der `AppBrainPolicy` über `ai_brain`."""
+
+    def setUp(self) -> None:
+        reset_ai_brain_profile_cache()
+
+    def tearDown(self) -> None:
+        reset_ai_brain_profile_cache()
 
     def test_load_policy_returns_news_bot_defaults_when_offline(self) -> None:
         with (
@@ -207,10 +359,11 @@ class TestAiBrainPolicyPersistence(unittest.TestCase):
 
         with (
             patch("src.summarizer.ai_brain.is_configured", return_value=True),
-            patch("src.summarizer.ai_brain.connect", return_value=mock_brain),
+            patch("src.summarizer.ai_brain.connect", return_value=mock_brain) as mock_connect,
         ):
             policy, err = load_ai_brain_policy()
 
+        mock_connect.assert_called_once_with(caller=AI_BRAIN_CALLER)
         self.assertIsNone(err)
         self.assertEqual(policy, stored)
         mock_brain.get_app_policy.assert_called_once_with()
@@ -239,9 +392,11 @@ class TestAiBrainPolicyPersistence(unittest.TestCase):
             mock_brain = _make_mock_brain()
             with (
                 patch("src.summarizer.ai_brain.is_configured", return_value=True),
-                patch("src.summarizer.ai_brain.connect", return_value=mock_brain),
+                patch("src.summarizer.ai_brain.connect", return_value=mock_brain) as mock_connect,
             ):
                 saved = save_ai_brain_policy(llm_tier=llm_t, search_tier=search_t)
+
+            mock_connect.assert_called_once_with(caller=AI_BRAIN_CALLER)
 
             expected = AppBrainPolicy(
                 llm_tier=expected_llm,
@@ -259,8 +414,126 @@ class TestAiBrainPolicyPersistence(unittest.TestCase):
             save_ai_brain_policy(llm_tier="ultra", search_tier="free")
 
 
+class TestAiBrainVersionStatusAndCache(unittest.TestCase):
+    """Prüft Live-Versionsstatus, Legacy-Fallback und den 300s `st.session_state`-Cache."""
+
+    def setUp(self) -> None:
+        reset_ai_brain_profile_cache()
+
+    def tearDown(self) -> None:
+        reset_ai_brain_profile_cache()
+
+    def test_version_status_offline(self) -> None:
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=False),
+            patch("src.summarizer.ai_brain.connect") as mock_connect,
+        ):
+            display = load_ai_brain_version_status()
+
+        mock_connect.assert_not_called()
+        self.assertIsNotNone(display)
+        assert display is not None
+        self.assertEqual(display.status, "Offline")
+        self.assertIn("Offline", display.caption)
+        self.assertIsNone(display.warning)
+
+    def test_version_status_online_up_to_date(self) -> None:
+        status = BrainVersionStatus(
+            installed_version="0.45.0",
+            latest_version="0.45.0",
+            is_up_to_date=True,
+            status="Up to date",
+            summary="AI-Brain v0.45.0 (Up to date)",
+        )
+        mock_brain = _make_mock_brain(version_status=status)
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", return_value=mock_brain) as mock_connect,
+        ):
+            display = load_ai_brain_version_status()
+
+        mock_connect.assert_called_once_with(caller=AI_BRAIN_CALLER)
+        self.assertIsNotNone(display)
+        assert display is not None
+        self.assertEqual(display.status, "Up to date")
+        self.assertIn("v0.45.0", display.caption)
+        self.assertIn("Up to date", display.caption)
+        self.assertIsNone(display.warning)
+
+    def test_version_status_online_update_available(self) -> None:
+        status = BrainVersionStatus(
+            installed_version="0.44.0",
+            latest_version="0.45.0",
+            is_up_to_date=False,
+            status="Update available",
+            summary="AI-Brain v0.44.0 (latest: v0.45.0)",
+        )
+        mock_brain = _make_mock_brain(version_status=status)
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", return_value=mock_brain),
+        ):
+            display = load_ai_brain_version_status()
+
+        self.assertIsNotNone(display)
+        assert display is not None
+        self.assertEqual(display.status, "Update available")
+        self.assertIn("Update available", display.caption)
+        self.assertIsNotNone(display.warning)
+        assert display.warning is not None
+        self.assertIn("Reboot app", display.warning)
+
+    def test_version_status_legacy_brain_without_get_version_status(self) -> None:
+        legacy_brain = _LegacyBrain("ok")
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", return_value=legacy_brain),
+        ):
+            display = load_ai_brain_version_status()
+
+        self.assertIsNotNone(display)
+        assert display is not None
+        self.assertEqual(display.status, "Legacy")
+        self.assertIsNone(display.warning)
+        self.assertIn("AI-Brain", display.caption)
+
+    def test_session_state_version_status_cache_ttl_300s(self) -> None:
+        fake_state: dict[str, object] = {}
+        sample_display = AiBrainVersionDisplay(
+            caption="AI-Brain `v0.45.0` · Up to date",
+            warning=None,
+            installed_version="0.45.0",
+            latest_version="0.45.0",
+            status="Up to date",
+            is_up_to_date=True,
+        )
+        with (
+            patch("src.ui.tabs.ki_tab.st.session_state", fake_state),
+            patch("src.ui.tabs.ki_tab.is_ai_brain_configured", return_value=True),
+            patch(
+                "src.ui.tabs.ki_tab.load_ai_brain_version_status",
+                return_value=sample_display,
+            ) as mock_load,
+            patch("src.ui.tabs.ki_tab.time.monotonic", side_effect=[100.0, 250.0, 401.0]),
+        ):
+            res1 = get_cached_ai_brain_version_status()
+            res2 = get_cached_ai_brain_version_status()
+            res3 = get_cached_ai_brain_version_status()
+
+        self.assertEqual(res1, sample_display)
+        self.assertEqual(res2, sample_display)
+        self.assertEqual(res3, sample_display)
+        self.assertEqual(mock_load.call_count, 2)
+
+
 class TestKiTabAiBrainOptionsUi(unittest.TestCase):
     """Prüft '⚙️ AI-Brain Optionen' und den alleinstehenden Generieren-Button in `ki_tab.py`."""
+
+    def setUp(self) -> None:
+        reset_ai_brain_profile_cache()
+
+    def tearDown(self) -> None:
+        reset_ai_brain_profile_cache()
 
     @staticmethod
     def _run_ki_tab_script() -> None:
@@ -311,6 +584,8 @@ class TestKiTabAiBrainOptionsUi(unittest.TestCase):
             self.assertFalse(at.exception, f"Unexpected UI exception: {at.exception}")
             md_texts = " ".join(m.value for m in at.markdown)
             self.assertIn("🟢 AI-Brain Online", md_texts)
+            cap_texts = " ".join(c.value for c in at.caption)
+            self.assertIn("Up to date", cap_texts)
             mock_brain.get_app_policy.assert_called_once()
             self.assertEqual(len(at.expander), 2)
 
@@ -366,6 +641,90 @@ class TestKiTabAiBrainOptionsUi(unittest.TestCase):
         self.assertTrue(search_sel.disabled)
         self.assertEqual(len([b for b in at.button if b.key == "btn_save_ai_brain_policy"]), 0)
         self.assertEqual(len([b for b in at.button if b.key == "btn_generate_briefing"]), 0)
+
+    def test_ki_tab_shows_stale_version_warning_when_update_available(self) -> None:
+        stale_status = BrainVersionStatus(
+            installed_version="0.44.0",
+            latest_version="0.45.0",
+            is_up_to_date=False,
+            status="Update available",
+            summary="AI-Brain v0.44.0 (latest: v0.45.0)",
+        )
+        mock_brain = _make_mock_brain(version_status=stale_status)
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", return_value=mock_brain),
+        ):
+            at = AppTest.from_function(self._run_ki_tab_script, default_timeout=20)
+            at.session_state["_test_is_admin"] = True
+            at.session_state["cached_summary"] = "## Tech & AI\n- **[A](https://example.com)**: Ok"
+            at.run()
+
+        self.assertFalse(at.exception, f"Unexpected UI exception: {at.exception}")
+        cap_texts = " ".join(c.value for c in at.caption)
+        warn_texts = " ".join(w.value for w in at.warning)
+        self.assertIn("Update available", cap_texts)
+        self.assertIn("Reboot app", warn_texts)
+
+
+class TestSidebarAiBrainVersionStatusUi(unittest.TestCase):
+    """Smoke-Tests für die AI-Brain-Versionsanzeige in der Sidebar von `src/webapp.py`."""
+
+    def setUp(self) -> None:
+        reset_ai_brain_profile_cache()
+
+    def tearDown(self) -> None:
+        reset_ai_brain_profile_cache()
+
+    @staticmethod
+    def _create_app_test() -> AppTest:
+        app_path = str(Path(__file__).resolve().parent.parent / "streamlit_app.py")
+        at = AppTest.from_file(app_path, default_timeout=30)
+        at.session_state["authenticated"] = True
+        at.session_state["auth_role"] = "admin"
+        at.session_state["cached_news_data"] = SAMPLE_NEWS
+        at.session_state["cached_rss_registry"] = {
+            "all": {"url": "https://example.com/all.xml", "item_count": 1},
+            "briefing": {"url": "https://example.com/briefing.xml", "item_count": 1},
+        }
+        return at
+
+    def test_sidebar_renders_up_to_date_and_stale_warning(self) -> None:
+        up_to_date = BrainVersionStatus(
+            installed_version="0.45.0",
+            latest_version="0.45.0",
+            is_up_to_date=True,
+            status="Up to date",
+        )
+        mock_brain_ok = _make_mock_brain(version_status=up_to_date)
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", return_value=mock_brain_ok),
+        ):
+            at_ok = self._create_app_test()
+            at_ok.run()
+
+        self.assertFalse(at_ok.exception, f"Unexpected sidebar exception: {at_ok.exception}")
+        self.assertIn("Up to date", " ".join(c.value for c in at_ok.sidebar.caption))
+        self.assertEqual(len(at_ok.sidebar.warning), 0)
+
+        stale = BrainVersionStatus(
+            installed_version="0.44.0",
+            latest_version="0.45.0",
+            is_up_to_date=False,
+            status="Update available",
+        )
+        mock_brain_stale = _make_mock_brain(version_status=stale)
+        with (
+            patch("src.summarizer.ai_brain.is_configured", return_value=True),
+            patch("src.summarizer.ai_brain.connect", return_value=mock_brain_stale),
+        ):
+            at_stale = self._create_app_test()
+            at_stale.run()
+
+        self.assertFalse(at_stale.exception, f"Unexpected sidebar exception: {at_stale.exception}")
+        self.assertIn("Update available", " ".join(c.value for c in at_stale.sidebar.caption))
+        self.assertIn("Reboot app", " ".join(w.value for w in at_stale.sidebar.warning))
 
 
 class TestAiBrainOnlyArchitecture(unittest.TestCase):

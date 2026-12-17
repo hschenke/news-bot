@@ -22,8 +22,10 @@ from src.storage import get_storage
 from src.summarizer import (
     DEFAULT_DIRECTIVES,
     DEFAULT_MAIN_PROMPT_TEMPLATE,
+    AiBrainVersionDisplay,
     is_ai_brain_configured,
     load_ai_brain_policy,
+    load_ai_brain_version_status,
     save_ai_brain_policy,
     summarize_news_with_gemini,
 )
@@ -40,6 +42,47 @@ _TIER_LABELS: dict[BrainTier, str] = {
     BrainTier.PAID: "Paid",
 }
 _POLICY_CACHE_TTL_SECONDS: float = 60.0
+_VERSION_STATUS_CACHE_TTL_SECONDS: float = 300.0
+
+
+def get_cached_ai_brain_version_status(
+    force_reload: bool = False,
+) -> AiBrainVersionDisplay | None:
+    """Loads the AI-Brain version status with a 300s `st.session_state` cache."""
+    configured = is_ai_brain_configured()
+    now = time.monotonic()
+    cached = st.session_state.get("_ai_brain_version_status")
+    cached_ts = float(st.session_state.get("_ai_brain_version_status_ts") or 0.0)
+    cached_cfg = st.session_state.get("_ai_brain_version_status_configured")
+    if (
+        not force_reload
+        and isinstance(cached, AiBrainVersionDisplay)
+        and cached_cfg == configured
+        and (now - cached_ts) < _VERSION_STATUS_CACHE_TTL_SECONDS
+    ):
+        return cached
+
+    display = load_ai_brain_version_status()
+    if display is not None and display.status != "Error":
+        st.session_state["_ai_brain_version_status"] = display
+        st.session_state["_ai_brain_version_status_ts"] = now
+        st.session_state["_ai_brain_version_status_configured"] = configured
+    return display
+
+
+def render_ai_brain_version_status(
+    container: Any = st,
+    *,
+    show_warning: bool = True,
+) -> AiBrainVersionDisplay | None:
+    """Renders the cached AI-Brain version caption and optional stale-version warning."""
+    display = get_cached_ai_brain_version_status()
+    if display is None:
+        return None
+    container.caption(display.caption)
+    if show_warning and display.warning:
+        container.warning(display.warning)
+    return display
 
 
 def _get_cached_ai_brain_policy(force_reload: bool = False) -> tuple[AppBrainPolicy, str | None]:
@@ -85,6 +128,8 @@ def _render_ai_brain_options(is_admin: bool) -> bool:
             st.warning(
                 f"AI-Brain Policy konnte nicht geladen werden ({load_err}) – zeige News-Bot Defaults."
             )
+
+        render_ai_brain_version_status(st, show_warning=True)
 
         llm_idx = _TIER_OPTIONS.index(policy.llm_tier) if policy.llm_tier in _TIER_OPTIONS else 0
         search_idx = (
