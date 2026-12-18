@@ -5,9 +5,80 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:02:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:02:36 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Silver Palace - Early Impressions</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60780</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60780</guid>
+      <pubDate>Thu, 17 Dec 2026 19:41:45 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Gacha Gamer checked out Silver Palace: My Thoughts On Silver Palace...]]></description>
+    </item>
+    <item>
+      <title>Arena - Rebuilt Version 1.0 released</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60779</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60779</guid>
+      <pubDate>Thu, 17 Dec 2026 18:13:01 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Arena Rebuilt 1.0 has been released: The Elder Scrolls: Arena Rebuilt in Unity - 1.0 Launch Trailer (No DOSBox)]]></description>
+    </item>
+    <item>
+      <title>Titan Quest II - Deep Dive</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60778</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60778</guid>
+      <pubDate>Thu, 17 Dec 2026 14:46:22 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Learn more about Titan Quest II: Titan Quest II | 1.0 Deep Dive]]></description>
+    </item>
+    <item>
+      <title>Wardens of Avalon - Gameplay Overview</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60777</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60777</guid>
+      <pubDate>Thu, 17 Dec 2026 14:33:23 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[IGN shows some gameplay of Wardens of Avalon: Wardens of Avalon - Official Commentated Gameplay Overview Trailer]]></description>
+    </item>
+    <item>
+      <title>Gothic 1 Remake - 1 Million Copies sold</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60776</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60776</guid>
+      <pubDate>Thu, 17 Dec 2026 13:02:14 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Worthplaying reports that Gothic 1 Remake sold 1 million copies. You can get the game for 40% off.]]></description>
+    </item>
+    <item>
+      <title>Queen's Domain - 500K Copies sold</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60775</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60775</guid>
+      <pubDate>Thu, 17 Dec 2026 12:56:28 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPG Site reports that Queen's Domain sold 500K copies already.]]></description>
+    </item>
+    <item>
+      <title>Tainted Grail: A King Foretold - Initial Details</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60774</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60774</guid>
+      <pubDate>Thu, 17 Dec 2026 12:53:49 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Mortismal Gaming collected some info about Tainted Grail: A King Foretold: Tainted Grail: A King Foretold - Initial Details]]></description>
+    </item>
+    <item>
+      <title>KotOR - Thoughts on the Remake @ MG</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60773</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60773</guid>
+      <pubDate>Thu, 17 Dec 2026 12:50:22 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Mortismal Gaming shared his thoughts about the recently announced Star Wars: Knights of the Old Republic remake: My Thoughts On The KOTOR Remake]]></description>
+    </item>
   </channel>
 </rss>

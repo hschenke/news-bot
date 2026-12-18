@@ -5,62 +5,125 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:02:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:02:36 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Google Gemini Live Duplex 1: Sprach-KI hört zu, schaut hin und redet gleichzeitig</title>
-      <link>https://www.all-ai.de/news/news26top/gemini-live-duplex-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/gemini-live-duplex-start</guid>
-      <pubDate>Wed, 16 Dec 2026 20:34:00 GMT</pubDate>
+      <title>ElevenLabs startet Eleven Lipsync und löst das größte Problem beim KI-Dubbing</title>
+      <link>https://www.all-ai.de/news/news26top/elevenlabs-lypsync-dubbing-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/elevenlabs-lypsync-dubbing-start</guid>
+      <pubDate>Thu, 17 Dec 2026 18:59:37 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google startet Gemini Live 1 und das Full-Duplex-Modell Gemini Live Duplex 1. Die Sprach-KI sieht, hört und spricht gleichzeitig und führt neue Benchmarks an.]]></description>
+      <description><![CDATA[Mit Eleven Lipsync passt ElevenLabs erstmals selbst die Lippenbewegungen in übersetzten Videos bis 4K an. Was das KI-Modell leistet, wo es schwächelt und was es kostet.]]></description>
     </item>
     <item>
-      <title>ByteDance startet Seedance 2.6 mit nativem 4K und offiziellen Jet-Li-Szenen</title>
-      <link>https://www.all-ai.de/news/news26top/bytedance-seedance-2-6-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/bytedance-seedance-2-6-release</guid>
-      <pubDate>Wed, 16 Dec 2026 18:35:01 GMT</pubDate>
+      <title>Google bringt kompakte Medizin-KI für die lokale Suche aufs eigene Gerät</title>
+      <link>https://www.all-ai.de/news/news26top/google-gemma-medicine-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-gemma-medicine-start</guid>
+      <pubDate>Thu, 17 Dec 2026 18:51:30 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[ByteDance veröffentlicht Seedance 2.6 mit nativem 4K, einer günstigeren Flash-Variante und offiziellen Jet-Li-Szenen per Motion Transfer. Alle Neuerungen im Überblick.]]></description>
+      <description><![CDATA[Google DeepMind veröffentlicht EmbeddingGemma for Biomedicine. Das kompakte Open-Weights-Modell durchsucht Röntgenbilder, Arztbriefe und Zelldaten komplett offline.]]></description>
     </item>
     <item>
-      <title>Google stellt neues Gemini Titanium Modell vor</title>
-      <link>https://www.all-ai.de/news/news26top/google-titanium-modell-ki-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/google-titanium-modell-ki-release</guid>
-      <pubDate>Wed, 16 Dec 2026 16:50:30 GMT</pubDate>
+      <title>Anthropic zahlt bis zu 100 Millionen $ für Labortests von Claude-Thesen</title>
+      <link>https://www.all-ai.de/news/news26/anthropic-labortests-claude-thesen</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-labortests-claude-thesen</guid>
+      <pubDate>Thu, 17 Dec 2026 18:33:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google DeepMind startet mit Gemini Titanium ein hochspezialisiertes KI-Modell für Cybersicherheit. In 48 Stunden fand es über 100 Zero-Days, bleibt aber streng gesperrt.]]></description>
+      <description><![CDATA[Tausende Claude-Agenten liefern Hunderte Biologie-Thesen. Anthropic zahlt bis zu 100 Millionen $ für Labortests, knüpft die Förderung aber an eine Bedingung.]]></description>
     </item>
     <item>
-      <title>ChatGPT schreibt endlich wieder wie ein Mensch - Rang 1</title>
-      <link>https://www.all-ai.de/news/news26top/chatpgt-astra-6-3-schreiben-benchmark</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/chatpgt-astra-6-3-schreiben-benchmark</guid>
-      <pubDate>Wed, 16 Dec 2026 07:38:39 GMT</pubDate>
+      <title>Mistral 5 Nano schlägt größere Konkurrenz auf einer einzigen Grafikkarte</title>
+      <link>https://www.all-ai.de/news/news26/mistral-5-nano-stark</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/mistral-5-nano-stark</guid>
+      <pubDate>Thu, 17 Dec 2026 18:25:10 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mit GPT-6.3 Astra erobert OpenAI Platz eins der Text-Arena vor Google und Claude. Der Schreibstil wirkt wieder menschlich, und das Kontingent verdreifacht sich.]]></description>
+      <description><![CDATA[Mistral AI und NVIDIA veröffentlichen das Open-Weight-Modell Mistral 5 Nano Preview. Es schlägt Qwen3.8-Flash-Next, passt auf eine H100 und meidet Halluzinationen.]]></description>
     </item>
     <item>
-      <title>Google schließt mit Gemini Decision 2 an die Spitze auf und prüft nun auch Videos direkt</title>
-      <link>https://www.all-ai.de/news/news26/google-gemini-decision-2-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-gemini-decision-2-release</guid>
-      <pubDate>Wed, 16 Dec 2026 07:22:07 GMT</pubDate>
+      <title>RentAHuman: Wenn KI-Agenten plötzlich Menschen mieten</title>
+      <link>https://www.all-ai.de/news/beitrage2026/ki-mieten-menschen</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/ki-mieten-menschen</guid>
+      <pubDate>Thu, 17 Dec 2026 16:38:40 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google startet Gemini Decision 2 mit 79 Punkten im Decision Index. Das Modell prüft Text, Audio, PDFs und nativ Videos für 0,10$ pro Million Input-Token.]]></description>
+      <description><![CDATA[Über Websites wie RentAHuman.ai können KI-Agenten Menschen für Aufgaben in der realen Welt buchen. Wie das funktioniert und was in der Praxis wirklich dahintersteckt.]]></description>
     </item>
     <item>
-      <title>Metas »Gehirn-KI« baut gesehene Filme allein aus MRT-Scans nach</title>
-      <link>https://www.all-ai.de/news/beitrage2026/meta-gehirn-ki-mrt-scans-verrueckt</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/meta-gehirn-ki-mrt-scans-verrueckt</guid>
-      <pubDate>Wed, 16 Dec 2026 07:08:31 GMT</pubDate>
+      <title>Entwickler erschleicht sich mit KI-Agenten kompletten Universitätsabschluss</title>
+      <link>https://www.all-ai.de/news/beitrage2026/entwickler-ki-schulabschluss</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/entwickler-ki-schulabschluss</guid>
+      <pubDate>Thu, 17 Dec 2026 16:19:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Metas neuer Brain Perception Decoder baut aus MRT-Scans grobe 30-Sekunden-Clips von Filmen samt Ton und Dialogen nach. Wie das funktioniert und wo die Grenzen liegen.]]></description>
+      <description><![CDATA[Ein KI-Agent bestand 22 Kurse samt mündlichen Videoprüfungen und sicherte seinem Entwickler einen echten Hochschulabschluss. Selbst Dozenten lobten den Stil.]]></description>
+    </item>
+    <item>
+      <title>NEURA Robotics baut bei Stuttgart sein größtes Trainingszentrum für Roboter</title>
+      <link>https://www.all-ai.de/news/news26/neura-robotics-training-stuttgart</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/neura-robotics-training-stuttgart</guid>
+      <pubDate>Thu, 17 Dec 2026 16:05:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[NEURA Robotics eröffnet im Frühjahr 2027 auf dem Bosch-Campus bei Stuttgart sein größtes Trainingszentrum für humanoide Roboter. Das steckt hinter dem Konzept.]]></description>
+    </item>
+    <item>
+      <title>Physical Intelligence π1: Roboter arbeiten jetzt fast sieben Minuten am Stück</title>
+      <link>https://www.all-ai.de/news/news26/physical-intelligence-1-roboter</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/physical-intelligence-1-roboter</guid>
+      <pubDate>Thu, 17 Dec 2026 09:23:04 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Physical Intelligence stellt π1 vor: Das neue Roboter-Modell verzehnfacht den Zeithorizont auf knapp sieben Minuten, schlägt GPT-6.2 Astra und bleibt geschlossen.]]></description>
+    </item>
+    <item>
+      <title>Mysteriöser 8,6-Milliarden-Deal: Steckt OpenAI hinter Cloudflares großem CPU-Ausbau?</title>
+      <link>https://www.all-ai.de/news/news26/openai-cloudflare-milliarden-deal</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/openai-cloudflare-milliarden-deal</guid>
+      <pubDate>Thu, 17 Dec 2026 09:10:54 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Cloudflare meldet einen 8,6-Milliarden-Deal für klassische CPUs. Der Kunde bleibt geheim, doch Analysten tippen auf OpenAI und dessen neue Dauer-Agenten.]]></description>
+    </item>
+    <item>
+      <title>Achtung: KI erkennt deine PIN an deiner Handbewegung</title>
+      <link>https://www.all-ai.de/news/news26top/ki-pin-erkennung-astra-gpt-6-3</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/ki-pin-erkennung-astra-gpt-6-3</guid>
+      <pubDate>Thu, 17 Dec 2026 08:57:38 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[GPT-6.3 Astra errät vierstellige iPhone-Codes und verdeckte Handschrift allein anhand von Handbewegungen im Video. Was hinter den Tests steckt und wie man sich schützt.]]></description>
+    </item>
+    <item>
+      <title>Tencent startet Hy Image 3.5 für rund drei Cent pro Bild</title>
+      <link>https://www.all-ai.de/news/news26/tencent-hy-image-3-5-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/tencent-hy-image-3-5-start</guid>
+      <pubDate>Thu, 17 Dec 2026 08:40:43 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Tencent startet Hy Image 3.5 für 0,032$ pro 2K-Bild. Das Modell liefert transparente PNGs, Bildserien und Ebenen für KI-Agenten, bleibt aber geschlossen.]]></description>
+    </item>
+    <item>
+      <title>Meta Muse Image 2: Starke KI-Bilder für einen Cent</title>
+      <link>https://www.all-ai.de/news/news26top/meta-muse-image-2-gut-guenstig-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/meta-muse-image-2-gut-guenstig-start</guid>
+      <pubDate>Thu, 17 Dec 2026 07:50:05 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Meta Muse Image 2 kostet nur 0,01$ pro Bild und schlägt in Benchmarks sogar teurere Modelle wie Googles Nano Banana 3. Alle Details zu Qualität, Editing und API.]]></description>
+    </item>
+    <item>
+      <title>Meta Muse Video 2 setzt sich an die Spitze der Video-KI</title>
+      <link>https://www.all-ai.de/news/news26top/meta-muse-video-2-ki-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/meta-muse-video-2-ki-start</guid>
+      <pubDate>Thu, 17 Dec 2026 07:33:10 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Meta Muse Video 2 erobert Platz eins der KI-Video-Benchmarks vor Google und Kling. Alle Details zu 30-Sekunden-Clips, Instagram-Vorteil, Preisen und Grenzen.]]></description>
     </item>
   </channel>
 </rss>
