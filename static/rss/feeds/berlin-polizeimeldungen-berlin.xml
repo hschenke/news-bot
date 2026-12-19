@@ -5,9 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=Polizeimeldungen+Berlin</link>
     <description>RSS-Feed für die Quelle 'Polizeimeldungen Berlin' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:02:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:01:11 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-polizeimeldungen-berlin.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Falsche Stromanbietervertreter überfallen Seniorin</title>
+      <link>https://www.berlin.de/polizei/polizeimeldungen/2026/pressemitteilung.1754348.php</link>
+      <guid isPermaLink="false">/polizei/polizeimeldungen/2026/pressemitteilung.1754348.php</guid>
+      <pubDate>Fri, 18 Dec 2026 13:52:33 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.berlin.de/polizei/polizeimeldungen/index.php/rss">Polizeimeldungen Berlin</source>
+      <description><![CDATA[📍 **Marzahn-Hellersdorf** – Gestern Nachmittag ist eine Seniorin in ihrer Wohnung in Marzahn von zwei bislang unbekannten Männern überfallen worden. Nach bisherigen Erkenntnissen klingelte gegen 16 Uhr ein Mann an der Wohnungstür einer 69-Jährigen in einem Mehrfamilienhaus an der Märkischen Allee und gab sich als Mitarbeite...]]></description>
+    </item>
   </channel>
 </rss>
