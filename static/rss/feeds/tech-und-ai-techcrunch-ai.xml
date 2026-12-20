@@ -5,44 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:01:11 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:01:06 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
-      <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3201166</guid>
-      <pubDate>Fri, 18 Dec 2026 23:43:27 GMT</pubDate>
+      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
+      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3201744</guid>
+      <pubDate>Sat, 19 Dec 2026 20:43:28 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.]]></description>
+      <description><![CDATA[An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”]]></description>
     </item>
     <item>
-      <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
-      <link>https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3201173</guid>
-      <pubDate>Fri, 18 Dec 2026 22:19:44 GMT</pubDate>
+      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
+      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3201736</guid>
+      <pubDate>Sat, 19 Dec 2026 20:05:57 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.]]></description>
-    </item>
-    <item>
-      <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
-      <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3201329</guid>
-      <pubDate>Fri, 18 Dec 2026 20:48:26 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.]]></description>
-    </item>
-    <item>
-      <title>OpenAI adds live video chat to ChatGPT</title>
-      <link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3201021</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.]]></description>
+      <description><![CDATA[Anthropic said, "We expect this approach to be unpopular."]]></description>
     </item>
   </channel>
 </rss>
