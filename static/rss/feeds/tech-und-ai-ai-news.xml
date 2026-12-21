@@ -5,44 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:01:08 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Higgsfield startet Anime Studio für bis zu 45 Sekunden lange Anime-Szenen</title>
-      <link>https://www.all-ai.de/news/news26/higgsfield-anime-studio-start</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/higgsfield-anime-studio-start</guid>
-      <pubDate>Sat, 19 Dec 2026 08:19:27 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Higgsfield Anime Studio macht aus Skripten bis zu 45 Sekunden lange 1080p-Anime-Szenen und läuft per MCP in ChatGPT und Claude. Alle Details und Preise im Überblick.]]></description>
-    </item>
-    <item>
-      <title>Anthropic bremst Claude Opus 5.6 gezielt ein</title>
-      <link>https://www.all-ai.de/news/news26top/anthropic-claude-opus-5-6-info</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/anthropic-claude-opus-5-6-info</guid>
-      <pubDate>Sat, 19 Dec 2026 08:05:59 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Anthropic kündigt neue Sperren für sein nächstes Opus-Modell an und deutet Claude Opus 5.6 an. Warum das Modell eingebremst wird und was Nutzer erwartet.]]></description>
-    </item>
-    <item>
-      <title>Microsoft bringt quantensichere Verschlüsselung schon 2027</title>
-      <link>https://www.all-ai.de/news/news26/microsoft-quanten-ki-probleme</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/microsoft-quanten-ki-probleme</guid>
-      <pubDate>Sat, 19 Dec 2026 07:50:05 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Microsoft zieht die Umstellung auf quantensichere Verschlüsselung von 2029 auf Ende 2027 vor. Neue KI-Modelle könnten Schwachstellen in heutigen Verfahren schneller finden.]]></description>
-    </item>
-    <item>
-      <title>Meta veröffentlicht Muse Glimmer 1.5 für lokale KI-Agenten</title>
-      <link>https://www.all-ai.de/news/news26top/muse-glimmer-1-5-ki-lokal</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/muse-glimmer-1-5-ki-lokal</guid>
-      <pubDate>Sat, 19 Dec 2026 07:35:17 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Meta veröffentlicht Muse Glimmer 1.5 unter Apache 2.0. Das lokale 30B-Modell verarbeitet Text, Bild sowie Video und überzeugt bei Coding-Agenten.]]></description>
-    </item>
+
   </channel>
 </rss>

@@ -5,26 +5,53 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:01:08 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’</title>
-      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3201744</guid>
-      <pubDate>Sat, 19 Dec 2026 20:43:28 GMT</pubDate>
+      <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
+      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3201732</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”]]></description>
+      <description><![CDATA[Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.]]></description>
     </item>
     <item>
-      <title>Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?</title>
-      <link>https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3201736</guid>
-      <pubDate>Sat, 19 Dec 2026 20:05:57 GMT</pubDate>
+      <title>‘Dune’ director says ‘there’s no AI in the film’</title>
+      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3201818</guid>
+      <pubDate>Sun, 20 Dec 2026 21:48:42 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Anthropic said, "We expect this approach to be unpopular."]]></description>
+      <description><![CDATA["If it replaces human creativity, then there's a problem."]]></description>
+    </item>
+    <item>
+      <title>US Senate passes new chip export controls</title>
+      <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3201807</guid>
+      <pubDate>Sun, 20 Dec 2026 21:05:06 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[The House could take up the bill on Monday.]]></description>
+    </item>
+    <item>
+      <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
+      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3201781</guid>
+      <pubDate>Sun, 20 Dec 2026 17:26:34 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.]]></description>
+    </item>
+    <item>
+      <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
+      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3201327</guid>
+      <pubDate>Sun, 20 Dec 2026 16:10:00 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
+      <description><![CDATA[Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.]]></description>
     </item>
   </channel>
 </rss>

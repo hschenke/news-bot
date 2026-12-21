@@ -5,158 +5,203 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News</link>
     <description>RSS-Feed für die Quelle 'Hacker News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:01:08 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>AMD's Venice SoC: Navigating the Data Canals</title>
-      <link>https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</link>
-      <guid isPermaLink="false">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</guid>
-      <pubDate>Sun, 20 Dec 2026 03:36:13 GMT</pubDate>
+      <title>Multiple Bangladeshi banks suspend digital services to address cyberattack risks</title>
+      <link>https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</link>
+      <guid isPermaLink="false">https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661</guid>
+      <pubDate>Mon, 21 Dec 2026 03:14:44 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s</title>
-      <link>https://compute.cheap/models/deepseek-v4-1-flash</link>
-      <guid isPermaLink="false">https://compute.cheap/models/deepseek-v4-1-flash</guid>
-      <pubDate>Sun, 20 Dec 2026 02:44:21 GMT</pubDate>
+      <title>Anthropic designed Rattle to prevent ML research</title>
+      <link>https://twitter.com/macintogdev/status/2134722652149358923</link>
+      <guid isPermaLink="false">https://twitter.com/macintogdev/status/2134722652149358923</guid>
+      <pubDate>Mon, 21 Dec 2026 03:09:08 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</title>
-      <link>https://github.com/gianklug/esp-dect</link>
-      <guid isPermaLink="false">https://github.com/gianklug/esp-dect</guid>
-      <pubDate>Sun, 20 Dec 2026 02:43:03 GMT</pubDate>
+      <title>MIT IAP 2027</title>
+      <link>https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</link>
+      <guid isPermaLink="false">https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/</guid>
+      <pubDate>Mon, 21 Dec 2026 02:36:01 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Claudnt: A chatbot that refuses every request</title>
-      <link>https://www.daniellitt.com/research-preview/</link>
-      <guid isPermaLink="false">https://www.daniellitt.com/research-preview/</guid>
-      <pubDate>Sun, 20 Dec 2026 02:16:33 GMT</pubDate>
+      <title>Yubikey-Agent, Now with Post-Quantum SSH Keys</title>
+      <link>https://words.filippo.io/yubikey-agent-pqc/</link>
+      <guid isPermaLink="false">https://words.filippo.io/yubikey-agent-pqc/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:59:29 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</title>
-      <link>https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</link>
-      <guid isPermaLink="false">https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture</guid>
-      <pubDate>Sun, 20 Dec 2026 00:59:15 GMT</pubDate>
+      <title>EY study: 58% employees say checking the output of AI agents takes more effort</title>
+      <link>https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</link>
+      <guid isPermaLink="false">https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned</guid>
+      <pubDate>Mon, 21 Dec 2026 01:58:31 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Don't pay Claude API rates</title>
-      <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
-      <guid isPermaLink="false">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
-      <pubDate>Sat, 19 Dec 2026 22:47:07 GMT</pubDate>
+      <title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
+      <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
+      <guid isPermaLink="false">https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</guid>
+      <pubDate>Mon, 21 Dec 2026 01:45:19 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>SSHush – a policy-aware SSH agent</title>
-      <link>https://sshu.sh/</link>
-      <guid isPermaLink="false">https://sshu.sh/</guid>
-      <pubDate>Sat, 19 Dec 2026 22:27:57 GMT</pubDate>
+      <title>Anthropic to block Claude from being used to pretrain new AI models</title>
+      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Signal Desktop Retains Contact Info After You Delete a Chat</title>
-      <link>https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/</link>
-      <guid isPermaLink="false">https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/</guid>
-      <pubDate>Sat, 19 Dec 2026 20:49:45 GMT</pubDate>
+      <title>Anthropic's developer backlash has officially broken a GitHub record</title>
+      <link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
+      <guid isPermaLink="false">https://twitter.com/hanoverr56/status/2134663585133412667</guid>
+      <pubDate>Mon, 21 Dec 2026 00:50:08 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel</title>
-      <link>https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</link>
-      <guid isPermaLink="false">https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html</guid>
-      <pubDate>Sat, 19 Dec 2026 20:02:01 GMT</pubDate>
+      <title>Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
+      <link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
+      <guid isPermaLink="false">https://danclark.org/blog/anthropic-verified-ai-guardrails</guid>
+      <pubDate>Mon, 21 Dec 2026 00:41:17 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Tell HN: LinkedIn is resorting to fraud to sell premium</title>
-      <link>https://news.ycombinator.com/item?id=50968901</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50968901</guid>
-      <pubDate>Sat, 19 Dec 2026 19:18:21 GMT</pubDate>
+      <title>Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)</title>
+      <link>https://news.ycombinator.com/item?id=50983558</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50983558</guid>
+      <pubDate>Mon, 21 Dec 2026 00:30:04 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</title>
-      <link>https://news.ycombinator.com/item?id=50968353</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50968353</guid>
-      <pubDate>Sat, 19 Dec 2026 18:29:30 GMT</pubDate>
+      <title>Japan's smartphone act at one year: app fees fall, 4% switched browser or search</title>
+      <link>https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</link>
+      <guid isPermaLink="false">https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens</guid>
+      <pubDate>Mon, 21 Dec 2026 00:22:16 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Brilliant computer chip Diné weaving</title>
-      <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
-      <guid isPermaLink="false">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</guid>
-      <pubDate>Sat, 19 Dec 2026 17:58:06 GMT</pubDate>
+      <title>Goodbye, Anthropic</title>
+      <link>https://verne.sh/goodbye-anthropic/</link>
+      <guid isPermaLink="false">https://verne.sh/goodbye-anthropic/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:50:36 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Precision Clock XL</title>
-      <link>https://mitxela.com/projects/precision_clock_xl</link>
-      <guid isPermaLink="false">https://mitxela.com/projects/precision_clock_xl</guid>
-      <pubDate>Sat, 19 Dec 2026 17:15:26 GMT</pubDate>
+      <title>Hacks went exponential in 2026 – CVEs hit a 32x pace</title>
+      <link>https://www.petervijeh.com/projects/hacks-and-outages</link>
+      <guid isPermaLink="false">https://www.petervijeh.com/projects/hacks-and-outages</guid>
+      <pubDate>Sun, 20 Dec 2026 23:18:37 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>MIT + NO CLAUDE License (MITNC-1.0)</title>
-      <link>https://github.com/the-shop/mitnc</link>
-      <guid isPermaLink="false">https://github.com/the-shop/mitnc</guid>
-      <pubDate>Sat, 19 Dec 2026 16:14:51 GMT</pubDate>
+      <title>Mixture-of-Loops Transformer</title>
+      <link>https://arxiv.org/abs/2611.34923</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2611.34923</guid>
+      <pubDate>Sun, 20 Dec 2026 22:37:03 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>1Password to stop using Linux devices after fake job interview led to breach</title>
-      <link>https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</link>
-      <guid isPermaLink="false">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</guid>
-      <pubDate>Sat, 19 Dec 2026 15:15:45 GMT</pubDate>
+      <title>Iskierka – programming language for synthetic data generation</title>
+      <link>https://github.com/wojfil/iskierka</link>
+      <guid isPermaLink="false">https://github.com/wojfil/iskierka</guid>
+      <pubDate>Sun, 20 Dec 2026 20:53:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>What code looks like when you're blind</title>
-      <link>https://quin.fyi/posts/what-code-looks-like.html</link>
-      <guid isPermaLink="false">https://quin.fyi/posts/what-code-looks-like.html</guid>
-      <pubDate>Sat, 19 Dec 2026 14:10:05 GMT</pubDate>
+      <title>I got a live feed of everyone's Gemini chat titles</title>
+      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
+      <guid isPermaLink="false">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
+      <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Anthropic is becoming one of the greatest threats to scientific freedom</title>
-      <link>https://twitter.com/mark_k/status/2134189805395120497</link>
-      <guid isPermaLink="false">https://twitter.com/mark_k/status/2134189805395120497</guid>
-      <pubDate>Sat, 19 Dec 2026 14:06:24 GMT</pubDate>
+      <title>3FS: High Performance Distributed Filesystem</title>
+      <link>https://github.com/deepseek-ai/3fs</link>
+      <guid isPermaLink="false">https://github.com/deepseek-ai/3fs</guid>
+      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>A 17 year old macOS bug</title>
+      <link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
+      <guid isPermaLink="false">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
+      <pubDate>Sun, 20 Dec 2026 18:11:16 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Luxir: Open-source, Full-text, vector and faceted search with analytics engine</title>
+      <link>https://luxir.org/</link>
+      <guid isPermaLink="false">https://luxir.org/</guid>
+      <pubDate>Sun, 20 Dec 2026 17:54:24 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Ask HN: What are your predictions for 2027?</title>
+      <link>https://news.ycombinator.com/item?id=50977627</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50977627</guid>
+      <pubDate>Sun, 20 Dec 2026 15:06:01 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>Block Anthropic traffic from your websites</title>
+      <link>https://github.com/LEXUGE/robotic</link>
+      <guid isPermaLink="false">https://github.com/LEXUGE/robotic</guid>
+      <pubDate>Sun, 20 Dec 2026 12:37:23 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://news.ycombinator.com/rss">Hacker News</source>
+      <description><![CDATA[Comments]]></description>
+    </item>
+    <item>
+      <title>40C3 – Schedule Calendar</title>
+      <link>https://fahrplan.events.ccc.de/congress/2026/fahrplan/</link>
+      <guid isPermaLink="false">https://fahrplan.events.ccc.de/congress/2026/fahrplan/</guid>
+      <pubDate>Sun, 20 Dec 2026 10:20:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
