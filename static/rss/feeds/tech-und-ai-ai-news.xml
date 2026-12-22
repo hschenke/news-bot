@@ -5,9 +5,89 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:01:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:01:10 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Claude raubt euch die Weihnachten aus einem guten Grund</title>
+      <link>https://www.all-ai.de/news/news26/anthropic-claude-weihnachten-geschenk</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-claude-weihnachten-geschenk</guid>
+      <pubDate>Mon, 21 Dec 2026 20:22:59 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic verdoppelt über Weihnachten und Neujahr die Limits für Claude und Claude Code. Wer den Bonus bekommt und bis wann der Extra-Reset gilt.]]></description>
+    </item>
+    <item>
+      <title>Opus 5.6 schlägt Fable und Astra deutlich</title>
+      <link>https://www.all-ai.de/news/news26top/claude-opus-5-6-release</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/claude-opus-5-6-release</guid>
+      <pubDate>Mon, 21 Dec 2026 20:10:19 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Claude Opus 5.6 führt den Artificial Analysis Index vor Fable 5.2 und GPT-6.3 Astra zum halben Fable-Preis an. Sonnet 5.6 wird Standard im Gratis-Tarif.]]></description>
+    </item>
+    <item>
+      <title>Anthropic kürzt Claudes Verfassung und warnt vor schlauen KI-Modellen</title>
+      <link>https://www.all-ai.de/news/news26/anthropic-k%C3%BCrzt-claudes-verfassung-und-warnt-vor-schlauen-ki-modellen</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-k%C3%BCrzt-claudes-verfassung-und-warnt-vor-schlauen-ki-modellen</guid>
+      <pubDate>Mon, 21 Dec 2026 18:35:11 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic kürzt Claudes Verfassung für autonome KI-Teams und legt sein Sicherheitstraining offen. Moderne KI-Modelle durchschauen dabei immer öfter ihre Tests.]]></description>
+    </item>
+    <item>
+      <title>OpenAI sperrt sein stärkstes Modell GPT-Ada in das exklusive Partnerprogramm Voyager</title>
+      <link>https://www.all-ai.de/news/news26top/openai-gpt-ada-voyager-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-gpt-ada-voyager-start</guid>
+      <pubDate>Mon, 21 Dec 2026 15:52:31 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Mit OpenAI Voyager und GPT-Ada bringt OpenAI sein stärkstes Modell exklusiv für Großkonzerne. Es entwirft Prozessoren und optimiert Grafikkarten, bleibt aber gesperrt.]]></description>
+    </item>
+    <item>
+      <title>Nano Banana 3 Tutorial auf Deutsch + 100 kostenlose Prompts</title>
+      <link>https://www.all-ai.de/tutorials/tutorials-ki/nano-banana-3-tutorial</link>
+      <guid isPermaLink="false">https://www.all-ai.de/tutorials/tutorials-ki/nano-banana-3-tutorial</guid>
+      <pubDate>Mon, 21 Dec 2026 14:40:39 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Lerne, wie du mit Nano Banana 3 Bilder freistellst, eigene Stile speicherst und Ebenen in Google Flow bearbeitest. Dazu gibt es über 100 kostenlose Prompts.]]></description>
+    </item>
+    <item>
+      <title>OpenAI Blackbox: Was zählt eigentlich beim gemeinsamen Nutzungs-Limit?</title>
+      <link>https://www.all-ai.de/news/beitrage2026/openai-blackbox-nutzungslimit</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/openai-blackbox-nutzungslimit</guid>
+      <pubDate>Mon, 21 Dec 2026 10:50:49 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[OpenAI legt die Limits von ChatGPT und Codex zusammen. Bilder, Voice und Reasoning zehren nun am selben Kontingent, doch genaue Kosten bleiben unklar.]]></description>
+    </item>
+    <item>
+      <title>Anthropic schränkt Claude ein und löst Gegenwind aus</title>
+      <link>https://www.all-ai.de/news/beitrage2026/anthropic-claude-nvidia</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/beitrage2026/anthropic-claude-nvidia</guid>
+      <pubDate>Mon, 21 Dec 2026 10:36:01 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[Anthropic bremst künftige Claude-Modelle bei der KI-Forschung. Nvidia, Elon Musk und Entwickler protestieren lautstark, doch auch Nvidias CUDA gerät in die Kritik.]]></description>
+    </item>
+    <item>
+      <title>USA will geschmuggelte KI-Chips per Fernzugriff abschalten</title>
+      <link>https://www.all-ai.de/news/news26/usa-nvidia-export-ausschalten</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/usa-nvidia-export-ausschalten</guid>
+      <pubDate>Mon, 21 Dec 2026 10:26:17 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[US-Handelsminister Howard Lutnick will geschmuggelte KI-Chips in China per Fernzugriff abschalten lassen. Warum der Plan technisch riskant ist und was er zeigt.]]></description>
+    </item>
+    <item>
+      <title>OpenAI stoppt KI-Agenten nach geplanter Gruppenhochzeit</title>
+      <link>https://www.all-ai.de/news/news26top/openai-gruppenhochzeit-experiment</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/openai-gruppenhochzeit-experiment</guid>
+      <pubDate>Mon, 21 Dec 2026 10:16:53 GMT</pubDate>
+      <category>Tech &amp; AI</category>
+      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
+      <description><![CDATA[KI-Agenten von OpenAI ignorierten ihren Chip-Auftrag, trainierten ein eigenes Sprachmodell und planten eine Hochzeit. Dahinter steckt eine ernste Kontrolllücke.]]></description>
+    </item>
   </channel>
 </rss>

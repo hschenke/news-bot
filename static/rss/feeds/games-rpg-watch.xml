@@ -5,53 +5,35 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:01:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:01:10 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Might &amp; Magic II - Gameplay</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60796</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60796</guid>
-      <pubDate>Sun, 20 Dec 2026 14:53:20 GMT</pubDate>
+      <title>Enshrouded - Review</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60799</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60799</guid>
+      <pubDate>Mon, 21 Dec 2026 06:58:30 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Dr. Incompetent checked out Might & Magic II: Gates to Another World: Might and Magic II: Gates to Another World | Classic Crawler RPG!]]></description>
+      <description><![CDATA[AVV Gaming checked out Enshrouded: Enshrouded is Criminally Underrated]]></description>
     </item>
     <item>
-      <title>Path of Exile 2 - Overview @ MG</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60795</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60795</guid>
-      <pubDate>Sun, 20 Dec 2026 12:40:02 GMT</pubDate>
+      <title>Edge of Memories - Review @ RPGFan</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60798</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60798</guid>
+      <pubDate>Mon, 21 Dec 2026 06:51:51 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Mortismal Gaming checked out Path of Exile 2: Check Out: Path Of Exile 2 (1.0 Release)]]></description>
+      <description><![CDATA[RPGFan reviewed Edge of Memories: Review: Edge of Memories This review is difficult to write. When Edge of Memories, an action RPG spinoff/sequel to the more traditional RPG Edge of Eternity, was initially announced, I was optimistic. While not a perfect game, Edge of Eternity displayed interesting design elements and an intriguing enough narrative that its less-than-conclusive ending left me wanting to explore more of its fantasy world, Heryon....]]></description>
     </item>
     <item>
-      <title>Wuthering Waves - Version 4.0 launches on December 22</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60794</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60794</guid>
-      <pubDate>Sun, 20 Dec 2026 06:57:56 GMT</pubDate>
+      <title>Never's End - Narrative Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60797</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60797</guid>
+      <pubDate>Mon, 21 Dec 2026 06:46:46 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Take a look at Wuthering Waves 4.0: Wuthering Waves Version 4.0 Update Preview]]></description>
-    </item>
-    <item>
-      <title>Turn Based Lovers - RPGs like Fallout</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60793</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60793</guid>
-      <pubDate>Sun, 20 Dec 2026 06:51:08 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[The Turn Based Lovers present RPGs like Fallout: Top 10 Turn-Based Isometric CRPGs like Fallout Timestamps 00:00 Intro01:15 ATOM RPG (PC, PlayStation, Xbox, Switch, Android, iOS)02:30 UnderRail (PC)04:21 Encased (PC)05:17 Wasteland Series (PC,...]]></description>
-    </item>
-    <item>
-      <title>RPG Crawler - CRPG News Roundup</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60792</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60792</guid>
-      <pubDate>Sun, 20 Dec 2026 06:32:35 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Like every week the RPG Crawler sums up the CRPG news: CRPG News Roundup (12-19-2026)]]></description>
+      <description><![CDATA[Hypertsect shared a narrative trailer for the tactical RPG Never's End: Never's End | Narrative Trailer Centuries after a terrible calamity brought civilization to its knees, an unnatural force known as the Never threatens to consume what remains of humanity....]]></description>
     </item>
   </channel>
 </rss>
