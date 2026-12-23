@@ -5,35 +5,17 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Enshrouded - Review</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60799</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60799</guid>
-      <pubDate>Mon, 21 Dec 2026 06:58:30 GMT</pubDate>
+      <title>Queen's Domain - Matt Chat #585</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60803</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60803</guid>
+      <pubDate>Tue, 22 Dec 2026 20:07:08 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[AVV Gaming checked out Enshrouded: Enshrouded is Criminally Underrated]]></description>
-    </item>
-    <item>
-      <title>Edge of Memories - Review @ RPGFan</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60798</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60798</guid>
-      <pubDate>Mon, 21 Dec 2026 06:51:51 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[RPGFan reviewed Edge of Memories: Review: Edge of Memories This review is difficult to write. When Edge of Memories, an action RPG spinoff/sequel to the more traditional RPG Edge of Eternity, was initially announced, I was optimistic. While not a perfect game, Edge of Eternity displayed interesting design elements and an intriguing enough narrative that its less-than-conclusive ending left me wanting to explore more of its fantasy world, Heryon....]]></description>
-    </item>
-    <item>
-      <title>Never's End - Narrative Trailer</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60797</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60797</guid>
-      <pubDate>Mon, 21 Dec 2026 06:46:46 GMT</pubDate>
-      <category>Games</category>
-      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Hypertsect shared a narrative trailer for the tactical RPG Never's End: Never's End | Narrative Trailer Centuries after a terrible calamity brought civilization to its knees, an unnatural force known as the Never threatens to consume what remains of humanity....]]></description>
+      <description><![CDATA[Matt Barton checked out Queen's Domain: Queen's Domain: Overwhelmingly Positive or Overwhelmingly Overhyped? | Matt Chat 585]]></description>
     </item>
   </channel>
 </rss>

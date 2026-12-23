@@ -5,9 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=Dungeon+crawler</link>
     <description>RSS-Feed für die Quelle 'Dungeon crawler' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:01:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-dungeon-crawler.xml" rel="self" type="application/rss+xml" />
-
+    <item>
+      <title>Epic Games gives away claw machine dungeon crawler free for 24 hours - Gamemeca</title>
+      <link>https://www.gamemeca.com/en/mv.php?gid=1786224</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:17118884970458506774</guid>
+      <pubDate>Wed, 23 Dec 2026 03:21:37 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[Dungeon Crawler is a turn-based title featuring a rather quirky combat system built around a crane machine. Players must venture deep into dungeons to ...]]></description>
+    </item>
+    <item>
+      <title>Epic Games Store New Free Game Announced: Dungeon Crawler - EGW.News</title>
+      <link>https://egw.news/gaming/news/39368/dungeon-crawler-is-the-new-free-game-on-epic-games-S5Jdo0ehX</link>
+      <guid isPermaLink="false">tag:google.com,2013:googlealerts/feed:1366613788173594336</guid>
+      <pubDate>Tue, 22 Dec 2026 22:59:42 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://www.google.com/alerts/feeds/04536167566068725751/1080678925900630527">Dungeon crawler</source>
+      <description><![CDATA[Dungeon Clawler also offers randomly generated dungeons, battles against various characters, and more. The giveaway will last for the next 24 hours, ...]]></description>
+    </item>
   </channel>
 </rss>
