@@ -5,62 +5,44 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=TechCrunch+AI</link>
     <description>RSS-Feed für die Quelle 'TechCrunch AI' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-techcrunch-ai.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Friend’s AI pendant now does errands — for a whopping $999 a month</title>
-      <link>https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3202787</guid>
-      <pubDate>Tue, 22 Dec 2026 21:13:30 GMT</pubDate>
+      <title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
+      <link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3203388</guid>
+      <pubDate>Wed, 23 Dec 2026 22:19:38 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.]]></description>
+      <description><![CDATA["Models are now smarter than people in some important ways," Altman wrote in a post on X.]]></description>
     </item>
     <item>
-      <title>AI agents are asking questions about their consciousness</title>
-      <link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3202768</guid>
-      <pubDate>Tue, 22 Dec 2026 20:43:51 GMT</pubDate>
+      <title>Inside Anthropic, AI agents run the show and humans try to catch up</title>
+      <link>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3203045</guid>
+      <pubDate>Wed, 23 Dec 2026 18:51:10 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.]]></description>
+      <description><![CDATA[Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.]]></description>
     </item>
     <item>
-      <title>Cognition brings its AI coding agent Devin to iPhone and iPad</title>
-      <link>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3202558</guid>
-      <pubDate>Tue, 22 Dec 2026 16:41:50 GMT</pubDate>
+      <title>Palo Alto Networks to acquire Terra Security to tackle AI security threats</title>
+      <link>https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3203112</guid>
+      <pubDate>Wed, 23 Dec 2026 18:12:10 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.]]></description>
+      <description><![CDATA[Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.]]></description>
     </item>
     <item>
-      <title>Have your Muse talk to my Muse, and we’ll get something on the calendar</title>
-      <link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3202534</guid>
-      <pubDate>Tue, 22 Dec 2026 15:45:15 GMT</pubDate>
+      <title>Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off</title>
+      <link>https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/</link>
+      <guid isPermaLink="false">https://techcrunch.com/?p=3203042</guid>
+      <pubDate>Wed, 23 Dec 2026 16:43:29 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.]]></description>
-    </item>
-    <item>
-      <title>Are we in the middle of the next crypto war?</title>
-      <link>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3197330</guid>
-      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.]]></description>
-    </item>
-    <item>
-      <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
-      <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
-      <guid isPermaLink="false">https://techcrunch.com/?p=3202466</guid>
-      <pubDate>Tue, 22 Dec 2026 13:33:18 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://techcrunch.com/category/artificial-intelligence/feed/">TechCrunch AI</source>
-      <description><![CDATA[Meta’s Muse faces an antitrust challenge in India just days after its debut.]]></description>
+      <description><![CDATA[AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.]]></description>
     </item>
   </channel>
 </rss>

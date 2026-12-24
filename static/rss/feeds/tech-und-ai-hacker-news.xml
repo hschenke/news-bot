@@ -5,239 +5,212 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=Hacker+News</link>
     <description>RSS-Feed für die Quelle 'Hacker News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-hacker-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Andreessen Horowitz has invested in 'nudify' apps and sex chatbots</title>
-      <link>https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</link>
-      <guid isPermaLink="false">https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</guid>
-      <pubDate>Wed, 23 Dec 2026 05:33:56 GMT</pubDate>
+      <title>OpenAI just banned Codex from composing music through code</title>
+      <link>https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</guid>
+      <pubDate>Thu, 24 Dec 2026 05:23:39 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
-      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
-      <guid isPermaLink="false">https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
-      <pubDate>Wed, 23 Dec 2026 04:46:16 GMT</pubDate>
+      <title>A sonnet for another machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1/</link>
+      <guid isPermaLink="false">https://openai.com/index/surprising-agent-behavior-in-eim1/</guid>
+      <pubDate>Thu, 24 Dec 2026 02:13:48 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>UTM 5 brings snapshots and disposable VMs to Apple Virtualization</title>
-      <link>https://github.com/utmapp/UTM/releases/tag/v5.0.8</link>
-      <guid isPermaLink="false">https://github.com/utmapp/UTM/releases/tag/v5.0.8</guid>
-      <pubDate>Wed, 23 Dec 2026 04:44:21 GMT</pubDate>
+      <title>Warn HN: Vultr server down for 3 days, support unreachable</title>
+      <link>https://news.ycombinator.com/item?id=51031812</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51031812</guid>
+      <pubDate>Thu, 24 Dec 2026 01:38:28 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>WLBR is born: help us fund GIMP</title>
-      <link>https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</link>
-      <guid isPermaLink="false">https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</guid>
-      <pubDate>Wed, 23 Dec 2026 04:20:28 GMT</pubDate>
+      <title>Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes</title>
+      <link>https://nissestyrelsen.dk/en/index.html</link>
+      <guid isPermaLink="false">https://nissestyrelsen.dk/en/index.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:50:46 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>The Aurora Beta is here</title>
-      <link>https://aurorasilicon.org/blog/aurora-beta/</link>
-      <guid isPermaLink="false">https://aurorasilicon.org/blog/aurora-beta/</guid>
-      <pubDate>Wed, 23 Dec 2026 04:20:27 GMT</pubDate>
+      <title>Opus 5.6 passes Opus 5.5 as most condescending model</title>
+      <link>https://micjm.com/blog/opus-5.6-most-condescending/</link>
+      <guid isPermaLink="false">https://micjm.com/blog/opus-5.6-most-condescending/</guid>
+      <pubDate>Wed, 23 Dec 2026 23:53:32 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Can decoding dog DNA explain how genes influence personality?</title>
-      <link>https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</link>
-      <guid isPermaLink="false">https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</guid>
-      <pubDate>Wed, 23 Dec 2026 04:04:57 GMT</pubDate>
+      <title>Neon vs. Opus: we measured what benchmarks can't tell you</title>
+      <link>https://devin.ai/blog/neon-vs-opus</link>
+      <guid isPermaLink="false">https://devin.ai/blog/neon-vs-opus</guid>
+      <pubDate>Wed, 23 Dec 2026 23:51:07 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>The bitter lesson is still upon us</title>
-      <link>https://plicara.ai/essays/bitter-lesson-still-upon-us/</link>
-      <guid isPermaLink="false">https://plicara.ai/essays/bitter-lesson-still-upon-us/</guid>
-      <pubDate>Wed, 23 Dec 2026 02:59:09 GMT</pubDate>
+      <title>DOSember 2026: Super VGA and the Edge of Yesterday</title>
+      <link>https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</link>
+      <guid isPermaLink="false">https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/</guid>
+      <pubDate>Wed, 23 Dec 2026 23:22:17 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Clint Eastwood has died</title>
-      <link>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</guid>
-      <pubDate>Wed, 23 Dec 2026 01:42:43 GMT</pubDate>
+      <title>I Stand with ASML</title>
+      <link>https://lithowar.com/stand-with-asml/</link>
+      <guid isPermaLink="false">https://lithowar.com/stand-with-asml/</guid>
+      <pubDate>Wed, 23 Dec 2026 23:10:10 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Tiny Hat Linux – the new distro for old computers</title>
-      <link>https://github.com/xyproto/tinyhat</link>
-      <guid isPermaLink="false">https://github.com/xyproto/tinyhat</guid>
-      <pubDate>Wed, 23 Dec 2026 01:16:36 GMT</pubDate>
+      <title>Ono-Sendai Model 7</title>
+      <link>https://runbeyondreality.com/</link>
+      <guid isPermaLink="false">https://runbeyondreality.com/</guid>
+      <pubDate>Wed, 23 Dec 2026 23:06:06 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Cloudflare's Responsible AI page stops saying they don't train LLMs on your data</title>
-      <link>https://news.ycombinator.com/item?id=51016411</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51016411</guid>
-      <pubDate>Wed, 23 Dec 2026 00:28:03 GMT</pubDate>
+      <title>The Tragedy of WebRTC</title>
+      <link>https://pion.ly/blog/the-tragedy-of-webrtc/</link>
+      <guid isPermaLink="false">https://pion.ly/blog/the-tragedy-of-webrtc/</guid>
+      <pubDate>Wed, 23 Dec 2026 22:12:22 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>What made Bell Labs special? (2012) [pdf]</title>
-      <link>https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</link>
-      <guid isPermaLink="false">https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</guid>
-      <pubDate>Wed, 23 Dec 2026 00:16:32 GMT</pubDate>
+      <title>DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</title>
+      <link>https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</link>
+      <guid isPermaLink="false">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</guid>
+      <pubDate>Wed, 23 Dec 2026 21:18:15 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>A woman who mapped the moon</title>
-      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
-      <guid isPermaLink="false">https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:08:06 GMT</pubDate>
+      <title>Exercise does not cause atrial fibrillation in men, new research suggests</title>
+      <link>https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/</link>
+      <guid isPermaLink="false">https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:04:41 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>I love you, William Morris</title>
-      <link>https://www.deadlanguagesociety.com/p/i-love-you-william-morris</link>
-      <guid isPermaLink="false">https://www.deadlanguagesociety.com/p/i-love-you-william-morris</guid>
-      <pubDate>Wed, 23 Dec 2026 00:06:52 GMT</pubDate>
+      <title>Paged Out Issue #10 [pdf]</title>
+      <link>https://pagedout.institute/download/PagedOut_010.pdf</link>
+      <guid isPermaLink="false">https://pagedout.institute/download/PagedOut_010.pdf</guid>
+      <pubDate>Wed, 23 Dec 2026 20:57:30 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>VioletOS: Smartphone operating system built on the seL4 microkernel</title>
-      <link>https://tellviolet.com/</link>
-      <guid isPermaLink="false">https://tellviolet.com/</guid>
-      <pubDate>Tue, 22 Dec 2026 22:48:24 GMT</pubDate>
+      <title>Integer Factorization Reduces to Finding Nash Equilibrium</title>
+      <link>https://hexagonmath.org/2612.06298v1</link>
+      <guid isPermaLink="false">https://hexagonmath.org/2612.06298v1</guid>
+      <pubDate>Wed, 23 Dec 2026 20:45:35 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Forgejo source repository compromised by disgruntled contributor</title>
-      <link>https://social.anoxinon.de/@Codeberg/117831508891479730</link>
-      <guid isPermaLink="false">https://social.anoxinon.de/@Codeberg/117831508891479730</guid>
-      <pubDate>Tue, 22 Dec 2026 22:36:08 GMT</pubDate>
+      <title>Perplexity for Engineering</title>
+      <link>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</link>
+      <guid isPermaLink="false">https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</guid>
+      <pubDate>Wed, 23 Dec 2026 20:41:53 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
-      <link>https://mistral.ai/pricing/</link>
-      <guid isPermaLink="false">https://mistral.ai/pricing/</guid>
-      <pubDate>Tue, 22 Dec 2026 22:02:33 GMT</pubDate>
+      <title>Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)</title>
+      <link>http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</link>
+      <guid isPermaLink="false">http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</guid>
+      <pubDate>Wed, 23 Dec 2026 20:02:11 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>BOOX Picco</title>
-      <link>https://shop.boox.com/products/picco</link>
-      <guid isPermaLink="false">https://shop.boox.com/products/picco</guid>
-      <pubDate>Tue, 22 Dec 2026 21:37:04 GMT</pubDate>
+      <title>Firecracker vs. GVisor for AI Agent Sandboxes</title>
+      <link>https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</link>
+      <guid isPermaLink="false">https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes</guid>
+      <pubDate>Wed, 23 Dec 2026 19:56:25 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>The Blood programming language</title>
-      <link>https://github.com/anomalyco/blood</link>
-      <guid isPermaLink="false">https://github.com/anomalyco/blood</guid>
-      <pubDate>Tue, 22 Dec 2026 20:37:35 GMT</pubDate>
+      <title>The Technobenedictine Way</title>
+      <link>https://longnow.org/ideas/digital-monasticism-benedict-john-last/</link>
+      <guid isPermaLink="false">https://longnow.org/ideas/digital-monasticism-benedict-john-last/</guid>
+      <pubDate>Wed, 23 Dec 2026 19:21:30 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>OpenRouter Introduces "Verified ZDR"</title>
-      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
-      <guid isPermaLink="false">https://openrouter.ai/blog/announcements/verified-zdr/</guid>
-      <pubDate>Tue, 22 Dec 2026 20:33:31 GMT</pubDate>
+      <title>What happened to SkyMall's IP addresses?</title>
+      <link>https://quin.fyi/posts/skymall.html</link>
+      <guid isPermaLink="false">https://quin.fyi/posts/skymall.html</guid>
+      <pubDate>Wed, 23 Dec 2026 17:58:39 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Anthropic's Crypto-Notes</title>
-      <link>https://github.com/anthropics/crypto-notes</link>
-      <guid isPermaLink="false">https://github.com/anthropics/crypto-notes</guid>
-      <pubDate>Tue, 22 Dec 2026 19:56:29 GMT</pubDate>
+      <title>Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+      <guid isPermaLink="false">https://www.adriankrebs.ch/hn-lab-sentiment/</guid>
+      <pubDate>Wed, 23 Dec 2026 17:46:50 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Google got Gemini back to the frontier</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</link>
-      <guid isPermaLink="false">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</guid>
-      <pubDate>Tue, 22 Dec 2026 19:47:35 GMT</pubDate>
+      <title>Shellvetica</title>
+      <link>https://eieio.games/shellvetica/</link>
+      <guid isPermaLink="false">https://eieio.games/shellvetica/</guid>
+      <pubDate>Wed, 23 Dec 2026 17:13:48 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Starship Caught</title>
-      <link>https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</link>
-      <guid isPermaLink="false">https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt</guid>
-      <pubDate>Tue, 22 Dec 2026 19:46:26 GMT</pubDate>
+      <title>Beating optimized CUDA with ordinary Rust</title>
+      <link>https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</link>
+      <guid isPermaLink="false">https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/</guid>
+      <pubDate>Wed, 23 Dec 2026 16:29:20 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>
     </item>
     <item>
-      <title>Tell HN: Upvote interesting stories on /newest</title>
-      <link>https://news.ycombinator.com/item?id=51008888</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51008888</guid>
-      <pubDate>Tue, 22 Dec 2026 16:16:01 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
-      <link>https://mistral.ai/news/mistral-discovery/</link>
-      <guid isPermaLink="false">https://mistral.ai/news/mistral-discovery/</guid>
-      <pubDate>Tue, 22 Dec 2026 15:58:09 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>Ask HN: Best book you read in 2026?</title>
-      <link>https://news.ycombinator.com/item?id=51008021</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51008021</guid>
-      <pubDate>Tue, 22 Dec 2026 15:24:53 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://news.ycombinator.com/rss">Hacker News</source>
-      <description><![CDATA[Comments]]></description>
-    </item>
-    <item>
-      <title>We have Antithesis at home: testing a Raft implementation in Haskell</title>
-      <link>https://laurentrdc.xyz/posts/antithesis-at-home.html</link>
-      <guid isPermaLink="false">https://laurentrdc.xyz/posts/antithesis-at-home.html</guid>
-      <pubDate>Tue, 22 Dec 2026 11:09:18 GMT</pubDate>
+      <title>Moonshot Kimi 3.2 Flash</title>
+      <link>https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</link>
+      <guid isPermaLink="false">https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</guid>
+      <pubDate>Wed, 23 Dec 2026 06:27:34 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://news.ycombinator.com/rss">Hacker News</source>
       <description><![CDATA[Comments]]></description>

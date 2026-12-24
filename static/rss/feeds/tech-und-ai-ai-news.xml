@@ -5,26 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Google startet Antigravity als App für Android und iOS</title>
-      <link>https://www.all-ai.de/news/news26/google-antigravity-android-ios</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/google-antigravity-android-ios</guid>
-      <pubDate>Tue, 22 Dec 2026 06:22:15 GMT</pubDate>
+      <title>Black Forest Labs bringt FLUX Video Upscaler V2 für einminütige 4K-Clips</title>
+      <link>https://www.all-ai.de/news/news26/flux-upscaler-v2-start</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/flux-upscaler-v2-start</guid>
+      <pubDate>Wed, 23 Dec 2026 12:16:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Google startet Antigravity als eigene App für Android und iOS, um KI-Agenten unterwegs zu steuern. Nutzer in Deutschland bleiben zum Start jedoch ausgesperrt.]]></description>
+      <description><![CDATA[Black Forest Labs veröffentlicht FLUX Video Upscaler V2 für bis zu 60 Sekunden lange 4K-Clips. Alle Neuerungen, Modi und die echten Kosten im Überblick.]]></description>
     </item>
     <item>
-      <title>Kimi K3.2 Flash: Erstes schnelles Modell kommt zum Kampfpreis</title>
-      <link>https://www.all-ai.de/news/news26top/kimi-k3-2-flash-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/kimi-k3-2-flash-release</guid>
-      <pubDate>Tue, 22 Dec 2026 06:10:37 GMT</pubDate>
+      <title>400 Roboter am Spülbecken: Figure trainiert Humanoide im Fünf-Minuten-Takt</title>
+      <link>https://www.all-ai.de/news/news26/helix-roboter-abwaschen</link>
+      <guid isPermaLink="false">https://www.all-ai.de/news/news26/helix-roboter-abwaschen</guid>
+      <pubDate>Wed, 23 Dec 2026 12:07:00 GMT</pubDate>
       <category>Tech &amp; AI</category>
       <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Moonshot AI startet Kimi K3.2 Flash mit 1 Million Token Kontext, 98% Cache-Rabatt und baldigen Open Weights. Wo das schnelle Modell überzeugt und wo es übertreibt.]]></description>
+      <description><![CDATA[In der neuen Trainingshalle »The Loop« spülen 400 Figure-Roboter rund um die Uhr Geschirr und aktualisieren ihr KI-Modell Helix alle fünf Minuten.]]></description>
     </item>
   </channel>
 </rss>

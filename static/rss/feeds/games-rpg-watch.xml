@@ -5,17 +5,62 @@
     <link>https://holli-news-bot.streamlit.app/?category=Games&amp;feed=RPG-Watch</link>
     <description>RSS-Feed für die Quelle 'RPG-Watch' (Kategorie: Games).</description>
     <language>de</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:01:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:01:13 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/games-rpg-watch.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Queen's Domain - Matt Chat #585</title>
-      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60803</link>
-      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60803</guid>
-      <pubDate>Tue, 22 Dec 2026 20:07:08 GMT</pubDate>
+      <title>Arisen Force: Vonimir - Gameplay Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60809</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60809</guid>
+      <pubDate>Wed, 23 Dec 2026 12:13:35 GMT</pubDate>
       <category>Games</category>
       <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
-      <description><![CDATA[Matt Barton checked out Queen's Domain: Queen's Domain: Overwhelmingly Positive or Overwhelmingly Overhyped? | Matt Chat 585]]></description>
+      <description><![CDATA[Some gameplay of the upcoming action-RPG Arisen Force: Vonimir: Arisen Force: Vonimir - Official Gameplay Trailer]]></description>
+    </item>
+    <item>
+      <title>Path of Exile 2 - Review @ GamingBolt</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60808</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60808</guid>
+      <pubDate>Wed, 23 Dec 2026 06:41:12 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[GamingBolt reviewed Path of Exile 2: Path of Exile 2 1.0 Review - Keeping Its Promises Amid all the underwhelming action RPG looters in recent years, GGG's latest stands at the pinnacle, imperfections and all. If there’s one thing, just one thing, that I can appreciate about Path of Exile, it’s how it embodies the quote, “Perception is reality....]]></description>
+    </item>
+    <item>
+      <title>Arknights: Endfield - Version 2.0 Preview</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60807</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60807</guid>
+      <pubDate>Wed, 23 Dec 2026 06:34:11 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPG Site checked out the new version of Arknights: Enfield: Arknights: Endfield 2.0 preview and interview - a treat for OG Arknights fans and roguelike lovers Arknights: Endfield was the first gacha RPG to make me care about factories. It incorporates tower defense and manufacturing into its sci-fi fantasy setting, and carries over the spirit of Arknights into a totally new genre while keeping it interesting....]]></description>
+    </item>
+    <item>
+      <title>Exodus - Demo Impression</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60806</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60806</guid>
+      <pubDate>Wed, 23 Dec 2026 06:29:06 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[RPGamer checked out Exodus: Exodus Demo Impression "I’m definitely looking forward to seeing where the game goes with its fascinating setting and what directions its narrative might end up taking." The recent shuttering of BioWare has given Archetype Entertainment’s Exodus greater prominence for those looking for a potential Mass Effect successor....]]></description>
+    </item>
+    <item>
+      <title>Silver Palace - Early Impressions</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60805</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60805</guid>
+      <pubDate>Wed, 23 Dec 2026 06:25:27 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Pixel Tree likes the main story of Silver Palace so far: Silver Palace Did What Other Gacha Games Couldn't...]]></description>
+    </item>
+    <item>
+      <title>Vindictus: Defying Fate - Noctia Trailer</title>
+      <link>https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60804</link>
+      <guid isPermaLink="false">https://rpgwatch.com/show/newsbit?rwsiteid=1&amp;newsbit=60804</guid>
+      <pubDate>Wed, 23 Dec 2026 06:20:40 GMT</pubDate>
+      <category>Games</category>
+      <source url="https://rpgwatch.com/files/rss1.xml">RPG-Watch</source>
+      <description><![CDATA[Meet Noctia in Vindictus: Defying Fate: Vindictus: Defying Fate - Noctia Character Trailer]]></description>
     </item>
   </channel>
 </rss>
