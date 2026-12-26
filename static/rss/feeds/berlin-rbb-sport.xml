@@ -5,17 +5,26 @@
     <link>https://holli-news-bot.streamlit.app/?category=Berlin&amp;feed=RBB+Sport</link>
     <description>RSS-Feed für die Quelle 'RBB Sport' (Kategorie: Berlin).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:01:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/berlin-rbb-sport.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Verletzung bei Rekordversuch: Assefas Marathon-Drama und die Frau im Hintergrund</title>
-      <link>https://www.rbb24.de/sport/beitrag/2026/12/berlin-marathon-2026-weltrekord-assefa-verletzung-helferin-margi.html</link>
-      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/berlin-marathon-2026-weltrekord-assefa-verletzung-helferin-margi.html</guid>
-      <pubDate>Thu, 24 Dec 2026 13:58:39 GMT</pubDate>
+      <title>Eishockey-Bundestrainer Rankel: "Geheimnis war sehr gut gehütet"</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/eishockey-bundestrainer-andre-rankel-eisbaeren-berlin-heim-wm-2027-interview.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/eishockey-bundestrainer-andre-rankel-eisbaeren-berlin-heim-wm-2027-interview.html</guid>
+      <pubDate>Fri, 25 Dec 2026 13:59:52 GMT</pubDate>
       <category>Berlin</category>
       <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
-      <description><![CDATA[Tigist Assefa läuft beim Berlin-Marathon verletzt zum Sieg und bricht dann zusammen. Die Berliner Ärztin Margit Lock ist zur Stelle. Über dramatische Minuten im Zielbereich und eine Helferin, die lieber unsichtbar bleibt.]]></description>
+      <description><![CDATA[Ende August hat der Deutsche Eishockey-Bund überraschend André Rankel als neuen Bundestrainer vorgestellt. Der langjährige Eisbären-Spieler spricht über Spielstil und Ziele, etwa für die Heim-WM 2027. Zur möglichen Wiederzulassung Russlands hält er sich bedeckt.]]></description>
+    </item>
+    <item>
+      <title>Durchstarter, Sorgenkinder, Überflieger: Das Fußballjahr 2026</title>
+      <link>https://www.rbb24.de/sport/beitrag/2026/12/fussball-berlin-brandenburg-hertha-bsc-union-energie-cottbus-bilanz.html</link>
+      <guid isPermaLink="false">https://www.rbb24.de/sport/beitrag/2026/12/fussball-berlin-brandenburg-hertha-bsc-union-energie-cottbus-bilanz.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:09:20 GMT</pubDate>
+      <category>Berlin</category>
+      <source url="https://www.rbb24.de/sport/index.xml/feed=rss.xml">RBB Sport</source>
+      <description><![CDATA[Hinter Union Berlin, Hertha BSC und Energie Cottbus liegen ganz unterschiedliche Fußball-Jahre. Alle drei Teams aber hatten Spieler, die ihren Mannschaften 2026 den Stempel aufgedrückt haben. Eine Auswahl.]]></description>
     </item>
   </channel>
 </rss>

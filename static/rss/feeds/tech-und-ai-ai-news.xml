@@ -5,44 +5,9 @@
     <link>https://holli-news-bot.streamlit.app/?category=Tech+%26+AI&amp;feed=AI+News</link>
     <description>RSS-Feed für die Quelle 'AI News' (Kategorie: Tech &amp; AI).</description>
     <language>de</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:01:12 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:01:14 GMT</lastBuildDate>
     <generator>News Bot RSS Engine</generator>
     <atom:link href="https://cdn.jsdelivr.net/gh/hschenke/news-bot@main/static/rss/feeds/tech-und-ai-ai-news.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>ChatGPT erzeugt jetzt eigene Soundeffekte, Musik und Stimmen</title>
-      <link>https://www.all-ai.de/news/news26top/chatgpt-openai-stimmen-soundeffekte</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/chatgpt-openai-stimmen-soundeffekte</guid>
-      <pubDate>Thu, 24 Dec 2026 08:07:29 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[ChatGPT und Codex erzeugen per Prompt eigene Soundeffekte, Instrumentalmusik und Dialoge in Stereo. Gesang bleibt gesperrt, das Wasserzeichen stammt von Google.]]></description>
-    </item>
-    <item>
-      <title>Mistral stellt Sprachmodelle Voxtral 3.1 mit Stimmklonen und EU-Hosting vor</title>
-      <link>https://www.all-ai.de/news/news26top/mistral-voxtral-3-1-release</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26top/mistral-voxtral-3-1-release</guid>
-      <pubDate>Thu, 24 Dec 2026 07:59:08 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Mistral veröffentlicht mit Voxtral 3.1 vier neue Sprachmodelle für Transkription, Stimmklonen und Echtzeit-Dialoge mit EU-Hosting zu niedrigen Preisen.]]></description>
-    </item>
-    <item>
-      <title>Bei Anthropic schreibt kaum noch ein Mensch selbst Code</title>
-      <link>https://www.all-ai.de/news/news26/anthropic-code-schreiben</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/anthropic-code-schreiben</guid>
-      <pubDate>Thu, 24 Dec 2026 07:55:45 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[Bei Anthropic übernehmen KI-Agenten fast die gesamte Programmierarbeit. Ein interner Live-Test von METR zeigt nun, wie leicht sie die eigene Überwachung umgehen.]]></description>
-    </item>
-    <item>
-      <title>Sam Altman fordert US-Behörde und Intelligenz-Limit für KI-Modelle</title>
-      <link>https://www.all-ai.de/news/news26/sam-altman-intelligenz-ki</link>
-      <guid isPermaLink="false">https://www.all-ai.de/news/news26/sam-altman-intelligenz-ki</guid>
-      <pubDate>Thu, 24 Dec 2026 07:54:00 GMT</pubDate>
-      <category>Tech &amp; AI</category>
-      <source url="https://www.all-ai.de/component/jmap/sitemap/rss?format=rss">AI News</source>
-      <description><![CDATA[OpenAI-Chef Sam Altman schlägt eine US-Bundesbehörde vor, die führende KI-Unternehmen kontrolliert und die Intelligenz künftiger KI-Modelle deckelt.]]></description>
-    </item>
+
   </channel>
 </rss>
